@@ -8,8 +8,8 @@ fail() { printf 'FAIL %s: %s\n' "$1" "$2"; exit 1; }
 
 # Stub trivy so tests don't hit the network
 stub_trivy() {
-  mkdir -p "${BATS_TMPDIR:-/tmp}/stubs"
-  cat > "${BATS_TMPDIR:-/tmp}/stubs/trivy" <<'EOF'
+  mkdir -p "${TMPDIR}/stubs"
+  cat > "${TMPDIR}/stubs/trivy" <<'EOF'
 #!/usr/bin/env bash
 # Write minimal valid trivy JSON to the --output path
 output=""
@@ -18,12 +18,13 @@ while [[ $# -gt 0 ]]; do
 done
 echo '{"SchemaVersion":2,"Results":[]}' > "${output}"
 EOF
-  chmod +x "${BATS_TMPDIR:-/tmp}/stubs/trivy"
+  chmod +x "${TMPDIR}/stubs/trivy"
+  export PATH="${TMPDIR}/stubs:${PATH}"
 }
 
 # Stub grype
 stub_grype() {
-  cat > "${BATS_TMPDIR:-/tmp}/stubs/grype" <<'EOF'
+  cat > "${TMPDIR}/stubs/grype" <<'EOF'
 #!/usr/bin/env bash
 # Write minimal valid grype JSON to file via --file flag
 output=""
@@ -32,8 +33,8 @@ while [[ $# -gt 0 ]]; do
 done
 echo '{"matches":[]}' > "${output:-/dev/null}"
 EOF
-  chmod +x "${BATS_TMPDIR:-/tmp}/stubs/grype"
-  export PATH="${BATS_TMPDIR:-/tmp}/stubs:${PATH}"
+  chmod +x "${TMPDIR}/stubs/grype"
+  export PATH="${TMPDIR}/stubs:${PATH}"
 }
 
 TMPDIR="$(mktemp -d)"
@@ -41,7 +42,6 @@ trap 'rm -rf "${TMPDIR}"' EXIT
 
 stub_trivy
 stub_grype
-export PATH="${BATS_TMPDIR:-/tmp}/stubs:${PATH}"
 
 # Test: output file is created with required keys
 OUT="${TMPDIR}/out"

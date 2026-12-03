@@ -20,6 +20,11 @@ IMAGE_REF="$1"   # e.g. conduktor/conduktor-gateway:3.6.0
 IMAGE_KEY="$2"   # e.g. gateway
 OUT_DIR="$3"
 
+if [[ "${IMAGE_REF}" != *:* ]]; then
+  echo "ERROR: image-ref must include a tag (e.g. conduktor/conduktor-gateway:1.2.3)" >&2
+  exit 2
+fi
+
 # Normalise: ensure docker.io prefix for consistency in the output JSON
 FULL_REF="docker.io/${IMAGE_REF#docker.io/}"
 
@@ -27,7 +32,6 @@ FULL_REF="docker.io/${IMAGE_REF#docker.io/}"
 VERSION="${IMAGE_REF##*:}"
 
 DEST="${OUT_DIR}/${IMAGE_KEY}"
-mkdir -p "${DEST}"
 
 WORK="$(mktemp -d)"
 trap 'rm -rf "${WORK}"' EXIT
@@ -55,6 +59,7 @@ grype "${FULL_REF}" \
 
 SCANNED_AT="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
 
+mkdir -p "${DEST}"
 jq -n \
   --arg scanned_at "${SCANNED_AT}" \
   --arg image "${FULL_REF}" \
