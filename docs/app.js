@@ -1,10 +1,9 @@
 // docs/app.js
 'use strict';
 
-const CATALOG_URL =
-  'https://cdn-conduktor-io.s3.eu-west-1.amazonaws.com/catalog/catalog.json';
 const BADGES_BASE =
-  'https://raw.githubusercontent.com/conduktor/image-security-dashboard/badges/data';
+  'https://raw.githubusercontent.com/conduktor/image-security-dashboard/badges';
+const CATALOG_URL = `${BADGES_BASE}/catalog.json`;
 const STALE_MS = 25 * 60 * 60 * 1000; // 25 hours
 
 // Map catalog product keys → display config
@@ -105,7 +104,7 @@ async function fetchJSON(url) {
 }
 
 async function fetchScanResult(imageKey, version) {
-  const url = `${BADGES_BASE}/${imageKey}/${version}.json`;
+  const url = `${BADGES_BASE}/data/${imageKey}/${version}.json`;
   try {
     return await fetchJSON(url);
   } catch (e) {

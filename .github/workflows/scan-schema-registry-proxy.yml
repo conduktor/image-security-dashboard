@@ -36,7 +36,9 @@ jobs:
           INPUT_VERSION: ${{ github.event.inputs.version }}
         run: |
           set -euo pipefail
-          CATALOG="$(curl -fsSL https://cdn-conduktor-io.s3.eu-west-1.amazonaws.com/catalog/catalog.json)"
+          curl -fsSL https://cdn-conduktor-io.s3.eu-west-1.amazonaws.com/catalog/catalog.json \
+            -o catalog.json
+          CATALOG="$(cat catalog.json)"
 
           if [ -n "${INPUT_VERSION}" ]; then
             VERSIONS="${INPUT_VERSION}"
@@ -70,6 +72,7 @@ jobs:
         env:
           REMOTE_URL: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
         run: |
+          bash .github/scripts/publish-catalog.sh catalog.json "${REMOTE_URL}"
           bash .github/scripts/publish.sh \
             data/schema-registry-proxy \
             schema-registry-proxy \

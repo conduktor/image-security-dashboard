@@ -21,17 +21,21 @@ permissions:
 jobs:
   get-versions:
     runs-on: ubuntu-latest
-    # No checkout needed — only curl and jq (both pre-installed on ubuntu-latest)
     outputs:
       versions: ${{ steps.versions.outputs.versions }}
     steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
       - name: Fetch catalog and determine versions
         id: versions
         env:
           INPUT_VERSION: ${{ github.event.inputs.version }}
         run: |
           set -euo pipefail
-          CATALOG="$(curl -fsSL https://cdn-conduktor-io.s3.eu-west-1.amazonaws.com/catalog/catalog.json)"
+          curl -fsSL https://cdn-conduktor-io.s3.eu-west-1.amazonaws.com/catalog/catalog.json \
+            -o catalog.json
+          CATALOG="$(cat catalog.json)"
 
           if [ -n "${INPUT_VERSION}" ]; then
             VERSIONS="${INPUT_VERSION}"
@@ -46,6 +50,12 @@ jobs:
 
           VERSIONS_JSON="$(echo "${VERSIONS}" | jq -R -s -c 'split("\n") | map(select(length > 0))')"
           echo "versions=${VERSIONS_JSON}" >> "$GITHUB_OUTPUT"
+
+      - name: Publish catalog to badges branch
+        env:
+          REMOTE_URL: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
+        run: |
+          bash .github/scripts/publish-catalog.sh catalog.json "${REMOTE_URL}"
 
   scan-console:
     needs: get-versions
