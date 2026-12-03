@@ -1,0 +1,135 @@
+# .github/workflows/scan-console.yml
+name: scan-console
+
+on:
+  schedule:
+    - cron: "0 3,12,18 * * *"
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Specific version to scan (e.g. 1.52.1). Leave blank to scan all current versions."
+        required: false
+        default: ""
+
+concurrency:
+  group: scan-console
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  get-versions:
+    runs-on: ubuntu-latest
+    outputs:
+      versions: ${{ steps.versions.outputs.versions }}
+    steps:
+      - name: Fetch catalog and determine versions
+        id: versions
+        run: |
+          set -euo pipefail
+          CATALOG="$(curl -fsSL https://cdn-conduktor-io.s3.eu-west-1.amazonaws.com/catalog/catalog.json)"
+
+          if [ -n "${{ github.event.inputs.version }}" ]; then
+            VERSIONS="${{ github.event.inputs.version }}"
+          else
+            VERSIONS="$(echo "${CATALOG}" | jq -r '
+              .products.console
+              | [ .latest ]
+                + [ .lines[] | select(.lts == true) | .releases[0].version ]
+              | unique[]
+            ')"
+          fi
+
+          VERSIONS_JSON="$(echo "${VERSIONS}" | jq -R -s 'split("\n") | map(select(length > 0))')"
+          echo "versions=${VERSIONS_JSON}" >> "$GITHUB_OUTPUT"
+
+  scan-console:
+    needs: get-versions
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install Trivy
+        uses: aquasecurity/trivy-action@master
+        with:
+          scan-type: image
+          image-ref: conduktor/conduktor-console:latest
+          exit-code: "0"
+          format: json
+          output: /dev/null
+        continue-on-error: true
+
+      - name: Install Grype
+        uses: anchore/scan-action@v6
+        with:
+          image: conduktor/conduktor-console:latest
+          fail-build: false
+          output-format: json
+        continue-on-error: true
+
+      - name: Scan versions
+        env:
+          VERSIONS: ${{ needs.get-versions.outputs.versions }}
+        run: |
+          set -euo pipefail
+          mkdir -p data/console
+          echo "${VERSIONS}" | jq -r '.[]' | while read -r version; do
+            echo "--- Scanning conduktor-console:${version} ---"
+            bash .github/scripts/scan.sh \
+              "conduktor/conduktor-console:${version}" \
+              "console" \
+              "data"
+          done
+
+      - name: Publish to badges branch
+        env:
+          REMOTE_URL: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
+        run: |
+          bash .github/scripts/publish.sh data/console console "${REMOTE_URL}"
+
+  scan-cortex:
+    needs: get-versions
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install Trivy
+        uses: aquasecurity/trivy-action@master
+        with:
+          scan-type: image
+          image-ref: conduktor/conduktor-console-cortex:latest
+          exit-code: "0"
+          format: json
+          output: /dev/null
+        continue-on-error: true
+
+      - name: Install Grype
+        uses: anchore/scan-action@v6
+        with:
+          image: conduktor/conduktor-console-cortex:latest
+          fail-build: false
+          output-format: json
+        continue-on-error: true
+
+      - name: Scan versions
+        env:
+          VERSIONS: ${{ needs.get-versions.outputs.versions }}
+        run: |
+          set -euo pipefail
+          mkdir -p data/cortex
+          echo "${VERSIONS}" | jq -r '.[]' | while read -r version; do
+            echo "--- Scanning conduktor-console-cortex:${version} ---"
+            bash .github/scripts/scan.sh \
+              "conduktor/conduktor-console-cortex:${version}" \
+              "cortex" \
+              "data"
+          done
+
+      - name: Publish to badges branch
+        env:
+          REMOTE_URL: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
+        run: |
+          bash .github/scripts/publish.sh data/cortex cortex "${REMOTE_URL}"
