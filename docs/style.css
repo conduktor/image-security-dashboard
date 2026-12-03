@@ -21,6 +21,26 @@
   --teal-muted:#34d399;
 }
 
+body.light {
+  --bg:        #f1f5f9;
+  --bg-card:   #ffffff;
+  --bg-deep:   #e2e8f0;
+  --border:    #cbd5e1;
+  --text:      #0f172a;
+  --text-muted:#334155;
+  --text-dim:  #64748b;
+  --blue:      #1d4ed8;
+  --blue-muted:#1e40af;
+  --green:     #15803d;
+  --green-muted:#166534;
+  --red:       #b91c1c;
+  --red-muted: #991b1b;
+  --amber:     #b45309;
+  --amber-muted:#92400e;
+  --teal:      #0f766e;
+  --teal-muted:#115e59;
+}
+
 body {
   background: var(--bg);
   color: var(--text);
@@ -28,20 +48,53 @@ body {
   font-size: 14px;
   line-height: 1.5;
   min-height: 100vh;
+  transition: background 0.2s, color 0.2s;
 }
 
-/* Page header */
+/* Page header — 3 columns so title is truly centred */
 .page-header {
-  padding: 24px 32px 16px;
+  padding: 16px 32px;
   border-bottom: 1px solid var(--border);
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 16px;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
 }
-.page-header h1 { font-size: 20px; font-weight: 600; }
-.page-updated { color: var(--text-dim); font-size: 12px; }
+.page-logo {
+  height: 26px;
+  width: auto;
+  justify-self: start;
+}
+.page-header h1 {
+  font-size: 17px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Last-updated bar */
+.product-list-header {
+  padding: 10px 32px 0;
+  display: flex;
+  justify-content: flex-end;
+}
+.page-updated { color: var(--text-dim); font-size: 11px; opacity: 0.7; }
+
+/* Theme toggle — fixed bottom-right */
+.theme-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 100;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 1;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  transition: background 0.15s;
+}
+.theme-toggle:hover { background: var(--bg-deep); }
 
 /* Error banner */
 .error-banner {
@@ -51,6 +104,11 @@ body {
   border: 1px solid #7f1d1d;
   border-radius: 6px;
   color: #fca5a5;
+}
+body.light .error-banner {
+  background: #fef2f2;
+  border-color: #fca5a5;
+  color: #991b1b;
 }
 
 /* Product list */
@@ -102,9 +160,20 @@ body {
 .badge-critical { background: #7f1d1d; color: #fca5a5; }
 .badge-high     { background: #78350f; color: #fcd34d; }
 .badge-clean    { background: #14532d; color: #86efac; }
-.badge-stale    { background: #1e293b; color: var(--text-dim); border: 1px solid var(--border); }
-.badge-loading  { background: #1e293b; color: var(--text-dim); }
-.badge-unknown  { background: #1e293b; color: var(--text-dim); border: 1px dashed var(--border); }
+.badge-stale    { background: var(--bg-card); color: var(--text-dim); border: 1px solid var(--border); }
+.badge-loading  { background: var(--bg-card); color: var(--text-dim); }
+.badge-unknown  { background: var(--bg-card); color: var(--text-dim); border: 1px dashed var(--border); }
+body.light .badge-critical { background: #fecaca; color: #7f1d1d; }
+body.light .badge-high     { background: #fde68a; color: #78350f; }
+body.light .badge-clean    { background: #bbf7d0; color: #14532d; }
+body.light .sev-CRITICAL   { color: #7f1d1d; }
+body.light .sev-HIGH       { color: #78350f; }
+body.light .sev-LOW        { color: var(--text-dim); }
+body.light .count-critical { color: #7f1d1d; }
+body.light .count-high     { color: #78350f; }
+body.light .count-clean    { color: #14532d; }
+body.light .fixed-version  { color: #14532d; }
+body.light .cve-empty      { color: #14532d; }
 
 /* Version columns */
 .version-columns {
@@ -187,7 +256,7 @@ body {
 }
 .cve-table td {
   padding: 6px 10px;
-  border-bottom: 1px solid #0f172a;
+  border-bottom: 1px solid var(--bg-deep);
   vertical-align: top;
   color: var(--text-muted);
 }
@@ -200,10 +269,11 @@ body {
 
 .sev-CRITICAL { color: var(--red-muted); font-weight: 600; }
 .sev-HIGH     { color: var(--amber-muted); font-weight: 600; }
-.sev-MEDIUM   { color: #facc15; }
+.sev-MEDIUM   { color: #ca8a04; }
+body.light .sev-MEDIUM { color: #92400e; }
 .sev-LOW      { color: var(--text-muted); }
 
-.pkg-name, .pkg-version { font-family: ui-monospace, monospace; color: #e2e8f0; }
+.pkg-name, .pkg-version { font-family: ui-monospace, monospace; color: var(--text); }
 .fixed-version { font-family: ui-monospace, monospace; color: var(--green-muted); }
 .unfixed { color: var(--text-dim); }
 
