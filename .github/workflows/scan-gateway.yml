@@ -49,6 +49,7 @@ jobs:
               .products.gateway
               | [ .latest ]
                 + [ .lines[] | select(.lts == true) | .releases[0].version ]
+                + [ "nightly" ]
               | unique[]
             ')"
           fi

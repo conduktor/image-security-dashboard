@@ -47,6 +47,7 @@ jobs:
               .products["schema-registry-proxy"]
               | [ .latest ]
                 + [ .lines[] | select(.lts == true) | .releases[0].version ]
+                + [ "nightly" ]
               | unique[]
             ')"
           fi

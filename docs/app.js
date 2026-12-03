@@ -197,6 +197,7 @@ function renderProduct(product, versionsData) {
   // versionsData: { latest, lts0?, lts1? } each being { counts, findings, scanResult } or null/'unscanned'/'stale'
 
   const slots = [
+    { label: 'Nightly',      labelClass: 'label-nightly',    key: 'nightly',   version: 'nightly',      lts: null },
     { label: 'Latest',       labelClass: 'label-latest',     key: 'latest',    version: product.latest, lts: null },
     ...(product.ltsLines[0] ? [{ label: 'LTS Active',   labelClass: 'label-lts-active', key: 'lts0', version: product.ltsLines[0].version, lts: product.ltsLines[0] }] : []),
     ...(product.ltsLines[1] ? [{ label: 'LTS Previous', labelClass: 'label-lts-prev',   key: 'lts1', version: product.ltsLines[1].version, lts: product.ltsLines[1] }] : []),
@@ -324,7 +325,7 @@ async function main() {
   // Render skeleton rows immediately (loading state)
   const productEls = [];
   for (const product of products) {
-    const slots = ['latest', ...(product.ltsLines[0] ? ['lts0'] : []), ...(product.ltsLines[1] ? ['lts1'] : [])];
+    const slots = ['nightly', 'latest', ...(product.ltsLines[0] ? ['lts0'] : []), ...(product.ltsLines[1] ? ['lts1'] : [])];
     const loadingData = Object.fromEntries(slots.map(k => [k, { counts: null, findings: [], scanResult: null }]));
     const el_ = renderProduct(product, loadingData);
     root.append(el_);
@@ -337,6 +338,7 @@ async function main() {
 
   await Promise.all(productEls.map(async ({ product, el: productEl }) => {
     const slots = [
+      { key: 'nightly', version: 'nightly' },
       { key: 'latest', version: product.latest },
       ...(product.ltsLines[0] ? [{ key: 'lts0', version: product.ltsLines[0].version }] : []),
       ...(product.ltsLines[1] ? [{ key: 'lts1', version: product.ltsLines[1].version }] : []),
@@ -359,7 +361,7 @@ async function main() {
       }
 
       const age = now - scannedAtDate.getTime();
-      if (age > STALE_MS) { versionsData[key] = 'stale'; return; }
+      if (key !== 'nightly' && age > STALE_MS) { versionsData[key] = 'stale'; return; }
 
       const trivyFindings = normaliseTrivy(scanResult.trivy || {});
       const grypeFindings = normaliseGrype(scanResult.grype || {});
