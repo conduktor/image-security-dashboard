@@ -4,16 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Conduktor Image Security Dashboard</title>
+  <link rel="icon" type="image/svg+xml" href="logo.svg">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="page-header">
-    <h1>Conduktor Image Security Dashboard</h1>
-    <span class="page-updated" id="last-updated"></span>
+    <img src="logo.svg" alt="Conduktor" class="page-logo">
+    <div class="page-title-block">
+      <h1>Image Security Dashboard</h1>
+      <span class="page-updated" id="last-updated"></span>
+    </div>
   </header>
   <main>
     <div class="product-list" id="product-list">
-      <p class="loading">Loading…</p>
+      <p class="loading" id="loading-msg">Loading…</p>
     </div>
   </main>
   <script src="app.js"></script>

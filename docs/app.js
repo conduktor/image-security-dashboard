@@ -318,6 +318,9 @@ async function main() {
 
   const products = extractProducts(catalog);
 
+  // Remove the initial loading message
+  document.getElementById('loading-msg')?.remove();
+
   // Render skeleton rows immediately (loading state)
   const productEls = [];
   for (const product of products) {
