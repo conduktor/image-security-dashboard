@@ -45,7 +45,7 @@ trivy image \
   --output "${TRIVY_OUT}" \
   --ignore-unfixed \
   --severity CRITICAL,HIGH,MEDIUM,LOW \
-  --vuln-type os,library \
+  --pkg-types os,library \
   --scanners vuln \
   --detection-priority comprehensive \
   --exit-code 0 \
@@ -54,8 +54,7 @@ trivy image \
 echo "Scanning ${FULL_REF} with Grype..." >&2
 grype "${FULL_REF}" \
   --output json \
-  --file "${GRYPE_OUT}" \
-  --fail-on none
+  --file "${GRYPE_OUT}"
 
 SCANNED_AT="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
 
