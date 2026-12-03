@@ -9,17 +9,42 @@
 </head>
 <body>
   <header class="page-header">
-    <img src="logo.svg" alt="Conduktor" class="page-logo">
-    <div class="page-title-block">
-      <h1>Image Security Dashboard</h1>
-      <span class="page-updated" id="last-updated"></span>
-    </div>
+    <img src="logo.svg" alt="Conduktor" class="page-logo" id="page-logo">
+    <h1>Image Security Dashboard</h1>
   </header>
   <main>
+    <div class="product-list-header">
+      <span class="page-updated" id="last-updated"></span>
+    </div>
     <div class="product-list" id="product-list">
       <p class="loading" id="loading-msg">Loading…</p>
     </div>
   </main>
+
+  <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark mode">
+    <span class="theme-icon">☀️</span>
+  </button>
+
+  <script>
+    // Apply saved theme before first paint to avoid flash
+    (function () {
+      const saved = localStorage.getItem('theme');
+      if (saved === 'light') document.body.classList.add('light');
+    })();
+  </script>
   <script src="app.js"></script>
+  <script>
+    const toggle = document.getElementById('theme-toggle');
+    const logo = document.getElementById('page-logo');
+    function applyTheme(light) {
+      document.body.classList.toggle('light', light);
+      toggle.querySelector('.theme-icon').textContent = light ? '🌙' : '☀️';
+      logo.src = light ? 'logo-light.svg' : 'logo.svg';
+      localStorage.setItem('theme', light ? 'light' : 'dark');
+    }
+    // Initialise icon + logo to match body state set by inline script above
+    applyTheme(document.body.classList.contains('light'));
+    toggle.addEventListener('click', () => applyTheme(!document.body.classList.contains('light')));
+  </script>
 </body>
 </html>
