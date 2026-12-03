@@ -351,12 +351,13 @@ async function main() {
       }
       if (!scanResult) { versionsData[key] = 'unscanned'; return; }
 
-      const age = now - new Date(scanResult.scanned_at).getTime();
-      if (age > STALE_MS) { versionsData[key] = 'stale'; return; }
-
-      if (latestScannedAt === null || new Date(scanResult.scanned_at) > latestScannedAt) {
-        latestScannedAt = new Date(scanResult.scanned_at);
+      const scannedAtDate = new Date(scanResult.scanned_at);
+      if (latestScannedAt === null || scannedAtDate > latestScannedAt) {
+        latestScannedAt = scannedAtDate;
       }
+
+      const age = now - scannedAtDate.getTime();
+      if (age > STALE_MS) { versionsData[key] = 'stale'; return; }
 
       const trivyFindings = normaliseTrivy(scanResult.trivy || {});
       const grypeFindings = normaliseGrype(scanResult.grype || {});
