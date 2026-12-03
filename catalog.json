@@ -1,0 +1,2483 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-03T14:38:17Z",
+  "products": {
+    "console": {
+      "latest": "1.49.0",
+      "latest_lts": null,
+      "lines": [
+        {
+          "line": "1.49",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.49",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.49.0",
+              "released_at": "2026-11-19T13:30:42Z",
+              "tags": [
+                "1.49.0",
+                "latest"
+              ],
+              "git": {
+                "platform-build": "73149ea642d1f6fbfed19019c2203aca3d2a2864",
+                "console": "914607590e4f71544cb96891024da45113397435",
+                "console-plus-web": "4645eaa142b0a394f8c7f7e837feea8bac4689a1",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": {
+                "name": "base-jre-25",
+                "tag": "2026.11.19",
+                "digest": "sha256:1130b3d4148ff4a35728582ba033a0f09a0e9b8010e1d3c1c480f2179005db6d"
+              },
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.48",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.48",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.48.2",
+              "released_at": "2026-11-19T09:51:20Z",
+              "tags": [
+                "1.48.2"
+              ],
+              "git": {
+                "platform-build": "ef1115e7090651c22f6e7b0f50513ada3e0e577d",
+                "console": "380fb43b3e582191d63a56f5b8384824d3a5fcb0",
+                "console-plus-web": "540d35bbc2aa7f01bcf1eae36144f8a72c6ac912",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": {
+                "name": "base-jre-25",
+                "tag": "2026.11.19",
+                "digest": "sha256:1130b3d4148ff4a35728582ba033a0f09a0e9b8010e1d3c1c480f2179005db6d"
+              },
+              "fixes": []
+            },
+            {
+              "version": "1.48.1",
+              "released_at": "2026-10-22T15:25:13Z",
+              "tags": [
+                "1.48.1"
+              ],
+              "git": {
+                "platform-build": "ef1115e7090651c22f6e7b0f50513ada3e0e577d",
+                "console": "380fb43b3e582191d63a56f5b8384824d3a5fcb0",
+                "console-plus-web": "540d35bbc2aa7f01bcf1eae36144f8a72c6ac912",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": {
+                "name": "base-jre-25",
+                "tag": "2026.10.21",
+                "digest": "sha256:e7fe8791dbf6ad2b0ea30161b166e39802887e1310826efdedb764f242a9696c"
+              },
+              "fixes": []
+            },
+            {
+              "version": "1.48.0",
+              "released_at": "2026-10-15T13:19:09Z",
+              "tags": [
+                "1.48.0"
+              ],
+              "git": {
+                "platform-build": "02deb90738406cf754c811c6b3991c2da83e8de8",
+                "console": "380fb43b3e582191d63a56f5b8384824d3a5fcb0",
+                "console-plus-web": "540d35bbc2aa7f01bcf1eae36144f8a72c6ac912",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": {
+                "name": "base-jre-25",
+                "tag": "2026.10.14",
+                "digest": "sha256:15a6a9c9a0255fa38c99714021e308149a1a547da7595acfc9ad6e5b3b3cf602"
+              },
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.47",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.47",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.47.2",
+              "released_at": "2026-09-22T09:57:40Z",
+              "tags": [
+                "1.47.2"
+              ],
+              "git": {
+                "platform-build": "782afd0c34ce69655c12fa6f4f4dd0f67c6be584",
+                "console": "c4655f914d61581f3f6a875483a298ed6bc983c0",
+                "console-plus-web": "e5819aa7b19e20da49d2d9cff2a32e2cd5c15796",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": {
+                "name": "base-jre-25",
+                "tag": "2026.09.20",
+                "digest": "sha256:ebce1b70476d767ebbc37ae8dd563a91d5702124f5acff9cf1abf7b81a30285e"
+              },
+              "fixes": []
+            },
+            {
+              "version": "1.47.1",
+              "released_at": "2026-09-03T09:17:56Z",
+              "tags": [
+                "1.47.1"
+              ],
+              "git": {
+                "platform-build": "785ab4b4162440bb9abccb6d5e69e476663e5339",
+                "console": "b988cd859d71e331467390d0a0c6d134685ac7a6",
+                "console-plus-web": "197bd2514fe9596630aaeabcc15c7ea3d0661387",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": {
+                "name": "base-jre-25",
+                "tag": "2026.09.02",
+                "digest": "sha256:b24418206b3ec66bd2d675c43dafe0622efee74512eaaba538e6545d49775281"
+              },
+              "fixes": []
+            },
+            {
+              "version": "1.47.0",
+              "released_at": "2026-08-20T09:01:12Z",
+              "tags": [
+                "1.47.0"
+              ],
+              "git": {
+                "platform-build": "328eeec0aa8ef9d945cab24e2460cba8a33d4b5b",
+                "console": "97df0c3632785af253d6c7afe04e0923031b5bb3",
+                "console-plus-web": "0bfe92ba09972923d5f35f04e589998044a9114b",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": {
+                "name": "base-jre-25",
+                "tag": "2026.08.19",
+                "digest": "sha256:4744c03b96049a87f53ca0634e224057adbf18e87a0e62a1a15b8bb5142848b5"
+              },
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.46",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.46",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.46.2",
+              "released_at": "2026-07-21T09:50:03Z",
+              "tags": [
+                "1.46.2"
+              ],
+              "git": {
+                "platform-build": "ea86bd436a35b817c1e5ff1ae15bff9b2fadc6dd",
+                "console": "bb52bd850995d55cfb22303986bac2ea8ff166c0",
+                "console-plus-web": "adc7bb0fa2a63fe9b7031755ff274247084edb80",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.46.1",
+              "released_at": "2026-06-29T12:50:27Z",
+              "tags": [
+                "1.46.1"
+              ],
+              "git": {
+                "platform-build": "47ce71f02967c84a76f0a4efd17c3320fadc7577",
+                "console": "5e5da44d3cf2c893267ac4f715ff07d1432df49a",
+                "console-plus-web": "adc7bb0fa2a63fe9b7031755ff274247084edb80",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.46.0",
+              "released_at": "2026-06-16T13:46:31Z",
+              "tags": [
+                "1.46.0"
+              ],
+              "git": {
+                "platform-build": "5bbbfc30b4cc2021002fe14f161dbd30f1a209ec",
+                "console": "c3825ee7452576853b6da88f5076efb0b1f1ea82",
+                "console-plus-web": "adc7bb0fa2a63fe9b7031755ff274247084edb80",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.45",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.45",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.45.1",
+              "released_at": "2026-05-14T08:10:30Z",
+              "tags": [
+                "1.45.1"
+              ],
+              "git": {
+                "platform-build": "8ef2ad2a47d423cc16bc28f3931557a047a07b9a",
+                "console": "d3c0da5c2bb8564c1de0a5f7e5fd1e346bb0e0c7",
+                "console-plus-web": "c12c13738bae5693f5dbf6623023290e78974cd9",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.45.0",
+              "released_at": "2026-05-05T12:46:09Z",
+              "tags": [
+                "1.45.0"
+              ],
+              "git": {
+                "platform-build": "43314d4ce9d6566604aab1556bf91f2527d9e199",
+                "console": "8eb7c07247585bd893269443f21afa5d8575c7de",
+                "console-plus-web": "95ebc73380ea4365fb7355336167e28f93f9c217",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.44",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.44",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.44.4",
+              "released_at": "2026-07-22T12:36:04Z",
+              "tags": [
+                "1.44.4"
+              ],
+              "git": {
+                "platform-build": "4525c427dea3a5f94d32787ce860ce8f50d297e0",
+                "console": "8e39518004fc16334d19ec3249cde9dace8630d7",
+                "console-plus-web": "a4e6732649f8cb54fbe317cc806b701c9ac79197",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.44.3",
+              "released_at": "2026-07-03T13:58:50Z",
+              "tags": [
+                "1.44.3"
+              ],
+              "git": {
+                "platform-build": "bf14561313a318adff850b2dee44652f73db9b46",
+                "console": "7c0b496a2d60e753c9fb8c5cc1e99f0c20a8833b",
+                "console-plus-web": "a4e6732649f8cb54fbe317cc806b701c9ac79197",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.44.2",
+              "released_at": "2026-06-04T12:20:31Z",
+              "tags": [
+                "1.44.2"
+              ],
+              "git": {
+                "platform-build": "17d76e6a13fefe2675773ee8e2ee549f5451b5de",
+                "console": "4831cee820a7792e386db9166dd548c7f4acab81",
+                "console-plus-web": "477ea9d455109c134b74cdd94e3f2d2eaa71fd79",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.44.1",
+              "released_at": "2026-03-26T17:17:12Z",
+              "tags": [
+                "1.44.1"
+              ],
+              "git": {
+                "platform-build": "b9c6b0a1ee4db22f459f9569ded8bf758bd97477",
+                "console": "56558d54f76ccc0c7f5979f31c4eb3c0933fb7db",
+                "console-plus-web": "1b0ed7f71504ddc8af57eea5f047e439eba154f1",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.44.0",
+              "released_at": "2026-03-18T13:32:22Z",
+              "tags": [
+                "1.44.0"
+              ],
+              "git": {
+                "platform-build": "cdb4335ac26e3549eac1e7624740e66d69202dfe",
+                "console": "592c8a4e8f385418474a96cc2a6ec7cdab67097e",
+                "console-plus-web": "c9ff140b605dfeffe2b0dca4157e591a8b0753b0",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.43",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.43",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.43.3",
+              "released_at": "2026-03-11T15:54:39Z",
+              "tags": [
+                "1.43.3"
+              ],
+              "git": {
+                "platform-build": "989c26f025872530b7eac871f73899b00bfbdc8c",
+                "console": "8f25df119f7c8ba89c08bdc3396d9475ee47bf28",
+                "console-plus-web": "c142aa7e76fef23a086ef7b95fc69fdec27d2f25",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.43.2",
+              "released_at": "2026-02-27T13:10:13Z",
+              "tags": [
+                "1.43.2"
+              ],
+              "git": {
+                "platform-build": "542b21ce7a4477bd6a1a26870e9ada5d82439ac1",
+                "console": "50a89142d4741ce9b44dd8966f0a571609f676cf",
+                "console-plus-web": "ddff7337c32915e7ed1dceec3eb5efbf975c926c",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.43.1",
+              "released_at": "2026-02-16T15:06:10Z",
+              "tags": [
+                "1.43.1"
+              ],
+              "git": {
+                "platform-build": "801fd12830af2abee8393879daa72ed54ea2eed0",
+                "console": "3ef6e55555b3bad20bc488aff8fba338e94ef80a",
+                "console-plus-web": "344be7480e0d8ffbaf5f36be17b766b16e2d3083",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.43.0",
+              "released_at": "2026-02-11T11:25:22Z",
+              "tags": [
+                "1.43.0"
+              ],
+              "git": {
+                "platform-build": "d9b16efa46e4ed1c2b4db1d73a1a5e1a0c3a6d01",
+                "console": "fd7425791a55cd4cb1a8c4ef1c2987321d05a1e8",
+                "console-plus-web": "c3c819f2cbba8a1035daf7300d5ccbc6ffab8fb1",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.42",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.42",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.42.0",
+              "released_at": "2026-01-29T16:45:59Z",
+              "tags": [
+                "1.42.0"
+              ],
+              "git": {
+                "platform-build": "56c7568f5d2dd189704b3ebde6bfe356299672bc",
+                "console": "996d2f8290d05512c6d22da60d3b28eb8106b928",
+                "console-plus-web": "83bf253c6cd007649c7704ca9d80c1a28cd13900",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.41",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.41",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.41.0",
+              "released_at": "2025-12-12T13:49:25Z",
+              "tags": [
+                "1.41.0"
+              ],
+              "git": {
+                "platform-build": "6affc21f55b639dbefc69e5ef4292c771a476ccd",
+                "console": "e9a9bb425b3605d3391437ccbfcca16eeec72763",
+                "console-plus-web": "4efc1d0e7d124a003ccbd27f3f8b80b053e21e0b",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.40",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.40",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.40.0",
+              "released_at": "2025-11-17T16:15:06Z",
+              "tags": [
+                "1.40.0"
+              ],
+              "git": {
+                "platform-build": "0c0193ea04f15eef8ea8b2a3cb980a77bb6f8a1d",
+                "console": "0f2f1ffcf21ea82f72d1eb3ae45a57e65d80943b",
+                "console-plus-web": "a1942f3ffa24fb1b8843fff0578e81029a7217c4",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.39",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.39",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.39.0",
+              "released_at": "2025-10-27T14:13:30Z",
+              "tags": [
+                "1.39.0"
+              ],
+              "git": {
+                "platform-build": "bb50d4ac80a96f9bd6cbda9ce971685379f94a02",
+                "console": "47d6e8c6183d022a8c46395635e20c587b8b61cf",
+                "console-plus-web": "f4b5cba97b19596d847b759efa63e8755ff20f52",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.38",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.38",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.38.0",
+              "released_at": "2025-10-01T13:52:17Z",
+              "tags": [
+                "1.38.0"
+              ],
+              "git": {
+                "platform-build": "b38a08b9df7a8dcb4814f8785d79a96a5b3c1774",
+                "console": "b0acab7c8765d8422336bbc9fec1fa3407d356e4",
+                "console-plus-web": "dbf20345e23c5bd104e740e2ee99dd0297a41ec5",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.37",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.37",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.37.1",
+              "released_at": "2025-09-18T17:58:40Z",
+              "tags": [
+                "1.37.1"
+              ],
+              "git": {
+                "platform-build": "6eb1c4e45f8ac98a5b1691a875ed50831b31e096",
+                "console": "17a710a7efe0d3290114fc84648ef55330908037",
+                "console-plus-web": "df6e68bf9ad81a19a0838dc984674caa58cc3624",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.37.0",
+              "released_at": "2025-08-21T11:22:31Z",
+              "tags": [
+                "1.37.0"
+              ],
+              "git": {
+                "platform-build": "e3bbbfe62298cfc5bf78219fbcc2e8d58e690f3a",
+                "console": "2a11979d60be77c9a8db42eab6b9428a68ea3a9d",
+                "console-plus-web": "0971fb798b44a75c8ea65973016bdc5c4668f3d0",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.36",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.36",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.36.2",
+              "released_at": "2025-08-05T08:52:02Z",
+              "tags": [
+                "1.36.2"
+              ],
+              "git": {
+                "platform-build": "3d4bcc745c204c2b54cf769fd3d64daabb29c422",
+                "console": "f199e702bd77eca09b1127dc268e8da7da3c39d2",
+                "console-plus-web": "47c2e5fe709039821623a1dd8941f879dc4f2c97",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.36.1",
+              "released_at": "2025-07-21T15:36:55Z",
+              "tags": [
+                "1.36.1"
+              ],
+              "git": {
+                "platform-build": "dbe80b82fc00e6bea948209acec300303bca1fe6",
+                "console": "a830c76f449291d6410ca3ef6a08d849e99f3967",
+                "console-plus-web": "4846899acdacd6c57e5d63d56fccebaba819d30d",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.36.0",
+              "released_at": "2025-07-18T08:37:39Z",
+              "tags": [
+                "1.36.0"
+              ],
+              "git": {
+                "platform-build": "23cfa8ba080658ff1b7e4ff4b611a38a12b6db19",
+                "console": "a830c76f449291d6410ca3ef6a08d849e99f3967",
+                "console-plus-web": "ea7e6148b183c351d3c475c57e22c50a418bb027",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.35",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.35",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.35.2",
+              "released_at": "2025-07-03T12:52:48Z",
+              "tags": [
+                "1.35.2"
+              ],
+              "git": {
+                "platform-build": "5b34ba7541eeaeea6ec9df22bb56e4b7485a5d25",
+                "console": "ac6166474fcd1cd313eaa0dd417d4f0e9ffcba13",
+                "console-plus-web": "1656a7eb5bb7b58581c94dc7b384b4c6a9634e2a",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.35.1",
+              "released_at": "2025-06-26T12:57:17Z",
+              "tags": [
+                "1.35.1"
+              ],
+              "git": {
+                "platform-build": "8f083bc7701a7488a023b35a8b335d04a5a8bff6",
+                "console": "da7e39657c4d98d285509f97a523a91362040b65",
+                "console-plus-web": "1656a7eb5bb7b58581c94dc7b384b4c6a9634e2a",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.35.0",
+              "released_at": "2025-06-18T11:22:46Z",
+              "tags": [
+                "1.35.0"
+              ],
+              "git": {
+                "platform-build": "e8f89f4f2784bb38e849754c33047512c39b19b3",
+                "console": "e6ba66bdb41812d646b02abb03c0f3fdb40544ee",
+                "console-plus-web": "5352e8948895f198f1df1d6897dd0aef09eeaeea",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.34",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.34",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.34.3",
+              "released_at": "2025-06-03T12:23:49Z",
+              "tags": [
+                "1.34.3"
+              ],
+              "git": {
+                "platform-build": "37e2c5b0dd8e3801b27f96225c997012e822c722",
+                "console": "2d101b0ec123b11538938504d47baef25fbf6a16",
+                "console-plus-web": "b1715dd36fde647529d894d6c778ed175f87b99c",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.34.2",
+              "released_at": "2025-05-26T07:50:18Z",
+              "tags": [
+                "1.34.2"
+              ],
+              "git": {
+                "platform-build": "9f8eef95bfcdd96005f61b5d81bf38583a272b6f",
+                "console": "978e7362baef432cab44e5289835c95adc8906f5",
+                "console-plus-web": "8693d70784fd140738868d8711fd6d61dfdbd63d",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.34.1",
+              "released_at": "2025-05-21T08:16:20Z",
+              "tags": [
+                "1.34.1"
+              ],
+              "git": {
+                "platform-build": "e0b653db89e8cf5d1a05bf486ab09d65c7b136a9",
+                "console": "82ae67a9cff8b9959c2cb922ae44561a592ac601",
+                "console-plus-web": "add94c198bd5d9ffe3ffaaa53f6500cb298abd49",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.34.0",
+              "released_at": "2025-05-14T09:31:23Z",
+              "tags": [
+                "1.34.0"
+              ],
+              "git": {
+                "platform-build": "8f6a71f18cdb01848388221beb6d0befd67f90f5",
+                "console": "82ae67a9cff8b9959c2cb922ae44561a592ac601",
+                "console-plus-web": "643e4ff2ef126c235ce6f04d29d99b96a4e7b6dc",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.33",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.33",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.33.0",
+              "released_at": "2025-04-09T13:39:07Z",
+              "tags": [
+                "1.33.0"
+              ],
+              "git": {
+                "platform-build": "b8b1ab87d0b9bae91f312c28042f10dcb1ae0a0a",
+                "console": "fec7d462c99cee4afef1d5409fd7ef1ef03a3c21",
+                "console-plus-web": "8a9d030b7a066a5e0cf9a3ef733f7f247f575931",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.32",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.32",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.32.1",
+              "released_at": "2025-03-25T13:51:23Z",
+              "tags": [
+                "1.32.1"
+              ],
+              "git": {
+                "platform-build": "f0fe6174a70bf0ae3bbfbf7e7276ad2d1ca0adb5",
+                "console": "7c90e663ce0f633da3cf3de39f2abea19cd2a6f4",
+                "console-plus-web": "6b5b9d359db863364cbb95686491b482d368902a",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.32.0",
+              "released_at": "2025-03-12T11:17:38Z",
+              "tags": [
+                "1.32.0"
+              ],
+              "git": {
+                "platform-build": "b268cc5c81a3eb290eeb19a16be34e409c94c7f9",
+                "console": "cdf5616b5df9799d824c289773a96e91994f9548",
+                "console-plus-web": "b54d5a330142f2a4b310ff617b962bf7b1e67491",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.31",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.31",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.31.2",
+              "released_at": "2025-03-03T16:03:00Z",
+              "tags": [
+                "1.31.2"
+              ],
+              "git": {
+                "platform-build": "a4b92b782f061d217a4294d9581c0dfbbbe5f41b",
+                "console": "a546e726c73f3163edb9496a5fcdf4e408d93f35",
+                "console-plus-web": "5b320857db55003159f9ba24c9065f3cb060c725",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.31.1",
+              "released_at": "2025-02-18T15:58:54Z",
+              "tags": [
+                "1.31.1"
+              ],
+              "git": {
+                "platform-build": "69c7b55261b587af60f8448452679ff635b43068",
+                "console": "bc4f500be17fa2f9ee82fb63daf2dd1cefcfc412",
+                "console-plus-web": "b1be3694cb6d30851ec04378c06b987911693793",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.31.0",
+              "released_at": "2025-02-05T15:48:39Z",
+              "tags": [
+                "1.31.0"
+              ],
+              "git": {
+                "platform-build": "7edcae3cf6cfd1dbdb295eb8d0f5e55d8c6acefd",
+                "console": "37b40b605aed1ed30529fa99950ae07687b515bc",
+                "console-plus-web": "041bb244a4efaa15586a1f907f205e33ce372e24",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.30",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.30",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.30.0",
+              "released_at": "2024-12-16T13:22:09Z",
+              "tags": [
+                "1.30.0"
+              ],
+              "git": {
+                "platform-build": "a1e666af3f96f343fc4912b1314933c6222e5d34",
+                "console": "25c95a3f5e62b8c69a9d13782ab940d492ad474d",
+                "console-plus-web": "43b4bda86b0a7681f028d91aa4a610c73a5f2af7",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.29",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.29",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.29.2",
+              "released_at": "2024-12-09T15:43:12Z",
+              "tags": [
+                "1.29.2"
+              ],
+              "git": {
+                "platform-build": "2ae0d3de427e69e5b804c18db1520896c2ca835a",
+                "console": "45979bb041557c304cf00a56bdc081fc4eded76e",
+                "console-plus-web": "d268d201f8d2988fe08f4abdcae4652b14208f20",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.29.1",
+              "released_at": "2024-11-28T17:04:45Z",
+              "tags": [
+                "1.29.1"
+              ],
+              "git": {
+                "platform-build": "7eb7c129e7d7810d7f47fe81aa0a561f3550ac8d",
+                "console": "056b3cea74742b64c30251ff472994b05ccf592b",
+                "console-plus-web": "178caa09e7012793a0d97704a2ae0696647748cd",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.29.0",
+              "released_at": "2024-11-25T12:15:22Z",
+              "tags": [
+                "1.29.0"
+              ],
+              "git": {
+                "platform-build": "9894bff401c8ae781817e5773fe3154dfaabbe6e",
+                "console": "67d8a81940adb3bbf134b62720e06880aaeb432e",
+                "console-plus-web": "178caa09e7012793a0d97704a2ae0696647748cd",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.28",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.28",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.28.0",
+              "released_at": "2024-10-14T16:50:18Z",
+              "tags": [
+                "1.28.0"
+              ],
+              "git": {
+                "platform-build": "f6e4c119605d0e79a138df39d2593b4fd71dd4b0",
+                "console": "af1db7ccd2fc501a325996b17a4b0bb801ef3890",
+                "console-plus-web": "0162e412ef30951c7179964d86397ef047b47c34",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.27",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.27",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.27.1",
+              "released_at": "2024-09-25T15:44:40Z",
+              "tags": [
+                "1.27.1"
+              ],
+              "git": {
+                "platform-build": "c1a847b4697ace020754256ae16cabed52f47552",
+                "console": "004a63571240239da5388bf188324e09bb98ee87",
+                "console-plus-web": "05dea2124c01dfd9479bc0eb22d9f7d8aed6911b",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.27.0",
+              "released_at": "2024-09-12T10:10:49Z",
+              "tags": [
+                "1.27.0"
+              ],
+              "git": {
+                "platform-build": "ed849cbd545bb4711985ce0d0c93ca8588a6b31f",
+                "console": "f97704187a7122f78ddc9110c09abdd1a9f9d470",
+                "console-plus-web": "05dea2124c01dfd9479bc0eb22d9f7d8aed6911b",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.26",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.26",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.26.0",
+              "released_at": "2024-08-14T16:49:04Z",
+              "tags": [
+                "1.26.0"
+              ],
+              "git": {
+                "platform-build": "94907bfe23bef9a80b624311502843f62dc7e29f",
+                "console": "3624a4311108a216be170ef8a27bdbd68ddcd93e",
+                "console-plus-web": "c268b0e269ae69237faed8953bbfe0444a44f242",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.25",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.25",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.25.1",
+              "released_at": "2024-07-23T16:05:16Z",
+              "tags": [
+                "1.25.1"
+              ],
+              "git": {
+                "platform-build": "3ca965da3b47608caae283eaa61a9ccc5304261d",
+                "console": "b04af221c9775224364570369659a9b3a9900829",
+                "console-plus-web": "839977ff059ece7c7a7fa0562e9124de336c47d8",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.25.0",
+              "released_at": "2024-07-22T12:19:09Z",
+              "tags": [
+                "1.25.0"
+              ],
+              "git": {
+                "platform-build": "9c52a550b8ec8246e298e71ca67b12b8fa99ad44",
+                "console": "25c8925a4efacb986f97ab12ff7f0260c62967d3",
+                "console-plus-web": "839977ff059ece7c7a7fa0562e9124de336c47d8",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.24",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.24",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.24.1",
+              "released_at": "2024-06-24T08:51:08Z",
+              "tags": [
+                "1.24.1"
+              ],
+              "git": {
+                "platform-build": "259fbd9963c14e26dc2437583743a7d696e1afb9",
+                "console": "dfa2fb070192a0b4fbe419762f203f6648b9a313",
+                "console-plus-web": "9b7d649b87411e9a98a4ca533d9f876e3cfda833",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.24.0",
+              "released_at": "2024-06-19T14:12:26Z",
+              "tags": [
+                "1.24.0"
+              ],
+              "git": {
+                "platform-build": "c156b265ae3ad59e6e9a9ba5a57d9e7b7c17982f",
+                "console": "474b7da12044b7b6fb1d69af1a1aae25a94da4a3",
+                "console-plus-web": "1feb5c0a2443cb8da61ca465bce20def305052c8",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.23",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.23",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.23.0",
+              "released_at": "2024-05-03T09:03:26Z",
+              "tags": [
+                "1.23.0"
+              ],
+              "git": {
+                "platform-build": "4c24b37dda786ce2298916bbdc99ba5d3dc1e933",
+                "console": "aa0315423ea84fcde422529cec6ae11f6b62fe43",
+                "console-plus-web": "0d45eecefadbea18a4097df8e68f470ee4c4577e",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.22",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.22",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.22.1",
+              "released_at": "2024-04-19T09:32:35Z",
+              "tags": [
+                "1.22.1"
+              ],
+              "git": {
+                "platform-build": "3e390bcbf36d95941bb55c332f57965978d1722b",
+                "console": "8841e44565c85d1f119a18f9c953cfa0c004b136",
+                "console-plus-web": "514fbc0147a579d024a347649c837d7c29adb7ea",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.22.0",
+              "released_at": "2024-04-03T14:05:07Z",
+              "tags": [
+                "1.22.0"
+              ],
+              "git": {
+                "platform-build": "2cd285be512aa39a626fc2639e2a1a7d52df18e4",
+                "console": "ba88fb969f14f05bea89967d1bb8ec7af82db9c5",
+                "console-plus-web": "802ae22f3943fdca7ece8b7e878257434fe201ec",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "1.21",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.21",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.21.3",
+              "released_at": "2024-04-19T09:15:42Z",
+              "tags": [
+                "1.21.3"
+              ],
+              "git": {
+                "platform-build": "0d3720a00cd2d99f88c1b564b92a2371f84676f2",
+                "console": "b9df66c6a959fe469b49719b368588e8fef42742",
+                "console-plus-web": "89431fb1ccd322801c0408eb9391e37266498e90",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.21.2",
+              "released_at": "2024-04-11T07:55:33Z",
+              "tags": [
+                "1.21.2"
+              ],
+              "git": {
+                "platform-build": "6ece09a3ea34178b327c80468089102211727c88",
+                "console": "a59dce4c5d3ad00384c1ac76861998bd6cef043d",
+                "console-plus-web": "d734fbc76e3310ed6f50532da837d6a328850949",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.21.1",
+              "released_at": "2024-03-05T13:41:26Z",
+              "tags": [
+                "1.21.1"
+              ],
+              "git": {
+                "platform-build": "6be871865909acbb9a1a3a06c038de64af432b46",
+                "console": "059af990fff39541c76c0187edb5ea4e9f9ff69a",
+                "console-plus-web": "d734fbc76e3310ed6f50532da837d6a328850949",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "1.21.0",
+              "released_at": "2024-02-26T14:33:23Z",
+              "tags": [
+                "1.21.0"
+              ],
+              "git": {
+                "platform-build": "96009994d73ba8d17c2b83374bb878d20857077d",
+                "console": "059af990fff39541c76c0187edb5ea4e9f9ff69a",
+                "console-plus-web": "4786261ab99e5048d997b4ff2538c4747f285a2b",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        }
+      ]
+    },
+    "gateway": {
+      "latest": "3.23.1",
+      "latest_lts": null,
+      "lines": [
+        {
+          "line": "3.23",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.23.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.23.1",
+              "released_at": "2026-11-25T17:18:58Z",
+              "tags": [
+                "3.23.1",
+                "latest"
+              ],
+              "git": {
+                "conduktor-proxy": "92f450b6e1f806bbe4ee5b75f0dc24d019a81001"
+              },
+              "images": null,
+              "base_image": {
+                "name": "base-jre-25",
+                "tag": "2026.11.24",
+                "digest": "sha256:e0af712f31812fc4c621bd5f7b6103acc73ef3c5f3ebc49c8e1a565acf53face"
+              },
+              "fixes": []
+            },
+            {
+              "version": "3.23.0",
+              "released_at": "2026-11-19T13:14:25Z",
+              "tags": [
+                "3.23.0"
+              ],
+              "git": {
+                "conduktor-proxy": "326d22cbcdbbc97f12f5525350727462649d2891"
+              },
+              "images": null,
+              "base_image": {
+                "name": "base-jre-25",
+                "tag": "2026.11.19",
+                "digest": "sha256:1130b3d4148ff4a35728582ba033a0f09a0e9b8010e1d3c1c480f2179005db6d"
+              },
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "3.22",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.22.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.22.5",
+              "released_at": "2026-11-25T17:18:57Z",
+              "tags": [
+                "3.22.5"
+              ],
+              "git": {
+                "conduktor-proxy": "71373d053fcfe70c46a07195038b357b9c6b1081"
+              },
+              "images": null,
+              "base_image": {
+                "name": "base-jre-25",
+                "tag": "2026.11.24",
+                "digest": "sha256:e0af712f31812fc4c621bd5f7b6103acc73ef3c5f3ebc49c8e1a565acf53face"
+              },
+              "fixes": []
+            },
+            {
+              "version": "3.22.4",
+              "released_at": "2026-11-19T12:52:23Z",
+              "tags": [
+                "3.22.4"
+              ],
+              "git": {
+                "conduktor-proxy": "29f622d01d1bea570a15774616af4b51b37136f1"
+              },
+              "images": null,
+              "base_image": {
+                "name": "base-jre-25",
+                "tag": "2026.11.19",
+                "digest": "sha256:1130b3d4148ff4a35728582ba033a0f09a0e9b8010e1d3c1c480f2179005db6d"
+              },
+              "fixes": []
+            },
+            {
+              "version": "3.22.3",
+              "released_at": "2026-10-23T08:10:15Z",
+              "tags": [
+                "3.22.3"
+              ],
+              "git": {
+                "conduktor-proxy": "a47738673dfa0740248a5e2a2d23d58adc2994e1"
+              },
+              "images": null,
+              "base_image": {
+                "name": "base-jre-25",
+                "tag": "2026.10.22",
+                "digest": "sha256:c3376d11fa329003e919d72643f7efb3bfcaaea245ddd08e57ce9329baeee287"
+              },
+              "fixes": []
+            },
+            {
+              "version": "3.22.2",
+              "released_at": "2026-10-22T14:39:27Z",
+              "tags": [
+                "3.22.2"
+              ],
+              "git": {
+                "conduktor-proxy": "5e49d84267dca0377725296e435f74212ac88847"
+              },
+              "images": null,
+              "base_image": {
+                "name": "base-jre-25",
+                "tag": "2026.10.21",
+                "digest": "sha256:e7fe8791dbf6ad2b0ea30161b166e39802887e1310826efdedb764f242a9696c"
+              },
+              "fixes": []
+            },
+            {
+              "version": "3.22.1",
+              "released_at": "2026-10-16T13:45:48Z",
+              "tags": [
+                "3.22.1"
+              ],
+              "git": {
+                "conduktor-proxy": "c22de367c9725939d33c36d6aa0bac947ac79dae"
+              },
+              "images": null,
+              "base_image": {
+                "name": "base-jre-25",
+                "tag": "2026.10.14",
+                "digest": "sha256:15a6a9c9a0255fa38c99714021e308149a1a547da7595acfc9ad6e5b3b3cf602"
+              },
+              "fixes": []
+            },
+            {
+              "version": "3.22.0",
+              "released_at": "2026-10-07T09:08:35Z",
+              "tags": [
+                "3.22.0"
+              ],
+              "git": {
+                "conduktor-proxy": "3eec0f54f39ed50247052fba93c6e5c1c66caeb7"
+              },
+              "images": null,
+              "base_image": {
+                "name": "base-jre-25",
+                "tag": "2026.10.06",
+                "digest": "sha256:ce07d4a8da642c1398375f84855b1eb2a2bbb9a79ae65310f9ad69b25ee2e0a9"
+              },
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "3.21",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.21.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.21.2",
+              "released_at": "2026-11-25T15:58:40Z",
+              "tags": [
+                "3.21.2"
+              ],
+              "git": {
+                "conduktor-proxy": "7063482ea74d4b2ed1b1d778ab847d7bace40614"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "3.21.1",
+              "released_at": "2026-08-26T14:53:15Z",
+              "tags": [
+                "3.21.1"
+              ],
+              "git": {
+                "conduktor-proxy": "c449ec368f6b3abdd61f8192ff9802b30d288a33"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "3.21.0",
+              "released_at": "2026-08-17T18:19:57Z",
+              "tags": [
+                "3.21.0"
+              ],
+              "git": {
+                "conduktor-proxy": "a307d6b8c23af9e72d86de4e6037a4452c31b66d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "3.20",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.20.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.20.1",
+              "released_at": "2026-08-26T14:26:10Z",
+              "tags": [
+                "3.20.1"
+              ],
+              "git": {
+                "conduktor-proxy": "4281687bffd380e470dc1179aea91636e8c6f872"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "3.20.0",
+              "released_at": "2026-06-16T16:28:08Z",
+              "tags": [
+                "3.20.0"
+              ],
+              "git": {
+                "conduktor-proxy": "066da3888123c2dd1cf4df4d39133d69787987fb"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "3.19",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.19.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.19.1",
+              "released_at": "2026-05-15T12:07:56Z",
+              "tags": [
+                "3.19.1"
+              ],
+              "git": {
+                "conduktor-proxy": "e66d6b91d850172428320a1c8b9a0518e7f4171f"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "3.19.0",
+              "released_at": "2026-05-05T13:32:49Z",
+              "tags": [
+                "3.19.0"
+              ],
+              "git": {
+                "conduktor-proxy": "273c82e538471d38927c8a743a1c9ed26973ad7c"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "3.18",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.18.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.18.0",
+              "released_at": "2026-03-18T14:55:58Z",
+              "tags": [
+                "3.18.0"
+              ],
+              "git": {
+                "conduktor-proxy": "4b9aa47ff17e295ab4c0c493bd664eb356bafb5c"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "3.17",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.17.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.17.2",
+              "released_at": "2026-02-19T12:29:42Z",
+              "tags": [
+                "3.17.2"
+              ],
+              "git": {
+                "conduktor-proxy": "a9318f74763fff1252ba3a2cab37b5ccb5bf6791"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "3.17.1",
+              "released_at": "2026-02-10T08:51:27Z",
+              "tags": [
+                "3.17.1"
+              ],
+              "git": {
+                "conduktor-proxy": "fb600e6f87262919a3a3679bfba4979f8d65599b"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "3.17.0",
+              "released_at": "2026-01-29T15:21:24Z",
+              "tags": [
+                "3.17.0"
+              ],
+              "git": {
+                "conduktor-proxy": "3165d590d721171f6ad1bce81d2db700a2af86c7"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "3.16",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.16.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.16.0",
+              "released_at": "2025-12-12T13:57:49Z",
+              "tags": [
+                "3.16.0"
+              ],
+              "git": {
+                "conduktor-proxy": "7315baa465a4ebf40f86c012b767bbf84537935a"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "3.15",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.15.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.15.0",
+              "released_at": "2025-11-17T14:59:29Z",
+              "tags": [
+                "3.15.0"
+              ],
+              "git": {
+                "conduktor-proxy": "b53a0327c9691d4422834ede4ceae0e8173be4ae"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "3.14",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.14.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.14.0",
+              "released_at": "2025-10-27T10:50:39Z",
+              "tags": [
+                "3.14.0"
+              ],
+              "git": {
+                "conduktor-proxy": "06eb614f6d1a37ad248f18b0c1315d7293baaa2f"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "3.13",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.13.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.13.0",
+              "released_at": "2025-10-01T13:55:27Z",
+              "tags": [
+                "3.13.0"
+              ],
+              "git": {
+                "conduktor-proxy": "987673af5ae9f3374afa4f6ee73115c4ada8251c"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "3.12",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.12.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.12.1",
+              "released_at": "2025-10-10T11:29:17Z",
+              "tags": [
+                "3.12.1"
+              ],
+              "git": {
+                "conduktor-proxy": "b82dee423dc02f0a6ee58fab3edaf72753b226b5"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "3.12.0",
+              "released_at": "2025-08-20T13:45:41Z",
+              "tags": [
+                "3.12.0"
+              ],
+              "git": {
+                "conduktor-proxy": "76faa76b37a41bfe156e0c5c791e204df184a084"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "3.11",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.11.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.11.0",
+              "released_at": "2025-07-18T10:22:06Z",
+              "tags": [
+                "3.11.0"
+              ],
+              "git": {
+                "conduktor-proxy": "977f853d60c337fc1ce685a5e5fd43110e190b8a"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "3.10",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.10.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.10.0",
+              "released_at": "2025-06-18T11:12:21Z",
+              "tags": [
+                "3.10.0"
+              ],
+              "git": {
+                "conduktor-proxy": "472186cfe46fd34cfc002a5ebe3d0cb5c9e1d02b"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "3.9",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.9.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.9.2",
+              "released_at": "2025-06-11T16:49:08Z",
+              "tags": [
+                "3.9.2"
+              ],
+              "git": {
+                "conduktor-proxy": "cb33ca5562792faea35c6184524b05e7b984ced5"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "3.9.1",
+              "released_at": "2025-06-09T13:20:51Z",
+              "tags": [
+                "3.9.1"
+              ],
+              "git": {
+                "conduktor-proxy": "9aabf88a2099513a3e667c95f6cb6336a0f91434"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "3.9.0",
+              "released_at": "2025-05-13T15:19:58Z",
+              "tags": [
+                "3.9.0"
+              ],
+              "git": {
+                "conduktor-proxy": "4bdfa2532347d74b2e3ad1fb194aa32736a3eb3e"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "3.8",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.8.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.8.1",
+              "released_at": "2025-04-17T12:58:06Z",
+              "tags": [
+                "3.8.1"
+              ],
+              "git": {
+                "conduktor-proxy": "b430cf43dc0fbb53f19ccfdde6061557de9163ef"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "3.8.0",
+              "released_at": "2025-04-09T15:36:43Z",
+              "tags": [
+                "3.8.0"
+              ],
+              "git": {
+                "conduktor-proxy": "336073b7135d8378d8f73495ef717d266c1e63fa"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "3.7",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.7.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.7.0",
+              "released_at": "2025-03-21T12:46:51Z",
+              "tags": [
+                "3.7.0"
+              ],
+              "git": {
+                "conduktor-proxy": "cff231c1ef025b8f4e2b0f8d6536064937fbe7be"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "3.6",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.6.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.6.1",
+              "released_at": "2025-03-05T14:09:25Z",
+              "tags": [
+                "3.6.1"
+              ],
+              "git": {
+                "conduktor-proxy": "1e364b6758fcdb5504cc7910e537244367b55ad8"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "3.6.0",
+              "released_at": "2025-02-12T14:00:58Z",
+              "tags": [
+                "3.6.0"
+              ],
+              "git": {
+                "conduktor-proxy": "eb1c4a99c6c540d2ba944c5211e3249357825c40"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "3.5",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.5.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.5.2",
+              "released_at": "2025-01-17T09:13:12Z",
+              "tags": [
+                "3.5.2"
+              ],
+              "git": {
+                "conduktor-proxy": "5e771e30e261917765fc3b874f7522bef253b527"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "3.5.1",
+              "released_at": "2025-01-08T17:48:59Z",
+              "tags": [
+                "3.5.1"
+              ],
+              "git": {
+                "conduktor-proxy": "fa70c5ff2c005c87fe31a89a4851bddee82ce22c"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "3.5.0",
+              "released_at": "2024-12-16T09:09:37Z",
+              "tags": [
+                "3.5.0"
+              ],
+              "git": {
+                "conduktor-proxy": "8fd941ba051897d740e261d498be3163fc38faef"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "3.4",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.4.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.4.0",
+              "released_at": "2024-11-15T16:30:07Z",
+              "tags": [
+                "3.4.0"
+              ],
+              "git": {
+                "conduktor-proxy": "756a0458b96970b4bb3f7eb16645e136ce3be6cb"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "3.3",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.3.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.3.2",
+              "released_at": "2024-10-07T17:02:12Z",
+              "tags": [
+                "3.3.2"
+              ],
+              "git": {
+                "conduktor-proxy": "7e97d71818b05b59f8edadc45e3146b55d38502a"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "3.3.1",
+              "released_at": "2024-09-24T17:58:07Z",
+              "tags": [
+                "3.3.1"
+              ],
+              "git": {
+                "conduktor-proxy": "04d1416949e1fed853ac9cee31b557ae0aec2bcf"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "3.3.0",
+              "released_at": "2024-09-04T16:40:10Z",
+              "tags": [
+                "3.3.0"
+              ],
+              "git": {
+                "conduktor-proxy": "8a1d70f51b555554b2bf59b7d0a30c62af85f582"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "3.2",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.2.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.2.2",
+              "released_at": "2024-08-28T09:49:16Z",
+              "tags": [
+                "3.2.2"
+              ],
+              "git": {
+                "conduktor-proxy": "f8c2263cf2b87d6427276962e5598fd77177f7a7"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "3.2.1",
+              "released_at": "2024-08-01T08:53:35Z",
+              "tags": [
+                "3.2.1"
+              ],
+              "git": {
+                "conduktor-proxy": "3f29f9e67ffd92502d7a955f3e142ba0437daac1"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "3.2.0",
+              "released_at": "2024-07-19T08:00:31Z",
+              "tags": [
+                "3.2.0"
+              ],
+              "git": {
+                "conduktor-proxy": "ad4e1a54b5b26c273fbd250fd325bf90c549c02d"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "3.1",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.1.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.1.1",
+              "released_at": "2024-06-20T09:02:35Z",
+              "tags": [
+                "3.1.1"
+              ],
+              "git": {
+                "conduktor-proxy": "eff8f2d58db874838a33d441c0f97fc078394735"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "3.1.0",
+              "released_at": "2024-06-03T15:00:39Z",
+              "tags": [
+                "3.1.0"
+              ],
+              "git": {
+                "conduktor-proxy": "41967691f4c54b5d76a3f1fa8aee3701903b89d9"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        },
+        {
+          "line": "3.0",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "release/3.0.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "3.0.5",
+              "released_at": "2024-06-04T08:37:55Z",
+              "tags": [
+                "3.0.5"
+              ],
+              "git": {
+                "conduktor-proxy": "720b0a89e09127d348f090b8cbd40926ff8ff230"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "3.0.4",
+              "released_at": "2024-05-21T14:59:39Z",
+              "tags": [
+                "3.0.4"
+              ],
+              "git": {
+                "conduktor-proxy": "0c05f9c05c1e31f41ade31faeeb70042ff18b7a7"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "3.0.3",
+              "released_at": "2024-05-08T18:22:53Z",
+              "tags": [
+                "3.0.3"
+              ],
+              "git": {
+                "conduktor-proxy": "d1f4a3638cc1160b68ec2a178691858ef7d7668e"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "3.0.2",
+              "released_at": "2024-05-07T12:31:15Z",
+              "tags": [
+                "3.0.2"
+              ],
+              "git": {
+                "conduktor-proxy": "3bef2c90d4d3a03ad833de7e50b94e28e9d31eaa"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "3.0.1",
+              "released_at": "2024-04-15T08:20:24Z",
+              "tags": [
+                "3.0.1"
+              ],
+              "git": {
+                "conduktor-proxy": "0a17e84b0f0e1c3151681454968861a18afa0801"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            },
+            {
+              "version": "3.0.0",
+              "released_at": "2024-03-20T15:22:41Z",
+              "tags": [
+                "3.0.0"
+              ],
+              "git": {
+                "conduktor-proxy": "1444ec0437c6e8687a7be677542c0bff99e2aa4a"
+              },
+              "images": null,
+              "base_image": null,
+              "fixes": []
+            }
+          ]
+        }
+      ]
+    },
+    "schema-registry-proxy": {
+      "latest": "1.0.2",
+      "latest_lts": null,
+      "lines": [
+        {
+          "line": "1.0",
+          "lts": false,
+          "lts_status": null,
+          "lts_since": null,
+          "end_of_support": null,
+          "branch": "patch/1.0",
+          "chart": null,
+          "compat": null,
+          "releases": [
+            {
+              "version": "1.0.2",
+              "released_at": "2026-11-19T16:22:15Z",
+              "tags": [
+                "1.0.2",
+                "latest"
+              ],
+              "git": {
+                "schema-registry-proxy": "4cd43cf419f1988e8c22425cb41f6755f0e80d14"
+              },
+              "images": null,
+              "base_image": {
+                "name": "base-jre-25",
+                "tag": "2026.11.19",
+                "digest": "sha256:1130b3d4148ff4a35728582ba033a0f09a0e9b8010e1d3c1c480f2179005db6d"
+              },
+              "fixes": []
+            },
+            {
+              "version": "1.0.1",
+              "released_at": "2026-10-23T09:47:27Z",
+              "tags": [
+                "1.0.1"
+              ],
+              "git": {
+                "schema-registry-proxy": "aa980a1fcdc4fbc94b906e805d3ce2babf967f8c"
+              },
+              "images": null,
+              "base_image": {
+                "name": "base-jre-25",
+                "tag": "2026.10.22",
+                "digest": "sha256:c3376d11fa329003e919d72643f7efb3bfcaaea245ddd08e57ce9329baeee287"
+              },
+              "fixes": []
+            },
+            {
+              "version": "1.0.0",
+              "released_at": "2026-10-09T09:43:09Z",
+              "tags": [
+                "1.0.0"
+              ],
+              "git": {
+                "schema-registry-proxy": "aa980a1fcdc4fbc94b906e805d3ce2babf967f8c"
+              },
+              "images": null,
+              "base_image": {
+                "name": "base-jre-25",
+                "tag": "2026.10.08",
+                "digest": "sha256:7483bd5125dd87ec1d1db0f857ea14deaf4a87581d1afc7f510c545b794ff9d4"
+              },
+              "fixes": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
