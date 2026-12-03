@@ -25,23 +25,12 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Install Trivy
-        uses: aquasecurity/trivy-action@v0.30.0
-        with:
-          scan-type: image
-          image-ref: conduktor/conduktor-gateway:latest  # dummy — just installs trivy
-          exit-code: "0"
-          format: json
-          output: /dev/null
-        continue-on-error: true
-
-      - name: Install Grype
-        uses: anchore/scan-action@v6
-        with:
-          image: conduktor/conduktor-gateway:latest  # dummy — just installs grype
-          fail-build: false
-          output-format: json
-        continue-on-error: true
+      - name: Install Trivy and Grype
+        run: |
+          # Trivy
+          curl -sfL https://raw.githubusercontent.com/aquasecurity/trivy/main/contrib/install.sh | sh -s -- -b /usr/local/bin
+          # Grype
+          curl -sSfL https://raw.githubusercontent.com/anchore/grype/main/install.sh | sh -s -- -b /usr/local/bin
 
       - name: Fetch catalog and determine versions
         id: versions
