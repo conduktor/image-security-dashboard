@@ -29,6 +29,7 @@ BRANCH="badges"
 DEST_SUBDIR="data/${IMAGE_KEY}"
 
 [ -d "${SRC_DATA_DIR}" ] || { echo "src-data-dir not found: ${SRC_DATA_DIR}" >&2; exit 2; }
+[[ "${IMAGE_KEY}" =~ ^[a-zA-Z0-9_-]+$ ]] || { echo "invalid image-key: ${IMAGE_KEY}" >&2; exit 2; }
 
 WORK="$(mktemp -d)"
 trap 'rm -rf "${WORK}"' EXIT
