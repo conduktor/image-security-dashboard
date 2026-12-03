@@ -44,7 +44,7 @@ jobs:
             ')"
           fi
 
-          VERSIONS_JSON="$(echo "${VERSIONS}" | jq -R -s 'split("\n") | map(select(length > 0))')"
+          VERSIONS_JSON="$(echo "${VERSIONS}" | jq -R -s -c 'split("\n") | map(select(length > 0))')"
           echo "versions=${VERSIONS_JSON}" >> "$GITHUB_OUTPUT"
 
   scan-console:
