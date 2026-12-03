@@ -184,6 +184,7 @@ body.light .cve-empty      { color: #14532d; }
 .version-columns[data-cols="1"] { grid-template-columns: 1fr; }
 .version-columns[data-cols="2"] { grid-template-columns: 1fr 1fr; }
 .version-columns[data-cols="3"] { grid-template-columns: 1fr 1fr 1fr; }
+.version-columns[data-cols="4"] { grid-template-columns: 1fr 1fr 1fr 1fr; }
 
 .version-col {
   padding: 16px;
@@ -202,9 +203,11 @@ body.light .cve-empty      { color: #14532d; }
   letter-spacing: 0.06em;
   margin-bottom: 6px;
 }
+.label-nightly     { color: #a78bfa; }
 .label-latest      { color: var(--blue-muted); }
 .label-lts-active  { color: var(--teal-muted); }
 .label-lts-prev    { color: var(--text-muted); }
+body.light .label-nightly { color: #7c3aed; }
 
 .version-num {
   font-family: ui-monospace, monospace;
