@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-03T18:04:50Z",
+  "scanned_at": "2026-12-04T03:04:22Z",
   "image": "docker.io/conduktor/conduktor-schema-registry-proxy:1.0.2",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a23d13-70bc-7635-ba92-65110426fb12",
-    "CreatedAt": "2026-12-03T18:03:33.94840889Z",
+    "ReportID": "01a23f01-7378-7788-9414-d244dee29565",
+    "CreatedAt": "2026-12-04T03:03:09.432495973Z",
     "ArtifactID": "sha256:df3f4514a98dd6b3b9fc3c70b6015c3f55b165bb8231b9381c9f6d63870f3b16",
     "ArtifactName": "docker.io/conduktor/conduktor-schema-registry-proxy:1.0.2",
     "ArtifactType": "container_image",
@@ -6097,7 +6097,7 @@
               "https://www.openwall.com/lists/oss-security/2026/11/17/32"
             ],
             "PublishedDate": "2026-11-17T23:17:46.107Z",
-            "LastModifiedDate": "2026-11-23T16:22:17.953Z"
+            "LastModifiedDate": "2026-12-03T22:17:28.257Z"
           },
           {
             "VulnerabilityID": "CVE-2026-100290",
@@ -6336,7 +6336,7 @@
               "https://www.openwall.com/lists/oss-security/2026/11/17/32"
             ],
             "PublishedDate": "2026-11-17T23:17:46.107Z",
-            "LastModifiedDate": "2026-11-23T16:22:17.953Z"
+            "LastModifiedDate": "2026-12-03T22:17:28.257Z"
           },
           {
             "VulnerabilityID": "CVE-2026-100290",
@@ -6575,7 +6575,7 @@
               "https://www.openwall.com/lists/oss-security/2026/11/17/32"
             ],
             "PublishedDate": "2026-11-17T23:17:46.107Z",
-            "LastModifiedDate": "2026-11-23T16:22:17.953Z"
+            "LastModifiedDate": "2026-12-03T22:17:28.257Z"
           },
           {
             "VulnerabilityID": "CVE-2026-100290",
@@ -6814,7 +6814,7 @@
               "https://www.openwall.com/lists/oss-security/2026/11/17/32"
             ],
             "PublishedDate": "2026-11-17T23:17:46.107Z",
-            "LastModifiedDate": "2026-11-23T16:22:17.953Z"
+            "LastModifiedDate": "2026-12-03T22:17:28.257Z"
           },
           {
             "VulnerabilityID": "CVE-2026-100290",
@@ -7031,6 +7031,7 @@
             ],
             "VendorSeverity": {
               "julia": 3,
+              "photon": 3,
               "redhat": 3,
               "ubuntu": 2
             },
@@ -7089,6 +7090,7 @@
             ],
             "VendorSeverity": {
               "julia": 3,
+              "photon": 3,
               "redhat": 3,
               "ubuntu": 2
             },
@@ -7147,6 +7149,7 @@
             "VendorSeverity": {
               "azure": 2,
               "julia": 3,
+              "photon": 3,
               "redhat": 2,
               "ubuntu": 2
             },
@@ -7205,6 +7208,7 @@
             ],
             "VendorSeverity": {
               "julia": 3,
+              "photon": 3,
               "redhat": 2,
               "ubuntu": 2
             },
@@ -7319,6 +7323,7 @@
             ],
             "VendorSeverity": {
               "julia": 3,
+              "photon": 3,
               "redhat": 2,
               "ubuntu": 2
             },
@@ -7492,6 +7497,7 @@
             "VendorSeverity": {
               "azure": 2,
               "julia": 3,
+              "photon": 3,
               "redhat": 2,
               "ubuntu": 2
             },
@@ -7550,6 +7556,7 @@
             "VendorSeverity": {
               "azure": 3,
               "julia": 3,
+              "photon": 3,
               "redhat": 1,
               "ubuntu": 2
             },
@@ -7715,6 +7722,7 @@
             "VendorSeverity": {
               "azure": 2,
               "julia": 3,
+              "photon": 3,
               "redhat": 1,
               "ubuntu": 2
             },
@@ -7772,6 +7780,7 @@
             ],
             "VendorSeverity": {
               "julia": 3,
+              "photon": 3,
               "redhat": 3,
               "ubuntu": 2
             },
@@ -7830,6 +7839,7 @@
             ],
             "VendorSeverity": {
               "julia": 3,
+              "photon": 3,
               "redhat": 3,
               "ubuntu": 2
             },
@@ -7888,6 +7898,7 @@
             "VendorSeverity": {
               "azure": 2,
               "julia": 3,
+              "photon": 3,
               "redhat": 2,
               "ubuntu": 2
             },
@@ -7946,6 +7957,7 @@
             ],
             "VendorSeverity": {
               "julia": 3,
+              "photon": 3,
               "redhat": 2,
               "ubuntu": 2
             },
@@ -8060,6 +8072,7 @@
             ],
             "VendorSeverity": {
               "julia": 3,
+              "photon": 3,
               "redhat": 2,
               "ubuntu": 2
             },
@@ -8233,6 +8246,7 @@
             "VendorSeverity": {
               "azure": 2,
               "julia": 3,
+              "photon": 3,
               "redhat": 2,
               "ubuntu": 2
             },
@@ -8291,6 +8305,7 @@
             "VendorSeverity": {
               "azure": 3,
               "julia": 3,
+              "photon": 3,
               "redhat": 1,
               "ubuntu": 2
             },
@@ -8456,6 +8471,7 @@
             "VendorSeverity": {
               "azure": 2,
               "julia": 3,
+              "photon": 3,
               "redhat": 1,
               "ubuntu": 2
             },
@@ -8513,6 +8529,7 @@
             ],
             "VendorSeverity": {
               "julia": 3,
+              "photon": 3,
               "redhat": 3,
               "ubuntu": 2
             },
@@ -8571,6 +8588,7 @@
             ],
             "VendorSeverity": {
               "julia": 3,
+              "photon": 3,
               "redhat": 3,
               "ubuntu": 2
             },
@@ -8629,6 +8647,7 @@
             "VendorSeverity": {
               "azure": 2,
               "julia": 3,
+              "photon": 3,
               "redhat": 2,
               "ubuntu": 2
             },
@@ -8687,6 +8706,7 @@
             ],
             "VendorSeverity": {
               "julia": 3,
+              "photon": 3,
               "redhat": 2,
               "ubuntu": 2
             },
@@ -8801,6 +8821,7 @@
             ],
             "VendorSeverity": {
               "julia": 3,
+              "photon": 3,
               "redhat": 2,
               "ubuntu": 2
             },
@@ -8974,6 +8995,7 @@
             "VendorSeverity": {
               "azure": 2,
               "julia": 3,
+              "photon": 3,
               "redhat": 2,
               "ubuntu": 2
             },
@@ -9032,6 +9054,7 @@
             "VendorSeverity": {
               "azure": 3,
               "julia": 3,
+              "photon": 3,
               "redhat": 1,
               "ubuntu": 2
             },
@@ -9197,6 +9220,7 @@
             "VendorSeverity": {
               "azure": 2,
               "julia": 3,
+              "photon": 3,
               "redhat": 1,
               "ubuntu": 2
             },
@@ -40262,7 +40286,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.KKKBgYDWD8/grype.json",
+        "file": "/tmp/tmp.Dv46KOsQ53/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -40575,7 +40599,7 @@
           }
         }
       },
-      "timestamp": "2026-12-03T18:04:50.519512774Z"
+      "timestamp": "2026-12-04T03:04:22.301911667Z"
     }
   }
 }
