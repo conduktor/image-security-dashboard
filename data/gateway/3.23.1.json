@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-04T18:07:58Z",
+  "scanned_at": "2026-12-05T03:07:46Z",
   "image": "docker.io/conduktor/conduktor-gateway:3.23.1",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a2423d-0a64-76e9-8783-962b8e92576c",
-    "CreatedAt": "2026-12-04T18:07:06.340454671Z",
+    "ReportID": "01a2442a-f39e-71a7-9ea8-f890109b712b",
+    "CreatedAt": "2026-12-05T03:06:35.294111467Z",
     "ArtifactID": "sha256:15d818603bf92301ed2513403659822c365f883f29522f67585ecd51b266864b",
     "ArtifactName": "docker.io/conduktor/conduktor-gateway:3.23.1",
     "ArtifactType": "container_image",
@@ -6508,6 +6508,7 @@
               "CWE-835"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "azure": 2,
               "julia": 3,
               "photon": 3,
@@ -6568,6 +6569,7 @@
               "CWE-400"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "julia": 3,
               "photon": 3,
               "redhat": 2,
@@ -6683,6 +6685,7 @@
               "CWE-476"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "julia": 3,
               "photon": 3,
               "redhat": 2,
@@ -6915,6 +6918,7 @@
               "CWE-416"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "azure": 3,
               "julia": 3,
               "photon": 3,
@@ -7257,6 +7261,7 @@
               "CWE-835"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "azure": 2,
               "julia": 3,
               "photon": 3,
@@ -7317,6 +7322,7 @@
               "CWE-400"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "julia": 3,
               "photon": 3,
               "redhat": 2,
@@ -7432,6 +7438,7 @@
               "CWE-476"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "julia": 3,
               "photon": 3,
               "redhat": 2,
@@ -7664,6 +7671,7 @@
               "CWE-416"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "azure": 3,
               "julia": 3,
               "photon": 3,
@@ -8006,6 +8014,7 @@
               "CWE-835"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "azure": 2,
               "julia": 3,
               "photon": 3,
@@ -8066,6 +8075,7 @@
               "CWE-400"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "julia": 3,
               "photon": 3,
               "redhat": 2,
@@ -8181,6 +8191,7 @@
               "CWE-476"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "julia": 3,
               "photon": 3,
               "redhat": 2,
@@ -8413,6 +8424,7 @@
               "CWE-416"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "azure": 3,
               "julia": 3,
               "photon": 3,
@@ -35846,7 +35858,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.DsJTTpAzTW/grype.json",
+        "file": "/tmp/tmp.K8Ye2ugb6Y/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -36159,7 +36171,7 @@
           }
         }
       },
-      "timestamp": "2026-12-04T18:07:58.73744629Z"
+      "timestamp": "2026-12-05T03:07:46.361415246Z"
     }
   }
 }
