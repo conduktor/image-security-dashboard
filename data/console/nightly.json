@@ -1,160 +1,160 @@
 {
-  "scanned_at": "2026-12-04T18:08:55Z",
+  "scanned_at": "2026-12-05T03:07:44Z",
   "image": "docker.io/conduktor/conduktor-console:nightly",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a2423e-6924-76ed-9e2e-01602240c539",
-    "CreatedAt": "2026-12-04T18:08:36.132455175Z",
-    "ArtifactID": "sha256:25d1eb5bffdc3b3da67feb77c46707d26f26df4a4d847c9a3c42dc6007c08dab",
+    "ReportID": "01a2442b-c450-78f2-9240-fb79c23a893b",
+    "CreatedAt": "2026-12-05T03:07:28.720587758Z",
+    "ArtifactID": "sha256:99484003a779f365b4e3fd9d53b038225bb27a9255bbd4a9607406563aecb0b0",
     "ArtifactName": "docker.io/conduktor/conduktor-console:nightly",
     "ArtifactType": "container_image",
     "Metadata": {
-      "Size": 743455744,
+      "Size": 743494144,
       "OS": {
         "Family": "wolfi",
         "Name": "20230201"
       },
-      "ImageID": "sha256:6f5e7521be7713aaf0f1ef278db0e1725a8e332333eb73a5a29f83cfbe381010",
+      "ImageID": "sha256:b9d93cb6ba6d9b793e5f9466aa78f41632007576de12be9b457bcb0a03d2d53d",
       "DiffIDs": [
-        "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94",
-        "sha256:2af44656f779bdfaa2f651a8f6b188a25e51793636f994f4cf4ddab7df9a714f",
-        "sha256:3eea5f33570fe8933f94353f421cb252fc64f5fcb6d9f61bd80c517ca746c2fa",
+        "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216",
+        "sha256:d513ab7b20a76e7f31b172f27e7a2442df926f283e11314ff5110f3171579ad7",
+        "sha256:fdb839a7a489c0929cb25aa0e8bb3e7edd6d50fc48b0080e62c0ade336dcf96e",
         "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a",
-        "sha256:97ba52ef4f1c4c8d777bccda880672ede7fb6beb43c68d39be718487b218d911",
-        "sha256:2b05f1cb72d33bbbea9dd66014765c6d7a3a72c8aa8f4d6e7dfe97592fa29f33",
+        "sha256:d64f4ae6112f7ec25e42035370afcbd37673258bafe6e6e535c9fbe1622ed6da",
+        "sha256:08ac9465c0ad0f724798fc9af496c5d414a88404b54a05030f97c65de028b43a",
         "sha256:a8f29d0168890bad77dde310bbd5b30881c3dff10a0c92f54673d9c591b9ec22",
-        "sha256:a3a9c12bfd691f47eb7c570479858788f9ca2aa58a25de2a4cd988fc98dfdc5a"
+        "sha256:1fa821512435cc595f83d01b33a6d2bcdc82c8d39484637ae559330a6a8c1923"
       ],
       "RepoTags": [
         "conduktor/conduktor-console:nightly"
       ],
       "RepoDigests": [
-        "conduktor/conduktor-console@sha256:2502ec01a0e226dc5c4a66c5e4148dfc57147d8b87273bf4bbb4b0810c774ad8"
+        "conduktor/conduktor-console@sha256:9dace4cbef9ee93d0f33dc280ac8e55bdb3aa3c50fe179c8b90216d00d225601"
       ],
       "Reference": "conduktor/conduktor-console:nightly",
       "ImageConfig": {
         "architecture": "amd64",
         "author": "github.com/chainguard-dev/apko",
-        "created": "2026-12-04T15:34:23.208234439Z",
+        "created": "2026-12-05T02:13:31.8845003Z",
         "history": [
           {
             "author": "apko",
-            "created": "2026-12-03T13:06:31Z",
+            "created": "2026-12-04T15:38:26Z",
             "created_by": "apko",
             "comment": "Conduktor JRE-25 base image (Wolfi/apko) by Conduktor"
           },
           {
-            "created": "2026-12-04T13:54:58.265377061Z",
+            "created": "2026-12-05T02:13:29.421445101Z",
             "created_by": "ARG PLATFORM_VERSION=main",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-04T13:54:58.265377061Z",
-            "created_by": "ARG PLATFORM_SHA1=cda9bb6b7bf60048c31931faec879031b458d54b",
+            "created": "2026-12-05T02:13:29.421445101Z",
+            "created_by": "ARG PLATFORM_SHA1=14d664009adfca1a575565d87e1a6b887fa896bd",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-04T13:54:58.265377061Z",
+            "created": "2026-12-05T02:13:29.421445101Z",
             "created_by": "ARG CONSOLE_VERSION=4f06e14ffca12a9c250d0e814ec5b7f753e7f935",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-04T13:54:58.265377061Z",
+            "created": "2026-12-05T02:13:29.421445101Z",
             "created_by": "ARG DEBUG_TOOLS_VERSION=3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-04T13:54:58.265377061Z",
-            "created_by": "ARG CONSOLE_PLUS_WEB_VERSION=21d54a1fc6c8978a6d2e480c3f4a6e6f6e5d55ac",
+            "created": "2026-12-05T02:13:29.421445101Z",
+            "created_by": "ARG CONSOLE_PLUS_WEB_VERSION=cb120eae8afd78c120afa8cec5792f089ad05f9f",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-04T13:54:58.265377061Z",
+            "created": "2026-12-05T02:13:29.421445101Z",
             "created_by": "ARG BE_CONFIG_ENV=production",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-04T13:54:58.265377061Z",
+            "created": "2026-12-05T02:13:29.421445101Z",
             "created_by": "LABEL maintainer=Conduktor <support@conduktor.io> org.opencontainers.image.title=Conduktor Console org.opencontainers.image.description=Streamline Apache Kafka with Conduktor. org.opencontainers.image.authors=Conduktor <support@conduktor.io> org.opencontainers.image.documentation=https://docs.conduktor.io/platform org.opencontainers.image.vendor=Conduktor.io org.opencontainers.image.url=https://hub.docker.com/r/conduktor/conduktor-console org.opencontainers.image.version=main",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-04T13:54:58.265377061Z",
+            "created": "2026-12-05T02:13:29.421445101Z",
             "created_by": "COPY --chown=0:0 --chmod=755 fs/01-prebuild / # buildkit",
             "comment": "buildkit.dockerfile.v0"
           },
           {
-            "created": "2026-12-04T13:54:58.329944758Z",
+            "created": "2026-12-05T02:13:29.483225717Z",
             "created_by": "COPY --chown=0:0 --chmod=755 fs/02-container / # buildkit",
             "comment": "buildkit.dockerfile.v0"
           },
           {
-            "created": "2026-12-04T14:57:50.145901429Z",
+            "created": "2026-12-05T02:13:31.238964066Z",
             "created_by": "COPY / / # buildkit",
             "comment": "buildkit.dockerfile.v0"
           },
           {
-            "created": "2026-12-04T15:34:22.514637393Z",
-            "created_by": "RUN |6 PLATFORM_VERSION=main PLATFORM_SHA1=cda9bb6b7bf60048c31931faec879031b458d54b CONSOLE_VERSION=4f06e14ffca12a9c250d0e814ec5b7f753e7f935 DEBUG_TOOLS_VERSION=3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d CONSOLE_PLUS_WEB_VERSION=21d54a1fc6c8978a6d2e480c3f4a6e6f6e5d55ac BE_CONFIG_ENV=production /bin/sh -c mkdir -p /var/conduktor && chmod 777 /var/conduktor &&     chmod 644 /etc/bash.bashrc               /etc/profile.d/conduktor.sh               /opt/conduktor/BANNER.txt # buildkit",
+            "created": "2026-12-05T02:13:31.503695132Z",
+            "created_by": "RUN |6 PLATFORM_VERSION=main PLATFORM_SHA1=14d664009adfca1a575565d87e1a6b887fa896bd CONSOLE_VERSION=4f06e14ffca12a9c250d0e814ec5b7f753e7f935 DEBUG_TOOLS_VERSION=3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d CONSOLE_PLUS_WEB_VERSION=cb120eae8afd78c120afa8cec5792f089ad05f9f BE_CONFIG_ENV=production /bin/sh -c mkdir -p /var/conduktor && chmod 777 /var/conduktor &&     chmod 644 /etc/bash.bashrc               /etc/profile.d/conduktor.sh               /opt/conduktor/BANNER.txt # buildkit",
             "comment": "buildkit.dockerfile.v0"
           },
           {
-            "created": "2026-12-04T15:34:22.694930919Z",
+            "created": "2026-12-05T02:13:31.68649465Z",
             "created_by": "COPY / / # buildkit",
             "comment": "buildkit.dockerfile.v0"
           },
           {
-            "created": "2026-12-04T15:34:23.138401837Z",
+            "created": "2026-12-05T02:13:31.902126204Z",
             "created_by": "COPY / / # buildkit",
             "comment": "buildkit.dockerfile.v0"
           },
           {
-            "created": "2026-12-04T15:34:23.138401837Z",
-            "created_by": "ENV MODULE=cdk-platform PATH=/usr/lib/jvm/java-25-openjdk/bin:/opt/conduktor/bin:/opt/conduktor/scripts:/opt/console/bin:/usr/lib/jvm/java-25-openjdk/bin:/usr/sbin:/sbin:/usr/bin:/bin PLATFORM_VERSION=main PLATFORM_SHA1=cda9bb6b7bf60048c31931faec879031b458d54b DEBUG_TOOLS_VERSION=3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d CONSOLE_VERSION=4f06e14ffca12a9c250d0e814ec5b7f753e7f935 CONSOLE_PLUS_WEB_VERSION=21d54a1fc6c8978a6d2e480c3f4a6e6f6e5d55ac BE_CONFIG_ENV=production",
+            "created": "2026-12-05T02:13:31.902126204Z",
+            "created_by": "ENV MODULE=cdk-platform PATH=/usr/lib/jvm/java-25-openjdk/bin:/opt/conduktor/bin:/opt/conduktor/scripts:/opt/console/bin:/usr/lib/jvm/java-25-openjdk/bin:/usr/sbin:/sbin:/usr/bin:/bin PLATFORM_VERSION=main PLATFORM_SHA1=14d664009adfca1a575565d87e1a6b887fa896bd DEBUG_TOOLS_VERSION=3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d CONSOLE_VERSION=4f06e14ffca12a9c250d0e814ec5b7f753e7f935 CONSOLE_PLUS_WEB_VERSION=cb120eae8afd78c120afa8cec5792f089ad05f9f BE_CONFIG_ENV=production",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-04T15:34:23.138401837Z",
+            "created": "2026-12-05T02:13:31.902126204Z",
             "created_by": "USER 10001",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-04T15:34:23.138401837Z",
+            "created": "2026-12-05T02:13:31.902126204Z",
             "created_by": "VOLUME [/var/conduktor /tmp]",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-04T15:34:23.138401837Z",
+            "created": "2026-12-05T02:13:31.902126204Z",
             "created_by": "EXPOSE [8080/tcp]",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-04T15:34:23.138401837Z",
+            "created": "2026-12-05T02:13:31.902126204Z",
             "created_by": "HEALTHCHECK &{[\"CMD-SHELL\" \"/opt/conduktor/scripts/healthcheck.sh\"] \"5s\" \"5s\" \"30s\" \"0s\" '\\n'}",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-04T15:34:23.208234439Z",
+            "created": "2026-12-05T02:13:31.8845003Z",
             "created_by": "COPY --chown=0:0 --chmod=755 ./platform-cli/x86_64-unknown-linux-gnu/platform-entrypoint /opt/conduktor/bin/ # buildkit",
             "comment": "buildkit.dockerfile.v0"
           },
           {
-            "created": "2026-12-04T15:34:23.208234439Z",
+            "created": "2026-12-05T02:13:31.8845003Z",
             "created_by": "CMD [\"/opt/conduktor/scripts/run.sh\"]",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
@@ -164,14 +164,14 @@
         "rootfs": {
           "type": "layers",
           "diff_ids": [
-            "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94",
-            "sha256:2af44656f779bdfaa2f651a8f6b188a25e51793636f994f4cf4ddab7df9a714f",
-            "sha256:3eea5f33570fe8933f94353f421cb252fc64f5fcb6d9f61bd80c517ca746c2fa",
+            "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216",
+            "sha256:d513ab7b20a76e7f31b172f27e7a2442df926f283e11314ff5110f3171579ad7",
+            "sha256:fdb839a7a489c0929cb25aa0e8bb3e7edd6d50fc48b0080e62c0ade336dcf96e",
             "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a",
-            "sha256:97ba52ef4f1c4c8d777bccda880672ede7fb6beb43c68d39be718487b218d911",
-            "sha256:2b05f1cb72d33bbbea9dd66014765c6d7a3a72c8aa8f4d6e7dfe97592fa29f33",
+            "sha256:d64f4ae6112f7ec25e42035370afcbd37673258bafe6e6e535c9fbe1622ed6da",
+            "sha256:08ac9465c0ad0f724798fc9af496c5d414a88404b54a05030f97c65de028b43a",
             "sha256:a8f29d0168890bad77dde310bbd5b30881c3dff10a0c92f54673d9c591b9ec22",
-            "sha256:a3a9c12bfd691f47eb7c570479858788f9ca2aa58a25de2a4cd988fc98dfdc5a"
+            "sha256:1fa821512435cc595f83d01b33a6d2bcdc82c8d39484637ae559330a6a8c1923"
           ]
         },
         "config": {
@@ -196,20 +196,20 @@
             "TZ=UTC",
             "MODULE=cdk-platform",
             "PLATFORM_VERSION=main",
-            "PLATFORM_SHA1=cda9bb6b7bf60048c31931faec879031b458d54b",
+            "PLATFORM_SHA1=14d664009adfca1a575565d87e1a6b887fa896bd",
             "DEBUG_TOOLS_VERSION=3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d",
             "CONSOLE_VERSION=4f06e14ffca12a9c250d0e814ec5b7f753e7f935",
-            "CONSOLE_PLUS_WEB_VERSION=21d54a1fc6c8978a6d2e480c3f4a6e6f6e5d55ac",
+            "CONSOLE_PLUS_WEB_VERSION=cb120eae8afd78c120afa8cec5792f089ad05f9f",
             "BE_CONFIG_ENV=production"
           ],
           "Labels": {
             "maintainer": "Conduktor <support@conduktor.io>",
             "org.opencontainers.image.authors": "Conduktor <support@conduktor.io>",
-            "org.opencontainers.image.created": "2026-12-04T15:35:43.866Z",
+            "org.opencontainers.image.created": "2026-12-05T02:14:51.198Z",
             "org.opencontainers.image.description": "Streamline Apache Kafka with Conduktor",
             "org.opencontainers.image.documentation": "https://docs.conduktor.io/platform",
             "org.opencontainers.image.licenses": "",
-            "org.opencontainers.image.revision": "cda9bb6b7bf60048c31931faec879031b458d54b",
+            "org.opencontainers.image.revision": "14d664009adfca1a575565d87e1a6b887fa896bd",
             "org.opencontainers.image.source": "https://github.com/conduktor/platform-build",
             "org.opencontainers.image.title": "Conduktor Console",
             "org.opencontainers.image.url": "https://hub.docker.com/r/conduktor/conduktor-console",
@@ -229,19 +229,19 @@
       },
       "Layers": [
         {
-          "Size": 284966912,
-          "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-          "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+          "Size": 284976128,
+          "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+          "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
         },
         {
           "Size": 35328,
-          "Digest": "sha256:2e280c57a51df4f29125608bc2a6b91ff89ebdc41c693afff94ef33a59356eb7",
-          "DiffID": "sha256:2af44656f779bdfaa2f651a8f6b188a25e51793636f994f4cf4ddab7df9a714f"
+          "Digest": "sha256:93182e4b6f5ddd7611ce37f423253ca5f0f7c7d64309c1f78b4ae065f1aea372",
+          "DiffID": "sha256:d513ab7b20a76e7f31b172f27e7a2442df926f283e11314ff5110f3171579ad7"
         },
         {
           "Size": 33792,
-          "Digest": "sha256:ca4231bc6cf223c4b969c6aadf668528668cddbccdf7ae2c67eec4651651a3b5",
-          "DiffID": "sha256:3eea5f33570fe8933f94353f421cb252fc64f5fcb6d9f61bd80c517ca746c2fa"
+          "Digest": "sha256:a555941943e45b2beb89620d40c891e39731d5e73d73e87836643da97c9db903",
+          "DiffID": "sha256:fdb839a7a489c0929cb25aa0e8bb3e7edd6d50fc48b0080e62c0ade336dcf96e"
         },
         {
           "Size": 319985664,
@@ -250,13 +250,13 @@
         },
         {
           "Size": 9728,
-          "Digest": "sha256:09a4af054ca5eede071cacfdc400a1728a4d734f9868d73e99ec624d53083b7a",
-          "DiffID": "sha256:97ba52ef4f1c4c8d777bccda880672ede7fb6beb43c68d39be718487b218d911"
+          "Digest": "sha256:b643701bf9c3ecfeec2cd7dbc87cd6d488db08dc1c2ad26fd5f2bb66ed79fa05",
+          "DiffID": "sha256:d64f4ae6112f7ec25e42035370afcbd37673258bafe6e6e535c9fbe1622ed6da"
         },
         {
-          "Size": 33503232,
-          "Digest": "sha256:e98bdfbfeab51c7aea77adcea97a04fbd7bba4eddad54cf3863711059879b4c4",
-          "DiffID": "sha256:2b05f1cb72d33bbbea9dd66014765c6d7a3a72c8aa8f4d6e7dfe97592fa29f33"
+          "Size": 33532416,
+          "Digest": "sha256:844b945c6da5d59646ac95f07a3c55b83bd78aef922e9117590af514e430e088",
+          "DiffID": "sha256:08ac9465c0ad0f724798fc9af496c5d414a88404b54a05030f97c65de028b43a"
         },
         {
           "Size": 94728192,
@@ -265,8 +265,8 @@
         },
         {
           "Size": 10192896,
-          "Digest": "sha256:4b31119f61e631ee88a1d466918565d385e1445cb57f18f1ba4be9cb8d878310",
-          "DiffID": "sha256:a3a9c12bfd691f47eb7c570479858788f9ca2aa58a25de2a4cd988fc98dfdc5a"
+          "Digest": "sha256:c640de162d661c260440c4dd58e839ce0ae9806f625e4c0687c9deb868081c68",
+          "DiffID": "sha256:1fa821512435cc595f83d01b33a6d2bcdc82c8d39484637ae559330a6a8c1923"
         }
       ]
     },
@@ -296,8 +296,8 @@
               "ld-linux-2.44@2.44-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:b488fd48731ec356788d791cfc8a6c3f42a64aa4",
             "Digests": [
@@ -416,8 +416,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:5bfe32536be6d7c68bd14a58136d2bcc1b2a48f0",
             "Digests": [
@@ -454,8 +454,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:8e12110af709116037b08daba0089613821e5081",
             "Digests": [
@@ -495,8 +495,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:292f0aacc5e545a122339330ff31dd6154103a1e",
             "Digests": [
@@ -647,8 +647,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:3013d13e4f6f59c65c8b61c55a805fe701630a78",
             "Digests": [
@@ -691,8 +691,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:b6e394de821aab33daae0b934ef2a23650eba427",
             "Digests": [
@@ -831,8 +831,8 @@
               "zlib@1.4-r0"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:a2e58138fe03ebfbea661cae79f68c9f44453cb9",
             "Digests": [
@@ -871,8 +871,8 @@
               "sqlite-libs@3.54.1-r1"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:ae1f4719d3f2de7256fbe6aad0ec951c7288d3a3",
             "Digests": [
@@ -939,8 +939,8 @@
               "libselinux@3.12-r0"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:b7d5ec522245f033152e0475a925aebd0b302097",
             "Digests": [
@@ -972,8 +972,8 @@
             ],
             "Maintainer": "wolfi",
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:ae2b88157e5e60322eea4406c15dfdd704af4cb9",
             "Digests": [
@@ -1083,8 +1083,8 @@
               "zlib@1.4-r0"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:86d166093f9cb97f62275496715caa5385bff4cb",
             "Digests": [
@@ -1120,8 +1120,8 @@
               "ld-linux-2.44@2.44-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:b41bbc3607685c4082476bf953e6f6edcbeadffd",
             "Digests": [
@@ -1206,8 +1206,8 @@
               "ld-linux-2.44@2.44-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:1f3dd1430b0c178da863afd7751f9cbee3ef69a2",
             "Digests": [
@@ -1264,8 +1264,8 @@
               "glibc-2.44@2.44-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:da8f10969ee12d0be2431a94fa9b3d41d3219807",
             "Digests": [
@@ -1322,8 +1322,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:bf7a7ac5ebebd75a938b2e9230101621d276e650",
             "Digests": [
@@ -1377,8 +1377,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:ceb2455c4edfb102a7856aa1933408ee9745ca43",
             "Digests": [
@@ -1425,8 +1425,8 @@
               "libpcre2-8-0@10.49-r4"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:6c1c1a184d4ed18853006b44930cc19d7fb68e1a",
             "Digests": [
@@ -1516,8 +1516,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:c239ab4fedcb6536f62f6885012c3d66f21888f0",
             "Digests": [
@@ -1586,8 +1586,8 @@
               "p11-kit-trust@0.26.6-r0"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:8d657e88d26a5ebfc76451a7ab726b82b69e3b0a",
             "Digests": [
@@ -1624,8 +1624,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:d0333ec50c4bd8ee19de20b72f205da10d78fabf",
             "Digests": [
@@ -1657,8 +1657,8 @@
             ],
             "Maintainer": "wolfi",
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:f1ff46c593deb4a257ac339c4f688b760e41cee1",
             "Digests": [
@@ -1699,8 +1699,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:2b63ac783f6dea9a6a95cfadb12e369c086dd9a5",
             "Digests": [
@@ -1757,8 +1757,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:62b13b49ca130a6f6823112947a228be93fa59c7",
             "Digests": [
@@ -1796,8 +1796,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:3383180a93925baa297430defd5aa156659e8483",
             "Digests": [
@@ -1833,8 +1833,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:7086774c4b97c59fb3c1595e3d4969428c9f3871",
             "Digests": [
@@ -1869,8 +1869,8 @@
               "glibc-2.44@2.44-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:08e652af1fc5bdf633ecff00e62f047e4f937b86",
             "Digests": [
@@ -1906,8 +1906,8 @@
               "libbrotlicommon1@1.2.1-r4"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:cada71049321066dcf4049eccdb25f1e09634038",
             "Digests": [
@@ -1943,8 +1943,8 @@
               "libbrotlicommon1@1.2.1-r4"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:5af323aa13f1b6ea48ce9b5f1798acc6187faacf",
             "Digests": [
@@ -1979,8 +1979,8 @@
               "glibc-2.44@2.44-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:c3794f34844ed87822705a99ad1d9dfdadb44a15",
             "Digests": [
@@ -2021,8 +2021,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:ff2a1ad23a1ed695e95fda054c64609a2ea1878a",
             "Digests": [
@@ -2059,8 +2059,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:a7127707b6e4853fa8438d6a36f1505e45fbd0dd",
             "Digests": [
@@ -2104,8 +2104,8 @@
               "zlib@1.4-r0"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:df7a2376900f3c5834ebbb55b6fe644e5600fd12",
             "Digests": [
@@ -2140,8 +2140,8 @@
               "glibc-2.44@2.44-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:611eb4030fecd440af0cd6588db1231a3a8a2b36",
             "Digests": [
@@ -2158,16 +2158,16 @@
             "AnalyzedBy": "apk"
           },
           {
-            "ID": "libffi@3.8.2-r0",
+            "ID": "libffi@3.8.3-r0",
             "Name": "libffi",
             "Identifier": {
-              "PURL": "pkg:apk/wolfi/libffi@3.8.2-r0?arch=x86_64&distro=20230201",
-              "UID": "963b784e721ce344"
+              "PURL": "pkg:apk/wolfi/libffi@3.8.3-r0?arch=x86_64&distro=20230201",
+              "UID": "d5775fc34776601e"
             },
-            "Version": "3.8.2-r0",
+            "Version": "3.8.3-r0",
             "Arch": "x86_64",
             "SrcName": "libffi",
-            "SrcVersion": "3.8.2-r0",
+            "SrcVersion": "3.8.3-r0",
             "Licenses": [
               "MIT"
             ],
@@ -2176,20 +2176,20 @@
               "glibc-2.44@2.44-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
-            "Digest": "sha1:16038fd0503d365c83c072ff3d3748caba965dde",
+            "Digest": "sha1:3a52f40dbc6efc130b170aa32bca7ae283c70930",
             "Digests": [
               {
-                "Digest": "sha1:16038fd0503d365c83c072ff3d3748caba965dde",
+                "Digest": "sha1:3a52f40dbc6efc130b170aa32bca7ae283c70930",
                 "Source": "apk-installed-db"
               }
             ],
             "InstalledFiles": [
               "usr/lib/libffi.so.8",
-              "usr/lib/libffi.so.8.5.2",
-              "var/lib/db/sbom/libffi-3.8.2-r0.spdx.json"
+              "usr/lib/libffi.so.8.5.3",
+              "var/lib/db/sbom/libffi-3.8.3-r0.spdx.json"
             ],
             "AnalyzedBy": "apk"
           },
@@ -2215,8 +2215,8 @@
               "libexpat1@2.11.0-r0"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:b986d9027ceac8a1b22178f374de6cfbf6ec28ad",
             "Digests": [
@@ -2252,8 +2252,8 @@
               "ld-linux-2.44@2.44-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:bbe3ccec4b4ead2f0141aac776c079edb80bfeaa",
             "Digests": [
@@ -2290,8 +2290,8 @@
               "libunistring@1.5-r1"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:82397abd63514260d7fa955085f6d6ebe8da1047",
             "Digests": [
@@ -2329,8 +2329,8 @@
               "ld-linux-2.44@2.44-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:12e8d1f32fac28ee19c23b69382ce94d30c57794",
             "Digests": [
@@ -2375,8 +2375,8 @@
               "glibc-2.44@2.44-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:29ba38fd63fa283677bcc0f30ba8caabf172a7db",
             "Digests": [
@@ -2415,8 +2415,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:2580b22acbe3574af638152a283803ffb197b8fe",
             "Digests": [
@@ -2454,8 +2454,8 @@
               "glibc-2.44@2.44-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:e025daa08bf5ed11a0c2023976eabbcebbed195a",
             "Digests": [
@@ -2490,8 +2490,8 @@
               "glibc-2.44@2.44-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:76cf28a08dab0420ea8e2b1f3bde13b474bbefc7",
             "Digests": [
@@ -2527,8 +2527,8 @@
               "zlib@1.4-r0"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:55c45bbc5166ee23ede9273f9209bd3390ce7e55",
             "Digests": [
@@ -2565,8 +2565,8 @@
               "libunistring@1.5-r1"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:674f38fcd226cf5da55b670313427c4ddfe71743",
             "Digests": [
@@ -2605,8 +2605,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:3904c16eee9c297a828a2bd852a9a0e63ea40d61",
             "Digests": [
@@ -2673,8 +2673,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:8b057dc22539b97dcdb5d1369652219a2cb1dfe0",
             "Digests": [
@@ -2714,8 +2714,8 @@
               "glibc-2.44@2.44-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:4983e0e33da6313e55a4d43c58e4db26b5d218e8",
             "Digests": [
@@ -2751,8 +2751,8 @@
               "glibc-2.44@2.44-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:2133d7010754e597c2f0a80f7a4d0b8e36256c5d",
             "Digests": [
@@ -2787,8 +2787,8 @@
               "glibc-2.44@2.44-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:28d203d42d9f26a94aae4539726c37517ded3c3b",
             "Digests": [
@@ -2825,8 +2825,8 @@
               "libxcb@1.17.0-r20"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:3372a9f19a11ac955cf95b15e94b14f90facd6d1",
             "Digests": [
@@ -2858,8 +2858,8 @@
             ],
             "Maintainer": "wolfi",
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:a08d998bc074b9cc1fcad1452108daf7a9386b45",
             "Digests": [
@@ -3083,8 +3083,8 @@
               "glibc-2.44@2.44-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:061892e38d56cf1d32720956d31d2f3a53f03a64",
             "Digests": [
@@ -3121,8 +3121,8 @@
               "libxdmcp@1.1.5-r15"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:e720652060d0ac01d5f55baf19c8b5af56a7f1af",
             "Digests": [
@@ -3205,8 +3205,8 @@
             ],
             "Maintainer": "wolfi",
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:fbc2ecc11a9fc780baa9bf0d9ce7f08632923567",
             "Digests": [
@@ -3241,8 +3241,8 @@
               "glibc-2.44@2.44-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:fa9420b26e9403793cfc40fb1e42e3fcfa4c3fc2",
             "Digests": [
@@ -3278,8 +3278,8 @@
               "libx11-6@1.8.14-r5"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:a8d6fc01408912133ac0f34be24cdbb2f2cbeae3",
             "Digests": [
@@ -3317,8 +3317,8 @@
               "libxext6@1.3.7-r6"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:ac210b5408b58758d165691bcf960fcbf8713293",
             "Digests": [
@@ -3354,8 +3354,8 @@
               "libx11-6@1.8.14-r5"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:54b34b10573351e43ac8eb56262475cb4c31603c",
             "Digests": [
@@ -3392,8 +3392,8 @@
               "libxext6@1.3.7-r6"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:6202fb10d0dde2c27a3a4ee302fdf1bef44b3c74",
             "Digests": [
@@ -3428,8 +3428,8 @@
               "glibc-2.44@2.44-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:8412e1bbbcf89b0e56eaa8a2f275e9c0192071fe",
             "Digests": [
@@ -3466,8 +3466,8 @@
               "ncurses-terminfo-base@6.6.20261128-r0"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:4c9fc7a7fd54cbfe71a9dd26446195e95c371afb",
             "Digests": [
@@ -3532,8 +3532,8 @@
             ],
             "Maintainer": "wolfi",
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:e794c8b32c69d637cbd47adf53c9750b3d70d6d9",
             "Digests": [
@@ -3877,8 +3877,8 @@
               "glibc-2.44@2.44-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:f826718f2ecd64846d2b09b3034373a72e4c88c3",
             "Digests": [
@@ -3916,8 +3916,8 @@
               "openssl-4.0-libssl@4.0.4-r0"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:ac1b1edc0a0c5114c1f5b2b805dc37ec73bd378f",
             "Digests": [
@@ -3968,8 +3968,8 @@
               "zlib@1.4-r0"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:f6b06e68dfd9847718dae9874c25102f902f4611",
             "Digests": [
@@ -4013,8 +4013,8 @@
               "zlib@1.4-r0"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:17ab27d4208d4167d63fe8350cc0460781cc94f1",
             "Digests": [
@@ -4306,8 +4306,8 @@
               "openssl-4.0-libssl@4.0.4-r0"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:f0f5761c95f5f01516c70f780591f6593bbede29",
             "Digests": [
@@ -4347,8 +4347,8 @@
               "openssl-provider-legacy-allowed@4.1.1-r0"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:010d40bfcef5f967249a1f3a5cae6299aca8c30b",
             "Digests": [
@@ -4385,8 +4385,8 @@
               "openssl-4.0-libcrypto@4.0.4-r0"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:552cf2a7aaedb17bcaee579863a4c7d632eef63b",
             "Digests": [
@@ -4420,8 +4420,8 @@
               "glibc-2.44@2.44-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:59d64258eec4ed2406e23fc2b28a98dd28d5a4ef",
             "Digests": [
@@ -4443,7 +4443,7 @@
             "Name": "p11-kit",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/p11-kit@0.26.6-r0?arch=x86_64&distro=20230201",
-              "UID": "dad6819037ea9c01"
+              "UID": "193642d3fc0533db"
             },
             "Version": "0.26.6-r0",
             "Arch": "x86_64",
@@ -4456,12 +4456,12 @@
             "DependsOn": [
               "glibc-2.44@2.44-r31",
               "ld-linux-2.44@2.44-r31",
-              "libffi@3.8.2-r0",
+              "libffi@3.8.3-r0",
               "libtasn1@4.21.0-r10"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:14c185f64e93bafda554712e2cf17afdabda3658",
             "Digests": [
@@ -4506,8 +4506,8 @@
               "p11-kit@0.26.6-r0"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:2034fb44d9ce1a93763112fcbc8fe5973b39e19b",
             "Digests": [
@@ -4544,8 +4544,8 @@
               "ncurses@6.6.20261128-r0"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:6791160bee34bdb46c60275a4520a0bb374a75fa",
             "Digests": [
@@ -4586,8 +4586,8 @@
               "ld-linux-2.44@2.44-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:1ce7cca1d335f2f646800c7620c8537b1e2a7c05",
             "Digests": [
@@ -4665,8 +4665,8 @@
               "glibc-2.44@2.44-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:65786cfeaea108ee24bc5ff8118b971bbb05ff59",
             "Digests": [
@@ -4698,8 +4698,8 @@
             ],
             "Maintainer": "wolfi",
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:bed828233471624e4d1f09f443d11c9e0ae812c6",
             "Digests": [
@@ -4790,8 +4790,8 @@
             ],
             "Maintainer": "wolfi",
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:71dac6bfab3eaa7f6523ee39472ba7ff3302824f",
             "Digests": [
@@ -6025,8 +6025,8 @@
               "ca-certificates-bundle@20261118-r0"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:5b87dfefc8736ed0e7e89f492514706e32a6291e",
             "Digests": [
@@ -6086,8 +6086,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:a95c138829248b399e41df0a3f4e1ad82a91fb7f",
             "Digests": [
@@ -10833,8 +10833,8 @@
               "NOASSERTION"
             ],
             "Layer": {
-              "Digest": "sha256:20a06fd3717f83c784d6aef2be18fec7ecc933c843594a0d01b2802f41316ef1",
-              "DiffID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94"
+              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
+              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
             },
             "Digest": "sha1:360f145c81c7d1c76b53f2d2000d519d45e6a4c2",
             "Digests": [
@@ -14427,7 +14427,7 @@
               "Name": "GitHub Security Advisory Maven",
               "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Amaven"
             },
-            "Fingerprint": "sha256:cc4fda215e71e3c194722e21109d3bea9397cc589b6fcc9166043e87ea3550cf",
+            "Fingerprint": "sha256:d9f1b6318b263f2306b42fdd38603fd91a69010623cf8ad666312f66e24c2f5e",
             "Title": "calcite: org.apache.calcite.avatica/avatica-core: Apache Calcite: Unsafe Reflection vulnerability allows externally-controlled input to select classes or code.",
             "Description": "Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection') vulnerability in Apache Calcite.\n\nThis issue affects Apache Calcite: from 1.5.0 before 1.42.\n\nUsers are recommended to upgrade to version 1.42, which fixes the issue.",
             "Severity": "MEDIUM",
@@ -14724,7 +14724,7 @@
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
-              "layerID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94",
+              "layerID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216",
               "accessPath": "/usr/lib/apk/db/installed",
               "annotations": {
                 "evidence": "primary"
@@ -15143,7 +15143,7 @@
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
-              "layerID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94",
+              "layerID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216",
               "accessPath": "/usr/lib/apk/db/installed",
               "annotations": {
                 "evidence": "primary"
@@ -15560,7 +15560,7 @@
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
-              "layerID": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94",
+              "layerID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216",
               "accessPath": "/usr/lib/apk/db/installed",
               "annotations": {
                 "evidence": "primary"
@@ -15890,27 +15890,27 @@
       "type": "image",
       "target": {
         "userInput": "docker.io/conduktor/conduktor-console:nightly",
-        "imageID": "sha256:6f5e7521be7713aaf0f1ef278db0e1725a8e332333eb73a5a29f83cfbe381010",
-        "manifestDigest": "sha256:6ec45419078a3228a76846cd126dceb1e1a3c21f2bf0a18b47d6fde831bfcd2c",
+        "imageID": "sha256:b9d93cb6ba6d9b793e5f9466aa78f41632007576de12be9b457bcb0a03d2d53d",
+        "manifestDigest": "sha256:d4c25085ed20bc96ad809158d7896aed36eede30211802e74a780a297c000231",
         "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
         "tags": [
           "conduktor/conduktor-console:nightly"
         ],
-        "imageSize": 740243718,
+        "imageSize": 740281962,
         "layers": [
           {
             "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
-            "digest": "sha256:ee43f39bf8b20a04082b325204c07c2107b41d19a92e012b52357eaa73c84f94",
-            "size": 282555412
+            "digest": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216",
+            "size": 282564436
           },
           {
             "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
-            "digest": "sha256:2af44656f779bdfaa2f651a8f6b188a25e51793636f994f4cf4ddab7df9a714f",
+            "digest": "sha256:d513ab7b20a76e7f31b172f27e7a2442df926f283e11314ff5110f3171579ad7",
             "size": 28402
           },
           {
             "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
-            "digest": "sha256:3eea5f33570fe8933f94353f421cb252fc64f5fcb6d9f61bd80c517ca746c2fa",
+            "digest": "sha256:fdb839a7a489c0929cb25aa0e8bb3e7edd6d50fc48b0080e62c0ade336dcf96e",
             "size": 21260
           },
           {
@@ -15920,13 +15920,13 @@
           },
           {
             "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
-            "digest": "sha256:97ba52ef4f1c4c8d777bccda880672ede7fb6beb43c68d39be718487b218d911",
+            "digest": "sha256:d64f4ae6112f7ec25e42035370afcbd37673258bafe6e6e535c9fbe1622ed6da",
             "size": 3601
           },
           {
             "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
-            "digest": "sha256:2b05f1cb72d33bbbea9dd66014765c6d7a3a72c8aa8f4d6e7dfe97592fa29f33",
-            "size": 33128762
+            "digest": "sha256:08ac9465c0ad0f724798fc9af496c5d414a88404b54a05030f97c65de028b43a",
+            "size": 33157982
           },
           {
             "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
@@ -15935,25 +15935,25 @@
           },
           {
             "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
-            "digest": "sha256:a3a9c12bfd691f47eb7c570479858788f9ca2aa58a25de2a4cd988fc98dfdc5a",
+            "digest": "sha256:1fa821512435cc595f83d01b33a6d2bcdc82c8d39484637ae559330a6a8c1923",
             "size": 10189816
           }
         ],
-        "manifest": "eyJzY2hlbWFWZXJzaW9uIjoyLCJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmRpc3RyaWJ1dGlvbi5tYW5pZmVzdC52Mitqc29uIiwiY29uZmlnIjp7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuY29udGFpbmVyLmltYWdlLnYxK2pzb24iLCJzaXplIjo3MDYzLCJkaWdlc3QiOiJzaGEyNTY6NmY1ZTc1MjFiZTc3MTNhYWYwZjFlZjI3OGRiMGUxNzI1YThlMzMyMzMzZWI3M2E1YTI5ZjgzY2ZiZTM4MTAxMCJ9LCJsYXllcnMiOlt7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjoxMDEyNTgwOTMsImRpZ2VzdCI6InNoYTI1NjplZTQzZjM5YmY4YjIwYTA0MDgyYjMyNTIwNGMwN2MyMTA3YjQxZDE5YTkyZTAxMmI1MjM1N2VhYTczYzg0Zjk0In0seyJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwic2l6ZSI6NjY3NSwiZGlnZXN0Ijoic2hhMjU2OjJhZjQ0NjU2Zjc3OWJkZmFhMmY2NTFhOGY2YjE4OGEyNWU1MTc5MzYzNmY5OTRmNGNmNGRkYWI3ZGY5YTcxNGYifSx7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjo3MjU0LCJkaWdlc3QiOiJzaGEyNTY6M2VlYTVmMzM1NzBmZTg5MzNmOTQzNTNmNDIxY2IyNTJmYzY0ZjVmY2I2ZDlmNjFiZDgwYzUxN2NhNzQ2YzJmYSJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjI1OTIxMjkzNSwiZGlnZXN0Ijoic2hhMjU2OjQ2N2YxY2I4MTFhOGQ1NmM5NjhhODJhODgxMzE5ZTIyMjQwODgwZWM5ZjJmMzQ3NGY5Y2M5MDkxODUxMmU2MGEifSx7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjoxNDY5LCJkaWdlc3QiOiJzaGEyNTY6OTdiYTUyZWY0ZjFjNGM4ZDc3N2JjY2RhODgwNjcyZWRlN2ZiNmJlYjQzYzY4ZDM5YmU3MTg0ODdiMjE4ZDkxMSJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjEwNTA1NTE1LCJkaWdlc3QiOiJzaGEyNTY6MmIwNWYxY2I3MmQzM2JiYmVhOWRkNjYwMTQ3NjVjNmQ3YTNhNzJjOGFhOGY0ZDZlN2RmZTk3NTkyZmEyOWYzMyJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjg1NjE4MDMxLCJkaWdlc3QiOiJzaGEyNTY6YThmMjlkMDE2ODg5MGJhZDc3ZGRlMzEwYmJkNWIzMDg4MWMzZGZmMTBhMGM5MmY1NDY3M2Q5YzU5MWI5ZWMyMiJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjMwNjUwMjcsImRpZ2VzdCI6InNoYTI1NjphM2E5YzEyYmZkNjkxZjQ3ZWI3YzU3MDQ3OTg1ODc4OGY5Y2EyYWE1OGEyNWRlMmE0Y2Q5ODhmYzk4ZGZkYzVhIn1dfQ==",
-        "config": "eyJhcmNoaXRlY3R1cmUiOiJhbWQ2NCIsImF1dGhvciI6ImdpdGh1Yi5jb20vY2hhaW5ndWFyZC1kZXYvYXBrbyIsImNvbmZpZyI6eyJVc2VyIjoiMTAwMDEiLCJFeHBvc2VkUG9ydHMiOnsiODA4MC90Y3AiOnt9fSwiRW52IjpbIkpBVkFfSE9NRT0vdXNyL2xpYi9qdm0vamF2YS0yNS1vcGVuamRrIiwiTEFORz1DLlVURi04IiwiUEFUSD0vdXNyL2xpYi9qdm0vamF2YS0yNS1vcGVuamRrL2Jpbjovb3B0L2NvbmR1a3Rvci9iaW46L29wdC9jb25kdWt0b3Ivc2NyaXB0czovb3B0L2NvbnNvbGUvYmluOi91c3IvbGliL2p2bS9qYXZhLTI1LW9wZW5qZGsvYmluOi91c3Ivc2Jpbjovc2JpbjovdXNyL2JpbjovYmluIiwiU1NMX0NFUlRfRklMRT0vZXRjL3NzbC9jZXJ0cy9jYS1jZXJ0aWZpY2F0ZXMuY3J0IiwiVFo9VVRDIiwiTU9EVUxFPWNkay1wbGF0Zm9ybSIsIlBMQVRGT1JNX1ZFUlNJT049bWFpbiIsIlBMQVRGT1JNX1NIQTE9Y2RhOWJiNmI3YmY2MDA0OGMzMTkzMWZhZWM4NzkwMzFiNDU4ZDU0YiIsIkRFQlVHX1RPT0xTX1ZFUlNJT049M2VjMWQyZTdkYWUwYzNlYTU4YjI5ZWNkZTgwZDA0MjY4ZWUyNmY2ZCIsIkNPTlNPTEVfVkVSU0lPTj00ZjA2ZTE0ZmZjYTEyYTljMjUwZDBlODE0ZWM1YjdmNzUzZTdmOTM1IiwiQ09OU09MRV9QTFVTX1dFQl9WRVJTSU9OPTIxZDU0YTFmYzZjODk3OGE2ZDJlNDgwYzNmNGE2ZTZmNmU1ZDU1YWMiLCJCRV9DT05GSUdfRU5WPXByb2R1Y3Rpb24iXSwiQ21kIjpbIi9vcHQvY29uZHVrdG9yL3NjcmlwdHMvcnVuLnNoIl0sIlZvbHVtZXMiOnsiL3RtcCI6e30sIi92YXIvY29uZHVrdG9yIjp7fX0sIkxhYmVscyI6eyJtYWludGFpbmVyIjoiQ29uZHVrdG9yIFx1MDAzY3N1cHBvcnRAY29uZHVrdG9yLmlvXHUwMDNlIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLmF1dGhvcnMiOiJDb25kdWt0b3IgXHUwMDNjc3VwcG9ydEBjb25kdWt0b3IuaW9cdTAwM2UiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UuY3JlYXRlZCI6IjIwMjYtMTItMDRUMTU6MzU6NDMuODY2WiIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5kZXNjcmlwdGlvbiI6IlN0cmVhbWxpbmUgQXBhY2hlIEthZmthIHdpdGggQ29uZHVrdG9yIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLmRvY3VtZW50YXRpb24iOiJodHRwczovL2RvY3MuY29uZHVrdG9yLmlvL3BsYXRmb3JtIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLmxpY2Vuc2VzIjoiIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLnJldmlzaW9uIjoiY2RhOWJiNmI3YmY2MDA0OGMzMTkzMWZhZWM4NzkwMzFiNDU4ZDU0YiIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5zb3VyY2UiOiJodHRwczovL2dpdGh1Yi5jb20vY29uZHVrdG9yL3BsYXRmb3JtLWJ1aWxkIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLnRpdGxlIjoiQ29uZHVrdG9yIENvbnNvbGUiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudXJsIjoiaHR0cHM6Ly9odWIuZG9ja2VyLmNvbS9yL2NvbmR1a3Rvci9jb25kdWt0b3ItY29uc29sZSIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS52ZW5kb3IiOiJDb25kdWt0b3IuaW8iLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudmVyc2lvbiI6Im5pZ2h0bHkifSwiQXJnc0VzY2FwZWQiOnRydWUsIkhlYWx0aGNoZWNrIjp7IlRlc3QiOlsiQ01ELVNIRUxMIiwiL29wdC9jb25kdWt0b3Ivc2NyaXB0cy9oZWFsdGhjaGVjay5zaCJdLCJJbnRlcnZhbCI6NTAwMDAwMDAwMCwiVGltZW91dCI6NTAwMDAwMDAwMCwiU3RhcnRQZXJpb2QiOjMwMDAwMDAwMDAwLCJSZXRyaWVzIjoxMH19LCJjcmVhdGVkIjoiMjAyNi0xMi0wNFQxNTozNDoyMy4yMDgyMzQ0MzlaIiwiaGlzdG9yeSI6W3siY3JlYXRlZCI6IjIwMjYtMTItMDNUMTM6MDY6MzFaIiwiY3JlYXRlZF9ieSI6ImFwa28iLCJhdXRob3IiOiJhcGtvIiwiY29tbWVudCI6IkNvbmR1a3RvciBKUkUtMjUgYmFzZSBpbWFnZSAoV29sZmkvYXBrbykgYnkgQ29uZHVrdG9yIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNFQxMzo1NDo1OC4yNjUzNzcwNjFaIiwiY3JlYXRlZF9ieSI6IkFSRyBQTEFURk9STV9WRVJTSU9OPW1haW4iLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA0VDEzOjU0OjU4LjI2NTM3NzA2MVoiLCJjcmVhdGVkX2J5IjoiQVJHIFBMQVRGT1JNX1NIQTE9Y2RhOWJiNmI3YmY2MDA0OGMzMTkzMWZhZWM4NzkwMzFiNDU4ZDU0YiIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDRUMTM6NTQ6NTguMjY1Mzc3MDYxWiIsImNyZWF0ZWRfYnkiOiJBUkcgQ09OU09MRV9WRVJTSU9OPTRmMDZlMTRmZmNhMTJhOWMyNTBkMGU4MTRlYzViN2Y3NTNlN2Y5MzUiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA0VDEzOjU0OjU4LjI2NTM3NzA2MVoiLCJjcmVhdGVkX2J5IjoiQVJHIERFQlVHX1RPT0xTX1ZFUlNJT049M2VjMWQyZTdkYWUwYzNlYTU4YjI5ZWNkZTgwZDA0MjY4ZWUyNmY2ZCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDRUMTM6NTQ6NTguMjY1Mzc3MDYxWiIsImNyZWF0ZWRfYnkiOiJBUkcgQ09OU09MRV9QTFVTX1dFQl9WRVJTSU9OPTIxZDU0YTFmYzZjODk3OGE2ZDJlNDgwYzNmNGE2ZTZmNmU1ZDU1YWMiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA0VDEzOjU0OjU4LjI2NTM3NzA2MVoiLCJjcmVhdGVkX2J5IjoiQVJHIEJFX0NPTkZJR19FTlY9cHJvZHVjdGlvbiIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDRUMTM6NTQ6NTguMjY1Mzc3MDYxWiIsImNyZWF0ZWRfYnkiOiJMQUJFTCBtYWludGFpbmVyPUNvbmR1a3RvciBcdTAwM2NzdXBwb3J0QGNvbmR1a3Rvci5pb1x1MDAzZSBvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudGl0bGU9Q29uZHVrdG9yIENvbnNvbGUgb3JnLm9wZW5jb250YWluZXJzLmltYWdlLmRlc2NyaXB0aW9uPVN0cmVhbWxpbmUgQXBhY2hlIEthZmthIHdpdGggQ29uZHVrdG9yLiBvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UuYXV0aG9ycz1Db25kdWt0b3IgXHUwMDNjc3VwcG9ydEBjb25kdWt0b3IuaW9cdTAwM2Ugb3JnLm9wZW5jb250YWluZXJzLmltYWdlLmRvY3VtZW50YXRpb249aHR0cHM6Ly9kb2NzLmNvbmR1a3Rvci5pby9wbGF0Zm9ybSBvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudmVuZG9yPUNvbmR1a3Rvci5pbyBvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudXJsPWh0dHBzOi8vaHViLmRvY2tlci5jb20vci9jb25kdWt0b3IvY29uZHVrdG9yLWNvbnNvbGUgb3JnLm9wZW5jb250YWluZXJzLmltYWdlLnZlcnNpb249bWFpbiIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDRUMTM6NTQ6NTguMjY1Mzc3MDYxWiIsImNyZWF0ZWRfYnkiOiJDT1BZIC0tY2hvd249MDowIC0tY2htb2Q9NzU1IGZzLzAxLXByZWJ1aWxkIC8gIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNFQxMzo1NDo1OC4zMjk5NDQ3NThaIiwiY3JlYXRlZF9ieSI6IkNPUFkgLS1jaG93bj0wOjAgLS1jaG1vZD03NTUgZnMvMDItY29udGFpbmVyIC8gIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNFQxNDo1Nzo1MC4xNDU5MDE0MjlaIiwiY3JlYXRlZF9ieSI6IkNPUFkgLyAvICMgYnVpbGRraXQiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCJ9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDRUMTU6MzQ6MjIuNTE0NjM3MzkzWiIsImNyZWF0ZWRfYnkiOiJSVU4gfDYgUExBVEZPUk1fVkVSU0lPTj1tYWluIFBMQVRGT1JNX1NIQTE9Y2RhOWJiNmI3YmY2MDA0OGMzMTkzMWZhZWM4NzkwMzFiNDU4ZDU0YiBDT05TT0xFX1ZFUlNJT049NGYwNmUxNGZmY2ExMmE5YzI1MGQwZTgxNGVjNWI3Zjc1M2U3ZjkzNSBERUJVR19UT09MU19WRVJTSU9OPTNlYzFkMmU3ZGFlMGMzZWE1OGIyOWVjZGU4MGQwNDI2OGVlMjZmNmQgQ09OU09MRV9QTFVTX1dFQl9WRVJTSU9OPTIxZDU0YTFmYzZjODk3OGE2ZDJlNDgwYzNmNGE2ZTZmNmU1ZDU1YWMgQkVfQ09ORklHX0VOVj1wcm9kdWN0aW9uIC9iaW4vc2ggLWMgbWtkaXIgLXAgL3Zhci9jb25kdWt0b3IgXHUwMDI2XHUwMDI2IGNobW9kIDc3NyAvdmFyL2NvbmR1a3RvciBcdTAwMjZcdTAwMjYgICAgIGNobW9kIDY0NCAvZXRjL2Jhc2guYmFzaHJjICAgICAgICAgICAgICAgL2V0Yy9wcm9maWxlLmQvY29uZHVrdG9yLnNoICAgICAgICAgICAgICAgL29wdC9jb25kdWt0b3IvQkFOTkVSLnR4dCAjIGJ1aWxka2l0IiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA0VDE1OjM0OjIyLjY5NDkzMDkxOVoiLCJjcmVhdGVkX2J5IjoiQ09QWSAvIC8gIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNFQxNTozNDoyMy4xMzg0MDE4MzdaIiwiY3JlYXRlZF9ieSI6IkNPUFkgLyAvICMgYnVpbGRraXQiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCJ9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDRUMTU6MzQ6MjMuMTM4NDAxODM3WiIsImNyZWF0ZWRfYnkiOiJFTlYgTU9EVUxFPWNkay1wbGF0Zm9ybSBQQVRIPS91c3IvbGliL2p2bS9qYXZhLTI1LW9wZW5qZGsvYmluOi9vcHQvY29uZHVrdG9yL2Jpbjovb3B0L2NvbmR1a3Rvci9zY3JpcHRzOi9vcHQvY29uc29sZS9iaW46L3Vzci9saWIvanZtL2phdmEtMjUtb3Blbmpkay9iaW46L3Vzci9zYmluOi9zYmluOi91c3IvYmluOi9iaW4gUExBVEZPUk1fVkVSU0lPTj1tYWluIFBMQVRGT1JNX1NIQTE9Y2RhOWJiNmI3YmY2MDA0OGMzMTkzMWZhZWM4NzkwMzFiNDU4ZDU0YiBERUJVR19UT09MU19WRVJTSU9OPTNlYzFkMmU3ZGFlMGMzZWE1OGIyOWVjZGU4MGQwNDI2OGVlMjZmNmQgQ09OU09MRV9WRVJTSU9OPTRmMDZlMTRmZmNhMTJhOWMyNTBkMGU4MTRlYzViN2Y3NTNlN2Y5MzUgQ09OU09MRV9QTFVTX1dFQl9WRVJTSU9OPTIxZDU0YTFmYzZjODk3OGE2ZDJlNDgwYzNmNGE2ZTZmNmU1ZDU1YWMgQkVfQ09ORklHX0VOVj1wcm9kdWN0aW9uIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNFQxNTozNDoyMy4xMzg0MDE4MzdaIiwiY3JlYXRlZF9ieSI6IlVTRVIgMTAwMDEiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA0VDE1OjM0OjIzLjEzODQwMTgzN1oiLCJjcmVhdGVkX2J5IjoiVk9MVU1FIFsvdmFyL2NvbmR1a3RvciAvdG1wXSIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDRUMTU6MzQ6MjMuMTM4NDAxODM3WiIsImNyZWF0ZWRfYnkiOiJFWFBPU0UgWzgwODAvdGNwXSIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDRUMTU6MzQ6MjMuMTM4NDAxODM3WiIsImNyZWF0ZWRfYnkiOiJIRUFMVEhDSEVDSyBcdTAwMjZ7W1wiQ01ELVNIRUxMXCIgXCIvb3B0L2NvbmR1a3Rvci9zY3JpcHRzL2hlYWx0aGNoZWNrLnNoXCJdIFwiNXNcIiBcIjVzXCIgXCIzMHNcIiBcIjBzXCIgJ1xcbid9IiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNFQxNTozNDoyMy4yMDgyMzQ0MzlaIiwiY3JlYXRlZF9ieSI6IkNPUFkgLS1jaG93bj0wOjAgLS1jaG1vZD03NTUgLi9wbGF0Zm9ybS1jbGkveDg2XzY0LXVua25vd24tbGludXgtZ251L3BsYXRmb3JtLWVudHJ5cG9pbnQgL29wdC9jb25kdWt0b3IvYmluLyAjIGJ1aWxka2l0IiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA0VDE1OjM0OjIzLjIwODIzNDQzOVoiLCJjcmVhdGVkX2J5IjoiQ01EIFtcIi9vcHQvY29uZHVrdG9yL3NjcmlwdHMvcnVuLnNoXCJdIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX1dLCJvcyI6ImxpbnV4Iiwicm9vdGZzIjp7InR5cGUiOiJsYXllcnMiLCJkaWZmX2lkcyI6WyJzaGEyNTY6ZWU0M2YzOWJmOGIyMGEwNDA4MmIzMjUyMDRjMDdjMjEwN2I0MWQxOWE5MmUwMTJiNTIzNTdlYWE3M2M4NGY5NCIsInNoYTI1NjoyYWY0NDY1NmY3NzliZGZhYTJmNjUxYThmNmIxODhhMjVlNTE3OTM2MzZmOTk0ZjRjZjRkZGFiN2RmOWE3MTRmIiwic2hhMjU2OjNlZWE1ZjMzNTcwZmU4OTMzZjk0MzUzZjQyMWNiMjUyZmM2NGY1ZmNiNmQ5ZjYxYmQ4MGM1MTdjYTc0NmMyZmEiLCJzaGEyNTY6NDY3ZjFjYjgxMWE4ZDU2Yzk2OGE4MmE4ODEzMTllMjIyNDA4ODBlYzlmMmYzNDc0ZjljYzkwOTE4NTEyZTYwYSIsInNoYTI1Njo5N2JhNTJlZjRmMWM0YzhkNzc3YmNjZGE4ODA2NzJlZGU3ZmI2YmViNDNjNjhkMzliZTcxODQ4N2IyMThkOTExIiwic2hhMjU2OjJiMDVmMWNiNzJkMzNiYmJlYTlkZDY2MDE0NzY1YzZkN2EzYTcyYzhhYThmNGQ2ZTdkZmU5NzU5MmZhMjlmMzMiLCJzaGEyNTY6YThmMjlkMDE2ODg5MGJhZDc3ZGRlMzEwYmJkNWIzMDg4MWMzZGZmMTBhMGM5MmY1NDY3M2Q5YzU5MWI5ZWMyMiIsInNoYTI1NjphM2E5YzEyYmZkNjkxZjQ3ZWI3YzU3MDQ3OTg1ODc4OGY5Y2EyYWE1OGEyNWRlMmE0Y2Q5ODhmYzk4ZGZkYzVhIl19fQ==",
+        "manifest": "eyJzY2hlbWFWZXJzaW9uIjoyLCJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmRpc3RyaWJ1dGlvbi5tYW5pZmVzdC52Mitqc29uIiwiY29uZmlnIjp7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuY29udGFpbmVyLmltYWdlLnYxK2pzb24iLCJzaXplIjo3MDU2LCJkaWdlc3QiOiJzaGEyNTY6YjlkOTNjYjZiYTZkOWI3OTNlNWY5NDY2YWE3OGY0MTYzMjAwNzU3NmRlMTJiZTliNDU3YmNiMGEwM2QyZDUzZCJ9LCJsYXllcnMiOlt7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjoxMDEyNTQwODUsImRpZ2VzdCI6InNoYTI1NjplNGYxYjgxOTQ5YzkyYWFkOTE3MDQzNTQ4YzJmYzVjZGM4MWY2YzUzYTg2ODgwNzAxNjU2ODNkY2Q4ZGI3MjE2In0seyJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwic2l6ZSI6NjY3NywiZGlnZXN0Ijoic2hhMjU2OmQ1MTNhYjdiMjBhNzZlN2YzMWIxNzJmMjdlN2EyNDQyZGY5MjZmMjgzZTExMzE0ZmY1MTEwZjMxNzE1NzlhZDcifSx7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjo3MjUzLCJkaWdlc3QiOiJzaGEyNTY6ZmRiODM5YTdhNDg5YzA5MjljYjI1YWEwZThiYjNlN2VkZDZkNTBmYzQ4YjAwODBlNjJjMGFkZTMzNmRjZjk2ZSJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjI1OTIxMjkzNSwiZGlnZXN0Ijoic2hhMjU2OjQ2N2YxY2I4MTFhOGQ1NmM5NjhhODJhODgxMzE5ZTIyMjQwODgwZWM5ZjJmMzQ3NGY5Y2M5MDkxODUxMmU2MGEifSx7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjoxNDY3LCJkaWdlc3QiOiJzaGEyNTY6ZDY0ZjRhZTYxMTJmN2VjMjVlNDIwMzUzNzBhZmNiZDM3NjczMjU4YmFmZTZlNmU1MzVjOWZiZTE2MjJlZDZkYSJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjEwNTEzMTIwLCJkaWdlc3QiOiJzaGEyNTY6MDhhYzk0NjVjMGFkMGY3MjQ3OThmYzlhZjQ5NmM1ZDQxNGE4ODQwNGI1NGEwNTAzMGY5N2M2NWRlMDI4YjQzYSJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjg1NjE4MDMxLCJkaWdlc3QiOiJzaGEyNTY6YThmMjlkMDE2ODg5MGJhZDc3ZGRlMzEwYmJkNWIzMDg4MWMzZGZmMTBhMGM5MmY1NDY3M2Q5YzU5MWI5ZWMyMiJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjMwNjUwMjcsImRpZ2VzdCI6InNoYTI1NjoxZmE4MjE1MTI0MzVjYzU5NWY4M2QwMWIzM2E2ZDJiY2RjODJjOGQzOTQ4NDYzN2FlNTU5MzMwYTZhOGMxOTIzIn1dfQ==",
+        "config": "eyJhcmNoaXRlY3R1cmUiOiJhbWQ2NCIsImF1dGhvciI6ImdpdGh1Yi5jb20vY2hhaW5ndWFyZC1kZXYvYXBrbyIsImNvbmZpZyI6eyJVc2VyIjoiMTAwMDEiLCJFeHBvc2VkUG9ydHMiOnsiODA4MC90Y3AiOnt9fSwiRW52IjpbIkpBVkFfSE9NRT0vdXNyL2xpYi9qdm0vamF2YS0yNS1vcGVuamRrIiwiTEFORz1DLlVURi04IiwiUEFUSD0vdXNyL2xpYi9qdm0vamF2YS0yNS1vcGVuamRrL2Jpbjovb3B0L2NvbmR1a3Rvci9iaW46L29wdC9jb25kdWt0b3Ivc2NyaXB0czovb3B0L2NvbnNvbGUvYmluOi91c3IvbGliL2p2bS9qYXZhLTI1LW9wZW5qZGsvYmluOi91c3Ivc2Jpbjovc2JpbjovdXNyL2JpbjovYmluIiwiU1NMX0NFUlRfRklMRT0vZXRjL3NzbC9jZXJ0cy9jYS1jZXJ0aWZpY2F0ZXMuY3J0IiwiVFo9VVRDIiwiTU9EVUxFPWNkay1wbGF0Zm9ybSIsIlBMQVRGT1JNX1ZFUlNJT049bWFpbiIsIlBMQVRGT1JNX1NIQTE9MTRkNjY0MDA5YWRmY2ExYTU3NTU2NWQ4N2UxYTZiODg3ZmE4OTZiZCIsIkRFQlVHX1RPT0xTX1ZFUlNJT049M2VjMWQyZTdkYWUwYzNlYTU4YjI5ZWNkZTgwZDA0MjY4ZWUyNmY2ZCIsIkNPTlNPTEVfVkVSU0lPTj00ZjA2ZTE0ZmZjYTEyYTljMjUwZDBlODE0ZWM1YjdmNzUzZTdmOTM1IiwiQ09OU09MRV9QTFVTX1dFQl9WRVJTSU9OPWNiMTIwZWFlOGFmZDc4YzEyMGFmYThjZWM1NzkyZjA4OWFkMDVmOWYiLCJCRV9DT05GSUdfRU5WPXByb2R1Y3Rpb24iXSwiQ21kIjpbIi9vcHQvY29uZHVrdG9yL3NjcmlwdHMvcnVuLnNoIl0sIlZvbHVtZXMiOnsiL3RtcCI6e30sIi92YXIvY29uZHVrdG9yIjp7fX0sIkxhYmVscyI6eyJtYWludGFpbmVyIjoiQ29uZHVrdG9yIFx1MDAzY3N1cHBvcnRAY29uZHVrdG9yLmlvXHUwMDNlIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLmF1dGhvcnMiOiJDb25kdWt0b3IgXHUwMDNjc3VwcG9ydEBjb25kdWt0b3IuaW9cdTAwM2UiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UuY3JlYXRlZCI6IjIwMjYtMTItMDVUMDI6MTQ6NTEuMTk4WiIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5kZXNjcmlwdGlvbiI6IlN0cmVhbWxpbmUgQXBhY2hlIEthZmthIHdpdGggQ29uZHVrdG9yIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLmRvY3VtZW50YXRpb24iOiJodHRwczovL2RvY3MuY29uZHVrdG9yLmlvL3BsYXRmb3JtIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLmxpY2Vuc2VzIjoiIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLnJldmlzaW9uIjoiMTRkNjY0MDA5YWRmY2ExYTU3NTU2NWQ4N2UxYTZiODg3ZmE4OTZiZCIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5zb3VyY2UiOiJodHRwczovL2dpdGh1Yi5jb20vY29uZHVrdG9yL3BsYXRmb3JtLWJ1aWxkIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLnRpdGxlIjoiQ29uZHVrdG9yIENvbnNvbGUiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudXJsIjoiaHR0cHM6Ly9odWIuZG9ja2VyLmNvbS9yL2NvbmR1a3Rvci9jb25kdWt0b3ItY29uc29sZSIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS52ZW5kb3IiOiJDb25kdWt0b3IuaW8iLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudmVyc2lvbiI6Im5pZ2h0bHkifSwiQXJnc0VzY2FwZWQiOnRydWUsIkhlYWx0aGNoZWNrIjp7IlRlc3QiOlsiQ01ELVNIRUxMIiwiL29wdC9jb25kdWt0b3Ivc2NyaXB0cy9oZWFsdGhjaGVjay5zaCJdLCJJbnRlcnZhbCI6NTAwMDAwMDAwMCwiVGltZW91dCI6NTAwMDAwMDAwMCwiU3RhcnRQZXJpb2QiOjMwMDAwMDAwMDAwLCJSZXRyaWVzIjoxMH19LCJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMjoxMzozMS44ODQ1MDAzWiIsImhpc3RvcnkiOlt7ImNyZWF0ZWQiOiIyMDI2LTEyLTA0VDE1OjM4OjI2WiIsImNyZWF0ZWRfYnkiOiJhcGtvIiwiYXV0aG9yIjoiYXBrbyIsImNvbW1lbnQiOiJDb25kdWt0b3IgSlJFLTI1IGJhc2UgaW1hZ2UgKFdvbGZpL2Fwa28pIGJ5IENvbmR1a3RvciJ9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDVUMDI6MTM6MjkuNDIxNDQ1MTAxWiIsImNyZWF0ZWRfYnkiOiJBUkcgUExBVEZPUk1fVkVSU0lPTj1tYWluIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMjoxMzoyOS40MjE0NDUxMDFaIiwiY3JlYXRlZF9ieSI6IkFSRyBQTEFURk9STV9TSEExPTE0ZDY2NDAwOWFkZmNhMWE1NzU1NjVkODdlMWE2Yjg4N2ZhODk2YmQiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA1VDAyOjEzOjI5LjQyMTQ0NTEwMVoiLCJjcmVhdGVkX2J5IjoiQVJHIENPTlNPTEVfVkVSU0lPTj00ZjA2ZTE0ZmZjYTEyYTljMjUwZDBlODE0ZWM1YjdmNzUzZTdmOTM1IiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMjoxMzoyOS40MjE0NDUxMDFaIiwiY3JlYXRlZF9ieSI6IkFSRyBERUJVR19UT09MU19WRVJTSU9OPTNlYzFkMmU3ZGFlMGMzZWE1OGIyOWVjZGU4MGQwNDI2OGVlMjZmNmQiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA1VDAyOjEzOjI5LjQyMTQ0NTEwMVoiLCJjcmVhdGVkX2J5IjoiQVJHIENPTlNPTEVfUExVU19XRUJfVkVSU0lPTj1jYjEyMGVhZThhZmQ3OGMxMjBhZmE4Y2VjNTc5MmYwODlhZDA1ZjlmIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMjoxMzoyOS40MjE0NDUxMDFaIiwiY3JlYXRlZF9ieSI6IkFSRyBCRV9DT05GSUdfRU5WPXByb2R1Y3Rpb24iLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA1VDAyOjEzOjI5LjQyMTQ0NTEwMVoiLCJjcmVhdGVkX2J5IjoiTEFCRUwgbWFpbnRhaW5lcj1Db25kdWt0b3IgXHUwMDNjc3VwcG9ydEBjb25kdWt0b3IuaW9cdTAwM2Ugb3JnLm9wZW5jb250YWluZXJzLmltYWdlLnRpdGxlPUNvbmR1a3RvciBDb25zb2xlIG9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5kZXNjcmlwdGlvbj1TdHJlYW1saW5lIEFwYWNoZSBLYWZrYSB3aXRoIENvbmR1a3Rvci4gb3JnLm9wZW5jb250YWluZXJzLmltYWdlLmF1dGhvcnM9Q29uZHVrdG9yIFx1MDAzY3N1cHBvcnRAY29uZHVrdG9yLmlvXHUwMDNlIG9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5kb2N1bWVudGF0aW9uPWh0dHBzOi8vZG9jcy5jb25kdWt0b3IuaW8vcGxhdGZvcm0gb3JnLm9wZW5jb250YWluZXJzLmltYWdlLnZlbmRvcj1Db25kdWt0b3IuaW8gb3JnLm9wZW5jb250YWluZXJzLmltYWdlLnVybD1odHRwczovL2h1Yi5kb2NrZXIuY29tL3IvY29uZHVrdG9yL2NvbmR1a3Rvci1jb25zb2xlIG9yZy5vcGVuY29udGFpbmVycy5pbWFnZS52ZXJzaW9uPW1haW4iLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA1VDAyOjEzOjI5LjQyMTQ0NTEwMVoiLCJjcmVhdGVkX2J5IjoiQ09QWSAtLWNob3duPTA6MCAtLWNobW9kPTc1NSBmcy8wMS1wcmVidWlsZCAvICMgYnVpbGRraXQiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCJ9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDVUMDI6MTM6MjkuNDgzMjI1NzE3WiIsImNyZWF0ZWRfYnkiOiJDT1BZIC0tY2hvd249MDowIC0tY2htb2Q9NzU1IGZzLzAyLWNvbnRhaW5lciAvICMgYnVpbGRraXQiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCJ9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDVUMDI6MTM6MzEuMjM4OTY0MDY2WiIsImNyZWF0ZWRfYnkiOiJDT1BZIC8gLyAjIGJ1aWxka2l0IiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA1VDAyOjEzOjMxLjUwMzY5NTEzMloiLCJjcmVhdGVkX2J5IjoiUlVOIHw2IFBMQVRGT1JNX1ZFUlNJT049bWFpbiBQTEFURk9STV9TSEExPTE0ZDY2NDAwOWFkZmNhMWE1NzU1NjVkODdlMWE2Yjg4N2ZhODk2YmQgQ09OU09MRV9WRVJTSU9OPTRmMDZlMTRmZmNhMTJhOWMyNTBkMGU4MTRlYzViN2Y3NTNlN2Y5MzUgREVCVUdfVE9PTFNfVkVSU0lPTj0zZWMxZDJlN2RhZTBjM2VhNThiMjllY2RlODBkMDQyNjhlZTI2ZjZkIENPTlNPTEVfUExVU19XRUJfVkVSU0lPTj1jYjEyMGVhZThhZmQ3OGMxMjBhZmE4Y2VjNTc5MmYwODlhZDA1ZjlmIEJFX0NPTkZJR19FTlY9cHJvZHVjdGlvbiAvYmluL3NoIC1jIG1rZGlyIC1wIC92YXIvY29uZHVrdG9yIFx1MDAyNlx1MDAyNiBjaG1vZCA3NzcgL3Zhci9jb25kdWt0b3IgXHUwMDI2XHUwMDI2ICAgICBjaG1vZCA2NDQgL2V0Yy9iYXNoLmJhc2hyYyAgICAgICAgICAgICAgIC9ldGMvcHJvZmlsZS5kL2NvbmR1a3Rvci5zaCAgICAgICAgICAgICAgIC9vcHQvY29uZHVrdG9yL0JBTk5FUi50eHQgIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMjoxMzozMS42ODY0OTQ2NVoiLCJjcmVhdGVkX2J5IjoiQ09QWSAvIC8gIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMjoxMzozMS45MDIxMjYyMDRaIiwiY3JlYXRlZF9ieSI6IkNPUFkgLyAvICMgYnVpbGRraXQiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCJ9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDVUMDI6MTM6MzEuOTAyMTI2MjA0WiIsImNyZWF0ZWRfYnkiOiJFTlYgTU9EVUxFPWNkay1wbGF0Zm9ybSBQQVRIPS91c3IvbGliL2p2bS9qYXZhLTI1LW9wZW5qZGsvYmluOi9vcHQvY29uZHVrdG9yL2Jpbjovb3B0L2NvbmR1a3Rvci9zY3JpcHRzOi9vcHQvY29uc29sZS9iaW46L3Vzci9saWIvanZtL2phdmEtMjUtb3Blbmpkay9iaW46L3Vzci9zYmluOi9zYmluOi91c3IvYmluOi9iaW4gUExBVEZPUk1fVkVSU0lPTj1tYWluIFBMQVRGT1JNX1NIQTE9MTRkNjY0MDA5YWRmY2ExYTU3NTU2NWQ4N2UxYTZiODg3ZmE4OTZiZCBERUJVR19UT09MU19WRVJTSU9OPTNlYzFkMmU3ZGFlMGMzZWE1OGIyOWVjZGU4MGQwNDI2OGVlMjZmNmQgQ09OU09MRV9WRVJTSU9OPTRmMDZlMTRmZmNhMTJhOWMyNTBkMGU4MTRlYzViN2Y3NTNlN2Y5MzUgQ09OU09MRV9QTFVTX1dFQl9WRVJTSU9OPWNiMTIwZWFlOGFmZDc4YzEyMGFmYThjZWM1NzkyZjA4OWFkMDVmOWYgQkVfQ09ORklHX0VOVj1wcm9kdWN0aW9uIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMjoxMzozMS45MDIxMjYyMDRaIiwiY3JlYXRlZF9ieSI6IlVTRVIgMTAwMDEiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA1VDAyOjEzOjMxLjkwMjEyNjIwNFoiLCJjcmVhdGVkX2J5IjoiVk9MVU1FIFsvdmFyL2NvbmR1a3RvciAvdG1wXSIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDVUMDI6MTM6MzEuOTAyMTI2MjA0WiIsImNyZWF0ZWRfYnkiOiJFWFBPU0UgWzgwODAvdGNwXSIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDVUMDI6MTM6MzEuOTAyMTI2MjA0WiIsImNyZWF0ZWRfYnkiOiJIRUFMVEhDSEVDSyBcdTAwMjZ7W1wiQ01ELVNIRUxMXCIgXCIvb3B0L2NvbmR1a3Rvci9zY3JpcHRzL2hlYWx0aGNoZWNrLnNoXCJdIFwiNXNcIiBcIjVzXCIgXCIzMHNcIiBcIjBzXCIgJ1xcbid9IiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMjoxMzozMS44ODQ1MDAzWiIsImNyZWF0ZWRfYnkiOiJDT1BZIC0tY2hvd249MDowIC0tY2htb2Q9NzU1IC4vcGxhdGZvcm0tY2xpL3g4Nl82NC11bmtub3duLWxpbnV4LWdudS9wbGF0Zm9ybS1lbnRyeXBvaW50IC9vcHQvY29uZHVrdG9yL2Jpbi8gIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMjoxMzozMS44ODQ1MDAzWiIsImNyZWF0ZWRfYnkiOiJDTUQgW1wiL29wdC9jb25kdWt0b3Ivc2NyaXB0cy9ydW4uc2hcIl0iLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfV0sIm9zIjoibGludXgiLCJyb290ZnMiOnsidHlwZSI6ImxheWVycyIsImRpZmZfaWRzIjpbInNoYTI1NjplNGYxYjgxOTQ5YzkyYWFkOTE3MDQzNTQ4YzJmYzVjZGM4MWY2YzUzYTg2ODgwNzAxNjU2ODNkY2Q4ZGI3MjE2Iiwic2hhMjU2OmQ1MTNhYjdiMjBhNzZlN2YzMWIxNzJmMjdlN2EyNDQyZGY5MjZmMjgzZTExMzE0ZmY1MTEwZjMxNzE1NzlhZDciLCJzaGEyNTY6ZmRiODM5YTdhNDg5YzA5MjljYjI1YWEwZThiYjNlN2VkZDZkNTBmYzQ4YjAwODBlNjJjMGFkZTMzNmRjZjk2ZSIsInNoYTI1Njo0NjdmMWNiODExYThkNTZjOTY4YTgyYTg4MTMxOWUyMjI0MDg4MGVjOWYyZjM0NzRmOWNjOTA5MTg1MTJlNjBhIiwic2hhMjU2OmQ2NGY0YWU2MTEyZjdlYzI1ZTQyMDM1MzcwYWZjYmQzNzY3MzI1OGJhZmU2ZTZlNTM1YzlmYmUxNjIyZWQ2ZGEiLCJzaGEyNTY6MDhhYzk0NjVjMGFkMGY3MjQ3OThmYzlhZjQ5NmM1ZDQxNGE4ODQwNGI1NGEwNTAzMGY5N2M2NWRlMDI4YjQzYSIsInNoYTI1NjphOGYyOWQwMTY4ODkwYmFkNzdkZGUzMTBiYmQ1YjMwODgxYzNkZmYxMGEwYzkyZjU0NjczZDljNTkxYjllYzIyIiwic2hhMjU2OjFmYTgyMTUxMjQzNWNjNTk1ZjgzZDAxYjMzYTZkMmJjZGM4MmM4ZDM5NDg0NjM3YWU1NTkzMzBhNmE4YzE5MjMiXX19",
         "repoDigests": [
-          "conduktor/conduktor-console@sha256:2502ec01a0e226dc5c4a66c5e4148dfc57147d8b87273bf4bbb4b0810c774ad8"
+          "conduktor/conduktor-console@sha256:9dace4cbef9ee93d0f33dc280ac8e55bdb3aa3c50fe179c8b90216d00d225601"
         ],
         "architecture": "amd64",
         "os": "linux",
         "labels": {
           "maintainer": "Conduktor <support@conduktor.io>",
           "org.opencontainers.image.authors": "Conduktor <support@conduktor.io>",
-          "org.opencontainers.image.created": "2026-12-04T15:35:43.866Z",
+          "org.opencontainers.image.created": "2026-12-05T02:14:51.198Z",
           "org.opencontainers.image.description": "Streamline Apache Kafka with Conduktor",
           "org.opencontainers.image.documentation": "https://docs.conduktor.io/platform",
           "org.opencontainers.image.licenses": "",
-          "org.opencontainers.image.revision": "cda9bb6b7bf60048c31931faec879031b458d54b",
+          "org.opencontainers.image.revision": "14d664009adfca1a575565d87e1a6b887fa896bd",
           "org.opencontainers.image.source": "https://github.com/conduktor/platform-build",
           "org.opencontainers.image.title": "Conduktor Console",
           "org.opencontainers.image.url": "https://hub.docker.com/r/conduktor/conduktor-console",
@@ -15974,7 +15974,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.G9VUqj6T16/grype.json",
+        "file": "/tmp/tmp.HYJ28G8MI8/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -16287,7 +16287,7 @@
           }
         }
       },
-      "timestamp": "2026-12-04T18:08:55.883507145Z"
+      "timestamp": "2026-12-05T03:07:44.156368135Z"
     }
   }
 }
