@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-04T18:04:07Z",
+  "scanned_at": "2026-12-05T03:03:29Z",
   "image": "docker.io/conduktor/conduktor-schema-registry-proxy:1.0.2",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a24239-1c26-7632-a54e-c4f796b93b91",
-    "CreatedAt": "2026-12-04T18:02:48.742408321Z",
+    "ReportID": "01a24427-1b1f-73ee-9b38-a24229532f76",
+    "CreatedAt": "2026-12-05T03:02:23.263259003Z",
     "ArtifactID": "sha256:df3f4514a98dd6b3b9fc3c70b6015c3f55b165bb8231b9381c9f6d63870f3b16",
     "ArtifactName": "docker.io/conduktor/conduktor-schema-registry-proxy:1.0.2",
     "ArtifactType": "container_image",
@@ -6980,20 +6980,29 @@
               "URL": "https://packages.wolfi.dev/os/security.json"
             },
             "Fingerprint": "sha256:988d65af598dc3ebe47dd86102c8997d624740d1d6344f363121ee997f87cd3c",
-            "Title": "The xmlwf tool in libexpat through 2.10.0 contains a symlink following ...",
+            "Title": "expat: libexpat xmlwf through 2.10.0 Symlink Following via -d Output Directory",
             "Description": "The xmlwf tool in libexpat through 2.10.0 contains a symlink following vulnerability because -d output mode opens files with fopen(\"wb\"), which follows symbolic links. Local attackers with write access to the output directory can plant a symlink at the expected output name to truncate or overwrite files writable by the xmlwf user.",
             "Severity": "MEDIUM",
             "CweIDs": [
               "CWE-59"
             ],
             "VendorSeverity": {
+              "redhat": 2,
               "ubuntu": 2
             },
+            "CVSS": {
+              "redhat": {
+                "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:N/I:H/A:N",
+                "V3Score": 4.4
+              }
+            },
             "References": [
+              "https://access.redhat.com/security/cve/CVE-2026-128241",
               "https://github.com/libexpat/libexpat",
               "https://github.com/libexpat/libexpat/blob/R_2_10_0/expat/xmlwf/xmlwf.c#L1272-L1275",
               "https://github.com/libexpat/libexpat/blob/R_2_10_0/expat/xmlwf/xmlwf.c#L1338-L1347",
               "https://github.com/libexpat/libexpat/pull/1502",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-128241",
               "https://ubuntu.com/security/notices/USN-9196-1",
               "https://www.cve.org/CVERecord?id=CVE-2026-128241",
               "https://www.vulncheck.com/advisories/libexpat-xmlwf-through-2.10.0-symlink-following-via-d-output-directory"
@@ -7147,6 +7156,7 @@
               "CWE-835"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "azure": 2,
               "julia": 3,
               "photon": 3,
@@ -7207,6 +7217,7 @@
               "CWE-400"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "julia": 3,
               "photon": 3,
               "redhat": 2,
@@ -7322,6 +7333,7 @@
               "CWE-476"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "julia": 3,
               "photon": 3,
               "redhat": 2,
@@ -7554,6 +7566,7 @@
               "CWE-416"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "azure": 3,
               "julia": 3,
               "photon": 3,
@@ -7896,6 +7909,7 @@
               "CWE-835"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "azure": 2,
               "julia": 3,
               "photon": 3,
@@ -7956,6 +7970,7 @@
               "CWE-400"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "julia": 3,
               "photon": 3,
               "redhat": 2,
@@ -8071,6 +8086,7 @@
               "CWE-476"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "julia": 3,
               "photon": 3,
               "redhat": 2,
@@ -8303,6 +8319,7 @@
               "CWE-416"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "azure": 3,
               "julia": 3,
               "photon": 3,
@@ -8645,6 +8662,7 @@
               "CWE-835"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "azure": 2,
               "julia": 3,
               "photon": 3,
@@ -8705,6 +8723,7 @@
               "CWE-400"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "julia": 3,
               "photon": 3,
               "redhat": 2,
@@ -8820,6 +8839,7 @@
               "CWE-476"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "julia": 3,
               "photon": 3,
               "redhat": 2,
@@ -9052,6 +9072,7 @@
               "CWE-416"
             ],
             "VendorSeverity": {
+              "amazon": 2,
               "azure": 3,
               "julia": 3,
               "photon": 3,
@@ -40286,7 +40307,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.7Xa3U8toUy/grype.json",
+        "file": "/tmp/tmp.QlEQRzWsCX/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -40599,7 +40620,7 @@
           }
         }
       },
-      "timestamp": "2026-12-04T18:04:07.666264411Z"
+      "timestamp": "2026-12-05T03:03:29.04595985Z"
     }
   }
 }
