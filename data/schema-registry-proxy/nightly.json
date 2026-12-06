@@ -1,14 +1,14 @@
 {
-  "scanned_at": "2026-12-05T18:03:52Z",
+  "scanned_at": "2026-12-06T03:04:37Z",
   "image": "docker.io/conduktor/conduktor-schema-registry-proxy:nightly",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a24760-3e6c-7362-920c-93c3918fd129",
-    "CreatedAt": "2026-12-05T18:03:39.500223296Z",
-    "ArtifactID": "sha256:b6a334b7b4de69dde41f1df0d40ccc84be4b4d0bc97dd1bb0ca7b72729343bf1",
+    "ReportID": "01a2494f-4845-74ad-a7a0-137e0380ba48",
+    "CreatedAt": "2026-12-06T03:04:22.341307783Z",
+    "ArtifactID": "sha256:194270b709609a70cb02eddee1709e5c23ee693f22d376ef8ae5357570d5ec20",
     "ArtifactName": "docker.io/conduktor/conduktor-schema-registry-proxy:nightly",
     "ArtifactType": "container_image",
     "Metadata": {
@@ -17,7 +17,7 @@
         "Family": "wolfi",
         "Name": "20230201"
       },
-      "ImageID": "sha256:0a26428bc484aa71e35dcec49021986085787bf4013ec2d468fbc3810481047f",
+      "ImageID": "sha256:d066a2bb3f4f1e68166d25683b13826aa8f0631ca4e96ece32213e4b0e2027fc",
       "DiffIDs": [
         "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216",
         "sha256:8ce17536344ba5071a244e959d957a71156f2f4cab374f34d620ff3eedebaf46",
@@ -28,7 +28,7 @@
         "conduktor/conduktor-schema-registry-proxy:nightly"
       ],
       "RepoDigests": [
-        "conduktor/conduktor-schema-registry-proxy@sha256:6b31a73e15552ed569406564b920e7b1af1c163fa001cf8915cb8886489f16d2"
+        "conduktor/conduktor-schema-registry-proxy@sha256:3704777a400849f9dc0d577b474733bb60872ad2ea2099f6dce36c0499507160"
       ],
       "Reference": "conduktor/conduktor-schema-registry-proxy:nightly",
       "ImageConfig": {
@@ -115,7 +115,7 @@
           ],
           "Labels": {
             "org.opencontainers.image.authors": "Conduktor <support@conduktor.io>",
-            "org.opencontainers.image.created": "2026-12-05T00:34:14.666Z",
+            "org.opencontainers.image.created": "2026-12-06T00:36:00.761Z",
             "org.opencontainers.image.description": "Schema Registry Proxy for Conduktor Platform",
             "org.opencontainers.image.documentation": "https://docs.conduktor.io/platform",
             "org.opencontainers.image.licenses": "NOASSERTION",
@@ -9736,7 +9736,7 @@
               "Name": "GitHub Security Advisory Maven",
               "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Amaven"
             },
-            "Fingerprint": "sha256:a22e8c7b0b4224f00359c5eb683c687f2b8a7809f31f06b6c55ffa0a21b1a942",
+            "Fingerprint": "sha256:e4545cba0d197d41e5c2a3395cbacd2808c185c4502bc698baf217e280281234",
             "Title": "com.google.guava/guava: Google Guava: Denial of Service via unthrottled memory allocation during deserialization",
             "Description": "Allocation of resources without limits or throttling (CWE-770) during Java object deserialization in Google Guava versions 4.0 through 33.7.1 allows an attacker to cause a Denial of Service via OutOfMemoryError. When deserializing CompactHashMap, CompactHashSet, or MapMakerInternalMap instances, Guava eagerly allocates an array based on a caller-specified size parameter without throttling, permitting memory exhaustion from crafted serialization streams.",
             "Severity": "HIGH",
@@ -9824,7 +9824,7 @@
               "Name": "GitHub Security Advisory Maven",
               "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Amaven"
             },
-            "Fingerprint": "sha256:a22e8c7b0b4224f00359c5eb683c687f2b8a7809f31f06b6c55ffa0a21b1a942",
+            "Fingerprint": "sha256:e4545cba0d197d41e5c2a3395cbacd2808c185c4502bc698baf217e280281234",
             "Title": "com.google.guava/guava: Google Guava: Denial of Service via unthrottled memory allocation during deserialization",
             "Description": "Allocation of resources without limits or throttling (CWE-770) during Java object deserialization in Google Guava versions 4.0 through 33.7.1 allows an attacker to cause a Denial of Service via OutOfMemoryError. When deserializing CompactHashMap, CompactHashSet, or MapMakerInternalMap instances, Guava eagerly allocates an array based on a caller-specified size parameter without throttling, permitting memory exhaustion from crafted serialization streams.",
             "Severity": "HIGH",
@@ -9912,7 +9912,7 @@
               "Name": "GitHub Security Advisory Maven",
               "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Amaven"
             },
-            "Fingerprint": "sha256:a22e8c7b0b4224f00359c5eb683c687f2b8a7809f31f06b6c55ffa0a21b1a942",
+            "Fingerprint": "sha256:e4545cba0d197d41e5c2a3395cbacd2808c185c4502bc698baf217e280281234",
             "Title": "com.google.guava/guava: Google Guava: Denial of Service via unthrottled memory allocation during deserialization",
             "Description": "Allocation of resources without limits or throttling (CWE-770) during Java object deserialization in Google Guava versions 4.0 through 33.7.1 allows an attacker to cause a Denial of Service via OutOfMemoryError. When deserializing CompactHashMap, CompactHashSet, or MapMakerInternalMap instances, Guava eagerly allocates an array based on a caller-specified size parameter without throttling, permitting memory exhaustion from crafted serialization streams.",
             "Severity": "HIGH",
@@ -10000,7 +10000,7 @@
               "Name": "GitHub Security Advisory Maven",
               "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Amaven"
             },
-            "Fingerprint": "sha256:1edc263565a58711bb2de5c9885fbf8e80ffc1441d38421f57f9effcbf492e02",
+            "Fingerprint": "sha256:a3c5299dc981705c800647604f7baa907837d7102615aed1c2fc4fb31515cb75",
             "Title": "opentelemetry-java: Quadratic CPU consumption in W3C tracestate parsing",
             "Description": "opentelemetry-java is the Java implementation of the OpenTelemetry API for recording telemetry, and SDK for managing telemetry recorded by the API. Prior to 1.67.0, W3CTraceContextPropagator.extract() uses regex delimiter processing that can exhibit quadratic backtracking while parsing tracestate headers containing long runs of spaces or tabs without a following comma. An unauthenticated attacker whose headers reach extraction can repeatedly block request or event-loop threads and cause excessive CPU consumption, with practical impact bounded by ingress header-size limits, proxy configuration, and threading. This issue is fixed in version 1.67.0.",
             "Severity": "MEDIUM",
@@ -10053,7 +10053,7 @@
               "Name": "GitHub Security Advisory Maven",
               "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Amaven"
             },
-            "Fingerprint": "sha256:4031feda2b6b5c892605e34e0b1761e9083a3d3f469605cfd1059669d3f4636a",
+            "Fingerprint": "sha256:c66cdb380f51ec187962859b2262e6c05102f12fd781876a0c5172369aa2cf23",
             "Title": "opentelemetry-java: opentelemetry-api: opentelemetry-extension-trace-propagators: OpenTelemetry Java: Denial of Service due to unbounded memory allocation when parsing oversized baggage",
             "Description": "opentelemetry-java is the Java implementation of the OpenTelemetry API for recording telemetry, and SDK for managing telemetry recorded by the API. Prior to 1.62.0, a vulnerability affects the baggage propagation implementation in opentelemetry-api and opentelemetry-extension-trace-propagators. Parsing oversized baggage causes unbounded memory allocation and CPU consumption. Because baggage is automatically re-injected into every outgoing request, the effect can fan out to downstream services that never received the original malicious request. This vulnerability is fixed in 1.62.0.",
             "Severity": "MEDIUM",
@@ -10120,7 +10120,7 @@
               "Name": "GitHub Security Advisory Maven",
               "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Amaven"
             },
-            "Fingerprint": "sha256:72f0944aabd873dd084deb2dfcec69669eb6bea0974b3b1d69d527800ef14ef6",
+            "Fingerprint": "sha256:359b8f9b6c1a49c42d13b48611961621e72978f65305039fb0a8c4449a7d5957",
             "Title": "org.xerial.snappy/snappy-java: snappy-java: Denial of Service via unbounded memory allocation during decompression",
             "Description": "Xerial snappy-java before 1.1.10.9 contains an unbounded memory allocation vulnerability that allows attackers to exhaust JVM memory by declaring a large uncompressed length in compressed input. Attackers can supply a few crafted bytes to Snappy.uncompress, uncompressString, SnappyInputStream or SnappyFramedInputStream to force allocations up to 2 GB, causing OutOfMemoryError and denial of service.",
             "Severity": "HIGH",
@@ -10183,7 +10183,7 @@
               "Name": "GitHub Security Advisory Maven",
               "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Amaven"
             },
-            "Fingerprint": "sha256:2bdd60f461ad0e9b9b1049bfa21b8bbe6d960816f6a448c9cc0f6a0fa3588dbb",
+            "Fingerprint": "sha256:66c801c5ba87345da90b491adc12ff90f61b9f3d01fb350b7393a9e8ce44d5b9",
             "Title": "org.xerial/snappy-java: snappy-java: Buffer overflow via malformed compressed input",
             "Description": "snappy-java through 1.1.10.8 contains a buffer overflow vulnerability in typed Snappy.uncompress*Array methods that allocate output arrays by dividing uncompressed length by element size but pass the undivided length to native code. Attackers controlling compressed input can cause misaligned length values to write past array bounds with attacker-controlled bytes, corrupting heap memory.",
             "Severity": "HIGH",
@@ -10247,7 +10247,7 @@
               "Name": "GitHub Security Advisory Maven",
               "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Amaven"
             },
-            "Fingerprint": "sha256:b57368b6226f58859f18897503457b96a01ac1105ad7938c80b7bc2932d299f4",
+            "Fingerprint": "sha256:e22fa6e46a5c969e7cfd952761985c67e94f7ee6b6cc80f9c905157cdbff2d74",
             "Title": "org.xerial.snappy/snappy-java: snappy-java: Denial of Service via out-of-bounds memory access",
             "Description": "snappy-java is a Java port of the snappy, a fast C++ compresser/decompresser developed by Google. Prior to 1.1.10.9, Snappy.arrayCopy(Object src, int offset, int byteLength, Object dest, int destOffset) passes caller-supplied ranges to native memcpy without validating either array, allowing negative or oversized byteLength and offset values to read or write outside array bounds and crash the JVM. SnappyOutputStream.rawWrite and SnappyInputStream.rawRead, including their typed-array write and read methods, pass caller-controlled ranges through this primitive, and typed-array byte-size calculations can overflow int. This issue is fixed in version 1.1.10.9.",
             "Severity": "MEDIUM",
@@ -12730,8 +12730,8 @@
       "type": "image",
       "target": {
         "userInput": "docker.io/conduktor/conduktor-schema-registry-proxy:nightly",
-        "imageID": "sha256:0a26428bc484aa71e35dcec49021986085787bf4013ec2d468fbc3810481047f",
-        "manifestDigest": "sha256:08ebdd81d18de3b429241ffa9c2678cf10130e3d6ab2f98f7db055214e146afe",
+        "imageID": "sha256:d066a2bb3f4f1e68166d25683b13826aa8f0631ca4e96ece32213e4b0e2027fc",
+        "manifestDigest": "sha256:2b1fa33bc4d432361cfcbc8ad8570f4ec209cad79852a36f999b21e9bddda8e0",
         "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
         "tags": [
           "conduktor/conduktor-schema-registry-proxy:nightly"
@@ -12759,16 +12759,16 @@
             "size": 139671853
           }
         ],
-        "manifest": "eyJzY2hlbWFWZXJzaW9uIjoyLCJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmRpc3RyaWJ1dGlvbi5tYW5pZmVzdC52Mitqc29uIiwiY29uZmlnIjp7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuY29udGFpbmVyLmltYWdlLnYxK2pzb24iLCJzaXplIjozMjEyLCJkaWdlc3QiOiJzaGEyNTY6MGEyNjQyOGJjNDg0YWE3MWUzNWRjZWM0OTAyMTk4NjA4NTc4N2JmNDAxM2VjMmQ0NjhmYmMzODEwNDgxMDQ3ZiJ9LCJsYXllcnMiOlt7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjoxMDEyNTQwODUsImRpZ2VzdCI6InNoYTI1NjplNGYxYjgxOTQ5YzkyYWFkOTE3MDQzNTQ4YzJmYzVjZGM4MWY2YzUzYTg2ODgwNzAxNjU2ODNkY2Q4ZGI3MjE2In0seyJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwic2l6ZSI6MTE4LCJkaWdlc3QiOiJzaGEyNTY6OGNlMTc1MzYzNDRiYTUwNzFhMjQ0ZTk1OWQ5NTdhNzExNTZmMmY0Y2FiMzc0ZjM0ZDYyMGZmM2VlZGViYWY0NiJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjMyLCJkaWdlc3QiOiJzaGEyNTY6NWY3MGJmMThhMDg2MDA3MDE2ZTk0OGIwNGFlZDNiODIxMDNhMzZiZWE0MTc1NWI2Y2RkZmFmMTBhY2UzYzZlZiJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjEyNzI1ODY2MiwiZGlnZXN0Ijoic2hhMjU2OjU2YTUzODU2NDcxYjYzOTNiYzgwMzQ3MTNhMzIzM2ZmYjU0ZjA4OWYwZGUzYmUxNjNiYmQ1OTg1YThmYjBlODIifV19",
-        "config": "eyJhcmNoaXRlY3R1cmUiOiJhbWQ2NCIsImF1dGhvciI6ImdpdGh1Yi5jb20vY2hhaW5ndWFyZC1kZXYvYXBrbyIsImNvbmZpZyI6eyJVc2VyIjoiY29uZHVrdG9yIiwiRXhwb3NlZFBvcnRzIjp7IjgwODAvdGNwIjp7fX0sIkVudiI6WyJKQVZBX0hPTUU9L3Vzci9saWIvanZtL2phdmEtMjUtb3BlbmpkayIsIkxBTkc9Qy5VVEYtOCIsIlBBVEg9L3Vzci9saWIvanZtL2phdmEtMjUtb3Blbmpkay9iaW46L3Vzci9zYmluOi9zYmluOi91c3IvYmluOi9iaW4iLCJTU0xfQ0VSVF9GSUxFPS9ldGMvc3NsL2NlcnRzL2NhLWNlcnRpZmljYXRlcy5jcnQiLCJUWj1VVEMiXSwiRW50cnlwb2ludCI6WyIuL2Jpbi9zY2hlbWEtcmVnaXN0cnktcHJveHkiXSwiV29ya2luZ0RpciI6Ii9ob21lL2NvbmR1a3RvciIsIkxhYmVscyI6eyJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UuYXV0aG9ycyI6IkNvbmR1a3RvciBcdTAwM2NzdXBwb3J0QGNvbmR1a3Rvci5pb1x1MDAzZSIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5jcmVhdGVkIjoiMjAyNi0xMi0wNVQwMDozNDoxNC42NjZaIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLmRlc2NyaXB0aW9uIjoiU2NoZW1hIFJlZ2lzdHJ5IFByb3h5IGZvciBDb25kdWt0b3IgUGxhdGZvcm0iLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UuZG9jdW1lbnRhdGlvbiI6Imh0dHBzOi8vZG9jcy5jb25kdWt0b3IuaW8vcGxhdGZvcm0iLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UubGljZW5zZXMiOiJOT0FTU0VSVElPTiIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5yZXZpc2lvbiI6IjNkNzc5NmJjYjY3MDAzMzFiZDYxNTlmNWY3OWE4YmUwY2I2NmVhZGEiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2Uuc291cmNlIjoiaHR0cHM6Ly9naXRodWIuY29tL2NvbmR1a3Rvci9zY2hlbWEtcmVnaXN0cnktcHJveHkiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudGl0bGUiOiJDb25kdWt0b3IgU2NoZW1hIFJlZ2lzdHJ5IFByb3h5Iiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLnVybCI6Imh0dHBzOi8vaHViLmRvY2tlci5jb20vci9jb25kdWt0b3IvY29uZHVrdG9yLXNjaGVtYS1yZWdpc3RyeS1wcm94eSIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS52ZW5kb3IiOiJDb25kdWt0b3IuaW8iLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudmVyc2lvbiI6Im5pZ2h0bHkifSwiSGVhbHRoY2hlY2siOnsiVGVzdCI6WyJDTUQtU0hFTEwiLCJjdXJsIC1mIGh0dHA6Ly9sb2NhbGhvc3Q6JHtQT1JUOi04MDgwfS9oZWFsdGggfHwgY3VybCAtZiAtayBodHRwczovL2xvY2FsaG9zdDoke1NTTF9TRUNVUkVfUE9SVDotNzQ0M30vaGVhbHRoIHx8IGV4aXQgMSJdLCJJbnRlcnZhbCI6MzAwMDAwMDAwMDAsIlRpbWVvdXQiOjMwMDAwMDAwMDAsIlN0YXJ0UGVyaW9kIjoxMDAwMDAwMDAwMCwiUmV0cmllcyI6M319LCJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMDozNDoyOC4yNDIxMTQ5NDFaIiwiaGlzdG9yeSI6W3siY3JlYXRlZCI6IjIwMjYtMTItMDRUMTU6Mzg6MjZaIiwiY3JlYXRlZF9ieSI6ImFwa28iLCJhdXRob3IiOiJhcGtvIiwiY29tbWVudCI6IkNvbmR1a3RvciBKUkUtMjUgYmFzZSBpbWFnZSAoV29sZmkvYXBrbykgYnkgQ29uZHVrdG9yIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMDozNDoyNC4yMzMwNjc3N1oiLCJjcmVhdGVkX2J5IjoiUlVOIC9iaW4vc2ggLWMgbWtkaXIgLXAgL2V0Yy9zcnAgXHUwMDI2XHUwMDI2IGNob3duIGNvbmR1a3Rvcjpjb25kdWt0b3IgL2V0Yy9zcnAgIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMDozNDoyNC44NjMwNTkxMTJaIiwiY3JlYXRlZF9ieSI6IldPUktESVIgL2hvbWUvY29uZHVrdG9yIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA1VDAwOjM0OjI4LjI0MjExNDk0MVoiLCJjcmVhdGVkX2J5IjoiQ09QWSAtLWNob3duPWNvbmR1a3Rvcjpjb25kdWt0b3IgL2FwcC9idWlsZC9pbnN0YWxsL3NjaGVtYS1yZWdpc3RyeS1wcm94eS8gLi8gIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMDozNDoyOC4yNDIxMTQ5NDFaIiwiY3JlYXRlZF9ieSI6IlVTRVIgY29uZHVrdG9yIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMDozNDoyOC4yNDIxMTQ5NDFaIiwiY3JlYXRlZF9ieSI6IkVYUE9TRSA4MDgwL3RjcCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDVUMDA6MzQ6MjguMjQyMTE0OTQxWiIsImNyZWF0ZWRfYnkiOiJIRUFMVEhDSEVDSyB7VGVzdDpbQ01ELVNIRUxMIGN1cmwgLWYgaHR0cDovL2xvY2FsaG9zdDoke1BPUlQ6LTgwODB9L2hlYWx0aCB8fCBjdXJsIC1mIC1rIGh0dHBzOi8vbG9jYWxob3N0OiR7U1NMX1NFQ1VSRV9QT1JUOi03NDQzfS9oZWFsdGggfHwgZXhpdCAxXSBJbnRlcnZhbDozMHMgVGltZW91dDozcyBTdGFydFBlcmlvZDoxMHMgU3RhcnRJbnRlcnZhbDowcyBSZXRyaWVzOjN9IiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMDozNDoyOC4yNDIxMTQ5NDFaIiwiY3JlYXRlZF9ieSI6IkVOVFJZUE9JTlQgW1wiLi9iaW4vc2NoZW1hLXJlZ2lzdHJ5LXByb3h5XCJdIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX1dLCJvcyI6ImxpbnV4Iiwicm9vdGZzIjp7InR5cGUiOiJsYXllcnMiLCJkaWZmX2lkcyI6WyJzaGEyNTY6ZTRmMWI4MTk0OWM5MmFhZDkxNzA0MzU0OGMyZmM1Y2RjODFmNmM1M2E4Njg4MDcwMTY1NjgzZGNkOGRiNzIxNiIsInNoYTI1Njo4Y2UxNzUzNjM0NGJhNTA3MWEyNDRlOTU5ZDk1N2E3MTE1NmYyZjRjYWIzNzRmMzRkNjIwZmYzZWVkZWJhZjQ2Iiwic2hhMjU2OjVmNzBiZjE4YTA4NjAwNzAxNmU5NDhiMDRhZWQzYjgyMTAzYTM2YmVhNDE3NTViNmNkZGZhZjEwYWNlM2M2ZWYiLCJzaGEyNTY6NTZhNTM4NTY0NzFiNjM5M2JjODAzNDcxM2EzMjMzZmZiNTRmMDg5ZjBkZTNiZTE2M2JiZDU5ODVhOGZiMGU4MiJdfX0=",
+        "manifest": "eyJzY2hlbWFWZXJzaW9uIjoyLCJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmRpc3RyaWJ1dGlvbi5tYW5pZmVzdC52Mitqc29uIiwiY29uZmlnIjp7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuY29udGFpbmVyLmltYWdlLnYxK2pzb24iLCJzaXplIjozMjEyLCJkaWdlc3QiOiJzaGEyNTY6ZDA2NmEyYmIzZjRmMWU2ODE2NmQyNTY4M2IxMzgyNmFhOGYwNjMxY2E0ZTk2ZWNlMzIyMTNlNGIwZTIwMjdmYyJ9LCJsYXllcnMiOlt7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjoxMDEyNTQwODUsImRpZ2VzdCI6InNoYTI1NjplNGYxYjgxOTQ5YzkyYWFkOTE3MDQzNTQ4YzJmYzVjZGM4MWY2YzUzYTg2ODgwNzAxNjU2ODNkY2Q4ZGI3MjE2In0seyJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwic2l6ZSI6MTE4LCJkaWdlc3QiOiJzaGEyNTY6OGNlMTc1MzYzNDRiYTUwNzFhMjQ0ZTk1OWQ5NTdhNzExNTZmMmY0Y2FiMzc0ZjM0ZDYyMGZmM2VlZGViYWY0NiJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjMyLCJkaWdlc3QiOiJzaGEyNTY6NWY3MGJmMThhMDg2MDA3MDE2ZTk0OGIwNGFlZDNiODIxMDNhMzZiZWE0MTc1NWI2Y2RkZmFmMTBhY2UzYzZlZiJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjEyNzI1ODY2MiwiZGlnZXN0Ijoic2hhMjU2OjU2YTUzODU2NDcxYjYzOTNiYzgwMzQ3MTNhMzIzM2ZmYjU0ZjA4OWYwZGUzYmUxNjNiYmQ1OTg1YThmYjBlODIifV19",
+        "config": "eyJhcmNoaXRlY3R1cmUiOiJhbWQ2NCIsImF1dGhvciI6ImdpdGh1Yi5jb20vY2hhaW5ndWFyZC1kZXYvYXBrbyIsImNvbmZpZyI6eyJVc2VyIjoiY29uZHVrdG9yIiwiRXhwb3NlZFBvcnRzIjp7IjgwODAvdGNwIjp7fX0sIkVudiI6WyJKQVZBX0hPTUU9L3Vzci9saWIvanZtL2phdmEtMjUtb3BlbmpkayIsIkxBTkc9Qy5VVEYtOCIsIlBBVEg9L3Vzci9saWIvanZtL2phdmEtMjUtb3Blbmpkay9iaW46L3Vzci9zYmluOi9zYmluOi91c3IvYmluOi9iaW4iLCJTU0xfQ0VSVF9GSUxFPS9ldGMvc3NsL2NlcnRzL2NhLWNlcnRpZmljYXRlcy5jcnQiLCJUWj1VVEMiXSwiRW50cnlwb2ludCI6WyIuL2Jpbi9zY2hlbWEtcmVnaXN0cnktcHJveHkiXSwiV29ya2luZ0RpciI6Ii9ob21lL2NvbmR1a3RvciIsIkxhYmVscyI6eyJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UuYXV0aG9ycyI6IkNvbmR1a3RvciBcdTAwM2NzdXBwb3J0QGNvbmR1a3Rvci5pb1x1MDAzZSIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5jcmVhdGVkIjoiMjAyNi0xMi0wNlQwMDozNjowMC43NjFaIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLmRlc2NyaXB0aW9uIjoiU2NoZW1hIFJlZ2lzdHJ5IFByb3h5IGZvciBDb25kdWt0b3IgUGxhdGZvcm0iLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UuZG9jdW1lbnRhdGlvbiI6Imh0dHBzOi8vZG9jcy5jb25kdWt0b3IuaW8vcGxhdGZvcm0iLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UubGljZW5zZXMiOiJOT0FTU0VSVElPTiIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5yZXZpc2lvbiI6IjNkNzc5NmJjYjY3MDAzMzFiZDYxNTlmNWY3OWE4YmUwY2I2NmVhZGEiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2Uuc291cmNlIjoiaHR0cHM6Ly9naXRodWIuY29tL2NvbmR1a3Rvci9zY2hlbWEtcmVnaXN0cnktcHJveHkiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudGl0bGUiOiJDb25kdWt0b3IgU2NoZW1hIFJlZ2lzdHJ5IFByb3h5Iiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLnVybCI6Imh0dHBzOi8vaHViLmRvY2tlci5jb20vci9jb25kdWt0b3IvY29uZHVrdG9yLXNjaGVtYS1yZWdpc3RyeS1wcm94eSIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS52ZW5kb3IiOiJDb25kdWt0b3IuaW8iLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudmVyc2lvbiI6Im5pZ2h0bHkifSwiSGVhbHRoY2hlY2siOnsiVGVzdCI6WyJDTUQtU0hFTEwiLCJjdXJsIC1mIGh0dHA6Ly9sb2NhbGhvc3Q6JHtQT1JUOi04MDgwfS9oZWFsdGggfHwgY3VybCAtZiAtayBodHRwczovL2xvY2FsaG9zdDoke1NTTF9TRUNVUkVfUE9SVDotNzQ0M30vaGVhbHRoIHx8IGV4aXQgMSJdLCJJbnRlcnZhbCI6MzAwMDAwMDAwMDAsIlRpbWVvdXQiOjMwMDAwMDAwMDAsIlN0YXJ0UGVyaW9kIjoxMDAwMDAwMDAwMCwiUmV0cmllcyI6M319LCJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMDozNDoyOC4yNDIxMTQ5NDFaIiwiaGlzdG9yeSI6W3siY3JlYXRlZCI6IjIwMjYtMTItMDRUMTU6Mzg6MjZaIiwiY3JlYXRlZF9ieSI6ImFwa28iLCJhdXRob3IiOiJhcGtvIiwiY29tbWVudCI6IkNvbmR1a3RvciBKUkUtMjUgYmFzZSBpbWFnZSAoV29sZmkvYXBrbykgYnkgQ29uZHVrdG9yIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMDozNDoyNC4yMzMwNjc3N1oiLCJjcmVhdGVkX2J5IjoiUlVOIC9iaW4vc2ggLWMgbWtkaXIgLXAgL2V0Yy9zcnAgXHUwMDI2XHUwMDI2IGNob3duIGNvbmR1a3Rvcjpjb25kdWt0b3IgL2V0Yy9zcnAgIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMDozNDoyNC44NjMwNTkxMTJaIiwiY3JlYXRlZF9ieSI6IldPUktESVIgL2hvbWUvY29uZHVrdG9yIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA1VDAwOjM0OjI4LjI0MjExNDk0MVoiLCJjcmVhdGVkX2J5IjoiQ09QWSAtLWNob3duPWNvbmR1a3Rvcjpjb25kdWt0b3IgL2FwcC9idWlsZC9pbnN0YWxsL3NjaGVtYS1yZWdpc3RyeS1wcm94eS8gLi8gIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMDozNDoyOC4yNDIxMTQ5NDFaIiwiY3JlYXRlZF9ieSI6IlVTRVIgY29uZHVrdG9yIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMDozNDoyOC4yNDIxMTQ5NDFaIiwiY3JlYXRlZF9ieSI6IkVYUE9TRSA4MDgwL3RjcCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDVUMDA6MzQ6MjguMjQyMTE0OTQxWiIsImNyZWF0ZWRfYnkiOiJIRUFMVEhDSEVDSyB7VGVzdDpbQ01ELVNIRUxMIGN1cmwgLWYgaHR0cDovL2xvY2FsaG9zdDoke1BPUlQ6LTgwODB9L2hlYWx0aCB8fCBjdXJsIC1mIC1rIGh0dHBzOi8vbG9jYWxob3N0OiR7U1NMX1NFQ1VSRV9QT1JUOi03NDQzfS9oZWFsdGggfHwgZXhpdCAxXSBJbnRlcnZhbDozMHMgVGltZW91dDozcyBTdGFydFBlcmlvZDoxMHMgU3RhcnRJbnRlcnZhbDowcyBSZXRyaWVzOjN9IiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMDozNDoyOC4yNDIxMTQ5NDFaIiwiY3JlYXRlZF9ieSI6IkVOVFJZUE9JTlQgW1wiLi9iaW4vc2NoZW1hLXJlZ2lzdHJ5LXByb3h5XCJdIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX1dLCJvcyI6ImxpbnV4Iiwicm9vdGZzIjp7InR5cGUiOiJsYXllcnMiLCJkaWZmX2lkcyI6WyJzaGEyNTY6ZTRmMWI4MTk0OWM5MmFhZDkxNzA0MzU0OGMyZmM1Y2RjODFmNmM1M2E4Njg4MDcwMTY1NjgzZGNkOGRiNzIxNiIsInNoYTI1Njo4Y2UxNzUzNjM0NGJhNTA3MWEyNDRlOTU5ZDk1N2E3MTE1NmYyZjRjYWIzNzRmMzRkNjIwZmYzZWVkZWJhZjQ2Iiwic2hhMjU2OjVmNzBiZjE4YTA4NjAwNzAxNmU5NDhiMDRhZWQzYjgyMTAzYTM2YmVhNDE3NTViNmNkZGZhZjEwYWNlM2M2ZWYiLCJzaGEyNTY6NTZhNTM4NTY0NzFiNjM5M2JjODAzNDcxM2EzMjMzZmZiNTRmMDg5ZjBkZTNiZTE2M2JiZDU5ODVhOGZiMGU4MiJdfX0=",
         "repoDigests": [
-          "conduktor/conduktor-schema-registry-proxy@sha256:6b31a73e15552ed569406564b920e7b1af1c163fa001cf8915cb8886489f16d2"
+          "conduktor/conduktor-schema-registry-proxy@sha256:3704777a400849f9dc0d577b474733bb60872ad2ea2099f6dce36c0499507160"
         ],
         "architecture": "amd64",
         "os": "linux",
         "labels": {
           "org.opencontainers.image.authors": "Conduktor <support@conduktor.io>",
-          "org.opencontainers.image.created": "2026-12-05T00:34:14.666Z",
+          "org.opencontainers.image.created": "2026-12-06T00:36:00.761Z",
           "org.opencontainers.image.description": "Schema Registry Proxy for Conduktor Platform",
           "org.opencontainers.image.documentation": "https://docs.conduktor.io/platform",
           "org.opencontainers.image.licenses": "NOASSERTION",
@@ -12793,7 +12793,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.CLJ2JlpkRN/grype.json",
+        "file": "/tmp/tmp.6yCDeySq7g/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -13106,7 +13106,7 @@
           }
         }
       },
-      "timestamp": "2026-12-05T18:03:52.752685297Z"
+      "timestamp": "2026-12-06T03:04:37.510819696Z"
     }
   }
 }
