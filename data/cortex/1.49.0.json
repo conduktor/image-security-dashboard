@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-05T18:07:13Z",
+  "scanned_at": "2026-12-06T03:08:15Z",
   "image": "docker.io/conduktor/conduktor-console-cortex:1.49.0",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a24762-c4be-703e-83e1-8e5d1ce9e5b0",
-    "CreatedAt": "2026-12-05T18:06:24.958017718Z",
+    "ReportID": "01a24951-d4d0-789b-a18f-d2cf4ee9143a",
+    "CreatedAt": "2026-12-06T03:07:09.392565352Z",
     "ArtifactID": "sha256:13df32b5b727c5a8fb9b3a097c3b4d126b029bd1ac96d37d1ef39e8836a7c2dc",
     "ArtifactName": "docker.io/conduktor/conduktor-console-cortex:1.49.0",
     "ArtifactType": "container_image",
@@ -7343,12 +7343,14 @@
               "CWE-126"
             ],
             "VendorSeverity": {
+              "azure": 2,
               "ubuntu": 2
             },
             "References": [
               "https://github.com/libexpat/libexpat",
               "https://github.com/libexpat/libexpat/blob/a70841d9ffa64ddde29ab824ed6305035ebe4c47/expat/lib/xmltok.c#L1274-L1322",
               "https://github.com/libexpat/libexpat/pull/1492",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-124317",
               "https://ubuntu.com/security/notices/USN-9196-1",
               "https://www.cve.org/CVERecord?id=CVE-2026-124317",
               "https://www.vulncheck.com/advisories/libexpat-through-2.10.0-out-of-bounds-read-via-unknown-toutf8-and-unknown-toutf16"
@@ -7385,6 +7387,7 @@
               "CWE-59"
             ],
             "VendorSeverity": {
+              "azure": 2,
               "redhat": 2,
               "ubuntu": 2
             },
@@ -51077,7 +51080,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.HeVQePQqXN/grype.json",
+        "file": "/tmp/tmp.xDSEzBD4Mu/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -51390,7 +51393,7 @@
           }
         }
       },
-      "timestamp": "2026-12-05T18:07:13.868391592Z"
+      "timestamp": "2026-12-06T03:08:15.871538357Z"
     }
   }
 }
