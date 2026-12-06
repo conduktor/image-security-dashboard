@@ -1,14 +1,14 @@
 {
-  "scanned_at": "2026-12-05T18:08:37Z",
+  "scanned_at": "2026-12-06T03:09:03Z",
   "image": "docker.io/conduktor/conduktor-console:nightly",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a24764-726b-79ab-8042-249a334ee661",
-    "CreatedAt": "2026-12-05T18:08:14.955635431Z",
-    "ArtifactID": "sha256:99484003a779f365b4e3fd9d53b038225bb27a9255bbd4a9607406563aecb0b0",
+    "ReportID": "01a24953-473a-73c6-bb3d-2f5d628ae91e",
+    "CreatedAt": "2026-12-06T03:08:44.218248889Z",
+    "ArtifactID": "sha256:b12c1a9f6a866ac7a7e7aa873e889761def081111cfb3af75e53e1a24254041d",
     "ArtifactName": "docker.io/conduktor/conduktor-console:nightly",
     "ArtifactType": "container_image",
     "Metadata": {
@@ -17,144 +17,144 @@
         "Family": "wolfi",
         "Name": "20230201"
       },
-      "ImageID": "sha256:b9d93cb6ba6d9b793e5f9466aa78f41632007576de12be9b457bcb0a03d2d53d",
+      "ImageID": "sha256:c536deaf8cb4bde665918777180417b9534b81065eb609e8ab975b4e8b5a7bda",
       "DiffIDs": [
-        "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216",
-        "sha256:d513ab7b20a76e7f31b172f27e7a2442df926f283e11314ff5110f3171579ad7",
-        "sha256:fdb839a7a489c0929cb25aa0e8bb3e7edd6d50fc48b0080e62c0ade336dcf96e",
+        "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5",
+        "sha256:3e0aeef89e326b3ef5493881d49d2ad6a14a472ab1ad5881ed2147c39f4e0fdf",
+        "sha256:c7b39f2962239e540a458224868556d2467cd02e5f7f2f5f70ad739453d26c8b",
         "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a",
-        "sha256:d64f4ae6112f7ec25e42035370afcbd37673258bafe6e6e535c9fbe1622ed6da",
+        "sha256:d7373d4285f91c45c1b0f7f4f339a65ffa927db0ebf1c793619f5376a76214ef",
         "sha256:08ac9465c0ad0f724798fc9af496c5d414a88404b54a05030f97c65de028b43a",
         "sha256:a8f29d0168890bad77dde310bbd5b30881c3dff10a0c92f54673d9c591b9ec22",
-        "sha256:1fa821512435cc595f83d01b33a6d2bcdc82c8d39484637ae559330a6a8c1923"
+        "sha256:fef44d36f01d102972a30d060251d48542b0e489bc1f287efbdbacd820c149bc"
       ],
       "RepoTags": [
         "conduktor/conduktor-console:nightly"
       ],
       "RepoDigests": [
-        "conduktor/conduktor-console@sha256:9dace4cbef9ee93d0f33dc280ac8e55bdb3aa3c50fe179c8b90216d00d225601"
+        "conduktor/conduktor-console@sha256:5795fc22ceeb59687f5fa3b7c4c1f4845454d5faa5f909e45141020329b0fcd8"
       ],
       "Reference": "conduktor/conduktor-console:nightly",
       "ImageConfig": {
         "architecture": "amd64",
         "author": "github.com/chainguard-dev/apko",
-        "created": "2026-12-05T02:13:31.8845003Z",
+        "created": "2026-12-06T02:14:00.880922349Z",
         "history": [
           {
             "author": "apko",
-            "created": "2026-12-04T15:38:26Z",
+            "created": "2026-12-04T22:00:48Z",
             "created_by": "apko",
             "comment": "Conduktor JRE-25 base image (Wolfi/apko) by Conduktor"
           },
           {
-            "created": "2026-12-05T02:13:29.421445101Z",
+            "created": "2026-12-06T02:13:58.776908304Z",
             "created_by": "ARG PLATFORM_VERSION=main",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-05T02:13:29.421445101Z",
+            "created": "2026-12-06T02:13:58.776908304Z",
             "created_by": "ARG PLATFORM_SHA1=14d664009adfca1a575565d87e1a6b887fa896bd",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-05T02:13:29.421445101Z",
+            "created": "2026-12-06T02:13:58.776908304Z",
             "created_by": "ARG CONSOLE_VERSION=4f06e14ffca12a9c250d0e814ec5b7f753e7f935",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-05T02:13:29.421445101Z",
+            "created": "2026-12-06T02:13:58.776908304Z",
             "created_by": "ARG DEBUG_TOOLS_VERSION=3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-05T02:13:29.421445101Z",
+            "created": "2026-12-06T02:13:58.776908304Z",
             "created_by": "ARG CONSOLE_PLUS_WEB_VERSION=cb120eae8afd78c120afa8cec5792f089ad05f9f",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-05T02:13:29.421445101Z",
+            "created": "2026-12-06T02:13:58.776908304Z",
             "created_by": "ARG BE_CONFIG_ENV=production",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-05T02:13:29.421445101Z",
+            "created": "2026-12-06T02:13:58.776908304Z",
             "created_by": "LABEL maintainer=Conduktor <support@conduktor.io> org.opencontainers.image.title=Conduktor Console org.opencontainers.image.description=Streamline Apache Kafka with Conduktor. org.opencontainers.image.authors=Conduktor <support@conduktor.io> org.opencontainers.image.documentation=https://docs.conduktor.io/platform org.opencontainers.image.vendor=Conduktor.io org.opencontainers.image.url=https://hub.docker.com/r/conduktor/conduktor-console org.opencontainers.image.version=main",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-05T02:13:29.421445101Z",
+            "created": "2026-12-06T02:13:58.776908304Z",
             "created_by": "COPY --chown=0:0 --chmod=755 fs/01-prebuild / # buildkit",
             "comment": "buildkit.dockerfile.v0"
           },
           {
-            "created": "2026-12-05T02:13:29.483225717Z",
+            "created": "2026-12-06T02:13:58.824100568Z",
             "created_by": "COPY --chown=0:0 --chmod=755 fs/02-container / # buildkit",
             "comment": "buildkit.dockerfile.v0"
           },
           {
-            "created": "2026-12-05T02:13:31.238964066Z",
+            "created": "2026-12-06T02:14:00.350371801Z",
             "created_by": "COPY / / # buildkit",
             "comment": "buildkit.dockerfile.v0"
           },
           {
-            "created": "2026-12-05T02:13:31.503695132Z",
+            "created": "2026-12-06T02:14:00.460132914Z",
             "created_by": "RUN |6 PLATFORM_VERSION=main PLATFORM_SHA1=14d664009adfca1a575565d87e1a6b887fa896bd CONSOLE_VERSION=4f06e14ffca12a9c250d0e814ec5b7f753e7f935 DEBUG_TOOLS_VERSION=3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d CONSOLE_PLUS_WEB_VERSION=cb120eae8afd78c120afa8cec5792f089ad05f9f BE_CONFIG_ENV=production /bin/sh -c mkdir -p /var/conduktor && chmod 777 /var/conduktor &&     chmod 644 /etc/bash.bashrc               /etc/profile.d/conduktor.sh               /opt/conduktor/BANNER.txt # buildkit",
             "comment": "buildkit.dockerfile.v0"
           },
           {
-            "created": "2026-12-05T02:13:31.68649465Z",
+            "created": "2026-12-06T02:14:00.572209362Z",
             "created_by": "COPY / / # buildkit",
             "comment": "buildkit.dockerfile.v0"
           },
           {
-            "created": "2026-12-05T02:13:31.902126204Z",
+            "created": "2026-12-06T02:14:00.79465109Z",
             "created_by": "COPY / / # buildkit",
             "comment": "buildkit.dockerfile.v0"
           },
           {
-            "created": "2026-12-05T02:13:31.902126204Z",
+            "created": "2026-12-06T02:14:00.79465109Z",
             "created_by": "ENV MODULE=cdk-platform PATH=/usr/lib/jvm/java-25-openjdk/bin:/opt/conduktor/bin:/opt/conduktor/scripts:/opt/console/bin:/usr/lib/jvm/java-25-openjdk/bin:/usr/sbin:/sbin:/usr/bin:/bin PLATFORM_VERSION=main PLATFORM_SHA1=14d664009adfca1a575565d87e1a6b887fa896bd DEBUG_TOOLS_VERSION=3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d CONSOLE_VERSION=4f06e14ffca12a9c250d0e814ec5b7f753e7f935 CONSOLE_PLUS_WEB_VERSION=cb120eae8afd78c120afa8cec5792f089ad05f9f BE_CONFIG_ENV=production",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-05T02:13:31.902126204Z",
+            "created": "2026-12-06T02:14:00.79465109Z",
             "created_by": "USER 10001",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-05T02:13:31.902126204Z",
+            "created": "2026-12-06T02:14:00.79465109Z",
             "created_by": "VOLUME [/var/conduktor /tmp]",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-05T02:13:31.902126204Z",
+            "created": "2026-12-06T02:14:00.79465109Z",
             "created_by": "EXPOSE [8080/tcp]",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-05T02:13:31.902126204Z",
+            "created": "2026-12-06T02:14:00.79465109Z",
             "created_by": "HEALTHCHECK &{[\"CMD-SHELL\" \"/opt/conduktor/scripts/healthcheck.sh\"] \"5s\" \"5s\" \"30s\" \"0s\" '\\n'}",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-05T02:13:31.8845003Z",
+            "created": "2026-12-06T02:14:00.880922349Z",
             "created_by": "COPY --chown=0:0 --chmod=755 ./platform-cli/x86_64-unknown-linux-gnu/platform-entrypoint /opt/conduktor/bin/ # buildkit",
             "comment": "buildkit.dockerfile.v0"
           },
           {
-            "created": "2026-12-05T02:13:31.8845003Z",
+            "created": "2026-12-06T02:14:00.880922349Z",
             "created_by": "CMD [\"/opt/conduktor/scripts/run.sh\"]",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
@@ -164,14 +164,14 @@
         "rootfs": {
           "type": "layers",
           "diff_ids": [
-            "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216",
-            "sha256:d513ab7b20a76e7f31b172f27e7a2442df926f283e11314ff5110f3171579ad7",
-            "sha256:fdb839a7a489c0929cb25aa0e8bb3e7edd6d50fc48b0080e62c0ade336dcf96e",
+            "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5",
+            "sha256:3e0aeef89e326b3ef5493881d49d2ad6a14a472ab1ad5881ed2147c39f4e0fdf",
+            "sha256:c7b39f2962239e540a458224868556d2467cd02e5f7f2f5f70ad739453d26c8b",
             "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a",
-            "sha256:d64f4ae6112f7ec25e42035370afcbd37673258bafe6e6e535c9fbe1622ed6da",
+            "sha256:d7373d4285f91c45c1b0f7f4f339a65ffa927db0ebf1c793619f5376a76214ef",
             "sha256:08ac9465c0ad0f724798fc9af496c5d414a88404b54a05030f97c65de028b43a",
             "sha256:a8f29d0168890bad77dde310bbd5b30881c3dff10a0c92f54673d9c591b9ec22",
-            "sha256:1fa821512435cc595f83d01b33a6d2bcdc82c8d39484637ae559330a6a8c1923"
+            "sha256:fef44d36f01d102972a30d060251d48542b0e489bc1f287efbdbacd820c149bc"
           ]
         },
         "config": {
@@ -205,7 +205,7 @@
           "Labels": {
             "maintainer": "Conduktor <support@conduktor.io>",
             "org.opencontainers.image.authors": "Conduktor <support@conduktor.io>",
-            "org.opencontainers.image.created": "2026-12-05T02:14:51.198Z",
+            "org.opencontainers.image.created": "2026-12-06T02:15:27.998Z",
             "org.opencontainers.image.description": "Streamline Apache Kafka with Conduktor",
             "org.opencontainers.image.documentation": "https://docs.conduktor.io/platform",
             "org.opencontainers.image.licenses": "",
@@ -230,18 +230,18 @@
       "Layers": [
         {
           "Size": 284976128,
-          "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-          "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+          "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+          "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
         },
         {
           "Size": 35328,
-          "Digest": "sha256:93182e4b6f5ddd7611ce37f423253ca5f0f7c7d64309c1f78b4ae065f1aea372",
-          "DiffID": "sha256:d513ab7b20a76e7f31b172f27e7a2442df926f283e11314ff5110f3171579ad7"
+          "Digest": "sha256:013096a4831fa7e4e2462aeb55d23580fc6c427ff4bd354258d730745050e843",
+          "DiffID": "sha256:3e0aeef89e326b3ef5493881d49d2ad6a14a472ab1ad5881ed2147c39f4e0fdf"
         },
         {
           "Size": 33792,
-          "Digest": "sha256:a555941943e45b2beb89620d40c891e39731d5e73d73e87836643da97c9db903",
-          "DiffID": "sha256:fdb839a7a489c0929cb25aa0e8bb3e7edd6d50fc48b0080e62c0ade336dcf96e"
+          "Digest": "sha256:fae245bd6404eb0fe688d239dd8dc197300b10979e893b5f49a9a46ede16e0d6",
+          "DiffID": "sha256:c7b39f2962239e540a458224868556d2467cd02e5f7f2f5f70ad739453d26c8b"
         },
         {
           "Size": 319985664,
@@ -250,8 +250,8 @@
         },
         {
           "Size": 9728,
-          "Digest": "sha256:b643701bf9c3ecfeec2cd7dbc87cd6d488db08dc1c2ad26fd5f2bb66ed79fa05",
-          "DiffID": "sha256:d64f4ae6112f7ec25e42035370afcbd37673258bafe6e6e535c9fbe1622ed6da"
+          "Digest": "sha256:e0ad1351e397354eb7005d19457290d66eddae7f0463a137bbe59d0b40cd7d70",
+          "DiffID": "sha256:d7373d4285f91c45c1b0f7f4f339a65ffa927db0ebf1c793619f5376a76214ef"
         },
         {
           "Size": 33532416,
@@ -265,8 +265,8 @@
         },
         {
           "Size": 10192896,
-          "Digest": "sha256:c640de162d661c260440c4dd58e839ce0ae9806f625e4c0687c9deb868081c68",
-          "DiffID": "sha256:1fa821512435cc595f83d01b33a6d2bcdc82c8d39484637ae559330a6a8c1923"
+          "Digest": "sha256:f6fda7d4187d7d31da3572f1b17067df084979b797b7e9f6b869aa4a8909f778",
+          "DiffID": "sha256:fef44d36f01d102972a30d060251d48542b0e489bc1f287efbdbacd820c149bc"
         }
       ]
     },
@@ -281,7 +281,7 @@
             "Name": "alsa-lib",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/alsa-lib@1.2.16.1-r6?arch=x86_64&distro=20230201",
-              "UID": "22a8976cc8c2ea8"
+              "UID": "7351bda133edac6e"
             },
             "Version": "1.2.16.1-r6",
             "Arch": "x86_64",
@@ -292,12 +292,12 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
-              "ld-linux-2.44@2.44-r31"
+              "glibc-2.44@2.44-r32",
+              "ld-linux-2.44@2.44-r32"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:b488fd48731ec356788d791cfc8a6c3f42a64aa4",
             "Digests": [
@@ -399,7 +399,7 @@
             "Name": "bash",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/bash@5.3-r15?arch=x86_64&distro=20230201",
-              "UID": "e81a2976ef0e3a02"
+              "UID": "e2c3818649e7925d"
             },
             "Version": "5.3-r15",
             "Arch": "x86_64",
@@ -410,14 +410,14 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
-              "ld-linux-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
+              "ld-linux-2.44@2.44-r32",
               "ncurses@6.6.20261128-r0",
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:5bfe32536be6d7c68bd14a58136d2bcc1b2a48f0",
             "Digests": [
@@ -437,7 +437,7 @@
             "Name": "busybox",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/busybox@1.38.0-r4?arch=x86_64&distro=20230201",
-              "UID": "d1b1caf6b9cbb63b"
+              "UID": "4c1f5490ddcacb20"
             },
             "Version": "1.38.0-r4",
             "Arch": "x86_64",
@@ -448,14 +448,14 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
-              "ld-linux-2.44@2.44-r31",
-              "libcrypt1-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
+              "ld-linux-2.44@2.44-r32",
+              "libcrypt1-2.44@2.44-r32",
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:8e12110af709116037b08daba0089613821e5081",
             "Digests": [
@@ -477,7 +477,7 @@
             "Name": "ca-certificates",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/ca-certificates@20261118-r0?arch=x86_64&distro=20230201",
-              "UID": "f8d8d3396988270f"
+              "UID": "3ce8e9d3a81fab8a"
             },
             "Version": "20261118-r0",
             "Arch": "x86_64",
@@ -489,14 +489,14 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
-              "ld-linux-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
+              "ld-linux-2.44@2.44-r32",
               "openssl-4.0-libcrypto@4.0.4-r0",
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:292f0aacc5e545a122339330ff31dd6154103a1e",
             "Digests": [
@@ -647,8 +647,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:3013d13e4f6f59c65c8b61c55a805fe701630a78",
             "Digests": [
@@ -671,7 +671,7 @@
             "Name": "coreutils",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/coreutils@9.12-r8?arch=x86_64&distro=20230201",
-              "UID": "3e4af798d96282fc"
+              "UID": "513ffaac93d5ee95"
             },
             "Version": "9.12-r8",
             "Arch": "x86_64",
@@ -682,8 +682,8 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
-              "ld-linux-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
+              "ld-linux-2.44@2.44-r32",
               "libacl1@2.4.0-r6",
               "libattr1@2.6.0-r6",
               "libselinux@3.12-r0",
@@ -691,8 +691,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:b6e394de821aab33daae0b934ef2a23650eba427",
             "Digests": [
@@ -814,7 +814,7 @@
             "Name": "curl",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/curl@8.23.0-r5?arch=x86_64&distro=20230201",
-              "UID": "f71f21a58b5c6658"
+              "UID": "1cc93c5f1f83aef4"
             },
             "Version": "8.23.0-r5",
             "Arch": "x86_64",
@@ -825,14 +825,14 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
-              "ld-linux-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
+              "ld-linux-2.44@2.44-r32",
               "libcurl-openssl4@8.23.0-r5",
               "zlib@1.4-r0"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:a2e58138fe03ebfbea661cae79f68c9f44453cb9",
             "Digests": [
@@ -853,7 +853,7 @@
             "Name": "cyrus-sasl-heimdal-libs",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/cyrus-sasl-heimdal-libs@2.1.28-r59?arch=x86_64&distro=20230201",
-              "UID": "a0f3440ac5b44a95"
+              "UID": "18bdee16b32734c1"
             },
             "Version": "2.1.28-r59",
             "Arch": "x86_64",
@@ -865,14 +865,14 @@
             "Maintainer": "wolfi",
             "DependsOn": [
               "gdbm@1.26-r10",
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "heimdal-libs@7.8.0-r56",
               "openssl-4.0-libcrypto@4.0.4-r0",
               "sqlite-libs@3.54.1-r1"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:ae1f4719d3f2de7256fbe6aad0ec951c7288d3a3",
             "Digests": [
@@ -923,7 +923,7 @@
             "Name": "findutils",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/findutils@4.11.0-r6?arch=x86_64&distro=20230201",
-              "UID": "84add2f61365831a"
+              "UID": "260586261745938"
             },
             "Version": "4.11.0-r6",
             "Arch": "x86_64",
@@ -934,13 +934,13 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
-              "ld-linux-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
+              "ld-linux-2.44@2.44-r32",
               "libselinux@3.12-r0"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:b7d5ec522245f033152e0475a925aebd0b302097",
             "Digests": [
@@ -972,8 +972,8 @@
             ],
             "Maintainer": "wolfi",
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:ae2b88157e5e60322eea4406c15dfdd704af4cb9",
             "Digests": [
@@ -1064,7 +1064,7 @@
             "Name": "freetype",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/freetype@2.15.0-r0?arch=x86_64&distro=20230201",
-              "UID": "a8fb2e886519b4eb"
+              "UID": "2ad8e31abd0e224d"
             },
             "Version": "2.15.0-r0",
             "Arch": "x86_64",
@@ -1076,15 +1076,15 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "libbrotlidec1@1.2.1-r4",
               "libbz2-1@1.0.8-r31",
               "libpng16-16@1.6.59-r3",
               "zlib@1.4-r0"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:86d166093f9cb97f62275496715caa5385bff4cb",
             "Digests": [
@@ -1105,7 +1105,7 @@
             "Name": "gawk",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/gawk@5.4.2-r1?arch=x86_64&distro=20230201",
-              "UID": "2e5b82fef41274b4"
+              "UID": "65838964259a4cb0"
             },
             "Version": "5.4.2-r1",
             "Arch": "x86_64",
@@ -1116,12 +1116,12 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
-              "ld-linux-2.44@2.44-r31"
+              "glibc-2.44@2.44-r32",
+              "ld-linux-2.44@2.44-r32"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:b41bbc3607685c4082476bf953e6f6edcbeadffd",
             "Digests": [
@@ -1191,7 +1191,7 @@
             "Name": "gdbm",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/gdbm@1.26-r10?arch=x86_64&distro=20230201",
-              "UID": "1e208e732c58d83"
+              "UID": "c4978e65c495c38d"
             },
             "Version": "1.26-r10",
             "Arch": "x86_64",
@@ -1202,12 +1202,12 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
-              "ld-linux-2.44@2.44-r31"
+              "glibc-2.44@2.44-r32",
+              "ld-linux-2.44@2.44-r32"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:1f3dd1430b0c178da863afd7751f9cbee3ef69a2",
             "Digests": [
@@ -1250,7 +1250,7 @@
             "Name": "giflib",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/giflib@6.1.3-r5?arch=x86_64&distro=20230201",
-              "UID": "7cbb3b1b2a604536"
+              "UID": "3cb2416b0aa1c399"
             },
             "Version": "6.1.3-r5",
             "Arch": "x86_64",
@@ -1261,11 +1261,11 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31"
+              "glibc-2.44@2.44-r32"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:da8f10969ee12d0be2431a94fa9b3d41d3219807",
             "Digests": [
@@ -1301,34 +1301,34 @@
             "AnalyzedBy": "apk"
           },
           {
-            "ID": "glibc-2.44@2.44-r31",
+            "ID": "glibc-2.44@2.44-r32",
             "Name": "glibc-2.44",
             "Identifier": {
-              "PURL": "pkg:apk/wolfi/glibc-2.44@2.44-r31?arch=x86_64&distro=20230201",
-              "UID": "ff51ca35ab81ec5d"
+              "PURL": "pkg:apk/wolfi/glibc-2.44@2.44-r32?arch=x86_64&distro=20230201",
+              "UID": "2a8a5c640727c20f"
             },
-            "Version": "2.44-r31",
+            "Version": "2.44-r32",
             "Arch": "x86_64",
             "SrcName": "glibc-2.44",
-            "SrcVersion": "2.44-r31",
+            "SrcVersion": "2.44-r32",
             "Licenses": [
               "LGPL-2.1-or-later"
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44-locale-posix@2.44-r31",
-              "ld-linux-2.44@2.44-r31",
+              "glibc-2.44-locale-posix@2.44-r32",
+              "ld-linux-2.44@2.44-r32",
               "libgcc@16.2.0-r5",
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
-            "Digest": "sha1:bf7a7ac5ebebd75a938b2e9230101621d276e650",
+            "Digest": "sha1:057268d13d2dd5f54bde4d717e21db2a1053726e",
             "Digests": [
               {
-                "Digest": "sha1:bf7a7ac5ebebd75a938b2e9230101621d276e650",
+                "Digest": "sha1:057268d13d2dd5f54bde4d717e21db2a1053726e",
                 "Source": "apk-installed-db"
               }
             ],
@@ -1354,21 +1354,21 @@
               "usr/lib/librt.so.1",
               "usr/lib/libthread_db.so.1",
               "usr/lib/libutil.so.1",
-              "var/lib/db/sbom/glibc-2.44-2.44-r31.spdx.json"
+              "var/lib/db/sbom/glibc-2.44-2.44-r32.spdx.json"
             ],
             "AnalyzedBy": "apk"
           },
           {
-            "ID": "glibc-2.44-locale-posix@2.44-r31",
+            "ID": "glibc-2.44-locale-posix@2.44-r32",
             "Name": "glibc-2.44-locale-posix",
             "Identifier": {
-              "PURL": "pkg:apk/wolfi/glibc-2.44-locale-posix@2.44-r31?arch=x86_64&distro=20230201",
-              "UID": "369b270f095b8b5b"
+              "PURL": "pkg:apk/wolfi/glibc-2.44-locale-posix@2.44-r32?arch=x86_64&distro=20230201",
+              "UID": "e9ace07d41e9f370"
             },
-            "Version": "2.44-r31",
+            "Version": "2.44-r32",
             "Arch": "x86_64",
             "SrcName": "glibc-2.44",
-            "SrcVersion": "2.44-r31",
+            "SrcVersion": "2.44-r32",
             "Licenses": [
               "LGPL-2.1-or-later"
             ],
@@ -1377,13 +1377,13 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
-            "Digest": "sha1:ceb2455c4edfb102a7856aa1933408ee9745ca43",
+            "Digest": "sha1:5265748f2505f7c750cb8d4d5b1ce257891d8c73",
             "Digests": [
               {
-                "Digest": "sha1:ceb2455c4edfb102a7856aa1933408ee9745ca43",
+                "Digest": "sha1:5265748f2505f7c750cb8d4d5b1ce257891d8c73",
                 "Source": "apk-installed-db"
               }
             ],
@@ -1400,7 +1400,7 @@
               "usr/lib/locale/C.utf8/LC_TELEPHONE",
               "usr/lib/locale/C.utf8/LC_TIME",
               "usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES",
-              "var/lib/db/sbom/glibc-2.44-locale-posix-2.44-r31.spdx.json"
+              "var/lib/db/sbom/glibc-2.44-locale-posix-2.44-r32.spdx.json"
             ],
             "AnalyzedBy": "apk"
           },
@@ -1409,7 +1409,7 @@
             "Name": "grep",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/grep@3.12-r12?arch=x86_64&distro=20230201",
-              "UID": "32c3f9c5d2dc4fff"
+              "UID": "c10dd59d3d3313b0"
             },
             "Version": "3.12-r12",
             "Arch": "x86_64",
@@ -1420,13 +1420,13 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
-              "ld-linux-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
+              "ld-linux-2.44@2.44-r32",
               "libpcre2-8-0@10.49-r4"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:6c1c1a184d4ed18853006b44930cc19d7fb68e1a",
             "Digests": [
@@ -1497,7 +1497,7 @@
             "Name": "heimdal-libs",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/heimdal-libs@7.8.0-r56?arch=x86_64&distro=20230201",
-              "UID": "d7f5c73bb19a1123"
+              "UID": "1f4b90a354cdeb33"
             },
             "Version": "7.8.0-r56",
             "Arch": "x86_64",
@@ -1508,16 +1508,16 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
-              "libcrypt1-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
+              "libcrypt1-2.44@2.44-r32",
               "lmdb@0.9.35-r4",
               "readline@8.3-r4",
               "sqlite-libs@3.54.1-r1",
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:c239ab4fedcb6536f62f6885012c3d66f21888f0",
             "Digests": [
@@ -1586,8 +1586,8 @@
               "p11-kit-trust@0.26.6-r0"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:8d657e88d26a5ebfc76451a7ab726b82b69e3b0a",
             "Digests": [
@@ -1608,7 +1608,7 @@
             "Name": "keyutils-libs",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/keyutils-libs@1.6.3-r42?arch=x86_64&distro=20230201",
-              "UID": "3e9cf48bfcbc34fa"
+              "UID": "61718ab9fe4d0b9a"
             },
             "Version": "1.6.3-r42",
             "Arch": "x86_64",
@@ -1620,12 +1620,12 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:d0333ec50c4bd8ee19de20b72f205da10d78fabf",
             "Digests": [
@@ -1657,8 +1657,8 @@
             ],
             "Maintainer": "wolfi",
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:f1ff46c593deb4a257ac339c4f688b760e41cee1",
             "Digests": [
@@ -1678,7 +1678,7 @@
             "Name": "krb5-libs",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/krb5-libs@1.22.3-r0?arch=x86_64&distro=20230201",
-              "UID": "51edbc6937ac83d1"
+              "UID": "f3835abe3edb1452"
             },
             "Version": "1.22.3-r0",
             "Arch": "x86_64",
@@ -1689,7 +1689,7 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "keyutils-libs@1.6.3-r42",
               "krb5-conf@1.0-r11",
               "libcom_err@1.47.4-r6",
@@ -1699,8 +1699,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:2b63ac783f6dea9a6a95cfadb12e369c086dd9a5",
             "Digests": [
@@ -1738,32 +1738,32 @@
             "AnalyzedBy": "apk"
           },
           {
-            "ID": "ld-linux-2.44@2.44-r31",
+            "ID": "ld-linux-2.44@2.44-r32",
             "Name": "ld-linux-2.44",
             "Identifier": {
-              "PURL": "pkg:apk/wolfi/ld-linux-2.44@2.44-r31?arch=x86_64&distro=20230201",
-              "UID": "9e791efd28597a31"
+              "PURL": "pkg:apk/wolfi/ld-linux-2.44@2.44-r32?arch=x86_64&distro=20230201",
+              "UID": "91190eeacb337592"
             },
-            "Version": "2.44-r31",
+            "Version": "2.44-r32",
             "Arch": "x86_64",
             "SrcName": "glibc-2.44",
-            "SrcVersion": "2.44-r31",
+            "SrcVersion": "2.44-r32",
             "Licenses": [
               "LGPL-2.1-or-later"
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
-            "Digest": "sha1:62b13b49ca130a6f6823112947a228be93fa59c7",
+            "Digest": "sha1:2345d5a4f66480b1417c5f0924160a2767968aaf",
             "Digests": [
               {
-                "Digest": "sha1:62b13b49ca130a6f6823112947a228be93fa59c7",
+                "Digest": "sha1:2345d5a4f66480b1417c5f0924160a2767968aaf",
                 "Source": "apk-installed-db"
               }
             ],
@@ -1771,7 +1771,7 @@
               "etc/ld.so.conf",
               "etc/ld.so.conf.d/libc.conf",
               "usr/lib/ld-linux-x86-64.so.2",
-              "var/lib/db/sbom/ld-linux-2.44-2.44-r31.spdx.json"
+              "var/lib/db/sbom/ld-linux-2.44-2.44-r32.spdx.json"
             ],
             "AnalyzedBy": "apk"
           },
@@ -1780,7 +1780,7 @@
             "Name": "libacl1",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libacl1@2.4.0-r6?arch=x86_64&distro=20230201",
-              "UID": "e6fac75724a28e92"
+              "UID": "a44b46a5773ae6f2"
             },
             "Version": "2.4.0-r6",
             "Arch": "x86_64",
@@ -1792,12 +1792,12 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:3383180a93925baa297430defd5aa156659e8483",
             "Digests": [
@@ -1818,7 +1818,7 @@
             "Name": "libattr1",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libattr1@2.6.0-r6?arch=x86_64&distro=20230201",
-              "UID": "be9083cf90f0fe7b"
+              "UID": "77c27bbcfc9b1d60"
             },
             "Version": "2.6.0-r6",
             "Arch": "x86_64",
@@ -1829,12 +1829,12 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:7086774c4b97c59fb3c1595e3d4969428c9f3871",
             "Digests": [
@@ -1855,7 +1855,7 @@
             "Name": "libbrotlicommon1",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libbrotlicommon1@1.2.1-r4?arch=x86_64&distro=20230201",
-              "UID": "5beb95dec5435002"
+              "UID": "a4a3d3794a6211a5"
             },
             "Version": "1.2.1-r4",
             "Arch": "x86_64",
@@ -1866,11 +1866,11 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31"
+              "glibc-2.44@2.44-r32"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:08e652af1fc5bdf633ecff00e62f047e4f937b86",
             "Digests": [
@@ -1891,7 +1891,7 @@
             "Name": "libbrotlidec1",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libbrotlidec1@1.2.1-r4?arch=x86_64&distro=20230201",
-              "UID": "21f15dbe431a4a5c"
+              "UID": "3dc293f7aacb8851"
             },
             "Version": "1.2.1-r4",
             "Arch": "x86_64",
@@ -1902,12 +1902,12 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "libbrotlicommon1@1.2.1-r4"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:cada71049321066dcf4049eccdb25f1e09634038",
             "Digests": [
@@ -1928,7 +1928,7 @@
             "Name": "libbrotlienc1",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libbrotlienc1@1.2.1-r4?arch=x86_64&distro=20230201",
-              "UID": "fecd67d8f4587bac"
+              "UID": "57f7f99930c5fe2e"
             },
             "Version": "1.2.1-r4",
             "Arch": "x86_64",
@@ -1939,12 +1939,12 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "libbrotlicommon1@1.2.1-r4"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:5af323aa13f1b6ea48ce9b5f1798acc6187faacf",
             "Digests": [
@@ -1965,7 +1965,7 @@
             "Name": "libbz2-1",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libbz2-1@1.0.8-r31?arch=x86_64&distro=20230201",
-              "UID": "484b98b3c56e1526"
+              "UID": "ab9fb1e5a403d2b7"
             },
             "Version": "1.0.8-r31",
             "Arch": "x86_64",
@@ -1976,11 +1976,11 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31"
+              "glibc-2.44@2.44-r32"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:c3794f34844ed87822705a99ad1d9dfdadb44a15",
             "Digests": [
@@ -2002,7 +2002,7 @@
             "Name": "libcom_err",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libcom_err@1.47.4-r6?arch=x86_64&distro=20230201",
-              "UID": "afc58aa5dce22ff3"
+              "UID": "7690f9afaef3ac1d"
             },
             "Version": "1.47.4-r6",
             "Arch": "x86_64",
@@ -2016,13 +2016,13 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
-              "ld-linux-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
+              "ld-linux-2.44@2.44-r32",
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:ff2a1ad23a1ed695e95fda054c64609a2ea1878a",
             "Digests": [
@@ -2039,38 +2039,38 @@
             "AnalyzedBy": "apk"
           },
           {
-            "ID": "libcrypt1-2.44@2.44-r31",
+            "ID": "libcrypt1-2.44@2.44-r32",
             "Name": "libcrypt1-2.44",
             "Identifier": {
-              "PURL": "pkg:apk/wolfi/libcrypt1-2.44@2.44-r31?arch=x86_64&distro=20230201",
-              "UID": "307cf4ac1ed185f0"
+              "PURL": "pkg:apk/wolfi/libcrypt1-2.44@2.44-r32?arch=x86_64&distro=20230201",
+              "UID": "e45818277595e389"
             },
-            "Version": "2.44-r31",
+            "Version": "2.44-r32",
             "Arch": "x86_64",
             "SrcName": "glibc-2.44",
-            "SrcVersion": "2.44-r31",
+            "SrcVersion": "2.44-r32",
             "Licenses": [
               "LGPL-2.1-or-later"
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "libxcrypt@4.5.2-r8",
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
-            "Digest": "sha1:a7127707b6e4853fa8438d6a36f1505e45fbd0dd",
+            "Digest": "sha1:7adec788c304d6ad7425d334fbe6b9fdac5e5702",
             "Digests": [
               {
-                "Digest": "sha1:a7127707b6e4853fa8438d6a36f1505e45fbd0dd",
+                "Digest": "sha1:7adec788c304d6ad7425d334fbe6b9fdac5e5702",
                 "Source": "apk-installed-db"
               }
             ],
             "InstalledFiles": [
-              "var/lib/db/sbom/libcrypt1-2.44-2.44-r31.spdx.json"
+              "var/lib/db/sbom/libcrypt1-2.44-2.44-r32.spdx.json"
             ],
             "AnalyzedBy": "apk"
           },
@@ -2079,7 +2079,7 @@
             "Name": "libcurl-openssl4",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libcurl-openssl4@8.23.0-r5?arch=x86_64&distro=20230201",
-              "UID": "9413e9dc3bcff19b"
+              "UID": "55d3bed9fe514b9d"
             },
             "Version": "8.23.0-r5",
             "Arch": "x86_64",
@@ -2090,7 +2090,7 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "krb5-libs@1.22.3-r0",
               "libbrotlidec1@1.2.1-r4",
               "libidn2@2.3.8-r13",
@@ -2104,8 +2104,8 @@
               "zlib@1.4-r0"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:df7a2376900f3c5834ebbb55b6fe644e5600fd12",
             "Digests": [
@@ -2126,7 +2126,7 @@
             "Name": "libexpat1",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libexpat1@2.11.0-r0?arch=x86_64&distro=20230201",
-              "UID": "23aff144cfde4114"
+              "UID": "6522c5625f6091b8"
             },
             "Version": "2.11.0-r0",
             "Arch": "x86_64",
@@ -2137,11 +2137,11 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31"
+              "glibc-2.44@2.44-r32"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:611eb4030fecd440af0cd6588db1231a3a8a2b36",
             "Digests": [
@@ -2162,7 +2162,7 @@
             "Name": "libffi",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libffi@3.8.3-r0?arch=x86_64&distro=20230201",
-              "UID": "d5775fc34776601e"
+              "UID": "f792742868cb11b7"
             },
             "Version": "3.8.3-r0",
             "Arch": "x86_64",
@@ -2173,11 +2173,11 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31"
+              "glibc-2.44@2.44-r32"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:3a52f40dbc6efc130b170aa32bca7ae283c70930",
             "Digests": [
@@ -2198,7 +2198,7 @@
             "Name": "libfontconfig1",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libfontconfig1@2.18.4-r0?arch=x86_64&distro=20230201",
-              "UID": "64b50ff7bba7e3bc"
+              "UID": "b7be82a3d38d7e04"
             },
             "Version": "2.18.4-r0",
             "Arch": "x86_64",
@@ -2211,12 +2211,12 @@
             "DependsOn": [
               "fontconfig-config@2.18.4-r0",
               "freetype@2.15.0-r0",
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "libexpat1@2.11.0-r0"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:b986d9027ceac8a1b22178f374de6cfbf6ec28ad",
             "Digests": [
@@ -2237,7 +2237,7 @@
             "Name": "libgcc",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libgcc@16.2.0-r5?arch=x86_64&distro=20230201",
-              "UID": "4f54b227d6396d41"
+              "UID": "63440038b12930f2"
             },
             "Version": "16.2.0-r5",
             "Arch": "x86_64",
@@ -2248,12 +2248,12 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
-              "ld-linux-2.44@2.44-r31"
+              "glibc-2.44@2.44-r32",
+              "ld-linux-2.44@2.44-r32"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:bbe3ccec4b4ead2f0141aac776c079edb80bfeaa",
             "Digests": [
@@ -2274,7 +2274,7 @@
             "Name": "libidn2",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libidn2@2.3.8-r13?arch=x86_64&distro=20230201",
-              "UID": "8f9d0caad265a7c0"
+              "UID": "23f4198f67f78eb2"
             },
             "Version": "2.3.8-r13",
             "Arch": "x86_64",
@@ -2286,12 +2286,12 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "libunistring@1.5-r1"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:82397abd63514260d7fa955085f6d6ebe8da1047",
             "Digests": [
@@ -2312,7 +2312,7 @@
             "Name": "libjpeg-turbo",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libjpeg-turbo@3.2.1-r1?arch=x86_64&distro=20230201",
-              "UID": "cca2b16c2fac2604"
+              "UID": "e7f4e2e8b2665531"
             },
             "Version": "3.2.1-r1",
             "Arch": "x86_64",
@@ -2325,12 +2325,12 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
-              "ld-linux-2.44@2.44-r31"
+              "glibc-2.44@2.44-r32",
+              "ld-linux-2.44@2.44-r32"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:12e8d1f32fac28ee19c23b69382ce94d30c57794",
             "Digests": [
@@ -2360,7 +2360,7 @@
             "Name": "liblcms2-2",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/liblcms2-2@2.20-r2?arch=x86_64&distro=20230201",
-              "UID": "d7916b0e40d13e3c"
+              "UID": "e7ec3fa747a97349"
             },
             "Version": "2.20-r2",
             "Arch": "x86_64",
@@ -2372,11 +2372,11 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31"
+              "glibc-2.44@2.44-r32"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:29ba38fd63fa283677bcc0f30ba8caabf172a7db",
             "Digests": [
@@ -2397,7 +2397,7 @@
             "Name": "libldap-2.7",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libldap-2.7@2.7.2-r1?arch=x86_64&distro=20230201",
-              "UID": "269b568ab11b2128"
+              "UID": "b273a58fb37eaa38"
             },
             "Version": "2.7.2-r1",
             "Arch": "x86_64",
@@ -2409,14 +2409,14 @@
             "Maintainer": "wolfi",
             "DependsOn": [
               "cyrus-sasl-heimdal-libs@2.1.28-r59",
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "openssl-4.0-libcrypto@4.0.4-r0",
               "openssl-4.0-libssl@4.0.4-r0",
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:2580b22acbe3574af638152a283803ffb197b8fe",
             "Digests": [
@@ -2440,7 +2440,7 @@
             "Name": "libnghttp2-14",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libnghttp2-14@1.71.0-r2?arch=x86_64&distro=20230201",
-              "UID": "6ac7243dcf12188b"
+              "UID": "35ad26b82b66bc9a"
             },
             "Version": "1.71.0-r2",
             "Arch": "x86_64",
@@ -2451,11 +2451,11 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31"
+              "glibc-2.44@2.44-r32"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:e025daa08bf5ed11a0c2023976eabbcebbed195a",
             "Digests": [
@@ -2476,7 +2476,7 @@
             "Name": "libpcre2-8-0",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libpcre2-8-0@10.49-r4?arch=x86_64&distro=20230201",
-              "UID": "363ec45bfb7fee65"
+              "UID": "8ffb20d9ef34d42d"
             },
             "Version": "10.49-r4",
             "Arch": "x86_64",
@@ -2487,11 +2487,11 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31"
+              "glibc-2.44@2.44-r32"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:76cf28a08dab0420ea8e2b1f3bde13b474bbefc7",
             "Digests": [
@@ -2512,7 +2512,7 @@
             "Name": "libpng16-16",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libpng16-16@1.6.59-r3?arch=x86_64&distro=20230201",
-              "UID": "49a84d319ea9eb4"
+              "UID": "ba61c91f3b6ba796"
             },
             "Version": "1.6.59-r3",
             "Arch": "x86_64",
@@ -2523,12 +2523,12 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "zlib@1.4-r0"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:55c45bbc5166ee23ede9273f9209bd3390ce7e55",
             "Digests": [
@@ -2549,7 +2549,7 @@
             "Name": "libpsl",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libpsl@0.23.3-r5?arch=x86_64&distro=20230201",
-              "UID": "964df71172be4013"
+              "UID": "c187801f4b4b1d26"
             },
             "Version": "0.23.3-r5",
             "Arch": "x86_64",
@@ -2560,13 +2560,13 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "libidn2@2.3.8-r13",
               "libunistring@1.5-r1"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:674f38fcd226cf5da55b670313427c4ddfe71743",
             "Digests": [
@@ -2587,7 +2587,7 @@
             "Name": "libselinux",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libselinux@3.12-r0?arch=x86_64&distro=20230201",
-              "UID": "925b652c32710651"
+              "UID": "28f60c819ff23e4f"
             },
             "Version": "3.12-r0",
             "Arch": "x86_64",
@@ -2598,15 +2598,15 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
-              "ld-linux-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
+              "ld-linux-2.44@2.44-r32",
               "libpcre2-8-0@10.49-r4",
               "libsepol@3.12-r0",
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:3904c16eee9c297a828a2bd852a9a0e63ea40d61",
             "Digests": [
@@ -2657,7 +2657,7 @@
             "Name": "libsepol",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libsepol@3.12-r0?arch=x86_64&distro=20230201",
-              "UID": "af42f3d0bd1fdd39"
+              "UID": "9c3abed416dd07b9"
             },
             "Version": "3.12-r0",
             "Arch": "x86_64",
@@ -2668,13 +2668,13 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
-              "ld-linux-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
+              "ld-linux-2.44@2.44-r32",
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:8b057dc22539b97dcdb5d1369652219a2cb1dfe0",
             "Digests": [
@@ -2700,7 +2700,7 @@
             "Name": "libtasn1",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libtasn1@4.21.0-r10?arch=x86_64&distro=20230201",
-              "UID": "7a9c261ab4e91a9"
+              "UID": "e72ca2e4e1856e30"
             },
             "Version": "4.21.0-r10",
             "Arch": "x86_64",
@@ -2711,11 +2711,11 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31"
+              "glibc-2.44@2.44-r32"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:4983e0e33da6313e55a4d43c58e4db26b5d218e8",
             "Digests": [
@@ -2736,7 +2736,7 @@
             "Name": "libunistring",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libunistring@1.5-r1?arch=x86_64&distro=20230201",
-              "UID": "6b06f7c191bf8f77"
+              "UID": "5824b0962785f817"
             },
             "Version": "1.5-r1",
             "Arch": "x86_64",
@@ -2748,11 +2748,11 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31"
+              "glibc-2.44@2.44-r32"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:2133d7010754e597c2f0a80f7a4d0b8e36256c5d",
             "Digests": [
@@ -2773,7 +2773,7 @@
             "Name": "libverto",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libverto@0.3.2-r12?arch=x86_64&distro=20230201",
-              "UID": "c3df66d49961b70"
+              "UID": "3849d2af18ef70fc"
             },
             "Version": "0.3.2-r12",
             "Arch": "x86_64",
@@ -2784,11 +2784,11 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31"
+              "glibc-2.44@2.44-r32"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:28d203d42d9f26a94aae4539726c37517ded3c3b",
             "Digests": [
@@ -2809,7 +2809,7 @@
             "Name": "libx11-6",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libx11-6@1.8.14-r5?arch=x86_64&distro=20230201",
-              "UID": "d6e4fd206d51d3cc"
+              "UID": "3d24109f7f0aae15"
             },
             "Version": "1.8.14-r5",
             "Arch": "x86_64",
@@ -2820,13 +2820,13 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "libx11-data@1.8.14-r5",
               "libxcb@1.17.0-r20"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:3372a9f19a11ac955cf95b15e94b14f90facd6d1",
             "Digests": [
@@ -2858,8 +2858,8 @@
             ],
             "Maintainer": "wolfi",
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:a08d998bc074b9cc1fcad1452108daf7a9386b45",
             "Digests": [
@@ -3069,7 +3069,7 @@
             "Name": "libxau",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libxau@1.0.12-r12?arch=x86_64&distro=20230201",
-              "UID": "493a1489a7eeac9c"
+              "UID": "da8d88fef41b1f4b"
             },
             "Version": "1.0.12-r12",
             "Arch": "x86_64",
@@ -3080,11 +3080,11 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31"
+              "glibc-2.44@2.44-r32"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:061892e38d56cf1d32720956d31d2f3a53f03a64",
             "Digests": [
@@ -3105,7 +3105,7 @@
             "Name": "libxcb",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libxcb@1.17.0-r20?arch=x86_64&distro=20230201",
-              "UID": "de627303df5e0aaf"
+              "UID": "72774d86502c04be"
             },
             "Version": "1.17.0-r20",
             "Arch": "x86_64",
@@ -3116,13 +3116,13 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "libxau@1.0.12-r12",
               "libxdmcp@1.1.5-r15"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:e720652060d0ac01d5f55baf19c8b5af56a7f1af",
             "Digests": [
@@ -3205,8 +3205,8 @@
             ],
             "Maintainer": "wolfi",
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:fbc2ecc11a9fc780baa9bf0d9ce7f08632923567",
             "Digests": [
@@ -3227,7 +3227,7 @@
             "Name": "libxdmcp",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libxdmcp@1.1.5-r15?arch=x86_64&distro=20230201",
-              "UID": "b19a86b4cb8aad95"
+              "UID": "6e8458ea9ccc876c"
             },
             "Version": "1.1.5-r15",
             "Arch": "x86_64",
@@ -3238,11 +3238,11 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31"
+              "glibc-2.44@2.44-r32"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:fa9420b26e9403793cfc40fb1e42e3fcfa4c3fc2",
             "Digests": [
@@ -3263,7 +3263,7 @@
             "Name": "libxext6",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libxext6@1.3.7-r6?arch=x86_64&distro=20230201",
-              "UID": "e3006feddf655ae9"
+              "UID": "4692e8f4de9e2bad"
             },
             "Version": "1.3.7-r6",
             "Arch": "x86_64",
@@ -3274,12 +3274,12 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "libx11-6@1.8.14-r5"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:a8d6fc01408912133ac0f34be24cdbb2f2cbeae3",
             "Digests": [
@@ -3300,7 +3300,7 @@
             "Name": "libxi6",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libxi6@1.8.4-r2?arch=x86_64&distro=20230201",
-              "UID": "c6ba608beb781f73"
+              "UID": "9e5b79892d07eaf3"
             },
             "Version": "1.8.4-r2",
             "Arch": "x86_64",
@@ -3312,13 +3312,13 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "libx11-6@1.8.14-r5",
               "libxext6@1.3.7-r6"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:ac210b5408b58758d165691bcf960fcbf8713293",
             "Digests": [
@@ -3339,7 +3339,7 @@
             "Name": "libxrender1",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libxrender1@0.9.13-r2?arch=x86_64&distro=20230201",
-              "UID": "115d304e4fcd033f"
+              "UID": "8655cbfcba5128ea"
             },
             "Version": "0.9.13-r2",
             "Arch": "x86_64",
@@ -3350,12 +3350,12 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "libx11-6@1.8.14-r5"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:54b34b10573351e43ac8eb56262475cb4c31603c",
             "Digests": [
@@ -3376,7 +3376,7 @@
             "Name": "libxtst6",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libxtst6@1.2.6-r2?arch=x86_64&distro=20230201",
-              "UID": "21dc1c2f9d9d3c3d"
+              "UID": "8b1ff91fdf6b75c3"
             },
             "Version": "1.2.6-r2",
             "Arch": "x86_64",
@@ -3387,13 +3387,13 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "libx11-6@1.8.14-r5",
               "libxext6@1.3.7-r6"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:6202fb10d0dde2c27a3a4ee302fdf1bef44b3c74",
             "Digests": [
@@ -3414,7 +3414,7 @@
             "Name": "lmdb",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/lmdb@0.9.35-r4?arch=x86_64&distro=20230201",
-              "UID": "1547fd6aa52e41e9"
+              "UID": "969a2c2b43d7f345"
             },
             "Version": "0.9.35-r4",
             "Arch": "x86_64",
@@ -3425,11 +3425,11 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31"
+              "glibc-2.44@2.44-r32"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:8412e1bbbcf89b0e56eaa8a2f275e9c0192071fe",
             "Digests": [
@@ -3450,7 +3450,7 @@
             "Name": "ncurses",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/ncurses@6.6.20261128-r0?arch=x86_64&distro=20230201",
-              "UID": "a38da47a6a3601d1"
+              "UID": "dbeba38ab2ed6a5"
             },
             "Version": "6.6.20261128-r0",
             "Arch": "x86_64",
@@ -3461,13 +3461,13 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
-              "ld-linux-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
+              "ld-linux-2.44@2.44-r32",
               "ncurses-terminfo-base@6.6.20261128-r0"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:4c9fc7a7fd54cbfe71a9dd26446195e95c371afb",
             "Digests": [
@@ -3532,8 +3532,8 @@
             ],
             "Maintainer": "wolfi",
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:e794c8b32c69d637cbd47adf53c9750b3d70d6d9",
             "Digests": [
@@ -3863,7 +3863,7 @@
             "Name": "nghttp3",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/nghttp3@1.19.0-r1?arch=x86_64&distro=20230201",
-              "UID": "edec99a64d410a1e"
+              "UID": "9a931b2b77922c19"
             },
             "Version": "1.19.0-r1",
             "Arch": "x86_64",
@@ -3874,11 +3874,11 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31"
+              "glibc-2.44@2.44-r32"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:f826718f2ecd64846d2b09b3034373a72e4c88c3",
             "Digests": [
@@ -3900,7 +3900,7 @@
             "Name": "ngtcp2",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/ngtcp2@1.26.0-r1?arch=x86_64&distro=20230201",
-              "UID": "18ce13f76d9c25b7"
+              "UID": "494da4fedcf89ec2"
             },
             "Version": "1.26.0-r1",
             "Arch": "x86_64",
@@ -3911,13 +3911,13 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "openssl-4.0-libcrypto@4.0.4-r0",
               "openssl-4.0-libssl@4.0.4-r0"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:ac1b1edc0a0c5114c1f5b2b805dc37ec73bd378f",
             "Digests": [
@@ -3941,7 +3941,7 @@
             "Name": "openjdk-25-jre",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/openjdk-25-jre@25.0.5.1-r3?arch=x86_64&distro=20230201",
-              "UID": "1cf715b7748b312b"
+              "UID": "25ee6a0c8b023fb7"
             },
             "Version": "25.0.5.1-r3",
             "Arch": "x86_64",
@@ -3954,7 +3954,7 @@
             "DependsOn": [
               "alsa-lib@1.2.16.1-r6",
               "giflib@6.1.3-r5",
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "libfontconfig1@2.18.4-r0",
               "libjpeg-turbo@3.2.1-r1",
               "libpng16-16@1.6.59-r3",
@@ -3968,8 +3968,8 @@
               "zlib@1.4-r0"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:f6b06e68dfd9847718dae9874c25102f902f4611",
             "Digests": [
@@ -3992,7 +3992,7 @@
             "Name": "openjdk-25-jre-headless",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/openjdk-25-jre-headless@25.0.5.1-r3?arch=x86_64&distro=20230201",
-              "UID": "dbcd3d244d5ddfb3"
+              "UID": "ef2a8f40d145982d"
             },
             "Version": "25.0.5.1-r3",
             "Arch": "x86_64",
@@ -4004,17 +4004,17 @@
             "Maintainer": "wolfi",
             "DependsOn": [
               "freetype@2.15.0-r0",
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "java-cacerts@20261118-r0",
-              "ld-linux-2.44@2.44-r31",
+              "ld-linux-2.44@2.44-r32",
               "libfontconfig1@2.18.4-r0",
               "libjpeg-turbo@3.2.1-r1",
               "liblcms2-2@2.20-r2",
               "zlib@1.4-r0"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:17ab27d4208d4167d63fe8350cc0460781cc94f1",
             "Digests": [
@@ -4289,7 +4289,7 @@
             "Name": "openssl-4.0",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/openssl-4.0@4.0.4-r0?arch=x86_64&distro=20230201",
-              "UID": "48fe0989322b3e7b"
+              "UID": "7aa4fe16c0ee0ca7"
             },
             "Version": "4.0.4-r0",
             "Arch": "x86_64",
@@ -4300,14 +4300,14 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
-              "ld-linux-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
+              "ld-linux-2.44@2.44-r32",
               "openssl-4.0-libcrypto@4.0.4-r0",
               "openssl-4.0-libssl@4.0.4-r0"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:f0f5761c95f5f01516c70f780591f6593bbede29",
             "Digests": [
@@ -4330,7 +4330,7 @@
             "Name": "openssl-4.0-libcrypto",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/openssl-4.0-libcrypto@4.0.4-r0?arch=x86_64&distro=20230201",
-              "UID": "407952720bbac9e3"
+              "UID": "9bc2b8431bba3e98"
             },
             "Version": "4.0.4-r0",
             "Arch": "x86_64",
@@ -4341,14 +4341,14 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "libbrotlidec1@1.2.1-r4",
               "libbrotlienc1@1.2.1-r4",
               "openssl-provider-legacy-allowed@4.1.1-r0"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:010d40bfcef5f967249a1f3a5cae6299aca8c30b",
             "Digests": [
@@ -4370,7 +4370,7 @@
             "Name": "openssl-4.0-libssl",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/openssl-4.0-libssl@4.0.4-r0?arch=x86_64&distro=20230201",
-              "UID": "e40222056c6ab20b"
+              "UID": "5de034ef279d6327"
             },
             "Version": "4.0.4-r0",
             "Arch": "x86_64",
@@ -4381,12 +4381,12 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "openssl-4.0-libcrypto@4.0.4-r0"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:552cf2a7aaedb17bcaee579863a4c7d632eef63b",
             "Digests": [
@@ -4406,7 +4406,7 @@
             "Name": "openssl-provider-legacy-allowed",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/openssl-provider-legacy-allowed@4.1.1-r0?arch=x86_64&distro=20230201",
-              "UID": "46837d06913f0914"
+              "UID": "5d64661ea4bfcffb"
             },
             "Version": "4.1.1-r0",
             "Arch": "x86_64",
@@ -4417,11 +4417,11 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31"
+              "glibc-2.44@2.44-r32"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:59d64258eec4ed2406e23fc2b28a98dd28d5a4ef",
             "Digests": [
@@ -4443,7 +4443,7 @@
             "Name": "p11-kit",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/p11-kit@0.26.6-r0?arch=x86_64&distro=20230201",
-              "UID": "193642d3fc0533db"
+              "UID": "e349648ce235838"
             },
             "Version": "0.26.6-r0",
             "Arch": "x86_64",
@@ -4454,14 +4454,14 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
-              "ld-linux-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
+              "ld-linux-2.44@2.44-r32",
               "libffi@3.8.3-r0",
               "libtasn1@4.21.0-r10"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:14c185f64e93bafda554712e2cf17afdabda3658",
             "Digests": [
@@ -4489,7 +4489,7 @@
             "Name": "p11-kit-trust",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/p11-kit-trust@0.26.6-r0?arch=x86_64&distro=20230201",
-              "UID": "5cf58c7171a1e80b"
+              "UID": "3a355825ef124d9f"
             },
             "Version": "0.26.6-r0",
             "Arch": "x86_64",
@@ -4500,14 +4500,14 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
-              "ld-linux-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
+              "ld-linux-2.44@2.44-r32",
               "libtasn1@4.21.0-r10",
               "p11-kit@0.26.6-r0"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:2034fb44d9ce1a93763112fcbc8fe5973b39e19b",
             "Digests": [
@@ -4529,7 +4529,7 @@
             "Name": "readline",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/readline@8.3-r4?arch=x86_64&distro=20230201",
-              "UID": "71dd83c0ed8a3247"
+              "UID": "7e83ba092941f87e"
             },
             "Version": "8.3-r4",
             "Arch": "x86_64",
@@ -4540,12 +4540,12 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "ncurses@6.6.20261128-r0"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:6791160bee34bdb46c60275a4520a0bb374a75fa",
             "Digests": [
@@ -4571,7 +4571,7 @@
             "Name": "sed",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/sed@4.10-r6?arch=x86_64&distro=20230201",
-              "UID": "3bc20e2202f338ca"
+              "UID": "e09b61f3480b0681"
             },
             "Version": "4.10-r6",
             "Arch": "x86_64",
@@ -4582,12 +4582,12 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
-              "ld-linux-2.44@2.44-r31"
+              "glibc-2.44@2.44-r32",
+              "ld-linux-2.44@2.44-r32"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:1ce7cca1d335f2f646800c7620c8537b1e2a7c05",
             "Digests": [
@@ -4651,7 +4651,7 @@
             "Name": "sqlite-libs",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/sqlite-libs@3.54.1-r1?arch=x86_64&distro=20230201",
-              "UID": "25fffb07ae939038"
+              "UID": "4465b528c53be3db"
             },
             "Version": "3.54.1-r1",
             "Arch": "x86_64",
@@ -4662,11 +4662,11 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31"
+              "glibc-2.44@2.44-r32"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:65786cfeaea108ee24bc5ff8118b971bbb05ff59",
             "Digests": [
@@ -4698,8 +4698,8 @@
             ],
             "Maintainer": "wolfi",
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:bed828233471624e4d1f09f443d11c9e0ae812c6",
             "Digests": [
@@ -4790,8 +4790,8 @@
             ],
             "Maintainer": "wolfi",
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:71dac6bfab3eaa7f6523ee39472ba7ff3302824f",
             "Digests": [
@@ -6025,8 +6025,8 @@
               "ca-certificates-bundle@20261118-r0"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:5b87dfefc8736ed0e7e89f492514706e32a6291e",
             "Digests": [
@@ -6070,7 +6070,7 @@
             "Name": "zlib",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/zlib@1.4-r0?arch=x86_64&distro=20230201",
-              "UID": "6190a3acd542cbf2"
+              "UID": "71b7312ad993d819"
             },
             "Version": "1.4-r0",
             "Arch": "x86_64",
@@ -6082,12 +6082,12 @@
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
-              "glibc-2.44@2.44-r31",
+              "glibc-2.44@2.44-r32",
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:a95c138829248b399e41df0a3f4e1ad82a91fb7f",
             "Digests": [
@@ -10833,8 +10833,8 @@
               "NOASSERTION"
             ],
             "Layer": {
-              "Digest": "sha256:ab3312841ac56faea39f73ad976c91d9fe8482ba222ecebbdbd14d2231a7d0d3",
-              "DiffID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216"
+              "Digest": "sha256:c7b5d689d88e1acec1ea9f3ce09fe3d27e361db954abda6684d91d699c2f6f36",
+              "DiffID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5"
             },
             "Digest": "sha1:360f145c81c7d1c76b53f2d2000d519d45e6a4c2",
             "Digests": [
@@ -13344,12 +13344,9 @@
             "Name": "software.amazon.awssdk:annotations",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/annotations@2.59.16",
-              "UID": "a272c987ffa1c494"
+              "UID": "ad8789c2fbb56c4c"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -13375,12 +13372,9 @@
             "Name": "software.amazon.awssdk:apache5-client",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/apache5-client@2.59.16",
-              "UID": "6740f0da536fdb3f"
+              "UID": "aa55200fcd20335e"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -13420,12 +13414,9 @@
             "Name": "software.amazon.awssdk:auth",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/auth@2.59.16",
-              "UID": "e7dac9efb36c7921"
+              "UID": "49fd6e910cfbc4be"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -13451,12 +13442,9 @@
             "Name": "software.amazon.awssdk:aws-core",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/aws-core@2.59.16",
-              "UID": "2091c9403616b552"
+              "UID": "69b8c99ad3acbe33"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -13482,12 +13470,9 @@
             "Name": "software.amazon.awssdk:aws-json-protocol",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/aws-json-protocol@2.59.16",
-              "UID": "c1ff01589a5ace17"
+              "UID": "5964850e5b62ff68"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -13513,12 +13498,9 @@
             "Name": "software.amazon.awssdk:aws-query-protocol",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/aws-query-protocol@2.59.16",
-              "UID": "18ce5f591388d372"
+              "UID": "424440b0a13653"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -13544,12 +13526,9 @@
             "Name": "software.amazon.awssdk:checksums",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/checksums@2.59.16",
-              "UID": "fb4f9ddc04573351"
+              "UID": "62a9ec5f7db2bdce"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -13575,12 +13554,9 @@
             "Name": "software.amazon.awssdk:checksums-spi",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/checksums-spi@2.59.16",
-              "UID": "54fb3ca3c1e2709d"
+              "UID": "9493d2a3cfd3e074"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -13606,12 +13582,9 @@
             "Name": "software.amazon.awssdk:endpoints-spi",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/endpoints-spi@2.59.16",
-              "UID": "6d7871f16136e386"
+              "UID": "ed7c4bea6a7629ca"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -13637,12 +13610,9 @@
             "Name": "software.amazon.awssdk:eventstream",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/eventstream@2.59.16",
-              "UID": "b646837d8d9aecbf"
+              "UID": "6da509486c0faa4a"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -13668,12 +13638,9 @@
             "Name": "software.amazon.awssdk:glue",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/glue@2.59.16",
-              "UID": "44b2d035d51c795c"
+              "UID": "38fe5fc2da828d0f"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -13699,12 +13666,9 @@
             "Name": "software.amazon.awssdk:http-auth",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/http-auth@2.59.16",
-              "UID": "4d815418363cc95a"
+              "UID": "b388bc29c3a02326"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -13730,12 +13694,9 @@
             "Name": "software.amazon.awssdk:http-auth-aws",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/http-auth-aws@2.59.16",
-              "UID": "306ec4d31be04d9"
+              "UID": "3a524db3ca24b6ab"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -13761,12 +13722,9 @@
             "Name": "software.amazon.awssdk:http-auth-aws-eventstream",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/http-auth-aws-eventstream@2.59.16",
-              "UID": "998c520d07e2a0b3"
+              "UID": "5b64a2c8069c733b"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -13792,12 +13750,9 @@
             "Name": "software.amazon.awssdk:http-auth-spi",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/http-auth-spi@2.59.16",
-              "UID": "133b03a806e9222c"
+              "UID": "e85a15955dc71710"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -13823,12 +13778,9 @@
             "Name": "software.amazon.awssdk:http-client-spi",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/http-client-spi@2.59.16",
-              "UID": "8daa8dc55a032d1b"
+              "UID": "b990309239ef32f3"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -13854,12 +13806,9 @@
             "Name": "software.amazon.awssdk:identity-spi",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/identity-spi@2.59.16",
-              "UID": "3140ee8a3c903a2e"
+              "UID": "72bf46f248de8ad"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -13885,12 +13834,9 @@
             "Name": "software.amazon.awssdk:json-utils",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/json-utils@2.59.16",
-              "UID": "62d2cfc50b791e0"
+              "UID": "8d92f517ae532250"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -13902,12 +13848,9 @@
             "Name": "software.amazon.awssdk:licensemanager",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/licensemanager@2.59.16",
-              "UID": "694e9a8bf4bf38a2"
+              "UID": "7e417c7b9e87adee"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -13933,12 +13876,9 @@
             "Name": "software.amazon.awssdk:metrics-spi",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/metrics-spi@2.59.16",
-              "UID": "ce416d6a8d44636f"
+              "UID": "31332771b65783a2"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -13964,12 +13904,9 @@
             "Name": "software.amazon.awssdk:netty-nio-client",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/netty-nio-client@2.59.16",
-              "UID": "e725fddc51a0ba9c"
+              "UID": "53ec9a51d35f9c2c"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -13995,12 +13932,9 @@
             "Name": "software.amazon.awssdk:profiles",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/profiles@2.59.16",
-              "UID": "9c09c576252df171"
+              "UID": "17414c44bbe7d604"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -14026,12 +13960,9 @@
             "Name": "software.amazon.awssdk:protocol-core",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/protocol-core@2.59.16",
-              "UID": "6ac7e184a4aead0b"
+              "UID": "61022753d56c17c3"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -14057,12 +13988,9 @@
             "Name": "software.amazon.awssdk:regions",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/regions@2.59.16",
-              "UID": "f6da32cf5de4597c"
+              "UID": "eeec1281c18cd043"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -14088,12 +14016,9 @@
             "Name": "software.amazon.awssdk:retries",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/retries@2.59.16",
-              "UID": "1da46e5f7a7b17d5"
+              "UID": "ee2bd621347da231"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -14119,12 +14044,9 @@
             "Name": "software.amazon.awssdk:retries-spi",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/retries-spi@2.59.16",
-              "UID": "5d66519112dde509"
+              "UID": "d98eb2dd1f3b8f6d"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -14150,12 +14072,9 @@
             "Name": "software.amazon.awssdk:sdk-core",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/sdk-core@2.59.16",
-              "UID": "f43c2b07453fcd95"
+              "UID": "56551aafb9bf3d0b"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -14209,12 +14128,9 @@
             "Name": "software.amazon.awssdk:sts",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/sts@2.59.16",
-              "UID": "41829bf9c5d6c190"
+              "UID": "629a6421a3ea6869"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -14223,15 +14139,26 @@
             "AnalyzedBy": "jar"
           },
           {
+            "Name": "software.amazon.awssdk:third-party-jackson-core",
+            "Identifier": {
+              "PURL": "pkg:maven/software.amazon.awssdk/third-party-jackson-core@2.59.16",
+              "UID": "6b8e46d8d2391d2c"
+            },
+            "Version": "2.59.16",
+            "Layer": {
+              "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
+              "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
+            },
+            "FilePath": "opt/console/lib/software.amazon.awssdk.third-party-jackson-core-2.59.16.jar",
+            "AnalyzedBy": "jar"
+          },
+          {
             "Name": "software.amazon.awssdk:url-connection-client",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/url-connection-client@2.59.16",
-              "UID": "54f336b6aa2fb375"
+              "UID": "70c917ea8f0a19f6"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -14257,12 +14184,9 @@
             "Name": "software.amazon.awssdk:utils",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/utils@2.59.16",
-              "UID": "f3eb799bb52f312c"
+              "UID": "87430b2df4afe578"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -14288,12 +14212,9 @@
             "Name": "software.amazon.awssdk:utils-lite",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/utils-lite@2.59.16",
-              "UID": "fdb8325ae24415db"
+              "UID": "87faa766e70c8822"
             },
             "Version": "2.59.16",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:aa3a7e6caf96341576b9664522e997728b148e7b2a4916a5f2a48624a4b72bb0",
               "DiffID": "sha256:467f1cb811a8d56c968a82a881319e22240880ec9f2f3474f9cc90918512e60a"
@@ -14427,7 +14348,7 @@
               "Name": "GitHub Security Advisory Maven",
               "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Amaven"
             },
-            "Fingerprint": "sha256:d9f1b6318b263f2306b42fdd38603fd91a69010623cf8ad666312f66e24c2f5e",
+            "Fingerprint": "sha256:02fd835ab8039d7419edd0604ade6c770075370422153c423c398efd93ecda87",
             "Title": "calcite: org.apache.calcite.avatica/avatica-core: Apache Calcite: Unsafe Reflection vulnerability allows externally-controlled input to select classes or code.",
             "Description": "Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection') vulnerability in Apache Calcite.\n\nThis issue affects Apache Calcite: from 1.5.0 before 1.42.\n\nUsers are recommended to upgrade to version 1.42, which fixes the issue.",
             "Severity": "MEDIUM",
@@ -14724,7 +14645,7 @@
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
-              "layerID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216",
+              "layerID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5",
               "accessPath": "/usr/lib/apk/db/installed",
               "annotations": {
                 "evidence": "primary"
@@ -15143,7 +15064,7 @@
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
-              "layerID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216",
+              "layerID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5",
               "accessPath": "/usr/lib/apk/db/installed",
               "annotations": {
                 "evidence": "primary"
@@ -15560,7 +15481,7 @@
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
-              "layerID": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216",
+              "layerID": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5",
               "accessPath": "/usr/lib/apk/db/installed",
               "annotations": {
                 "evidence": "primary"
@@ -15890,8 +15811,8 @@
       "type": "image",
       "target": {
         "userInput": "docker.io/conduktor/conduktor-console:nightly",
-        "imageID": "sha256:b9d93cb6ba6d9b793e5f9466aa78f41632007576de12be9b457bcb0a03d2d53d",
-        "manifestDigest": "sha256:d4c25085ed20bc96ad809158d7896aed36eede30211802e74a780a297c000231",
+        "imageID": "sha256:c536deaf8cb4bde665918777180417b9534b81065eb609e8ab975b4e8b5a7bda",
+        "manifestDigest": "sha256:70145078f6fbb45b8680749719c10250a6ed7140e8a15f01f97a844f996fd888",
         "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
         "tags": [
           "conduktor/conduktor-console:nightly"
@@ -15900,17 +15821,17 @@
         "layers": [
           {
             "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
-            "digest": "sha256:e4f1b81949c92aad917043548c2fc5cdc81f6c53a8688070165683dcd8db7216",
+            "digest": "sha256:97e47cf85113db328aac3acca2c421dc0297a7d8a9373c54c17fb504cdd22bb5",
             "size": 282564436
           },
           {
             "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
-            "digest": "sha256:d513ab7b20a76e7f31b172f27e7a2442df926f283e11314ff5110f3171579ad7",
+            "digest": "sha256:3e0aeef89e326b3ef5493881d49d2ad6a14a472ab1ad5881ed2147c39f4e0fdf",
             "size": 28402
           },
           {
             "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
-            "digest": "sha256:fdb839a7a489c0929cb25aa0e8bb3e7edd6d50fc48b0080e62c0ade336dcf96e",
+            "digest": "sha256:c7b39f2962239e540a458224868556d2467cd02e5f7f2f5f70ad739453d26c8b",
             "size": 21260
           },
           {
@@ -15920,7 +15841,7 @@
           },
           {
             "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
-            "digest": "sha256:d64f4ae6112f7ec25e42035370afcbd37673258bafe6e6e535c9fbe1622ed6da",
+            "digest": "sha256:d7373d4285f91c45c1b0f7f4f339a65ffa927db0ebf1c793619f5376a76214ef",
             "size": 3601
           },
           {
@@ -15935,21 +15856,21 @@
           },
           {
             "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
-            "digest": "sha256:1fa821512435cc595f83d01b33a6d2bcdc82c8d39484637ae559330a6a8c1923",
+            "digest": "sha256:fef44d36f01d102972a30d060251d48542b0e489bc1f287efbdbacd820c149bc",
             "size": 10189816
           }
         ],
-        "manifest": "eyJzY2hlbWFWZXJzaW9uIjoyLCJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmRpc3RyaWJ1dGlvbi5tYW5pZmVzdC52Mitqc29uIiwiY29uZmlnIjp7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuY29udGFpbmVyLmltYWdlLnYxK2pzb24iLCJzaXplIjo3MDU2LCJkaWdlc3QiOiJzaGEyNTY6YjlkOTNjYjZiYTZkOWI3OTNlNWY5NDY2YWE3OGY0MTYzMjAwNzU3NmRlMTJiZTliNDU3YmNiMGEwM2QyZDUzZCJ9LCJsYXllcnMiOlt7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjoxMDEyNTQwODUsImRpZ2VzdCI6InNoYTI1NjplNGYxYjgxOTQ5YzkyYWFkOTE3MDQzNTQ4YzJmYzVjZGM4MWY2YzUzYTg2ODgwNzAxNjU2ODNkY2Q4ZGI3MjE2In0seyJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwic2l6ZSI6NjY3NywiZGlnZXN0Ijoic2hhMjU2OmQ1MTNhYjdiMjBhNzZlN2YzMWIxNzJmMjdlN2EyNDQyZGY5MjZmMjgzZTExMzE0ZmY1MTEwZjMxNzE1NzlhZDcifSx7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjo3MjUzLCJkaWdlc3QiOiJzaGEyNTY6ZmRiODM5YTdhNDg5YzA5MjljYjI1YWEwZThiYjNlN2VkZDZkNTBmYzQ4YjAwODBlNjJjMGFkZTMzNmRjZjk2ZSJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjI1OTIxMjkzNSwiZGlnZXN0Ijoic2hhMjU2OjQ2N2YxY2I4MTFhOGQ1NmM5NjhhODJhODgxMzE5ZTIyMjQwODgwZWM5ZjJmMzQ3NGY5Y2M5MDkxODUxMmU2MGEifSx7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjoxNDY3LCJkaWdlc3QiOiJzaGEyNTY6ZDY0ZjRhZTYxMTJmN2VjMjVlNDIwMzUzNzBhZmNiZDM3NjczMjU4YmFmZTZlNmU1MzVjOWZiZTE2MjJlZDZkYSJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjEwNTEzMTIwLCJkaWdlc3QiOiJzaGEyNTY6MDhhYzk0NjVjMGFkMGY3MjQ3OThmYzlhZjQ5NmM1ZDQxNGE4ODQwNGI1NGEwNTAzMGY5N2M2NWRlMDI4YjQzYSJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjg1NjE4MDMxLCJkaWdlc3QiOiJzaGEyNTY6YThmMjlkMDE2ODg5MGJhZDc3ZGRlMzEwYmJkNWIzMDg4MWMzZGZmMTBhMGM5MmY1NDY3M2Q5YzU5MWI5ZWMyMiJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjMwNjUwMjcsImRpZ2VzdCI6InNoYTI1NjoxZmE4MjE1MTI0MzVjYzU5NWY4M2QwMWIzM2E2ZDJiY2RjODJjOGQzOTQ4NDYzN2FlNTU5MzMwYTZhOGMxOTIzIn1dfQ==",
-        "config": "eyJhcmNoaXRlY3R1cmUiOiJhbWQ2NCIsImF1dGhvciI6ImdpdGh1Yi5jb20vY2hhaW5ndWFyZC1kZXYvYXBrbyIsImNvbmZpZyI6eyJVc2VyIjoiMTAwMDEiLCJFeHBvc2VkUG9ydHMiOnsiODA4MC90Y3AiOnt9fSwiRW52IjpbIkpBVkFfSE9NRT0vdXNyL2xpYi9qdm0vamF2YS0yNS1vcGVuamRrIiwiTEFORz1DLlVURi04IiwiUEFUSD0vdXNyL2xpYi9qdm0vamF2YS0yNS1vcGVuamRrL2Jpbjovb3B0L2NvbmR1a3Rvci9iaW46L29wdC9jb25kdWt0b3Ivc2NyaXB0czovb3B0L2NvbnNvbGUvYmluOi91c3IvbGliL2p2bS9qYXZhLTI1LW9wZW5qZGsvYmluOi91c3Ivc2Jpbjovc2JpbjovdXNyL2JpbjovYmluIiwiU1NMX0NFUlRfRklMRT0vZXRjL3NzbC9jZXJ0cy9jYS1jZXJ0aWZpY2F0ZXMuY3J0IiwiVFo9VVRDIiwiTU9EVUxFPWNkay1wbGF0Zm9ybSIsIlBMQVRGT1JNX1ZFUlNJT049bWFpbiIsIlBMQVRGT1JNX1NIQTE9MTRkNjY0MDA5YWRmY2ExYTU3NTU2NWQ4N2UxYTZiODg3ZmE4OTZiZCIsIkRFQlVHX1RPT0xTX1ZFUlNJT049M2VjMWQyZTdkYWUwYzNlYTU4YjI5ZWNkZTgwZDA0MjY4ZWUyNmY2ZCIsIkNPTlNPTEVfVkVSU0lPTj00ZjA2ZTE0ZmZjYTEyYTljMjUwZDBlODE0ZWM1YjdmNzUzZTdmOTM1IiwiQ09OU09MRV9QTFVTX1dFQl9WRVJTSU9OPWNiMTIwZWFlOGFmZDc4YzEyMGFmYThjZWM1NzkyZjA4OWFkMDVmOWYiLCJCRV9DT05GSUdfRU5WPXByb2R1Y3Rpb24iXSwiQ21kIjpbIi9vcHQvY29uZHVrdG9yL3NjcmlwdHMvcnVuLnNoIl0sIlZvbHVtZXMiOnsiL3RtcCI6e30sIi92YXIvY29uZHVrdG9yIjp7fX0sIkxhYmVscyI6eyJtYWludGFpbmVyIjoiQ29uZHVrdG9yIFx1MDAzY3N1cHBvcnRAY29uZHVrdG9yLmlvXHUwMDNlIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLmF1dGhvcnMiOiJDb25kdWt0b3IgXHUwMDNjc3VwcG9ydEBjb25kdWt0b3IuaW9cdTAwM2UiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UuY3JlYXRlZCI6IjIwMjYtMTItMDVUMDI6MTQ6NTEuMTk4WiIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5kZXNjcmlwdGlvbiI6IlN0cmVhbWxpbmUgQXBhY2hlIEthZmthIHdpdGggQ29uZHVrdG9yIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLmRvY3VtZW50YXRpb24iOiJodHRwczovL2RvY3MuY29uZHVrdG9yLmlvL3BsYXRmb3JtIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLmxpY2Vuc2VzIjoiIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLnJldmlzaW9uIjoiMTRkNjY0MDA5YWRmY2ExYTU3NTU2NWQ4N2UxYTZiODg3ZmE4OTZiZCIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5zb3VyY2UiOiJodHRwczovL2dpdGh1Yi5jb20vY29uZHVrdG9yL3BsYXRmb3JtLWJ1aWxkIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLnRpdGxlIjoiQ29uZHVrdG9yIENvbnNvbGUiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudXJsIjoiaHR0cHM6Ly9odWIuZG9ja2VyLmNvbS9yL2NvbmR1a3Rvci9jb25kdWt0b3ItY29uc29sZSIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS52ZW5kb3IiOiJDb25kdWt0b3IuaW8iLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudmVyc2lvbiI6Im5pZ2h0bHkifSwiQXJnc0VzY2FwZWQiOnRydWUsIkhlYWx0aGNoZWNrIjp7IlRlc3QiOlsiQ01ELVNIRUxMIiwiL29wdC9jb25kdWt0b3Ivc2NyaXB0cy9oZWFsdGhjaGVjay5zaCJdLCJJbnRlcnZhbCI6NTAwMDAwMDAwMCwiVGltZW91dCI6NTAwMDAwMDAwMCwiU3RhcnRQZXJpb2QiOjMwMDAwMDAwMDAwLCJSZXRyaWVzIjoxMH19LCJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMjoxMzozMS44ODQ1MDAzWiIsImhpc3RvcnkiOlt7ImNyZWF0ZWQiOiIyMDI2LTEyLTA0VDE1OjM4OjI2WiIsImNyZWF0ZWRfYnkiOiJhcGtvIiwiYXV0aG9yIjoiYXBrbyIsImNvbW1lbnQiOiJDb25kdWt0b3IgSlJFLTI1IGJhc2UgaW1hZ2UgKFdvbGZpL2Fwa28pIGJ5IENvbmR1a3RvciJ9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDVUMDI6MTM6MjkuNDIxNDQ1MTAxWiIsImNyZWF0ZWRfYnkiOiJBUkcgUExBVEZPUk1fVkVSU0lPTj1tYWluIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMjoxMzoyOS40MjE0NDUxMDFaIiwiY3JlYXRlZF9ieSI6IkFSRyBQTEFURk9STV9TSEExPTE0ZDY2NDAwOWFkZmNhMWE1NzU1NjVkODdlMWE2Yjg4N2ZhODk2YmQiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA1VDAyOjEzOjI5LjQyMTQ0NTEwMVoiLCJjcmVhdGVkX2J5IjoiQVJHIENPTlNPTEVfVkVSU0lPTj00ZjA2ZTE0ZmZjYTEyYTljMjUwZDBlODE0ZWM1YjdmNzUzZTdmOTM1IiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMjoxMzoyOS40MjE0NDUxMDFaIiwiY3JlYXRlZF9ieSI6IkFSRyBERUJVR19UT09MU19WRVJTSU9OPTNlYzFkMmU3ZGFlMGMzZWE1OGIyOWVjZGU4MGQwNDI2OGVlMjZmNmQiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA1VDAyOjEzOjI5LjQyMTQ0NTEwMVoiLCJjcmVhdGVkX2J5IjoiQVJHIENPTlNPTEVfUExVU19XRUJfVkVSU0lPTj1jYjEyMGVhZThhZmQ3OGMxMjBhZmE4Y2VjNTc5MmYwODlhZDA1ZjlmIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMjoxMzoyOS40MjE0NDUxMDFaIiwiY3JlYXRlZF9ieSI6IkFSRyBCRV9DT05GSUdfRU5WPXByb2R1Y3Rpb24iLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA1VDAyOjEzOjI5LjQyMTQ0NTEwMVoiLCJjcmVhdGVkX2J5IjoiTEFCRUwgbWFpbnRhaW5lcj1Db25kdWt0b3IgXHUwMDNjc3VwcG9ydEBjb25kdWt0b3IuaW9cdTAwM2Ugb3JnLm9wZW5jb250YWluZXJzLmltYWdlLnRpdGxlPUNvbmR1a3RvciBDb25zb2xlIG9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5kZXNjcmlwdGlvbj1TdHJlYW1saW5lIEFwYWNoZSBLYWZrYSB3aXRoIENvbmR1a3Rvci4gb3JnLm9wZW5jb250YWluZXJzLmltYWdlLmF1dGhvcnM9Q29uZHVrdG9yIFx1MDAzY3N1cHBvcnRAY29uZHVrdG9yLmlvXHUwMDNlIG9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5kb2N1bWVudGF0aW9uPWh0dHBzOi8vZG9jcy5jb25kdWt0b3IuaW8vcGxhdGZvcm0gb3JnLm9wZW5jb250YWluZXJzLmltYWdlLnZlbmRvcj1Db25kdWt0b3IuaW8gb3JnLm9wZW5jb250YWluZXJzLmltYWdlLnVybD1odHRwczovL2h1Yi5kb2NrZXIuY29tL3IvY29uZHVrdG9yL2NvbmR1a3Rvci1jb25zb2xlIG9yZy5vcGVuY29udGFpbmVycy5pbWFnZS52ZXJzaW9uPW1haW4iLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA1VDAyOjEzOjI5LjQyMTQ0NTEwMVoiLCJjcmVhdGVkX2J5IjoiQ09QWSAtLWNob3duPTA6MCAtLWNobW9kPTc1NSBmcy8wMS1wcmVidWlsZCAvICMgYnVpbGRraXQiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCJ9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDVUMDI6MTM6MjkuNDgzMjI1NzE3WiIsImNyZWF0ZWRfYnkiOiJDT1BZIC0tY2hvd249MDowIC0tY2htb2Q9NzU1IGZzLzAyLWNvbnRhaW5lciAvICMgYnVpbGRraXQiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCJ9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDVUMDI6MTM6MzEuMjM4OTY0MDY2WiIsImNyZWF0ZWRfYnkiOiJDT1BZIC8gLyAjIGJ1aWxka2l0IiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA1VDAyOjEzOjMxLjUwMzY5NTEzMloiLCJjcmVhdGVkX2J5IjoiUlVOIHw2IFBMQVRGT1JNX1ZFUlNJT049bWFpbiBQTEFURk9STV9TSEExPTE0ZDY2NDAwOWFkZmNhMWE1NzU1NjVkODdlMWE2Yjg4N2ZhODk2YmQgQ09OU09MRV9WRVJTSU9OPTRmMDZlMTRmZmNhMTJhOWMyNTBkMGU4MTRlYzViN2Y3NTNlN2Y5MzUgREVCVUdfVE9PTFNfVkVSU0lPTj0zZWMxZDJlN2RhZTBjM2VhNThiMjllY2RlODBkMDQyNjhlZTI2ZjZkIENPTlNPTEVfUExVU19XRUJfVkVSU0lPTj1jYjEyMGVhZThhZmQ3OGMxMjBhZmE4Y2VjNTc5MmYwODlhZDA1ZjlmIEJFX0NPTkZJR19FTlY9cHJvZHVjdGlvbiAvYmluL3NoIC1jIG1rZGlyIC1wIC92YXIvY29uZHVrdG9yIFx1MDAyNlx1MDAyNiBjaG1vZCA3NzcgL3Zhci9jb25kdWt0b3IgXHUwMDI2XHUwMDI2ICAgICBjaG1vZCA2NDQgL2V0Yy9iYXNoLmJhc2hyYyAgICAgICAgICAgICAgIC9ldGMvcHJvZmlsZS5kL2NvbmR1a3Rvci5zaCAgICAgICAgICAgICAgIC9vcHQvY29uZHVrdG9yL0JBTk5FUi50eHQgIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMjoxMzozMS42ODY0OTQ2NVoiLCJjcmVhdGVkX2J5IjoiQ09QWSAvIC8gIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMjoxMzozMS45MDIxMjYyMDRaIiwiY3JlYXRlZF9ieSI6IkNPUFkgLyAvICMgYnVpbGRraXQiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCJ9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDVUMDI6MTM6MzEuOTAyMTI2MjA0WiIsImNyZWF0ZWRfYnkiOiJFTlYgTU9EVUxFPWNkay1wbGF0Zm9ybSBQQVRIPS91c3IvbGliL2p2bS9qYXZhLTI1LW9wZW5qZGsvYmluOi9vcHQvY29uZHVrdG9yL2Jpbjovb3B0L2NvbmR1a3Rvci9zY3JpcHRzOi9vcHQvY29uc29sZS9iaW46L3Vzci9saWIvanZtL2phdmEtMjUtb3Blbmpkay9iaW46L3Vzci9zYmluOi9zYmluOi91c3IvYmluOi9iaW4gUExBVEZPUk1fVkVSU0lPTj1tYWluIFBMQVRGT1JNX1NIQTE9MTRkNjY0MDA5YWRmY2ExYTU3NTU2NWQ4N2UxYTZiODg3ZmE4OTZiZCBERUJVR19UT09MU19WRVJTSU9OPTNlYzFkMmU3ZGFlMGMzZWE1OGIyOWVjZGU4MGQwNDI2OGVlMjZmNmQgQ09OU09MRV9WRVJTSU9OPTRmMDZlMTRmZmNhMTJhOWMyNTBkMGU4MTRlYzViN2Y3NTNlN2Y5MzUgQ09OU09MRV9QTFVTX1dFQl9WRVJTSU9OPWNiMTIwZWFlOGFmZDc4YzEyMGFmYThjZWM1NzkyZjA4OWFkMDVmOWYgQkVfQ09ORklHX0VOVj1wcm9kdWN0aW9uIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMjoxMzozMS45MDIxMjYyMDRaIiwiY3JlYXRlZF9ieSI6IlVTRVIgMTAwMDEiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA1VDAyOjEzOjMxLjkwMjEyNjIwNFoiLCJjcmVhdGVkX2J5IjoiVk9MVU1FIFsvdmFyL2NvbmR1a3RvciAvdG1wXSIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDVUMDI6MTM6MzEuOTAyMTI2MjA0WiIsImNyZWF0ZWRfYnkiOiJFWFBPU0UgWzgwODAvdGNwXSIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDVUMDI6MTM6MzEuOTAyMTI2MjA0WiIsImNyZWF0ZWRfYnkiOiJIRUFMVEhDSEVDSyBcdTAwMjZ7W1wiQ01ELVNIRUxMXCIgXCIvb3B0L2NvbmR1a3Rvci9zY3JpcHRzL2hlYWx0aGNoZWNrLnNoXCJdIFwiNXNcIiBcIjVzXCIgXCIzMHNcIiBcIjBzXCIgJ1xcbid9IiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMjoxMzozMS44ODQ1MDAzWiIsImNyZWF0ZWRfYnkiOiJDT1BZIC0tY2hvd249MDowIC0tY2htb2Q9NzU1IC4vcGxhdGZvcm0tY2xpL3g4Nl82NC11bmtub3duLWxpbnV4LWdudS9wbGF0Zm9ybS1lbnRyeXBvaW50IC9vcHQvY29uZHVrdG9yL2Jpbi8gIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNVQwMjoxMzozMS44ODQ1MDAzWiIsImNyZWF0ZWRfYnkiOiJDTUQgW1wiL29wdC9jb25kdWt0b3Ivc2NyaXB0cy9ydW4uc2hcIl0iLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfV0sIm9zIjoibGludXgiLCJyb290ZnMiOnsidHlwZSI6ImxheWVycyIsImRpZmZfaWRzIjpbInNoYTI1NjplNGYxYjgxOTQ5YzkyYWFkOTE3MDQzNTQ4YzJmYzVjZGM4MWY2YzUzYTg2ODgwNzAxNjU2ODNkY2Q4ZGI3MjE2Iiwic2hhMjU2OmQ1MTNhYjdiMjBhNzZlN2YzMWIxNzJmMjdlN2EyNDQyZGY5MjZmMjgzZTExMzE0ZmY1MTEwZjMxNzE1NzlhZDciLCJzaGEyNTY6ZmRiODM5YTdhNDg5YzA5MjljYjI1YWEwZThiYjNlN2VkZDZkNTBmYzQ4YjAwODBlNjJjMGFkZTMzNmRjZjk2ZSIsInNoYTI1Njo0NjdmMWNiODExYThkNTZjOTY4YTgyYTg4MTMxOWUyMjI0MDg4MGVjOWYyZjM0NzRmOWNjOTA5MTg1MTJlNjBhIiwic2hhMjU2OmQ2NGY0YWU2MTEyZjdlYzI1ZTQyMDM1MzcwYWZjYmQzNzY3MzI1OGJhZmU2ZTZlNTM1YzlmYmUxNjIyZWQ2ZGEiLCJzaGEyNTY6MDhhYzk0NjVjMGFkMGY3MjQ3OThmYzlhZjQ5NmM1ZDQxNGE4ODQwNGI1NGEwNTAzMGY5N2M2NWRlMDI4YjQzYSIsInNoYTI1NjphOGYyOWQwMTY4ODkwYmFkNzdkZGUzMTBiYmQ1YjMwODgxYzNkZmYxMGEwYzkyZjU0NjczZDljNTkxYjllYzIyIiwic2hhMjU2OjFmYTgyMTUxMjQzNWNjNTk1ZjgzZDAxYjMzYTZkMmJjZGM4MmM4ZDM5NDg0NjM3YWU1NTkzMzBhNmE4YzE5MjMiXX19",
+        "manifest": "eyJzY2hlbWFWZXJzaW9uIjoyLCJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmRpc3RyaWJ1dGlvbi5tYW5pZmVzdC52Mitqc29uIiwiY29uZmlnIjp7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuY29udGFpbmVyLmltYWdlLnYxK2pzb24iLCJzaXplIjo3MDU3LCJkaWdlc3QiOiJzaGEyNTY6YzUzNmRlYWY4Y2I0YmRlNjY1OTE4Nzc3MTgwNDE3Yjk1MzRiODEwNjVlYjYwOWU4YWI5NzViNGU4YjVhN2JkYSJ9LCJsYXllcnMiOlt7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjoxMDEyNTQwNjksImRpZ2VzdCI6InNoYTI1Njo5N2U0N2NmODUxMTNkYjMyOGFhYzNhY2NhMmM0MjFkYzAyOTdhN2Q4YTkzNzNjNTRjMTdmYjUwNGNkZDIyYmI1In0seyJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwic2l6ZSI6NjY3NSwiZGlnZXN0Ijoic2hhMjU2OjNlMGFlZWY4OWUzMjZiM2VmNTQ5Mzg4MWQ0OWQyYWQ2YTE0YTQ3MmFiMWFkNTg4MWVkMjE0N2MzOWY0ZTBmZGYifSx7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjo3MjU1LCJkaWdlc3QiOiJzaGEyNTY6YzdiMzlmMjk2MjIzOWU1NDBhNDU4MjI0ODY4NTU2ZDI0NjdjZDAyZTVmN2YyZjVmNzBhZDczOTQ1M2QyNmM4YiJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjI1OTIxMjkzNSwiZGlnZXN0Ijoic2hhMjU2OjQ2N2YxY2I4MTFhOGQ1NmM5NjhhODJhODgxMzE5ZTIyMjQwODgwZWM5ZjJmMzQ3NGY5Y2M5MDkxODUxMmU2MGEifSx7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjoxNDY5LCJkaWdlc3QiOiJzaGEyNTY6ZDczNzNkNDI4NWY5MWM0NWMxYjBmN2Y0ZjMzOWE2NWZmYTkyN2RiMGViZjFjNzkzNjE5ZjUzNzZhNzYyMTRlZiJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjEwNTEzMTIwLCJkaWdlc3QiOiJzaGEyNTY6MDhhYzk0NjVjMGFkMGY3MjQ3OThmYzlhZjQ5NmM1ZDQxNGE4ODQwNGI1NGEwNTAzMGY5N2M2NWRlMDI4YjQzYSJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjg1NjE4MDMxLCJkaWdlc3QiOiJzaGEyNTY6YThmMjlkMDE2ODg5MGJhZDc3ZGRlMzEwYmJkNWIzMDg4MWMzZGZmMTBhMGM5MmY1NDY3M2Q5YzU5MWI5ZWMyMiJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjMwNjUwMjgsImRpZ2VzdCI6InNoYTI1NjpmZWY0NGQzNmYwMWQxMDI5NzJhMzBkMDYwMjUxZDQ4NTQyYjBlNDg5YmMxZjI4N2VmYmRiYWNkODIwYzE0OWJjIn1dfQ==",
+        "config": "eyJhcmNoaXRlY3R1cmUiOiJhbWQ2NCIsImF1dGhvciI6ImdpdGh1Yi5jb20vY2hhaW5ndWFyZC1kZXYvYXBrbyIsImNvbmZpZyI6eyJVc2VyIjoiMTAwMDEiLCJFeHBvc2VkUG9ydHMiOnsiODA4MC90Y3AiOnt9fSwiRW52IjpbIkpBVkFfSE9NRT0vdXNyL2xpYi9qdm0vamF2YS0yNS1vcGVuamRrIiwiTEFORz1DLlVURi04IiwiUEFUSD0vdXNyL2xpYi9qdm0vamF2YS0yNS1vcGVuamRrL2Jpbjovb3B0L2NvbmR1a3Rvci9iaW46L29wdC9jb25kdWt0b3Ivc2NyaXB0czovb3B0L2NvbnNvbGUvYmluOi91c3IvbGliL2p2bS9qYXZhLTI1LW9wZW5qZGsvYmluOi91c3Ivc2Jpbjovc2JpbjovdXNyL2JpbjovYmluIiwiU1NMX0NFUlRfRklMRT0vZXRjL3NzbC9jZXJ0cy9jYS1jZXJ0aWZpY2F0ZXMuY3J0IiwiVFo9VVRDIiwiTU9EVUxFPWNkay1wbGF0Zm9ybSIsIlBMQVRGT1JNX1ZFUlNJT049bWFpbiIsIlBMQVRGT1JNX1NIQTE9MTRkNjY0MDA5YWRmY2ExYTU3NTU2NWQ4N2UxYTZiODg3ZmE4OTZiZCIsIkRFQlVHX1RPT0xTX1ZFUlNJT049M2VjMWQyZTdkYWUwYzNlYTU4YjI5ZWNkZTgwZDA0MjY4ZWUyNmY2ZCIsIkNPTlNPTEVfVkVSU0lPTj00ZjA2ZTE0ZmZjYTEyYTljMjUwZDBlODE0ZWM1YjdmNzUzZTdmOTM1IiwiQ09OU09MRV9QTFVTX1dFQl9WRVJTSU9OPWNiMTIwZWFlOGFmZDc4YzEyMGFmYThjZWM1NzkyZjA4OWFkMDVmOWYiLCJCRV9DT05GSUdfRU5WPXByb2R1Y3Rpb24iXSwiQ21kIjpbIi9vcHQvY29uZHVrdG9yL3NjcmlwdHMvcnVuLnNoIl0sIlZvbHVtZXMiOnsiL3RtcCI6e30sIi92YXIvY29uZHVrdG9yIjp7fX0sIkxhYmVscyI6eyJtYWludGFpbmVyIjoiQ29uZHVrdG9yIFx1MDAzY3N1cHBvcnRAY29uZHVrdG9yLmlvXHUwMDNlIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLmF1dGhvcnMiOiJDb25kdWt0b3IgXHUwMDNjc3VwcG9ydEBjb25kdWt0b3IuaW9cdTAwM2UiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UuY3JlYXRlZCI6IjIwMjYtMTItMDZUMDI6MTU6MjcuOTk4WiIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5kZXNjcmlwdGlvbiI6IlN0cmVhbWxpbmUgQXBhY2hlIEthZmthIHdpdGggQ29uZHVrdG9yIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLmRvY3VtZW50YXRpb24iOiJodHRwczovL2RvY3MuY29uZHVrdG9yLmlvL3BsYXRmb3JtIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLmxpY2Vuc2VzIjoiIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLnJldmlzaW9uIjoiMTRkNjY0MDA5YWRmY2ExYTU3NTU2NWQ4N2UxYTZiODg3ZmE4OTZiZCIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5zb3VyY2UiOiJodHRwczovL2dpdGh1Yi5jb20vY29uZHVrdG9yL3BsYXRmb3JtLWJ1aWxkIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLnRpdGxlIjoiQ29uZHVrdG9yIENvbnNvbGUiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudXJsIjoiaHR0cHM6Ly9odWIuZG9ja2VyLmNvbS9yL2NvbmR1a3Rvci9jb25kdWt0b3ItY29uc29sZSIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS52ZW5kb3IiOiJDb25kdWt0b3IuaW8iLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudmVyc2lvbiI6Im5pZ2h0bHkifSwiQXJnc0VzY2FwZWQiOnRydWUsIkhlYWx0aGNoZWNrIjp7IlRlc3QiOlsiQ01ELVNIRUxMIiwiL29wdC9jb25kdWt0b3Ivc2NyaXB0cy9oZWFsdGhjaGVjay5zaCJdLCJJbnRlcnZhbCI6NTAwMDAwMDAwMCwiVGltZW91dCI6NTAwMDAwMDAwMCwiU3RhcnRQZXJpb2QiOjMwMDAwMDAwMDAwLCJSZXRyaWVzIjoxMH19LCJjcmVhdGVkIjoiMjAyNi0xMi0wNlQwMjoxNDowMC44ODA5MjIzNDlaIiwiaGlzdG9yeSI6W3siY3JlYXRlZCI6IjIwMjYtMTItMDRUMjI6MDA6NDhaIiwiY3JlYXRlZF9ieSI6ImFwa28iLCJhdXRob3IiOiJhcGtvIiwiY29tbWVudCI6IkNvbmR1a3RvciBKUkUtMjUgYmFzZSBpbWFnZSAoV29sZmkvYXBrbykgYnkgQ29uZHVrdG9yIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNlQwMjoxMzo1OC43NzY5MDgzMDRaIiwiY3JlYXRlZF9ieSI6IkFSRyBQTEFURk9STV9WRVJTSU9OPW1haW4iLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA2VDAyOjEzOjU4Ljc3NjkwODMwNFoiLCJjcmVhdGVkX2J5IjoiQVJHIFBMQVRGT1JNX1NIQTE9MTRkNjY0MDA5YWRmY2ExYTU3NTU2NWQ4N2UxYTZiODg3ZmE4OTZiZCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDZUMDI6MTM6NTguNzc2OTA4MzA0WiIsImNyZWF0ZWRfYnkiOiJBUkcgQ09OU09MRV9WRVJTSU9OPTRmMDZlMTRmZmNhMTJhOWMyNTBkMGU4MTRlYzViN2Y3NTNlN2Y5MzUiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA2VDAyOjEzOjU4Ljc3NjkwODMwNFoiLCJjcmVhdGVkX2J5IjoiQVJHIERFQlVHX1RPT0xTX1ZFUlNJT049M2VjMWQyZTdkYWUwYzNlYTU4YjI5ZWNkZTgwZDA0MjY4ZWUyNmY2ZCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDZUMDI6MTM6NTguNzc2OTA4MzA0WiIsImNyZWF0ZWRfYnkiOiJBUkcgQ09OU09MRV9QTFVTX1dFQl9WRVJTSU9OPWNiMTIwZWFlOGFmZDc4YzEyMGFmYThjZWM1NzkyZjA4OWFkMDVmOWYiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA2VDAyOjEzOjU4Ljc3NjkwODMwNFoiLCJjcmVhdGVkX2J5IjoiQVJHIEJFX0NPTkZJR19FTlY9cHJvZHVjdGlvbiIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDZUMDI6MTM6NTguNzc2OTA4MzA0WiIsImNyZWF0ZWRfYnkiOiJMQUJFTCBtYWludGFpbmVyPUNvbmR1a3RvciBcdTAwM2NzdXBwb3J0QGNvbmR1a3Rvci5pb1x1MDAzZSBvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudGl0bGU9Q29uZHVrdG9yIENvbnNvbGUgb3JnLm9wZW5jb250YWluZXJzLmltYWdlLmRlc2NyaXB0aW9uPVN0cmVhbWxpbmUgQXBhY2hlIEthZmthIHdpdGggQ29uZHVrdG9yLiBvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UuYXV0aG9ycz1Db25kdWt0b3IgXHUwMDNjc3VwcG9ydEBjb25kdWt0b3IuaW9cdTAwM2Ugb3JnLm9wZW5jb250YWluZXJzLmltYWdlLmRvY3VtZW50YXRpb249aHR0cHM6Ly9kb2NzLmNvbmR1a3Rvci5pby9wbGF0Zm9ybSBvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudmVuZG9yPUNvbmR1a3Rvci5pbyBvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudXJsPWh0dHBzOi8vaHViLmRvY2tlci5jb20vci9jb25kdWt0b3IvY29uZHVrdG9yLWNvbnNvbGUgb3JnLm9wZW5jb250YWluZXJzLmltYWdlLnZlcnNpb249bWFpbiIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDZUMDI6MTM6NTguNzc2OTA4MzA0WiIsImNyZWF0ZWRfYnkiOiJDT1BZIC0tY2hvd249MDowIC0tY2htb2Q9NzU1IGZzLzAxLXByZWJ1aWxkIC8gIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNlQwMjoxMzo1OC44MjQxMDA1NjhaIiwiY3JlYXRlZF9ieSI6IkNPUFkgLS1jaG93bj0wOjAgLS1jaG1vZD03NTUgZnMvMDItY29udGFpbmVyIC8gIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNlQwMjoxNDowMC4zNTAzNzE4MDFaIiwiY3JlYXRlZF9ieSI6IkNPUFkgLyAvICMgYnVpbGRraXQiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCJ9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDZUMDI6MTQ6MDAuNDYwMTMyOTE0WiIsImNyZWF0ZWRfYnkiOiJSVU4gfDYgUExBVEZPUk1fVkVSU0lPTj1tYWluIFBMQVRGT1JNX1NIQTE9MTRkNjY0MDA5YWRmY2ExYTU3NTU2NWQ4N2UxYTZiODg3ZmE4OTZiZCBDT05TT0xFX1ZFUlNJT049NGYwNmUxNGZmY2ExMmE5YzI1MGQwZTgxNGVjNWI3Zjc1M2U3ZjkzNSBERUJVR19UT09MU19WRVJTSU9OPTNlYzFkMmU3ZGFlMGMzZWE1OGIyOWVjZGU4MGQwNDI2OGVlMjZmNmQgQ09OU09MRV9QTFVTX1dFQl9WRVJTSU9OPWNiMTIwZWFlOGFmZDc4YzEyMGFmYThjZWM1NzkyZjA4OWFkMDVmOWYgQkVfQ09ORklHX0VOVj1wcm9kdWN0aW9uIC9iaW4vc2ggLWMgbWtkaXIgLXAgL3Zhci9jb25kdWt0b3IgXHUwMDI2XHUwMDI2IGNobW9kIDc3NyAvdmFyL2NvbmR1a3RvciBcdTAwMjZcdTAwMjYgICAgIGNobW9kIDY0NCAvZXRjL2Jhc2guYmFzaHJjICAgICAgICAgICAgICAgL2V0Yy9wcm9maWxlLmQvY29uZHVrdG9yLnNoICAgICAgICAgICAgICAgL29wdC9jb25kdWt0b3IvQkFOTkVSLnR4dCAjIGJ1aWxka2l0IiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA2VDAyOjE0OjAwLjU3MjIwOTM2MloiLCJjcmVhdGVkX2J5IjoiQ09QWSAvIC8gIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNlQwMjoxNDowMC43OTQ2NTEwOVoiLCJjcmVhdGVkX2J5IjoiQ09QWSAvIC8gIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNlQwMjoxNDowMC43OTQ2NTEwOVoiLCJjcmVhdGVkX2J5IjoiRU5WIE1PRFVMRT1jZGstcGxhdGZvcm0gUEFUSD0vdXNyL2xpYi9qdm0vamF2YS0yNS1vcGVuamRrL2Jpbjovb3B0L2NvbmR1a3Rvci9iaW46L29wdC9jb25kdWt0b3Ivc2NyaXB0czovb3B0L2NvbnNvbGUvYmluOi91c3IvbGliL2p2bS9qYXZhLTI1LW9wZW5qZGsvYmluOi91c3Ivc2Jpbjovc2JpbjovdXNyL2JpbjovYmluIFBMQVRGT1JNX1ZFUlNJT049bWFpbiBQTEFURk9STV9TSEExPTE0ZDY2NDAwOWFkZmNhMWE1NzU1NjVkODdlMWE2Yjg4N2ZhODk2YmQgREVCVUdfVE9PTFNfVkVSU0lPTj0zZWMxZDJlN2RhZTBjM2VhNThiMjllY2RlODBkMDQyNjhlZTI2ZjZkIENPTlNPTEVfVkVSU0lPTj00ZjA2ZTE0ZmZjYTEyYTljMjUwZDBlODE0ZWM1YjdmNzUzZTdmOTM1IENPTlNPTEVfUExVU19XRUJfVkVSU0lPTj1jYjEyMGVhZThhZmQ3OGMxMjBhZmE4Y2VjNTc5MmYwODlhZDA1ZjlmIEJFX0NPTkZJR19FTlY9cHJvZHVjdGlvbiIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDZUMDI6MTQ6MDAuNzk0NjUxMDlaIiwiY3JlYXRlZF9ieSI6IlVTRVIgMTAwMDEiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA2VDAyOjE0OjAwLjc5NDY1MTA5WiIsImNyZWF0ZWRfYnkiOiJWT0xVTUUgWy92YXIvY29uZHVrdG9yIC90bXBdIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNlQwMjoxNDowMC43OTQ2NTEwOVoiLCJjcmVhdGVkX2J5IjoiRVhQT1NFIFs4MDgwL3RjcF0iLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA2VDAyOjE0OjAwLjc5NDY1MTA5WiIsImNyZWF0ZWRfYnkiOiJIRUFMVEhDSEVDSyBcdTAwMjZ7W1wiQ01ELVNIRUxMXCIgXCIvb3B0L2NvbmR1a3Rvci9zY3JpcHRzL2hlYWx0aGNoZWNrLnNoXCJdIFwiNXNcIiBcIjVzXCIgXCIzMHNcIiBcIjBzXCIgJ1xcbid9IiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNlQwMjoxNDowMC44ODA5MjIzNDlaIiwiY3JlYXRlZF9ieSI6IkNPUFkgLS1jaG93bj0wOjAgLS1jaG1vZD03NTUgLi9wbGF0Zm9ybS1jbGkveDg2XzY0LXVua25vd24tbGludXgtZ251L3BsYXRmb3JtLWVudHJ5cG9pbnQgL29wdC9jb25kdWt0b3IvYmluLyAjIGJ1aWxka2l0IiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA2VDAyOjE0OjAwLjg4MDkyMjM0OVoiLCJjcmVhdGVkX2J5IjoiQ01EIFtcIi9vcHQvY29uZHVrdG9yL3NjcmlwdHMvcnVuLnNoXCJdIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX1dLCJvcyI6ImxpbnV4Iiwicm9vdGZzIjp7InR5cGUiOiJsYXllcnMiLCJkaWZmX2lkcyI6WyJzaGEyNTY6OTdlNDdjZjg1MTEzZGIzMjhhYWMzYWNjYTJjNDIxZGMwMjk3YTdkOGE5MzczYzU0YzE3ZmI1MDRjZGQyMmJiNSIsInNoYTI1NjozZTBhZWVmODllMzI2YjNlZjU0OTM4ODFkNDlkMmFkNmExNGE0NzJhYjFhZDU4ODFlZDIxNDdjMzlmNGUwZmRmIiwic2hhMjU2OmM3YjM5ZjI5NjIyMzllNTQwYTQ1ODIyNDg2ODU1NmQyNDY3Y2QwMmU1ZjdmMmY1ZjcwYWQ3Mzk0NTNkMjZjOGIiLCJzaGEyNTY6NDY3ZjFjYjgxMWE4ZDU2Yzk2OGE4MmE4ODEzMTllMjIyNDA4ODBlYzlmMmYzNDc0ZjljYzkwOTE4NTEyZTYwYSIsInNoYTI1NjpkNzM3M2Q0Mjg1ZjkxYzQ1YzFiMGY3ZjRmMzM5YTY1ZmZhOTI3ZGIwZWJmMWM3OTM2MTlmNTM3NmE3NjIxNGVmIiwic2hhMjU2OjA4YWM5NDY1YzBhZDBmNzI0Nzk4ZmM5YWY0OTZjNWQ0MTRhODg0MDRiNTRhMDUwMzBmOTdjNjVkZTAyOGI0M2EiLCJzaGEyNTY6YThmMjlkMDE2ODg5MGJhZDc3ZGRlMzEwYmJkNWIzMDg4MWMzZGZmMTBhMGM5MmY1NDY3M2Q5YzU5MWI5ZWMyMiIsInNoYTI1NjpmZWY0NGQzNmYwMWQxMDI5NzJhMzBkMDYwMjUxZDQ4NTQyYjBlNDg5YmMxZjI4N2VmYmRiYWNkODIwYzE0OWJjIl19fQ==",
         "repoDigests": [
-          "conduktor/conduktor-console@sha256:9dace4cbef9ee93d0f33dc280ac8e55bdb3aa3c50fe179c8b90216d00d225601"
+          "conduktor/conduktor-console@sha256:5795fc22ceeb59687f5fa3b7c4c1f4845454d5faa5f909e45141020329b0fcd8"
         ],
         "architecture": "amd64",
         "os": "linux",
         "labels": {
           "maintainer": "Conduktor <support@conduktor.io>",
           "org.opencontainers.image.authors": "Conduktor <support@conduktor.io>",
-          "org.opencontainers.image.created": "2026-12-05T02:14:51.198Z",
+          "org.opencontainers.image.created": "2026-12-06T02:15:27.998Z",
           "org.opencontainers.image.description": "Streamline Apache Kafka with Conduktor",
           "org.opencontainers.image.documentation": "https://docs.conduktor.io/platform",
           "org.opencontainers.image.licenses": "",
@@ -15974,7 +15895,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.tkpnAO49ih/grype.json",
+        "file": "/tmp/tmp.BDFJ2IbNrX/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -16287,7 +16208,7 @@
           }
         }
       },
-      "timestamp": "2026-12-05T18:08:37.831431806Z"
+      "timestamp": "2026-12-06T03:09:03.638601651Z"
     }
   }
 }

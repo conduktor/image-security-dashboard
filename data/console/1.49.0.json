@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-05T18:08:07Z",
+  "scanned_at": "2026-12-06T03:08:38Z",
   "image": "docker.io/conduktor/conduktor-console:1.49.0",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a24763-13a6-7a30-b84d-6a3ec95b0723",
-    "CreatedAt": "2026-12-05T18:06:45.158668905Z",
+    "ReportID": "01a24952-1e16-713b-921c-38b680dbb5c0",
+    "CreatedAt": "2026-12-06T03:07:28.150082097Z",
     "ArtifactID": "sha256:87aa7a4f5588c5ff1dfcd5a5ef0c615a21bcf4c5fc74ecd4b8f58b6683837318",
     "ArtifactName": "docker.io/conduktor/conduktor-console:1.49.0",
     "ArtifactType": "container_image",
@@ -7059,12 +7059,14 @@
               "CWE-126"
             ],
             "VendorSeverity": {
+              "azure": 2,
               "ubuntu": 2
             },
             "References": [
               "https://github.com/libexpat/libexpat",
               "https://github.com/libexpat/libexpat/blob/a70841d9ffa64ddde29ab824ed6305035ebe4c47/expat/lib/xmltok.c#L1274-L1322",
               "https://github.com/libexpat/libexpat/pull/1492",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-124317",
               "https://ubuntu.com/security/notices/USN-9196-1",
               "https://www.cve.org/CVERecord?id=CVE-2026-124317",
               "https://www.vulncheck.com/advisories/libexpat-through-2.10.0-out-of-bounds-read-via-unknown-toutf8-and-unknown-toutf16"
@@ -7101,6 +7103,7 @@
               "CWE-59"
             ],
             "VendorSeverity": {
+              "azure": 2,
               "redhat": 2,
               "ubuntu": 2
             },
@@ -44098,7 +44101,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.ZOeJnob9mr/grype.json",
+        "file": "/tmp/tmp.5GHkr43X9s/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -44411,7 +44414,7 @@
           }
         }
       },
-      "timestamp": "2026-12-05T18:08:07.807067084Z"
+      "timestamp": "2026-12-06T03:08:38.761913443Z"
     }
   }
 }
