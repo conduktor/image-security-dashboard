@@ -1,14 +1,14 @@
 {
-  "scanned_at": "2026-12-06T18:08:07Z",
+  "scanned_at": "2026-12-07T03:09:19Z",
   "image": "docker.io/conduktor/conduktor-console-cortex:nightly",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a24c8a-701a-76c1-bd17-74b235ee6bf7",
-    "CreatedAt": "2026-12-06T18:07:50.810444549Z",
-    "ArtifactID": "sha256:bd4498f31513e1e8f5e922582f0f73e6a0c2a9a228c760e69b9a6742cf6f991a",
+    "ReportID": "01a24e7a-00f0-7484-828c-d6fc50d20068",
+    "CreatedAt": "2026-12-07T03:09:08.208298557Z",
+    "ArtifactID": "sha256:7a2da35550f4b5853342c570c1928e914f0add896cc8295556b3e0c3b0cd9d46",
     "ArtifactName": "docker.io/conduktor/conduktor-console-cortex:nightly",
     "ArtifactType": "container_image",
     "Metadata": {
@@ -17,25 +17,25 @@
         "Family": "wolfi",
         "Name": "20230201"
       },
-      "ImageID": "sha256:ba260c163fb38bf34afe28ca4055ba44338e0aade5f3ae3f12ceed99280c51cc",
+      "ImageID": "sha256:cfbf5a27e397a9022f8ea4369d9771bfa7dbb1eb6742f43d6d852e9c0fd79674",
       "DiffIDs": [
         "sha256:f20efffed562f95ce5479eb48c0c1e2ac2ab540c7a98df18ebb8728d91404f55",
-        "sha256:a87ac459eee8fd6b946d83230d78a04c2505f052610b26b1d42e29d61b863bc1",
-        "sha256:460333f1919a6e5d63230499914c49d64b2725118adf101fe8b38c4f31764578",
-        "sha256:fbda7a7dd1b8f54fd254cc38786f090fa6d2cef7344f27fead1492a205a28bff",
-        "sha256:21772b0443f1c74f41052e4ab220cf4716f91851e66850da55763a54f6d178de"
+        "sha256:44c07ad76ecaec18edbae093bd6535bd25a9e56a29bd1fe71878cdcfe81ed7db",
+        "sha256:dde3247c559574844ba5e5b55882ac32bf9047fd54ad3256b8b8006b3e2803fe",
+        "sha256:67be3188e1ea6fd4fae0ae96dee49150db5b489582f8a92dd65880a06f6df673",
+        "sha256:7990c90e73f9eafaa43bbf374157237470a520280d61bf63934dc2e7199145b0"
       ],
       "RepoTags": [
         "conduktor/conduktor-console-cortex:nightly"
       ],
       "RepoDigests": [
-        "conduktor/conduktor-console-cortex@sha256:8a2d305f7194ca7dc2392ae71be936cafe9db0e9bca44e3a78370baac92a0c16"
+        "conduktor/conduktor-console-cortex@sha256:9ab56ab85a08f11c9293d37c1304cc4a5acf8a35fcbb126f694397b80423861f"
       ],
       "Reference": "conduktor/conduktor-console-cortex:nightly",
       "ImageConfig": {
         "architecture": "amd64",
         "author": "github.com/chainguard-dev/apko",
-        "created": "2026-12-06T02:15:37.125654275Z",
+        "created": "2026-12-07T02:13:43.805455234Z",
         "history": [
           {
             "author": "apko",
@@ -44,81 +44,81 @@
             "comment": "Conduktor monitoring base image (Wolfi/apko) by Conduktor"
           },
           {
-            "created": "2026-12-06T02:15:36.917365222Z",
+            "created": "2026-12-07T02:13:43.561246582Z",
             "created_by": "ARG PLATFORM_VERSION=main",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-06T02:15:36.917365222Z",
+            "created": "2026-12-07T02:13:43.561246582Z",
             "created_by": "ARG PLATFORM_SHA1=14d664009adfca1a575565d87e1a6b887fa896bd",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-06T02:15:36.917365222Z",
+            "created": "2026-12-07T02:13:43.561246582Z",
             "created_by": "LABEL maintainer=Conduktor <support@conduktor.io> org.opencontainers.image.title=Conduktor Console Cortex org.opencontainers.image.description=Monitor Apache Kafka with Conduktor. org.opencontainers.image.authors=Conduktor <support@conduktor.io> org.opencontainers.image.documentation=https://docs.conduktor.io org.opencontainers.image.vendor=Conduktor.io org.opencontainers.image.url=https://hub.docker.com/r/conduktor/conduktor-console-cortex org.opencontainers.image.version=main",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-06T02:15:36.917365222Z",
+            "created": "2026-12-07T02:13:43.561246582Z",
             "created_by": "COPY --chown=0:0 --chmod=755 fs/01-prebuild / # buildkit",
             "comment": "buildkit.dockerfile.v0"
           },
           {
-            "created": "2026-12-06T02:15:36.982879349Z",
+            "created": "2026-12-07T02:13:43.626220209Z",
             "created_by": "COPY --chown=0:0 --chmod=755 fs/03-monitoring / # buildkit",
             "comment": "buildkit.dockerfile.v0"
           },
           {
-            "created": "2026-12-06T02:15:37.082948726Z",
+            "created": "2026-12-07T02:13:43.761007449Z",
             "created_by": "RUN |2 PLATFORM_VERSION=main PLATFORM_SHA1=14d664009adfca1a575565d87e1a6b887fa896bd /bin/sh -c mkdir -p /var/conduktor && chmod 777 /var/conduktor &&     chmod 644 /etc/bash.bashrc               /etc/profile.d/conduktor.sh               /etc/supervisor/supervisord.conf               /etc/supervisor/conf.d/*.conf               /opt/conduktor/BANNER.txt # buildkit",
             "comment": "buildkit.dockerfile.v0"
           },
           {
-            "created": "2026-12-06T02:15:37.082948726Z",
+            "created": "2026-12-07T02:13:43.761007449Z",
             "created_by": "ENV MODULE=cdk-platform PATH=/opt/conduktor/bin:/opt/conduktor/scripts:/opt/monitoring/prometheus:/opt/monitoring/api:/opt/monitoring/prometheus:/opt/monitoring/cortex:/usr/sbin:/sbin:/usr/bin:/bin PLATFORM_VERSION=main PLATFORM_SHA1=14d664009adfca1a575565d87e1a6b887fa896bd",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-06T02:15:37.082948726Z",
+            "created": "2026-12-07T02:13:43.761007449Z",
             "created_by": "USER 10001",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-06T02:15:37.082948726Z",
+            "created": "2026-12-07T02:13:43.761007449Z",
             "created_by": "VOLUME [/var/conduktor /tmp]",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-06T02:15:37.082948726Z",
+            "created": "2026-12-07T02:13:43.761007449Z",
             "created_by": "EXPOSE 9090/tcp",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-06T02:15:37.082948726Z",
+            "created": "2026-12-07T02:13:43.761007449Z",
             "created_by": "EXPOSE 9009/tcp",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-06T02:15:37.082948726Z",
+            "created": "2026-12-07T02:13:43.761007449Z",
             "created_by": "HEALTHCHECK {Test:[CMD-SHELL /opt/conduktor/scripts/healthcheck.sh] Interval:5s Timeout:5s StartPeriod:10s StartInterval:0s Retries:5}",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-06T02:15:37.125654275Z",
+            "created": "2026-12-07T02:13:43.805455234Z",
             "created_by": "COPY --chown=0:0 --chmod=755 ./platform-cli/x86_64-unknown-linux-gnu/monitoring-helper /opt/conduktor/bin/ # buildkit",
             "comment": "buildkit.dockerfile.v0"
           },
           {
-            "created": "2026-12-06T02:15:37.125654275Z",
+            "created": "2026-12-07T02:13:43.805455234Z",
             "created_by": "CMD [\"/opt/conduktor/scripts/run.sh\"]",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
@@ -129,10 +129,10 @@
           "type": "layers",
           "diff_ids": [
             "sha256:f20efffed562f95ce5479eb48c0c1e2ac2ab540c7a98df18ebb8728d91404f55",
-            "sha256:a87ac459eee8fd6b946d83230d78a04c2505f052610b26b1d42e29d61b863bc1",
-            "sha256:460333f1919a6e5d63230499914c49d64b2725118adf101fe8b38c4f31764578",
-            "sha256:fbda7a7dd1b8f54fd254cc38786f090fa6d2cef7344f27fead1492a205a28bff",
-            "sha256:21772b0443f1c74f41052e4ab220cf4716f91851e66850da55763a54f6d178de"
+            "sha256:44c07ad76ecaec18edbae093bd6535bd25a9e56a29bd1fe71878cdcfe81ed7db",
+            "sha256:dde3247c559574844ba5e5b55882ac32bf9047fd54ad3256b8b8006b3e2803fe",
+            "sha256:67be3188e1ea6fd4fae0ae96dee49150db5b489582f8a92dd65880a06f6df673",
+            "sha256:7990c90e73f9eafaa43bbf374157237470a520280d61bf63934dc2e7199145b0"
           ]
         },
         "config": {
@@ -162,7 +162,7 @@
           "Labels": {
             "maintainer": "Conduktor <support@conduktor.io>",
             "org.opencontainers.image.authors": "Conduktor <support@conduktor.io>",
-            "org.opencontainers.image.created": "2026-12-06T02:15:27.271Z",
+            "org.opencontainers.image.created": "2026-12-07T02:14:59.241Z",
             "org.opencontainers.image.description": "Cortex storage Conduktor Console monitoring.",
             "org.opencontainers.image.documentation": "https://docs.conduktor.io/platform",
             "org.opencontainers.image.licenses": "",
@@ -193,23 +193,23 @@
         },
         {
           "Size": 35328,
-          "Digest": "sha256:a8c4488dd1ad66763068379062a9df7e45bb7aa778ae33a2d95da38e6996d3f7",
-          "DiffID": "sha256:a87ac459eee8fd6b946d83230d78a04c2505f052610b26b1d42e29d61b863bc1"
+          "Digest": "sha256:6fa1f64064b84ddcadd875affcb5d7f3c5ccff05bb0c58dc47d402800a8eef03",
+          "DiffID": "sha256:44c07ad76ecaec18edbae093bd6535bd25a9e56a29bd1fe71878cdcfe81ed7db"
         },
         {
           "Size": 30208,
-          "Digest": "sha256:b31c1f005487755d123647c3ce58629ab108de02907d710692c4a26a60d98179",
-          "DiffID": "sha256:460333f1919a6e5d63230499914c49d64b2725118adf101fe8b38c4f31764578"
+          "Digest": "sha256:d067ee36c7c69791611e1517fc9d6139d0c92f92cbc54f59e5e6118aade88941",
+          "DiffID": "sha256:dde3247c559574844ba5e5b55882ac32bf9047fd54ad3256b8b8006b3e2803fe"
         },
         {
           "Size": 15872,
-          "Digest": "sha256:27141da478070b23eb2aa16ccdb5e17e12920e58831bb9434a792e1bb7b44b9c",
-          "DiffID": "sha256:fbda7a7dd1b8f54fd254cc38786f090fa6d2cef7344f27fead1492a205a28bff"
+          "Digest": "sha256:f6b01e51f60760c4877e1d582b0520419de15a31a3c5c7be2e4604d6f03a04b5",
+          "DiffID": "sha256:67be3188e1ea6fd4fae0ae96dee49150db5b489582f8a92dd65880a06f6df673"
         },
         {
           "Size": 4458496,
-          "Digest": "sha256:7cc3e6475ca5246f74cb38e7090ccb4429aa5441c2bebda4a7d3ceff54b1f592",
-          "DiffID": "sha256:21772b0443f1c74f41052e4ab220cf4716f91851e66850da55763a54f6d178de"
+          "Digest": "sha256:1c5c70c2d19f03342f8d7a17b7a4924473ce81c6c661f354b616d69729347627",
+          "DiffID": "sha256:7990c90e73f9eafaa43bbf374157237470a520280d61bf63934dc2e7199145b0"
         }
       ]
     },
@@ -15416,7 +15416,7 @@
               "Name": "GitHub Security Advisory Go",
               "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Ago"
             },
-            "Fingerprint": "sha256:fe16eb40e89664bee61fa34eb0e83203f9c258f529fb6e5b42e333ccd88ac9b0",
+            "Fingerprint": "sha256:1543338845634af28fbeb509720711445b77ffd7b4870302cb3c866a8a3e45a9",
             "Title": "Prometheus has Stored XSS via metric names and label values in Prometheus web UI tooltips and metrics explorer",
             "Description": "Prometheus is an open-source monitoring system and time series database. Versions 3.0 through 3.5.1 and 3.6.0 through 3.11.1 have stored cross-site scripting vulnerabilities in multiple components of the Prometheus web UI where metric names and label values are injected into innerHTML without escaping. In both the Mantine UI and old React UI, chart tooltips on the Graph page render metric names containing HTML/JavaScript without sanitization. In the old React UI, the Metric Explorer fuzzy search results use dangerouslySetInnerHTML without escaping, and heatmap cell tooltips interpolate le label values without sanitization. With Prometheus v3.x defaulting to UTF-8 metric and label name validation, characters like <, >, and \" are now valid in metric names and labels. An attacker who can inject metrics via a compromised scrape target, remote write, or OTLP receiver endpoint can execute arbitrary JavaScript in the browser of any Prometheus user who views the metric in the Graph UI, potentially enabling configuration exfiltration, data deletion, or Prometheus shutdown depending on enabled flags. This issue has been fixed in versions 3.5.2 and 3.11.2. If developers are unable to immediately update, the following workarounds are recommended: ensure that the remote write receiver (--web.enable-remote-write-receiver) and the OTLP receiver (--web.enable-otlp-receiver) are not exposed to untrusted sources; verify that all scrape targets are trusted and not under attacker control; avoid enabling admin or mutating API endpoints (e.g., --web.enable-admin-api or --web.enable-lifecycle) in environments where untrusted data may be ingested; and refrain from clicking untrusted links, particularly those containing functions such as label_replace, as they may generate poisoned label names and values.",
             "Severity": "MEDIUM",
@@ -19322,7 +19322,7 @@
               "Name": "GitHub Security Advisory Go",
               "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Ago"
             },
-            "Fingerprint": "sha256:a9b742f9ff6e16345843125d209a3ea1263278f8da6f4b94effa0ae63fb77b82",
+            "Fingerprint": "sha256:a8c6f52fa64da57246fa6b5658854a8741e5355ed52aec3d78707b51b3c46060",
             "Title": "Prometheus has Stored XSS via metric names and label values in Prometheus web UI tooltips and metrics explorer",
             "Description": "Prometheus is an open-source monitoring system and time series database. Versions 3.0 through 3.5.1 and 3.6.0 through 3.11.1 have stored cross-site scripting vulnerabilities in multiple components of the Prometheus web UI where metric names and label values are injected into innerHTML without escaping. In both the Mantine UI and old React UI, chart tooltips on the Graph page render metric names containing HTML/JavaScript without sanitization. In the old React UI, the Metric Explorer fuzzy search results use dangerouslySetInnerHTML without escaping, and heatmap cell tooltips interpolate le label values without sanitization. With Prometheus v3.x defaulting to UTF-8 metric and label name validation, characters like <, >, and \" are now valid in metric names and labels. An attacker who can inject metrics via a compromised scrape target, remote write, or OTLP receiver endpoint can execute arbitrary JavaScript in the browser of any Prometheus user who views the metric in the Graph UI, potentially enabling configuration exfiltration, data deletion, or Prometheus shutdown depending on enabled flags. This issue has been fixed in versions 3.5.2 and 3.11.2. If developers are unable to immediately update, the following workarounds are recommended: ensure that the remote write receiver (--web.enable-remote-write-receiver) and the OTLP receiver (--web.enable-otlp-receiver) are not exposed to untrusted sources; verify that all scrape targets are trusted and not under attacker control; avoid enabling admin or mutating API endpoints (e.g., --web.enable-admin-api or --web.enable-lifecycle) in environments where untrusted data may be ingested; and refrain from clicking untrusted links, particularly those containing functions such as label_replace, as they may generate poisoned label names and values.",
             "Severity": "MEDIUM",
@@ -20854,8 +20854,8 @@
       "type": "image",
       "target": {
         "userInput": "docker.io/conduktor/conduktor-console-cortex:nightly",
-        "imageID": "sha256:ba260c163fb38bf34afe28ca4055ba44338e0aade5f3ae3f12ceed99280c51cc",
-        "manifestDigest": "sha256:3877895b9e2f54267d72a83c68a107abcd800deaf9c643e2bf2b5b9bea03ac40",
+        "imageID": "sha256:cfbf5a27e397a9022f8ea4369d9771bfa7dbb1eb6742f43d6d852e9c0fd79674",
+        "manifestDigest": "sha256:e5cdedf35430804270d394f47cf3cccdd27d48a01b5eed75fae76d4d0d08323c",
         "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
         "tags": [
           "conduktor/conduktor-console-cortex:nightly"
@@ -20869,36 +20869,36 @@
           },
           {
             "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
-            "digest": "sha256:a87ac459eee8fd6b946d83230d78a04c2505f052610b26b1d42e29d61b863bc1",
+            "digest": "sha256:44c07ad76ecaec18edbae093bd6535bd25a9e56a29bd1fe71878cdcfe81ed7db",
             "size": 28402
           },
           {
             "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
-            "digest": "sha256:460333f1919a6e5d63230499914c49d64b2725118adf101fe8b38c4f31764578",
+            "digest": "sha256:dde3247c559574844ba5e5b55882ac32bf9047fd54ad3256b8b8006b3e2803fe",
             "size": 16886
           },
           {
             "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
-            "digest": "sha256:fbda7a7dd1b8f54fd254cc38786f090fa6d2cef7344f27fead1492a205a28bff",
+            "digest": "sha256:67be3188e1ea6fd4fae0ae96dee49150db5b489582f8a92dd65880a06f6df673",
             "size": 5712
           },
           {
             "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
-            "digest": "sha256:21772b0443f1c74f41052e4ab220cf4716f91851e66850da55763a54f6d178de",
+            "digest": "sha256:7990c90e73f9eafaa43bbf374157237470a520280d61bf63934dc2e7199145b0",
             "size": 4454944
           }
         ],
-        "manifest": "eyJzY2hlbWFWZXJzaW9uIjoyLCJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmRpc3RyaWJ1dGlvbi5tYW5pZmVzdC52Mitqc29uIiwiY29uZmlnIjp7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuY29udGFpbmVyLmltYWdlLnYxK2pzb24iLCJzaXplIjo1NDk3LCJkaWdlc3QiOiJzaGEyNTY6YmEyNjBjMTYzZmIzOGJmMzRhZmUyOGNhNDA1NWJhNDQzMzhlMGFhZGU1ZjNhZTNmMTJjZWVkOTkyODBjNTFjYyJ9LCJsYXllcnMiOlt7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjoyMTU1OTU1MjcsImRpZ2VzdCI6InNoYTI1NjpmMjBlZmZmZWQ1NjJmOTVjZTU0NzllYjQ4YzBjMWUyYWMyYWI1NDBjN2E5OGRmMThlYmI4NzI4ZDkxNDA0ZjU1In0seyJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwic2l6ZSI6NjY3NSwiZGlnZXN0Ijoic2hhMjU2OmE4N2FjNDU5ZWVlOGZkNmI5NDZkODMyMzBkNzhhMDRjMjUwNWYwNTI2MTBiMjZiMWQ0MmUyOWQ2MWI4NjNiYzEifSx7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjo1NTY2LCJkaWdlc3QiOiJzaGEyNTY6NDYwMzMzZjE5MTlhNmU1ZDYzMjMwNDk5OTE0YzQ5ZDY0YjI3MjUxMThhZGYxMDFmZThiMzhjNGYzMTc2NDU3OCJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjI1MDEsImRpZ2VzdCI6InNoYTI1NjpmYmRhN2E3ZGQxYjhmNTRmZDI1NGNjMzg3ODZmMDkwZmE2ZDJjZWY3MzQ0ZjI3ZmVhZDE0OTJhMjA1YTI4YmZmIn0seyJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwic2l6ZSI6MTU0NTQ2NywiZGlnZXN0Ijoic2hhMjU2OjIxNzcyYjA0NDNmMWM3NGY0MTA1MmU0YWIyMjBjZjQ3MTZmOTE4NTFlNjY4NTBkYTU1NzYzYTU0ZjZkMTc4ZGUifV19",
-        "config": "eyJhcmNoaXRlY3R1cmUiOiJhbWQ2NCIsImF1dGhvciI6ImdpdGh1Yi5jb20vY2hhaW5ndWFyZC1kZXYvYXBrbyIsImNvbmZpZyI6eyJVc2VyIjoiMTAwMDEiLCJFeHBvc2VkUG9ydHMiOnsiOTAwOS90Y3AiOnt9LCI5MDkwL3RjcCI6e319LCJFbnYiOlsiTEFORz1DLlVURi04IiwiTUlHUkFUSU9OU19ESVI9L29wdC9tb25pdG9yaW5nL2NvcnRleC9taWdyYXRpb25zIiwiUEFUSD0vb3B0L2NvbmR1a3Rvci9iaW46L29wdC9jb25kdWt0b3Ivc2NyaXB0czovb3B0L21vbml0b3JpbmcvcHJvbWV0aGV1czovb3B0L21vbml0b3JpbmcvYXBpOi9vcHQvbW9uaXRvcmluZy9wcm9tZXRoZXVzOi9vcHQvbW9uaXRvcmluZy9jb3J0ZXg6L3Vzci9zYmluOi9zYmluOi91c3IvYmluOi9iaW4iLCJTU0xfQ0VSVF9GSUxFPS9ldGMvc3NsL2NlcnRzL2NhLWNlcnRpZmljYXRlcy5jcnQiLCJUWj1VVEMiLCJNT0RVTEU9Y2RrLXBsYXRmb3JtIiwiUExBVEZPUk1fVkVSU0lPTj1tYWluIiwiUExBVEZPUk1fU0hBMT0xNGQ2NjQwMDlhZGZjYTFhNTc1NTY1ZDg3ZTFhNmI4ODdmYTg5NmJkIl0sIkNtZCI6WyIvb3B0L2NvbmR1a3Rvci9zY3JpcHRzL3J1bi5zaCJdLCJWb2x1bWVzIjp7Ii90bXAiOnt9LCIvdmFyL2NvbmR1a3RvciI6e319LCJMYWJlbHMiOnsibWFpbnRhaW5lciI6IkNvbmR1a3RvciBcdTAwM2NzdXBwb3J0QGNvbmR1a3Rvci5pb1x1MDAzZSIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5hdXRob3JzIjoiQ29uZHVrdG9yIFx1MDAzY3N1cHBvcnRAY29uZHVrdG9yLmlvXHUwMDNlIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLmNyZWF0ZWQiOiIyMDI2LTEyLTA2VDAyOjE1OjI3LjI3MVoiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UuZGVzY3JpcHRpb24iOiJDb3J0ZXggc3RvcmFnZSBDb25kdWt0b3IgQ29uc29sZSBtb25pdG9yaW5nLiIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5kb2N1bWVudGF0aW9uIjoiaHR0cHM6Ly9kb2NzLmNvbmR1a3Rvci5pby9wbGF0Zm9ybSIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5saWNlbnNlcyI6IiIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5yZXZpc2lvbiI6IjE0ZDY2NDAwOWFkZmNhMWE1NzU1NjVkODdlMWE2Yjg4N2ZhODk2YmQiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2Uuc291cmNlIjoiaHR0cHM6Ly9naXRodWIuY29tL2NvbmR1a3Rvci9wbGF0Zm9ybS1idWlsZCIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS50aXRsZSI6IkNvbmR1a3RvciBDb25zb2xlIENvcnRleCIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS51cmwiOiJodHRwczovL2h1Yi5kb2NrZXIuY29tL3IvY29uZHVrdG9yL2NvbmR1a3Rvci1jb25zb2xlLWNvcnRleCIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS52ZW5kb3IiOiJDb25kdWt0b3IuaW8iLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudmVyc2lvbiI6Im5pZ2h0bHkifSwiQXJnc0VzY2FwZWQiOnRydWUsIkhlYWx0aGNoZWNrIjp7IlRlc3QiOlsiQ01ELVNIRUxMIiwiL29wdC9jb25kdWt0b3Ivc2NyaXB0cy9oZWFsdGhjaGVjay5zaCJdLCJJbnRlcnZhbCI6NTAwMDAwMDAwMCwiVGltZW91dCI6NTAwMDAwMDAwMCwiU3RhcnRQZXJpb2QiOjEwMDAwMDAwMDAwLCJSZXRyaWVzIjo1fX0sImNyZWF0ZWQiOiIyMDI2LTEyLTA2VDAyOjE1OjM3LjEyNTY1NDI3NVoiLCJoaXN0b3J5IjpbeyJjcmVhdGVkIjoiMjAyNi0xMi0wNFQyMjowMDo0OFoiLCJjcmVhdGVkX2J5IjoiYXBrbyIsImF1dGhvciI6ImFwa28iLCJjb21tZW50IjoiQ29uZHVrdG9yIG1vbml0b3JpbmcgYmFzZSBpbWFnZSAoV29sZmkvYXBrbykgYnkgQ29uZHVrdG9yIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNlQwMjoxNTozNi45MTczNjUyMjJaIiwiY3JlYXRlZF9ieSI6IkFSRyBQTEFURk9STV9WRVJTSU9OPW1haW4iLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA2VDAyOjE1OjM2LjkxNzM2NTIyMloiLCJjcmVhdGVkX2J5IjoiQVJHIFBMQVRGT1JNX1NIQTE9MTRkNjY0MDA5YWRmY2ExYTU3NTU2NWQ4N2UxYTZiODg3ZmE4OTZiZCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDZUMDI6MTU6MzYuOTE3MzY1MjIyWiIsImNyZWF0ZWRfYnkiOiJMQUJFTCBtYWludGFpbmVyPUNvbmR1a3RvciBcdTAwM2NzdXBwb3J0QGNvbmR1a3Rvci5pb1x1MDAzZSBvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudGl0bGU9Q29uZHVrdG9yIENvbnNvbGUgQ29ydGV4IG9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5kZXNjcmlwdGlvbj1Nb25pdG9yIEFwYWNoZSBLYWZrYSB3aXRoIENvbmR1a3Rvci4gb3JnLm9wZW5jb250YWluZXJzLmltYWdlLmF1dGhvcnM9Q29uZHVrdG9yIFx1MDAzY3N1cHBvcnRAY29uZHVrdG9yLmlvXHUwMDNlIG9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5kb2N1bWVudGF0aW9uPWh0dHBzOi8vZG9jcy5jb25kdWt0b3IuaW8gb3JnLm9wZW5jb250YWluZXJzLmltYWdlLnZlbmRvcj1Db25kdWt0b3IuaW8gb3JnLm9wZW5jb250YWluZXJzLmltYWdlLnVybD1odHRwczovL2h1Yi5kb2NrZXIuY29tL3IvY29uZHVrdG9yL2NvbmR1a3Rvci1jb25zb2xlLWNvcnRleCBvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudmVyc2lvbj1tYWluIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNlQwMjoxNTozNi45MTczNjUyMjJaIiwiY3JlYXRlZF9ieSI6IkNPUFkgLS1jaG93bj0wOjAgLS1jaG1vZD03NTUgZnMvMDEtcHJlYnVpbGQgLyAjIGJ1aWxka2l0IiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA2VDAyOjE1OjM2Ljk4Mjg3OTM0OVoiLCJjcmVhdGVkX2J5IjoiQ09QWSAtLWNob3duPTA6MCAtLWNobW9kPTc1NSBmcy8wMy1tb25pdG9yaW5nIC8gIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNlQwMjoxNTozNy4wODI5NDg3MjZaIiwiY3JlYXRlZF9ieSI6IlJVTiB8MiBQTEFURk9STV9WRVJTSU9OPW1haW4gUExBVEZPUk1fU0hBMT0xNGQ2NjQwMDlhZGZjYTFhNTc1NTY1ZDg3ZTFhNmI4ODdmYTg5NmJkIC9iaW4vc2ggLWMgbWtkaXIgLXAgL3Zhci9jb25kdWt0b3IgXHUwMDI2XHUwMDI2IGNobW9kIDc3NyAvdmFyL2NvbmR1a3RvciBcdTAwMjZcdTAwMjYgICAgIGNobW9kIDY0NCAvZXRjL2Jhc2guYmFzaHJjICAgICAgICAgICAgICAgL2V0Yy9wcm9maWxlLmQvY29uZHVrdG9yLnNoICAgICAgICAgICAgICAgL2V0Yy9zdXBlcnZpc29yL3N1cGVydmlzb3JkLmNvbmYgICAgICAgICAgICAgICAvZXRjL3N1cGVydmlzb3IvY29uZi5kLyouY29uZiAgICAgICAgICAgICAgIC9vcHQvY29uZHVrdG9yL0JBTk5FUi50eHQgIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNlQwMjoxNTozNy4wODI5NDg3MjZaIiwiY3JlYXRlZF9ieSI6IkVOViBNT0RVTEU9Y2RrLXBsYXRmb3JtIFBBVEg9L29wdC9jb25kdWt0b3IvYmluOi9vcHQvY29uZHVrdG9yL3NjcmlwdHM6L29wdC9tb25pdG9yaW5nL3Byb21ldGhldXM6L29wdC9tb25pdG9yaW5nL2FwaTovb3B0L21vbml0b3JpbmcvcHJvbWV0aGV1czovb3B0L21vbml0b3JpbmcvY29ydGV4Oi91c3Ivc2Jpbjovc2JpbjovdXNyL2JpbjovYmluIFBMQVRGT1JNX1ZFUlNJT049bWFpbiBQTEFURk9STV9TSEExPTE0ZDY2NDAwOWFkZmNhMWE1NzU1NjVkODdlMWE2Yjg4N2ZhODk2YmQiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA2VDAyOjE1OjM3LjA4Mjk0ODcyNloiLCJjcmVhdGVkX2J5IjoiVVNFUiAxMDAwMSIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDZUMDI6MTU6MzcuMDgyOTQ4NzI2WiIsImNyZWF0ZWRfYnkiOiJWT0xVTUUgWy92YXIvY29uZHVrdG9yIC90bXBdIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0wNlQwMjoxNTozNy4wODI5NDg3MjZaIiwiY3JlYXRlZF9ieSI6IkVYUE9TRSA5MDkwL3RjcCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDZUMDI6MTU6MzcuMDgyOTQ4NzI2WiIsImNyZWF0ZWRfYnkiOiJFWFBPU0UgOTAwOS90Y3AiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA2VDAyOjE1OjM3LjA4Mjk0ODcyNloiLCJjcmVhdGVkX2J5IjoiSEVBTFRIQ0hFQ0sge1Rlc3Q6W0NNRC1TSEVMTCAvb3B0L2NvbmR1a3Rvci9zY3JpcHRzL2hlYWx0aGNoZWNrLnNoXSBJbnRlcnZhbDo1cyBUaW1lb3V0OjVzIFN0YXJ0UGVyaW9kOjEwcyBTdGFydEludGVydmFsOjBzIFJldHJpZXM6NX0iLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA2VDAyOjE1OjM3LjEyNTY1NDI3NVoiLCJjcmVhdGVkX2J5IjoiQ09QWSAtLWNob3duPTA6MCAtLWNobW9kPTc1NSAuL3BsYXRmb3JtLWNsaS94ODZfNjQtdW5rbm93bi1saW51eC1nbnUvbW9uaXRvcmluZy1oZWxwZXIgL29wdC9jb25kdWt0b3IvYmluLyAjIGJ1aWxka2l0IiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA2VDAyOjE1OjM3LjEyNTY1NDI3NVoiLCJjcmVhdGVkX2J5IjoiQ01EIFtcIi9vcHQvY29uZHVrdG9yL3NjcmlwdHMvcnVuLnNoXCJdIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX1dLCJvcyI6ImxpbnV4Iiwicm9vdGZzIjp7InR5cGUiOiJsYXllcnMiLCJkaWZmX2lkcyI6WyJzaGEyNTY6ZjIwZWZmZmVkNTYyZjk1Y2U1NDc5ZWI0OGMwYzFlMmFjMmFiNTQwYzdhOThkZjE4ZWJiODcyOGQ5MTQwNGY1NSIsInNoYTI1NjphODdhYzQ1OWVlZThmZDZiOTQ2ZDgzMjMwZDc4YTA0YzI1MDVmMDUyNjEwYjI2YjFkNDJlMjlkNjFiODYzYmMxIiwic2hhMjU2OjQ2MDMzM2YxOTE5YTZlNWQ2MzIzMDQ5OTkxNGM0OWQ2NGIyNzI1MTE4YWRmMTAxZmU4YjM4YzRmMzE3NjQ1NzgiLCJzaGEyNTY6ZmJkYTdhN2RkMWI4ZjU0ZmQyNTRjYzM4Nzg2ZjA5MGZhNmQyY2VmNzM0NGYyN2ZlYWQxNDkyYTIwNWEyOGJmZiIsInNoYTI1NjoyMTc3MmIwNDQzZjFjNzRmNDEwNTJlNGFiMjIwY2Y0NzE2ZjkxODUxZTY2ODUwZGE1NTc2M2E1NGY2ZDE3OGRlIl19fQ==",
+        "manifest": "eyJzY2hlbWFWZXJzaW9uIjoyLCJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmRpc3RyaWJ1dGlvbi5tYW5pZmVzdC52Mitqc29uIiwiY29uZmlnIjp7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuY29udGFpbmVyLmltYWdlLnYxK2pzb24iLCJzaXplIjo1NDk3LCJkaWdlc3QiOiJzaGEyNTY6Y2ZiZjVhMjdlMzk3YTkwMjJmOGVhNDM2OWQ5NzcxYmZhN2RiYjFlYjY3NDJmNDNkNmQ4NTJlOWMwZmQ3OTY3NCJ9LCJsYXllcnMiOlt7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjoyMTU1OTU1MjcsImRpZ2VzdCI6InNoYTI1NjpmMjBlZmZmZWQ1NjJmOTVjZTU0NzllYjQ4YzBjMWUyYWMyYWI1NDBjN2E5OGRmMThlYmI4NzI4ZDkxNDA0ZjU1In0seyJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwic2l6ZSI6NjY3NSwiZGlnZXN0Ijoic2hhMjU2OjQ0YzA3YWQ3NmVjYWVjMThlZGJhZTA5M2JkNjUzNWJkMjVhOWU1NmEyOWJkMWZlNzE4NzhjZGNmZTgxZWQ3ZGIifSx7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjo1NTY2LCJkaWdlc3QiOiJzaGEyNTY6ZGRlMzI0N2M1NTk1NzQ4NDRiYTVlNWI1NTg4MmFjMzJiZjkwNDdmZDU0YWQzMjU2YjhiODAwNmIzZTI4MDNmZSJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjI1MDQsImRpZ2VzdCI6InNoYTI1Njo2N2JlMzE4OGUxZWE2ZmQ0ZmFlMGFlOTZkZWU0OTE1MGRiNWI0ODk1ODJmOGE5MmRkNjU4ODBhMDZmNmRmNjczIn0seyJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwic2l6ZSI6MTU0NTQ3MCwiZGlnZXN0Ijoic2hhMjU2Ojc5OTBjOTBlNzNmOWVhZmFhNDNiYmYzNzQxNTcyMzc0NzBhNTIwMjgwZDYxYmY2MzkzNGRjMmU3MTk5MTQ1YjAifV19",
+        "config": "eyJhcmNoaXRlY3R1cmUiOiJhbWQ2NCIsImF1dGhvciI6ImdpdGh1Yi5jb20vY2hhaW5ndWFyZC1kZXYvYXBrbyIsImNvbmZpZyI6eyJVc2VyIjoiMTAwMDEiLCJFeHBvc2VkUG9ydHMiOnsiOTAwOS90Y3AiOnt9LCI5MDkwL3RjcCI6e319LCJFbnYiOlsiTEFORz1DLlVURi04IiwiTUlHUkFUSU9OU19ESVI9L29wdC9tb25pdG9yaW5nL2NvcnRleC9taWdyYXRpb25zIiwiUEFUSD0vb3B0L2NvbmR1a3Rvci9iaW46L29wdC9jb25kdWt0b3Ivc2NyaXB0czovb3B0L21vbml0b3JpbmcvcHJvbWV0aGV1czovb3B0L21vbml0b3JpbmcvYXBpOi9vcHQvbW9uaXRvcmluZy9wcm9tZXRoZXVzOi9vcHQvbW9uaXRvcmluZy9jb3J0ZXg6L3Vzci9zYmluOi9zYmluOi91c3IvYmluOi9iaW4iLCJTU0xfQ0VSVF9GSUxFPS9ldGMvc3NsL2NlcnRzL2NhLWNlcnRpZmljYXRlcy5jcnQiLCJUWj1VVEMiLCJNT0RVTEU9Y2RrLXBsYXRmb3JtIiwiUExBVEZPUk1fVkVSU0lPTj1tYWluIiwiUExBVEZPUk1fU0hBMT0xNGQ2NjQwMDlhZGZjYTFhNTc1NTY1ZDg3ZTFhNmI4ODdmYTg5NmJkIl0sIkNtZCI6WyIvb3B0L2NvbmR1a3Rvci9zY3JpcHRzL3J1bi5zaCJdLCJWb2x1bWVzIjp7Ii90bXAiOnt9LCIvdmFyL2NvbmR1a3RvciI6e319LCJMYWJlbHMiOnsibWFpbnRhaW5lciI6IkNvbmR1a3RvciBcdTAwM2NzdXBwb3J0QGNvbmR1a3Rvci5pb1x1MDAzZSIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5hdXRob3JzIjoiQ29uZHVrdG9yIFx1MDAzY3N1cHBvcnRAY29uZHVrdG9yLmlvXHUwMDNlIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLmNyZWF0ZWQiOiIyMDI2LTEyLTA3VDAyOjE0OjU5LjI0MVoiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UuZGVzY3JpcHRpb24iOiJDb3J0ZXggc3RvcmFnZSBDb25kdWt0b3IgQ29uc29sZSBtb25pdG9yaW5nLiIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5kb2N1bWVudGF0aW9uIjoiaHR0cHM6Ly9kb2NzLmNvbmR1a3Rvci5pby9wbGF0Zm9ybSIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5saWNlbnNlcyI6IiIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5yZXZpc2lvbiI6IjE0ZDY2NDAwOWFkZmNhMWE1NzU1NjVkODdlMWE2Yjg4N2ZhODk2YmQiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2Uuc291cmNlIjoiaHR0cHM6Ly9naXRodWIuY29tL2NvbmR1a3Rvci9wbGF0Zm9ybS1idWlsZCIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS50aXRsZSI6IkNvbmR1a3RvciBDb25zb2xlIENvcnRleCIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS51cmwiOiJodHRwczovL2h1Yi5kb2NrZXIuY29tL3IvY29uZHVrdG9yL2NvbmR1a3Rvci1jb25zb2xlLWNvcnRleCIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS52ZW5kb3IiOiJDb25kdWt0b3IuaW8iLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudmVyc2lvbiI6Im5pZ2h0bHkifSwiQXJnc0VzY2FwZWQiOnRydWUsIkhlYWx0aGNoZWNrIjp7IlRlc3QiOlsiQ01ELVNIRUxMIiwiL29wdC9jb25kdWt0b3Ivc2NyaXB0cy9oZWFsdGhjaGVjay5zaCJdLCJJbnRlcnZhbCI6NTAwMDAwMDAwMCwiVGltZW91dCI6NTAwMDAwMDAwMCwiU3RhcnRQZXJpb2QiOjEwMDAwMDAwMDAwLCJSZXRyaWVzIjo1fX0sImNyZWF0ZWQiOiIyMDI2LTEyLTA3VDAyOjEzOjQzLjgwNTQ1NTIzNFoiLCJoaXN0b3J5IjpbeyJjcmVhdGVkIjoiMjAyNi0xMi0wNFQyMjowMDo0OFoiLCJjcmVhdGVkX2J5IjoiYXBrbyIsImF1dGhvciI6ImFwa28iLCJjb21tZW50IjoiQ29uZHVrdG9yIG1vbml0b3JpbmcgYmFzZSBpbWFnZSAoV29sZmkvYXBrbykgYnkgQ29uZHVrdG9yIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wN1QwMjoxMzo0My41NjEyNDY1ODJaIiwiY3JlYXRlZF9ieSI6IkFSRyBQTEFURk9STV9WRVJTSU9OPW1haW4iLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA3VDAyOjEzOjQzLjU2MTI0NjU4MloiLCJjcmVhdGVkX2J5IjoiQVJHIFBMQVRGT1JNX1NIQTE9MTRkNjY0MDA5YWRmY2ExYTU3NTU2NWQ4N2UxYTZiODg3ZmE4OTZiZCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDdUMDI6MTM6NDMuNTYxMjQ2NTgyWiIsImNyZWF0ZWRfYnkiOiJMQUJFTCBtYWludGFpbmVyPUNvbmR1a3RvciBcdTAwM2NzdXBwb3J0QGNvbmR1a3Rvci5pb1x1MDAzZSBvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudGl0bGU9Q29uZHVrdG9yIENvbnNvbGUgQ29ydGV4IG9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5kZXNjcmlwdGlvbj1Nb25pdG9yIEFwYWNoZSBLYWZrYSB3aXRoIENvbmR1a3Rvci4gb3JnLm9wZW5jb250YWluZXJzLmltYWdlLmF1dGhvcnM9Q29uZHVrdG9yIFx1MDAzY3N1cHBvcnRAY29uZHVrdG9yLmlvXHUwMDNlIG9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5kb2N1bWVudGF0aW9uPWh0dHBzOi8vZG9jcy5jb25kdWt0b3IuaW8gb3JnLm9wZW5jb250YWluZXJzLmltYWdlLnZlbmRvcj1Db25kdWt0b3IuaW8gb3JnLm9wZW5jb250YWluZXJzLmltYWdlLnVybD1odHRwczovL2h1Yi5kb2NrZXIuY29tL3IvY29uZHVrdG9yL2NvbmR1a3Rvci1jb25zb2xlLWNvcnRleCBvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudmVyc2lvbj1tYWluIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0wN1QwMjoxMzo0My41NjEyNDY1ODJaIiwiY3JlYXRlZF9ieSI6IkNPUFkgLS1jaG93bj0wOjAgLS1jaG1vZD03NTUgZnMvMDEtcHJlYnVpbGQgLyAjIGJ1aWxka2l0IiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA3VDAyOjEzOjQzLjYyNjIyMDIwOVoiLCJjcmVhdGVkX2J5IjoiQ09QWSAtLWNob3duPTA6MCAtLWNobW9kPTc1NSBmcy8wMy1tb25pdG9yaW5nIC8gIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wN1QwMjoxMzo0My43NjEwMDc0NDlaIiwiY3JlYXRlZF9ieSI6IlJVTiB8MiBQTEFURk9STV9WRVJTSU9OPW1haW4gUExBVEZPUk1fU0hBMT0xNGQ2NjQwMDlhZGZjYTFhNTc1NTY1ZDg3ZTFhNmI4ODdmYTg5NmJkIC9iaW4vc2ggLWMgbWtkaXIgLXAgL3Zhci9jb25kdWt0b3IgXHUwMDI2XHUwMDI2IGNobW9kIDc3NyAvdmFyL2NvbmR1a3RvciBcdTAwMjZcdTAwMjYgICAgIGNobW9kIDY0NCAvZXRjL2Jhc2guYmFzaHJjICAgICAgICAgICAgICAgL2V0Yy9wcm9maWxlLmQvY29uZHVrdG9yLnNoICAgICAgICAgICAgICAgL2V0Yy9zdXBlcnZpc29yL3N1cGVydmlzb3JkLmNvbmYgICAgICAgICAgICAgICAvZXRjL3N1cGVydmlzb3IvY29uZi5kLyouY29uZiAgICAgICAgICAgICAgIC9vcHQvY29uZHVrdG9yL0JBTk5FUi50eHQgIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0wN1QwMjoxMzo0My43NjEwMDc0NDlaIiwiY3JlYXRlZF9ieSI6IkVOViBNT0RVTEU9Y2RrLXBsYXRmb3JtIFBBVEg9L29wdC9jb25kdWt0b3IvYmluOi9vcHQvY29uZHVrdG9yL3NjcmlwdHM6L29wdC9tb25pdG9yaW5nL3Byb21ldGhldXM6L29wdC9tb25pdG9yaW5nL2FwaTovb3B0L21vbml0b3JpbmcvcHJvbWV0aGV1czovb3B0L21vbml0b3JpbmcvY29ydGV4Oi91c3Ivc2Jpbjovc2JpbjovdXNyL2JpbjovYmluIFBMQVRGT1JNX1ZFUlNJT049bWFpbiBQTEFURk9STV9TSEExPTE0ZDY2NDAwOWFkZmNhMWE1NzU1NjVkODdlMWE2Yjg4N2ZhODk2YmQiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA3VDAyOjEzOjQzLjc2MTAwNzQ0OVoiLCJjcmVhdGVkX2J5IjoiVVNFUiAxMDAwMSIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDdUMDI6MTM6NDMuNzYxMDA3NDQ5WiIsImNyZWF0ZWRfYnkiOiJWT0xVTUUgWy92YXIvY29uZHVrdG9yIC90bXBdIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0wN1QwMjoxMzo0My43NjEwMDc0NDlaIiwiY3JlYXRlZF9ieSI6IkVYUE9TRSA5MDkwL3RjcCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMDdUMDI6MTM6NDMuNzYxMDA3NDQ5WiIsImNyZWF0ZWRfYnkiOiJFWFBPU0UgOTAwOS90Y3AiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA3VDAyOjEzOjQzLjc2MTAwNzQ0OVoiLCJjcmVhdGVkX2J5IjoiSEVBTFRIQ0hFQ0sge1Rlc3Q6W0NNRC1TSEVMTCAvb3B0L2NvbmR1a3Rvci9zY3JpcHRzL2hlYWx0aGNoZWNrLnNoXSBJbnRlcnZhbDo1cyBUaW1lb3V0OjVzIFN0YXJ0UGVyaW9kOjEwcyBTdGFydEludGVydmFsOjBzIFJldHJpZXM6NX0iLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA3VDAyOjEzOjQzLjgwNTQ1NTIzNFoiLCJjcmVhdGVkX2J5IjoiQ09QWSAtLWNob3duPTA6MCAtLWNobW9kPTc1NSAuL3BsYXRmb3JtLWNsaS94ODZfNjQtdW5rbm93bi1saW51eC1nbnUvbW9uaXRvcmluZy1oZWxwZXIgL29wdC9jb25kdWt0b3IvYmluLyAjIGJ1aWxka2l0IiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTA3VDAyOjEzOjQzLjgwNTQ1NTIzNFoiLCJjcmVhdGVkX2J5IjoiQ01EIFtcIi9vcHQvY29uZHVrdG9yL3NjcmlwdHMvcnVuLnNoXCJdIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX1dLCJvcyI6ImxpbnV4Iiwicm9vdGZzIjp7InR5cGUiOiJsYXllcnMiLCJkaWZmX2lkcyI6WyJzaGEyNTY6ZjIwZWZmZmVkNTYyZjk1Y2U1NDc5ZWI0OGMwYzFlMmFjMmFiNTQwYzdhOThkZjE4ZWJiODcyOGQ5MTQwNGY1NSIsInNoYTI1Njo0NGMwN2FkNzZlY2FlYzE4ZWRiYWUwOTNiZDY1MzViZDI1YTllNTZhMjliZDFmZTcxODc4Y2RjZmU4MWVkN2RiIiwic2hhMjU2OmRkZTMyNDdjNTU5NTc0ODQ0YmE1ZTViNTU4ODJhYzMyYmY5MDQ3ZmQ1NGFkMzI1NmI4YjgwMDZiM2UyODAzZmUiLCJzaGEyNTY6NjdiZTMxODhlMWVhNmZkNGZhZTBhZTk2ZGVlNDkxNTBkYjViNDg5NTgyZjhhOTJkZDY1ODgwYTA2ZjZkZjY3MyIsInNoYTI1Njo3OTkwYzkwZTczZjllYWZhYTQzYmJmMzc0MTU3MjM3NDcwYTUyMDI4MGQ2MWJmNjM5MzRkYzJlNzE5OTE0NWIwIl19fQ==",
         "repoDigests": [
-          "conduktor/conduktor-console-cortex@sha256:8a2d305f7194ca7dc2392ae71be936cafe9db0e9bca44e3a78370baac92a0c16"
+          "conduktor/conduktor-console-cortex@sha256:9ab56ab85a08f11c9293d37c1304cc4a5acf8a35fcbb126f694397b80423861f"
         ],
         "architecture": "amd64",
         "os": "linux",
         "labels": {
           "maintainer": "Conduktor <support@conduktor.io>",
           "org.opencontainers.image.authors": "Conduktor <support@conduktor.io>",
-          "org.opencontainers.image.created": "2026-12-06T02:15:27.271Z",
+          "org.opencontainers.image.created": "2026-12-07T02:14:59.241Z",
           "org.opencontainers.image.description": "Cortex storage Conduktor Console monitoring.",
           "org.opencontainers.image.documentation": "https://docs.conduktor.io/platform",
           "org.opencontainers.image.licenses": "",
@@ -20923,7 +20923,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.vqYS3XMRUi/grype.json",
+        "file": "/tmp/tmp.kIb6zfZDF4/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -21236,7 +21236,7 @@
           }
         }
       },
-      "timestamp": "2026-12-06T18:08:07.394716954Z"
+      "timestamp": "2026-12-07T03:09:19.533049167Z"
     }
   }
 }
