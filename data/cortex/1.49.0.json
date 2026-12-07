@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-07T03:09:04Z",
+  "scanned_at": "2026-12-07T12:09:29Z",
   "image": "docker.io/conduktor/conduktor-console-cortex:1.49.0",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a24e79-2252-7cd7-b933-88195adb1e6f",
-    "CreatedAt": "2026-12-07T03:08:11.218843032Z",
+    "ReportID": "01a25067-88c2-7ded-8005-bf13bb8b786d",
+    "CreatedAt": "2026-12-07T12:08:12.22691392Z",
     "ArtifactID": "sha256:13df32b5b727c5a8fb9b3a097c3b4d126b029bd1ac96d37d1ef39e8836a7c2dc",
     "ArtifactName": "docker.io/conduktor/conduktor-console-cortex:1.49.0",
     "ArtifactType": "container_image",
@@ -23386,8 +23386,8 @@
             {
               "cve": "CVE-2026-123780",
               "epss": 0.00808,
-              "percentile": 0.5821,
-              "date": "2026-12-05"
+              "percentile": 0.58232,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -23560,8 +23560,8 @@
             {
               "cve": "CVE-2026-120667",
               "epss": 0.00681,
-              "percentile": 0.53861,
-              "date": "2026-12-05"
+              "percentile": 0.53885,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -23729,8 +23729,8 @@
             {
               "cve": "CVE-2026-124709",
               "epss": 0.00649,
-              "percentile": 0.52547,
-              "date": "2026-12-05"
+              "percentile": 0.52563,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -23788,8 +23788,8 @@
               {
                 "cve": "CVE-2026-124709",
                 "epss": 0.00649,
-                "percentile": 0.52547,
-                "date": "2026-12-05"
+                "percentile": 0.52563,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -23974,8 +23974,8 @@
             {
               "cve": "CVE-2026-124709",
               "epss": 0.00649,
-              "percentile": 0.52547,
-              "date": "2026-12-05"
+              "percentile": 0.52563,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -24033,8 +24033,8 @@
               {
                 "cve": "CVE-2026-124709",
                 "epss": 0.00649,
-                "percentile": 0.52547,
-                "date": "2026-12-05"
+                "percentile": 0.52563,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -24195,8 +24195,8 @@
             {
               "cve": "CVE-2026-124709",
               "epss": 0.00649,
-              "percentile": 0.52547,
-              "date": "2026-12-05"
+              "percentile": 0.52563,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -24254,8 +24254,8 @@
               {
                 "cve": "CVE-2026-124709",
                 "epss": 0.00649,
-                "percentile": 0.52547,
-                "date": "2026-12-05"
+                "percentile": 0.52563,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -24410,8 +24410,8 @@
             {
               "cve": "CVE-2026-84785",
               "epss": 0.00746,
-              "percentile": 0.56226,
-              "date": "2026-12-05"
+              "percentile": 0.56247,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -24579,8 +24579,8 @@
             {
               "cve": "CVE-2026-107494",
               "epss": 0.00499,
-              "percentile": 0.4437,
-              "date": "2026-12-05"
+              "percentile": 0.44371,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -24638,8 +24638,8 @@
               {
                 "cve": "CVE-2026-107494",
                 "epss": 0.00499,
-                "percentile": 0.4437,
-                "date": "2026-12-05"
+                "percentile": 0.44371,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -24824,8 +24824,8 @@
             {
               "cve": "CVE-2026-107494",
               "epss": 0.00499,
-              "percentile": 0.4437,
-              "date": "2026-12-05"
+              "percentile": 0.44371,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -24883,8 +24883,8 @@
               {
                 "cve": "CVE-2026-107494",
                 "epss": 0.00499,
-                "percentile": 0.4437,
-                "date": "2026-12-05"
+                "percentile": 0.44371,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -25045,8 +25045,8 @@
             {
               "cve": "CVE-2026-107494",
               "epss": 0.00499,
-              "percentile": 0.4437,
-              "date": "2026-12-05"
+              "percentile": 0.44371,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -25104,8 +25104,8 @@
               {
                 "cve": "CVE-2026-107494",
                 "epss": 0.00499,
-                "percentile": 0.4437,
-                "date": "2026-12-05"
+                "percentile": 0.44371,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -25254,8 +25254,8 @@
             {
               "cve": "CVE-2026-95692",
               "epss": 0.00449,
-              "percentile": 0.40767,
-              "date": "2026-12-05"
+              "percentile": 0.40748,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -25313,8 +25313,8 @@
               {
                 "cve": "CVE-2026-95692",
                 "epss": 0.00449,
-                "percentile": 0.40767,
-                "date": "2026-12-05"
+                "percentile": 0.40748,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -25499,8 +25499,8 @@
             {
               "cve": "CVE-2026-95692",
               "epss": 0.00449,
-              "percentile": 0.40767,
-              "date": "2026-12-05"
+              "percentile": 0.40748,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -25558,8 +25558,8 @@
               {
                 "cve": "CVE-2026-95692",
                 "epss": 0.00449,
-                "percentile": 0.40767,
-                "date": "2026-12-05"
+                "percentile": 0.40748,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -25720,8 +25720,8 @@
             {
               "cve": "CVE-2026-95692",
               "epss": 0.00449,
-              "percentile": 0.40767,
-              "date": "2026-12-05"
+              "percentile": 0.40748,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -25779,8 +25779,8 @@
               {
                 "cve": "CVE-2026-95692",
                 "epss": 0.00449,
-                "percentile": 0.40767,
-                "date": "2026-12-05"
+                "percentile": 0.40748,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -25929,8 +25929,8 @@
             {
               "cve": "CVE-2026-121481",
               "epss": 0.00588,
-              "percentile": 0.49554,
-              "date": "2026-12-05"
+              "percentile": 0.49569,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -25988,8 +25988,8 @@
               {
                 "cve": "CVE-2026-121481",
                 "epss": 0.00588,
-                "percentile": 0.49554,
-                "date": "2026-12-05"
+                "percentile": 0.49569,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -26174,8 +26174,8 @@
             {
               "cve": "CVE-2026-121481",
               "epss": 0.00588,
-              "percentile": 0.49554,
-              "date": "2026-12-05"
+              "percentile": 0.49569,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -26233,8 +26233,8 @@
               {
                 "cve": "CVE-2026-121481",
                 "epss": 0.00588,
-                "percentile": 0.49554,
-                "date": "2026-12-05"
+                "percentile": 0.49569,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -26395,8 +26395,8 @@
             {
               "cve": "CVE-2026-121481",
               "epss": 0.00588,
-              "percentile": 0.49554,
-              "date": "2026-12-05"
+              "percentile": 0.49569,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -26454,8 +26454,8 @@
               {
                 "cve": "CVE-2026-121481",
                 "epss": 0.00588,
-                "percentile": 0.49554,
-                "date": "2026-12-05"
+                "percentile": 0.49569,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -26604,8 +26604,8 @@
             {
               "cve": "CVE-2026-107496",
               "epss": 0.00399,
-              "percentile": 0.36257,
-              "date": "2026-12-05"
+              "percentile": 0.36234,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -26663,8 +26663,8 @@
               {
                 "cve": "CVE-2026-107496",
                 "epss": 0.00399,
-                "percentile": 0.36257,
-                "date": "2026-12-05"
+                "percentile": 0.36234,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -26849,8 +26849,8 @@
             {
               "cve": "CVE-2026-107496",
               "epss": 0.00399,
-              "percentile": 0.36257,
-              "date": "2026-12-05"
+              "percentile": 0.36234,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -26908,8 +26908,8 @@
               {
                 "cve": "CVE-2026-107496",
                 "epss": 0.00399,
-                "percentile": 0.36257,
-                "date": "2026-12-05"
+                "percentile": 0.36234,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -27070,8 +27070,8 @@
             {
               "cve": "CVE-2026-107496",
               "epss": 0.00399,
-              "percentile": 0.36257,
-              "date": "2026-12-05"
+              "percentile": 0.36234,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -27129,8 +27129,8 @@
               {
                 "cve": "CVE-2026-107496",
                 "epss": 0.00399,
-                "percentile": 0.36257,
-                "date": "2026-12-05"
+                "percentile": 0.36234,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -27285,8 +27285,8 @@
             {
               "cve": "CVE-2026-128085",
               "epss": 0.00536,
-              "percentile": 0.46709,
-              "date": "2026-12-05"
+              "percentile": 0.46722,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -27351,8 +27351,181 @@
               {
                 "cve": "CVE-2026-128085",
                 "epss": 0.00536,
-                "percentile": 0.46709,
-                "date": "2026-12-05"
+                "percentile": 0.46722,
+                "date": "2026-12-06"
+              }
+            ],
+            "cwes": [
+              {
+                "cve": "CVE-2026-128085",
+                "cwe": "CWE-135",
+                "source": "security-advisories@github.com",
+                "type": "Secondary"
+              },
+              {
+                "cve": "CVE-2026-128085",
+                "cwe": "CWE-770",
+                "source": "security-advisories@github.com",
+                "type": "Secondary"
+              }
+            ]
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "go-module-matcher",
+            "searchedBy": {
+              "language": "go",
+              "namespace": "github:language:go",
+              "package": {
+                "name": "go.opentelemetry.io/otel/sdk",
+                "version": "v1.45.0"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "GHSA-q7gw-24fr-5p69",
+              "versionConstraint": ">=1.33.0,<1.47.0 (go)",
+              "matchedSymbols": [
+                "go.opentelemetry.io/otel/sdk/internal/attrnorm.Truncate",
+                "go.opentelemetry.io/otel/sdk/internal/attrnorm.TruncateValue",
+                "go.opentelemetry.io/otel/sdk/internal/attrnorm.truncate"
+              ]
+            },
+            "fix": {
+              "suggestedVersion": "1.47.0"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "51f8dbbcbd0dd006",
+          "name": "go.opentelemetry.io/otel/sdk",
+          "version": "v1.45.0",
+          "type": "go-module",
+          "locations": [
+            {
+              "path": "/opt/monitoring/cortex/cortex",
+              "layerID": "sha256:486b33d672384afaf9064b4230933ee4f97873c3c7be23de415f832cb0f8f9d8",
+              "accessPath": "/opt/monitoring/cortex/cortex",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "go",
+          "licenses": [],
+          "cpes": [
+            "cpe:2.3:a:otel:sdk:v1.45.0:*:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:golang/go.opentelemetry.io/otel/sdk@v1.45.0",
+          "upstreams": [],
+          "metadataType": "GolangBinMetadata",
+          "metadata": {
+            "goCompiledVersion": "go1.26.11",
+            "architecture": "amd64",
+            "mainModule": "github.com/cortexproject/cortex"
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "GHSA-q7gw-24fr-5p69",
+          "dataSource": "https://github.com/advisories/GHSA-q7gw-24fr-5p69",
+          "namespace": "github:language:go",
+          "severity": "Medium",
+          "urls": [
+            "https://github.com/open-telemetry/opentelemetry-go/security/advisories/GHSA-q7gw-24fr-5p69",
+            "https://github.com/open-telemetry/opentelemetry-go/commit/017b08c7f1018b619991aaf6b2299d4beb9da1d3",
+            "https://github.com/open-telemetry/opentelemetry-go/releases/tag/sdk/log/v1.47.0",
+            "https://github.com/open-telemetry/opentelemetry-go/releases/tag/sdk/v1.47.0",
+            "https://github.com/open-telemetry/opentelemetry-go/releases/tag/trace/v1.47.0"
+          ],
+          "description": "opentelemetry-go: AttributeValueLengthLimit is fully bypassed by attribute values composed of valid U+FFFD runes",
+          "cvss": [
+            {
+              "type": "Secondary",
+              "version": "3.1",
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+              "metrics": {
+                "baseScore": 5.3,
+                "exploitabilityScore": 3.9,
+                "impactScore": 1.5
+              },
+              "vendorMetadata": {}
+            }
+          ],
+          "epss": [
+            {
+              "cve": "CVE-2026-128085",
+              "epss": 0.00536,
+              "percentile": 0.46722,
+              "date": "2026-12-06"
+            }
+          ],
+          "cwes": [
+            {
+              "cve": "CVE-2026-128085",
+              "cwe": "CWE-135",
+              "source": "security-advisories@github.com",
+              "type": "Secondary"
+            },
+            {
+              "cve": "CVE-2026-128085",
+              "cwe": "CWE-770",
+              "source": "security-advisories@github.com",
+              "type": "Secondary"
+            }
+          ],
+          "fix": {
+            "versions": [
+              "1.47.0"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "1.47.0",
+                "date": "2026-11-14",
+                "kind": "first-observed"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0.27604
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-128085",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-128085",
+            "namespace": "nvd:cpe",
+            "severity": "Medium",
+            "urls": [
+              "https://github.com/open-telemetry/opentelemetry-go/commit/017b08c7f1018b619991aaf6b2299d4beb9da1d3",
+              "https://github.com/open-telemetry/opentelemetry-go/releases/tag/sdk/log/v1.47.0",
+              "https://github.com/open-telemetry/opentelemetry-go/releases/tag/sdk/v1.47.0",
+              "https://github.com/open-telemetry/opentelemetry-go/releases/tag/trace/v1.47.0",
+              "https://github.com/open-telemetry/opentelemetry-go/security/advisories/GHSA-q7gw-24fr-5p69"
+            ],
+            "description": "OpenTelemetry-Go is the Go implementation of OpenTelemetry. From SDK version 1.33.0, SDK log version 0.9.0, and trace version 1.35.0 until version 1.47.0, the AttributeValueLengthLimit and WithAttributeValueLengthLimit truncation paths in sdk/internal/attrnorm, sdk/log/internal/attrnorm, and trace/auto.go do not count valid U+FFFD replacement characters. This is a distinct incomplete-fix defect in the replacement truncation code introduced by the remediation for CVE-2026-81869. Values composed of or dominated by those characters can therefore exceed the configured character and memory bound in span, log-record, and auto-instrumentation trace attributes. Attacker-controlled telemetry attributes can increase retained memory and pipeline pressure, while confidentiality and integrity are not affected. This issue is fixed in version 1.47.0.",
+            "cvss": [
+              {
+                "source": "security-advisories@github.com",
+                "type": "Secondary",
+                "version": "3.1",
+                "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+                "metrics": {
+                  "baseScore": 5.3,
+                  "exploitabilityScore": 3.9,
+                  "impactScore": 1.5
+                },
+                "vendorMetadata": {}
+              }
+            ],
+            "epss": [
+              {
+                "cve": "CVE-2026-128085",
+                "epss": 0.00536,
+                "percentile": 0.46722,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -27459,8 +27632,8 @@
             {
               "cve": "CVE-2026-128085",
               "epss": 0.00536,
-              "percentile": 0.46709,
-              "date": "2026-12-05"
+              "percentile": 0.46722,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -27525,181 +27698,8 @@
               {
                 "cve": "CVE-2026-128085",
                 "epss": 0.00536,
-                "percentile": 0.46709,
-                "date": "2026-12-05"
-              }
-            ],
-            "cwes": [
-              {
-                "cve": "CVE-2026-128085",
-                "cwe": "CWE-135",
-                "source": "security-advisories@github.com",
-                "type": "Secondary"
-              },
-              {
-                "cve": "CVE-2026-128085",
-                "cwe": "CWE-770",
-                "source": "security-advisories@github.com",
-                "type": "Secondary"
-              }
-            ]
-          }
-        ],
-        "matchDetails": [
-          {
-            "type": "exact-direct-match",
-            "matcher": "go-module-matcher",
-            "searchedBy": {
-              "language": "go",
-              "namespace": "github:language:go",
-              "package": {
-                "name": "go.opentelemetry.io/otel/sdk",
-                "version": "v1.45.0"
-              }
-            },
-            "found": {
-              "vulnerabilityID": "GHSA-q7gw-24fr-5p69",
-              "versionConstraint": ">=1.33.0,<1.47.0 (go)",
-              "matchedSymbols": [
-                "go.opentelemetry.io/otel/sdk/internal/attrnorm.Truncate",
-                "go.opentelemetry.io/otel/sdk/internal/attrnorm.TruncateValue",
-                "go.opentelemetry.io/otel/sdk/internal/attrnorm.truncate"
-              ]
-            },
-            "fix": {
-              "suggestedVersion": "1.47.0"
-            }
-          }
-        ],
-        "artifact": {
-          "id": "51f8dbbcbd0dd006",
-          "name": "go.opentelemetry.io/otel/sdk",
-          "version": "v1.45.0",
-          "type": "go-module",
-          "locations": [
-            {
-              "path": "/opt/monitoring/cortex/cortex",
-              "layerID": "sha256:486b33d672384afaf9064b4230933ee4f97873c3c7be23de415f832cb0f8f9d8",
-              "accessPath": "/opt/monitoring/cortex/cortex",
-              "annotations": {
-                "evidence": "primary"
-              }
-            }
-          ],
-          "language": "go",
-          "licenses": [],
-          "cpes": [
-            "cpe:2.3:a:otel:sdk:v1.45.0:*:*:*:*:*:*:*"
-          ],
-          "purl": "pkg:golang/go.opentelemetry.io/otel/sdk@v1.45.0",
-          "upstreams": [],
-          "metadataType": "GolangBinMetadata",
-          "metadata": {
-            "goCompiledVersion": "go1.26.11",
-            "architecture": "amd64",
-            "mainModule": "github.com/cortexproject/cortex"
-          }
-        }
-      },
-      {
-        "vulnerability": {
-          "id": "GHSA-q7gw-24fr-5p69",
-          "dataSource": "https://github.com/advisories/GHSA-q7gw-24fr-5p69",
-          "namespace": "github:language:go",
-          "severity": "Medium",
-          "urls": [
-            "https://github.com/open-telemetry/opentelemetry-go/security/advisories/GHSA-q7gw-24fr-5p69",
-            "https://github.com/open-telemetry/opentelemetry-go/commit/017b08c7f1018b619991aaf6b2299d4beb9da1d3",
-            "https://github.com/open-telemetry/opentelemetry-go/releases/tag/sdk/log/v1.47.0",
-            "https://github.com/open-telemetry/opentelemetry-go/releases/tag/sdk/v1.47.0",
-            "https://github.com/open-telemetry/opentelemetry-go/releases/tag/trace/v1.47.0"
-          ],
-          "description": "opentelemetry-go: AttributeValueLengthLimit is fully bypassed by attribute values composed of valid U+FFFD runes",
-          "cvss": [
-            {
-              "type": "Secondary",
-              "version": "3.1",
-              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
-              "metrics": {
-                "baseScore": 5.3,
-                "exploitabilityScore": 3.9,
-                "impactScore": 1.5
-              },
-              "vendorMetadata": {}
-            }
-          ],
-          "epss": [
-            {
-              "cve": "CVE-2026-128085",
-              "epss": 0.00536,
-              "percentile": 0.46709,
-              "date": "2026-12-05"
-            }
-          ],
-          "cwes": [
-            {
-              "cve": "CVE-2026-128085",
-              "cwe": "CWE-135",
-              "source": "security-advisories@github.com",
-              "type": "Secondary"
-            },
-            {
-              "cve": "CVE-2026-128085",
-              "cwe": "CWE-770",
-              "source": "security-advisories@github.com",
-              "type": "Secondary"
-            }
-          ],
-          "fix": {
-            "versions": [
-              "1.47.0"
-            ],
-            "state": "fixed",
-            "available": [
-              {
-                "version": "1.47.0",
-                "date": "2026-11-14",
-                "kind": "first-observed"
-              }
-            ]
-          },
-          "advisories": [],
-          "risk": 0.27604
-        },
-        "relatedVulnerabilities": [
-          {
-            "id": "CVE-2026-128085",
-            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-128085",
-            "namespace": "nvd:cpe",
-            "severity": "Medium",
-            "urls": [
-              "https://github.com/open-telemetry/opentelemetry-go/commit/017b08c7f1018b619991aaf6b2299d4beb9da1d3",
-              "https://github.com/open-telemetry/opentelemetry-go/releases/tag/sdk/log/v1.47.0",
-              "https://github.com/open-telemetry/opentelemetry-go/releases/tag/sdk/v1.47.0",
-              "https://github.com/open-telemetry/opentelemetry-go/releases/tag/trace/v1.47.0",
-              "https://github.com/open-telemetry/opentelemetry-go/security/advisories/GHSA-q7gw-24fr-5p69"
-            ],
-            "description": "OpenTelemetry-Go is the Go implementation of OpenTelemetry. From SDK version 1.33.0, SDK log version 0.9.0, and trace version 1.35.0 until version 1.47.0, the AttributeValueLengthLimit and WithAttributeValueLengthLimit truncation paths in sdk/internal/attrnorm, sdk/log/internal/attrnorm, and trace/auto.go do not count valid U+FFFD replacement characters. This is a distinct incomplete-fix defect in the replacement truncation code introduced by the remediation for CVE-2026-81869. Values composed of or dominated by those characters can therefore exceed the configured character and memory bound in span, log-record, and auto-instrumentation trace attributes. Attacker-controlled telemetry attributes can increase retained memory and pipeline pressure, while confidentiality and integrity are not affected. This issue is fixed in version 1.47.0.",
-            "cvss": [
-              {
-                "source": "security-advisories@github.com",
-                "type": "Secondary",
-                "version": "3.1",
-                "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
-                "metrics": {
-                  "baseScore": 5.3,
-                  "exploitabilityScore": 3.9,
-                  "impactScore": 1.5
-                },
-                "vendorMetadata": {}
-              }
-            ],
-            "epss": [
-              {
-                "cve": "CVE-2026-128085",
-                "epss": 0.00536,
-                "percentile": 0.46709,
-                "date": "2026-12-05"
+                "percentile": 0.46722,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -27808,8 +27808,8 @@
             {
               "cve": "CVE-2026-128085",
               "epss": 0.00536,
-              "percentile": 0.46709,
-              "date": "2026-12-05"
+              "percentile": 0.46722,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -27874,8 +27874,8 @@
               {
                 "cve": "CVE-2026-128085",
                 "epss": 0.00536,
-                "percentile": 0.46709,
-                "date": "2026-12-05"
+                "percentile": 0.46722,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -27985,8 +27985,8 @@
             {
               "cve": "CVE-2026-128085",
               "epss": 0.00536,
-              "percentile": 0.46709,
-              "date": "2026-12-05"
+              "percentile": 0.46722,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -28051,8 +28051,8 @@
               {
                 "cve": "CVE-2026-128085",
                 "epss": 0.00536,
-                "percentile": 0.46709,
-                "date": "2026-12-05"
+                "percentile": 0.46722,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -28156,8 +28156,8 @@
             {
               "cve": "CVE-2026-121482",
               "epss": 0.00344,
-              "percentile": 0.29952,
-              "date": "2026-12-05"
+              "percentile": 0.29929,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -28221,8 +28221,8 @@
               {
                 "cve": "CVE-2026-121482",
                 "epss": 0.00344,
-                "percentile": 0.29952,
-                "date": "2026-12-05"
+                "percentile": 0.29929,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -28413,8 +28413,8 @@
             {
               "cve": "CVE-2026-121482",
               "epss": 0.00344,
-              "percentile": 0.29952,
-              "date": "2026-12-05"
+              "percentile": 0.29929,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -28478,8 +28478,8 @@
               {
                 "cve": "CVE-2026-121482",
                 "epss": 0.00344,
-                "percentile": 0.29952,
-                "date": "2026-12-05"
+                "percentile": 0.29929,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -28646,8 +28646,8 @@
             {
               "cve": "CVE-2026-121482",
               "epss": 0.00344,
-              "percentile": 0.29952,
-              "date": "2026-12-05"
+              "percentile": 0.29929,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -28711,8 +28711,8 @@
               {
                 "cve": "CVE-2026-121482",
                 "epss": 0.00344,
-                "percentile": 0.29952,
-                "date": "2026-12-05"
+                "percentile": 0.29929,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -28867,8 +28867,8 @@
             {
               "cve": "CVE-2026-121758",
               "epss": 0.00455,
-              "percentile": 0.41209,
-              "date": "2026-12-05"
+              "percentile": 0.41195,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -28924,8 +28924,8 @@
               {
                 "cve": "CVE-2026-121758",
                 "epss": 0.00455,
-                "percentile": 0.41209,
-                "date": "2026-12-05"
+                "percentile": 0.41195,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -29138,6 +29138,300 @@
       },
       {
         "vulnerability": {
+          "id": "CVE-2026-124024",
+          "dataSource": "https://images.chainguard.dev/security/CVE-2026-124024",
+          "namespace": "wolfi:distro:wolfi:rolling",
+          "severity": "Medium",
+          "urls": [],
+          "cvss": [
+            {
+              "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
+              "type": "Secondary",
+              "version": "3.1",
+              "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "metrics": {
+                "baseScore": 5.9,
+                "exploitabilityScore": 2.3,
+                "impactScore": 3.6
+              },
+              "vendorMetadata": {}
+            }
+          ],
+          "epss": [
+            {
+              "cve": "CVE-2026-124024",
+              "epss": 0.00455,
+              "percentile": 0.41195,
+              "date": "2026-12-06"
+            }
+          ],
+          "cwes": [
+            {
+              "cve": "CVE-2026-124024",
+              "cwe": "CWE-126",
+              "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
+              "type": "Secondary"
+            }
+          ],
+          "fix": {
+            "versions": [
+              "2.44-r30"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "2.44-r30",
+                "date": "2026-12-03",
+                "kind": "first-observed"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0.24797500000000003
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-124024",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-124024",
+            "namespace": "nvd:cpe",
+            "severity": "Medium",
+            "urls": [
+              "https://sourceware.org/bugzilla/show_bug.cgi?id=34914",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00231"
+            ],
+            "description": "Converting crafted input from UCS-4 to IBM1390 or IBM1399 character encoding, in the GNU C Library version 2.3.3 and later may result in the converter reading past the end of the input buffer, causing the calling application to crash.\n\nWhen converting from UCS-4, these encoders may encounter a combining base such as U+00E6 and jump ahead by 4 bytes to check the next UCS-4 code point.  The check for end of buffer however does not account for this, which may result in a buffer overread if the following code point has less than 4 bytes remaining.  Exploitation of this bug not only requires attacker control of input and encoding, but also strict control over layout of the input in memory.",
+            "cvss": [
+              {
+                "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
+                "type": "Secondary",
+                "version": "3.1",
+                "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                "metrics": {
+                  "baseScore": 5.9,
+                  "exploitabilityScore": 2.3,
+                  "impactScore": 3.6
+                },
+                "vendorMetadata": {}
+              }
+            ],
+            "epss": [
+              {
+                "cve": "CVE-2026-124024",
+                "epss": 0.00455,
+                "percentile": 0.41195,
+                "date": "2026-12-06"
+              }
+            ],
+            "cwes": [
+              {
+                "cve": "CVE-2026-124024",
+                "cwe": "CWE-126",
+                "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
+                "type": "Secondary"
+              }
+            ]
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "apk-matcher",
+            "searchedBy": {
+              "distro": {
+                "type": "wolfi",
+                "version": "20230201"
+              },
+              "package": {
+                "name": "glibc-2.44",
+                "version": "2.44-r23"
+              },
+              "namespace": "wolfi:distro:wolfi:rolling"
+            },
+            "found": {
+              "vulnerabilityID": "CVE-2026-124024",
+              "versionConstraint": "< 2.44-r30 (apk)"
+            },
+            "fix": {
+              "suggestedVersion": "2.44-r30"
+            }
+          },
+          {
+            "type": "exact-indirect-match",
+            "matcher": "apk-matcher",
+            "searchedBy": {
+              "distro": {
+                "type": "wolfi",
+                "version": "20230201"
+              },
+              "package": {
+                "name": "glibc-2.44",
+                "version": "2.44-r23"
+              },
+              "namespace": "wolfi:distro:wolfi:rolling"
+            },
+            "found": {
+              "vulnerabilityID": "CVE-2026-124024",
+              "versionConstraint": "< 2.44-r30 (apk)"
+            },
+            "fix": {
+              "suggestedVersion": "2.44-r30"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "99e7d5f59d75d265",
+          "name": "glibc-2.44",
+          "version": "2.44-r23",
+          "type": "apk",
+          "locations": [
+            {
+              "path": "/usr/lib/apk/db/installed",
+              "layerID": "sha256:486b33d672384afaf9064b4230933ee4f97873c3c7be23de415f832cb0f8f9d8",
+              "accessPath": "/usr/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "",
+          "licenses": [
+            "LGPL-2.1-or-later"
+          ],
+          "cpes": [
+            "cpe:2.3:a:glibc-2.44:glibc-2.44:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc-2.44:glibc_2.44:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc_2.44:glibc-2.44:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc_2.44:glibc_2.44:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc-2.44:glibc:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc:glibc-2.44:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc:glibc_2.44:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc_2.44:glibc:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:gnu:glibc-2.44:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:gnu:glibc_2.44:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc:glibc:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:gnu:glibc:2.44-r23:*:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:apk/wolfi/glibc-2.44@2.44-r23?arch=x86_64&distro=wolfi-20230201",
+          "upstreams": [
+            {
+              "name": "glibc-2.44"
+            }
+          ],
+          "metadataType": "ApkMetadata",
+          "metadata": {
+            "files": [
+              {
+                "path": "/etc"
+              },
+              {
+                "path": "/etc/rpc"
+              },
+              {
+                "path": "/etc/apk"
+              },
+              {
+                "path": "/etc/apk/commit_hooks.d"
+              },
+              {
+                "path": "/etc/apk/commit_hooks.d/ldconfig-commit.sh"
+              },
+              {
+                "path": "/usr"
+              },
+              {
+                "path": "/usr/bin"
+              },
+              {
+                "path": "/usr/bin/ld.so"
+              },
+              {
+                "path": "/usr/bin/ldconfig"
+              },
+              {
+                "path": "/usr/lib"
+              },
+              {
+                "path": "/usr/lib/libBrokenLocale.so.1"
+              },
+              {
+                "path": "/usr/lib/libanl.so.1"
+              },
+              {
+                "path": "/usr/lib/libc.so.6"
+              },
+              {
+                "path": "/usr/lib/libc_malloc_debug.so.0"
+              },
+              {
+                "path": "/usr/lib/libdl.so.2"
+              },
+              {
+                "path": "/usr/lib/libm.so.6"
+              },
+              {
+                "path": "/usr/lib/libmemusage.so"
+              },
+              {
+                "path": "/usr/lib/libmvec.so.1"
+              },
+              {
+                "path": "/usr/lib/libnsl.so.1"
+              },
+              {
+                "path": "/usr/lib/libnss_compat.so.2"
+              },
+              {
+                "path": "/usr/lib/libnss_dns.so.2"
+              },
+              {
+                "path": "/usr/lib/libnss_files.so.2"
+              },
+              {
+                "path": "/usr/lib/libpthread.so.0"
+              },
+              {
+                "path": "/usr/lib/libresolv.so.2"
+              },
+              {
+                "path": "/usr/lib/librt.so.1"
+              },
+              {
+                "path": "/usr/lib/libthread_db.so.1"
+              },
+              {
+                "path": "/usr/lib/libutil.so.1"
+              },
+              {
+                "path": "/usr/lib/audit"
+              },
+              {
+                "path": "/usr/lib/locale"
+              },
+              {
+                "path": "/usr/share"
+              },
+              {
+                "path": "/var"
+              },
+              {
+                "path": "/var/lib"
+              },
+              {
+                "path": "/var/lib/db"
+              },
+              {
+                "path": "/var/lib/db/sbom"
+              },
+              {
+                "path": "/var/lib/db/sbom/glibc-2.44-2.44-r23.spdx.json"
+              }
+            ],
+            "Arch": "x86_64"
+          }
+        }
+      },
+      {
+        "vulnerability": {
           "id": "CVE-2026-121758",
           "dataSource": "https://images.chainguard.dev/security/CVE-2026-121758",
           "namespace": "wolfi:distro:wolfi:rolling",
@@ -29161,8 +29455,8 @@
             {
               "cve": "CVE-2026-121758",
               "epss": 0.00455,
-              "percentile": 0.41209,
-              "date": "2026-12-05"
+              "percentile": 0.41195,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -29218,8 +29512,8 @@
               {
                 "cve": "CVE-2026-121758",
                 "epss": 0.00455,
-                "percentile": 0.41209,
-                "date": "2026-12-05"
+                "percentile": 0.41195,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -29403,6 +29697,271 @@
       },
       {
         "vulnerability": {
+          "id": "CVE-2026-124024",
+          "dataSource": "https://images.chainguard.dev/security/CVE-2026-124024",
+          "namespace": "wolfi:distro:wolfi:rolling",
+          "severity": "Medium",
+          "urls": [],
+          "cvss": [
+            {
+              "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
+              "type": "Secondary",
+              "version": "3.1",
+              "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "metrics": {
+                "baseScore": 5.9,
+                "exploitabilityScore": 2.3,
+                "impactScore": 3.6
+              },
+              "vendorMetadata": {}
+            }
+          ],
+          "epss": [
+            {
+              "cve": "CVE-2026-124024",
+              "epss": 0.00455,
+              "percentile": 0.41195,
+              "date": "2026-12-06"
+            }
+          ],
+          "cwes": [
+            {
+              "cve": "CVE-2026-124024",
+              "cwe": "CWE-126",
+              "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
+              "type": "Secondary"
+            }
+          ],
+          "fix": {
+            "versions": [
+              "2.44-r30"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "2.44-r30",
+                "date": "2026-12-03",
+                "kind": "first-observed"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0.24797500000000003
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-124024",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-124024",
+            "namespace": "nvd:cpe",
+            "severity": "Medium",
+            "urls": [
+              "https://sourceware.org/bugzilla/show_bug.cgi?id=34914",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00231"
+            ],
+            "description": "Converting crafted input from UCS-4 to IBM1390 or IBM1399 character encoding, in the GNU C Library version 2.3.3 and later may result in the converter reading past the end of the input buffer, causing the calling application to crash.\n\nWhen converting from UCS-4, these encoders may encounter a combining base such as U+00E6 and jump ahead by 4 bytes to check the next UCS-4 code point.  The check for end of buffer however does not account for this, which may result in a buffer overread if the following code point has less than 4 bytes remaining.  Exploitation of this bug not only requires attacker control of input and encoding, but also strict control over layout of the input in memory.",
+            "cvss": [
+              {
+                "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
+                "type": "Secondary",
+                "version": "3.1",
+                "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                "metrics": {
+                  "baseScore": 5.9,
+                  "exploitabilityScore": 2.3,
+                  "impactScore": 3.6
+                },
+                "vendorMetadata": {}
+              }
+            ],
+            "epss": [
+              {
+                "cve": "CVE-2026-124024",
+                "epss": 0.00455,
+                "percentile": 0.41195,
+                "date": "2026-12-06"
+              }
+            ],
+            "cwes": [
+              {
+                "cve": "CVE-2026-124024",
+                "cwe": "CWE-126",
+                "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
+                "type": "Secondary"
+              }
+            ]
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-indirect-match",
+            "matcher": "apk-matcher",
+            "searchedBy": {
+              "distro": {
+                "type": "wolfi",
+                "version": "20230201"
+              },
+              "package": {
+                "name": "glibc-2.44",
+                "version": "2.44-r23"
+              },
+              "namespace": "wolfi:distro:wolfi:rolling"
+            },
+            "found": {
+              "vulnerabilityID": "CVE-2026-124024",
+              "versionConstraint": "< 2.44-r30 (apk)"
+            },
+            "fix": {
+              "suggestedVersion": "2.44-r30"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "414f41e10da6eb63",
+          "name": "glibc-2.44-locale-posix",
+          "version": "2.44-r23",
+          "type": "apk",
+          "locations": [
+            {
+              "path": "/usr/lib/apk/db/installed",
+              "layerID": "sha256:486b33d672384afaf9064b4230933ee4f97873c3c7be23de415f832cb0f8f9d8",
+              "accessPath": "/usr/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "",
+          "licenses": [
+            "LGPL-2.1-or-later"
+          ],
+          "cpes": [
+            "cpe:2.3:a:glibc-2.44-locale-posix:glibc-2.44-locale-posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc-2.44-locale-posix:glibc_2.44_locale_posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc_2.44_locale_posix:glibc-2.44-locale-posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc_2.44_locale_posix:glibc_2.44_locale_posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc-2.44-locale-posix:glibc-locale-posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc-2.44-locale-posix:glibc_locale_posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc-locale-posix:glibc-2.44-locale-posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc-locale-posix:glibc_2.44_locale_posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc_2.44_locale_posix:glibc-locale-posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc_2.44_locale_posix:glibc_locale_posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc_locale_posix:glibc-2.44-locale-posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc_locale_posix:glibc_2.44_locale_posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc-2.44-locale:glibc-2.44-locale-posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc-2.44-locale:glibc_2.44_locale_posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc_2.44_locale:glibc-2.44-locale-posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc_2.44_locale:glibc_2.44_locale_posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc-locale-posix:glibc-locale-posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc-locale-posix:glibc_locale_posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc_locale_posix:glibc-locale-posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc_locale_posix:glibc_locale_posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc-2.44-locale:glibc-locale-posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc-2.44-locale:glibc_locale_posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc-locale:glibc-2.44-locale-posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc-locale:glibc_2.44_locale_posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc_2.44_locale:glibc-locale-posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc_2.44_locale:glibc_locale_posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc_locale:glibc-2.44-locale-posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc_locale:glibc_2.44_locale_posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc-2.44:glibc-2.44-locale-posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc-2.44:glibc_2.44_locale_posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc_2.44:glibc-2.44-locale-posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc_2.44:glibc_2.44_locale_posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc-locale:glibc-locale-posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc-locale:glibc_locale_posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc_locale:glibc-locale-posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc_locale:glibc_locale_posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc-2.44:glibc-locale-posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc-2.44:glibc_locale_posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc:glibc-2.44-locale-posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc:glibc_2.44_locale_posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc_2.44:glibc-locale-posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc_2.44:glibc_locale_posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc:glibc-locale-posix:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:glibc:glibc_locale_posix:2.44-r23:*:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:apk/wolfi/glibc-2.44-locale-posix@2.44-r23?arch=x86_64&distro=wolfi-20230201&upstream=glibc-2.44",
+          "upstreams": [
+            {
+              "name": "glibc-2.44"
+            }
+          ],
+          "metadataType": "ApkMetadata",
+          "metadata": {
+            "files": [
+              {
+                "path": "/usr"
+              },
+              {
+                "path": "/usr/lib"
+              },
+              {
+                "path": "/usr/lib/locale"
+              },
+              {
+                "path": "/usr/lib/locale/C.utf8"
+              },
+              {
+                "path": "/usr/lib/locale/C.utf8/LC_ADDRESS"
+              },
+              {
+                "path": "/usr/lib/locale/C.utf8/LC_COLLATE"
+              },
+              {
+                "path": "/usr/lib/locale/C.utf8/LC_CTYPE"
+              },
+              {
+                "path": "/usr/lib/locale/C.utf8/LC_IDENTIFICATION"
+              },
+              {
+                "path": "/usr/lib/locale/C.utf8/LC_MEASUREMENT"
+              },
+              {
+                "path": "/usr/lib/locale/C.utf8/LC_MONETARY"
+              },
+              {
+                "path": "/usr/lib/locale/C.utf8/LC_NAME"
+              },
+              {
+                "path": "/usr/lib/locale/C.utf8/LC_NUMERIC"
+              },
+              {
+                "path": "/usr/lib/locale/C.utf8/LC_PAPER"
+              },
+              {
+                "path": "/usr/lib/locale/C.utf8/LC_TELEPHONE"
+              },
+              {
+                "path": "/usr/lib/locale/C.utf8/LC_TIME"
+              },
+              {
+                "path": "/usr/lib/locale/C.utf8/LC_MESSAGES"
+              },
+              {
+                "path": "/usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES"
+              },
+              {
+                "path": "/var"
+              },
+              {
+                "path": "/var/lib"
+              },
+              {
+                "path": "/var/lib/db"
+              },
+              {
+                "path": "/var/lib/db/sbom"
+              },
+              {
+                "path": "/var/lib/db/sbom/glibc-2.44-locale-posix-2.44-r23.spdx.json"
+              }
+            ],
+            "Arch": "x86_64"
+          }
+        }
+      },
+      {
+        "vulnerability": {
           "id": "CVE-2026-121758",
           "dataSource": "https://images.chainguard.dev/security/CVE-2026-121758",
           "namespace": "wolfi:distro:wolfi:rolling",
@@ -29426,8 +29985,8 @@
             {
               "cve": "CVE-2026-121758",
               "epss": 0.00455,
-              "percentile": 0.41209,
-              "date": "2026-12-05"
+              "percentile": 0.41195,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -29483,8 +30042,8 @@
               {
                 "cve": "CVE-2026-121758",
                 "epss": 0.00455,
-                "percentile": 0.41209,
-                "date": "2026-12-05"
+                "percentile": 0.41195,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -29614,6 +30173,217 @@
       },
       {
         "vulnerability": {
+          "id": "CVE-2026-124024",
+          "dataSource": "https://images.chainguard.dev/security/CVE-2026-124024",
+          "namespace": "wolfi:distro:wolfi:rolling",
+          "severity": "Medium",
+          "urls": [],
+          "cvss": [
+            {
+              "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
+              "type": "Secondary",
+              "version": "3.1",
+              "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "metrics": {
+                "baseScore": 5.9,
+                "exploitabilityScore": 2.3,
+                "impactScore": 3.6
+              },
+              "vendorMetadata": {}
+            }
+          ],
+          "epss": [
+            {
+              "cve": "CVE-2026-124024",
+              "epss": 0.00455,
+              "percentile": 0.41195,
+              "date": "2026-12-06"
+            }
+          ],
+          "cwes": [
+            {
+              "cve": "CVE-2026-124024",
+              "cwe": "CWE-126",
+              "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
+              "type": "Secondary"
+            }
+          ],
+          "fix": {
+            "versions": [
+              "2.44-r30"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "2.44-r30",
+                "date": "2026-12-03",
+                "kind": "first-observed"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0.24797500000000003
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-124024",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-124024",
+            "namespace": "nvd:cpe",
+            "severity": "Medium",
+            "urls": [
+              "https://sourceware.org/bugzilla/show_bug.cgi?id=34914",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00231"
+            ],
+            "description": "Converting crafted input from UCS-4 to IBM1390 or IBM1399 character encoding, in the GNU C Library version 2.3.3 and later may result in the converter reading past the end of the input buffer, causing the calling application to crash.\n\nWhen converting from UCS-4, these encoders may encounter a combining base such as U+00E6 and jump ahead by 4 bytes to check the next UCS-4 code point.  The check for end of buffer however does not account for this, which may result in a buffer overread if the following code point has less than 4 bytes remaining.  Exploitation of this bug not only requires attacker control of input and encoding, but also strict control over layout of the input in memory.",
+            "cvss": [
+              {
+                "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
+                "type": "Secondary",
+                "version": "3.1",
+                "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                "metrics": {
+                  "baseScore": 5.9,
+                  "exploitabilityScore": 2.3,
+                  "impactScore": 3.6
+                },
+                "vendorMetadata": {}
+              }
+            ],
+            "epss": [
+              {
+                "cve": "CVE-2026-124024",
+                "epss": 0.00455,
+                "percentile": 0.41195,
+                "date": "2026-12-06"
+              }
+            ],
+            "cwes": [
+              {
+                "cve": "CVE-2026-124024",
+                "cwe": "CWE-126",
+                "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
+                "type": "Secondary"
+              }
+            ]
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-indirect-match",
+            "matcher": "apk-matcher",
+            "searchedBy": {
+              "distro": {
+                "type": "wolfi",
+                "version": "20230201"
+              },
+              "package": {
+                "name": "glibc-2.44",
+                "version": "2.44-r23"
+              },
+              "namespace": "wolfi:distro:wolfi:rolling"
+            },
+            "found": {
+              "vulnerabilityID": "CVE-2026-124024",
+              "versionConstraint": "< 2.44-r30 (apk)"
+            },
+            "fix": {
+              "suggestedVersion": "2.44-r30"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "cb84dcb5bad074a4",
+          "name": "ld-linux-2.44",
+          "version": "2.44-r23",
+          "type": "apk",
+          "locations": [
+            {
+              "path": "/usr/lib/apk/db/installed",
+              "layerID": "sha256:486b33d672384afaf9064b4230933ee4f97873c3c7be23de415f832cb0f8f9d8",
+              "accessPath": "/usr/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "",
+          "licenses": [
+            "LGPL-2.1-or-later"
+          ],
+          "cpes": [
+            "cpe:2.3:a:ld-linux-2.44:ld-linux-2.44:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:ld-linux-2.44:ld_linux_2.44:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:ld_linux_2.44:ld-linux-2.44:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:ld_linux_2.44:ld_linux_2.44:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:ld-linux-2.44:ld-linux:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:ld-linux-2.44:ld_linux:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:ld-linux:ld-linux-2.44:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:ld-linux:ld_linux_2.44:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:ld_linux:ld-linux-2.44:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:ld_linux:ld_linux_2.44:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:ld_linux_2.44:ld-linux:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:ld_linux_2.44:ld_linux:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:ld-linux:ld-linux:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:ld-linux:ld_linux:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:ld_linux:ld-linux:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:ld_linux:ld_linux:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:ld:ld-linux-2.44:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:ld:ld_linux_2.44:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:ld:ld-linux:2.44-r23:*:*:*:*:*:*:*",
+            "cpe:2.3:a:ld:ld_linux:2.44-r23:*:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:apk/wolfi/ld-linux-2.44@2.44-r23?arch=x86_64&distro=wolfi-20230201&upstream=glibc-2.44",
+          "upstreams": [
+            {
+              "name": "glibc-2.44"
+            }
+          ],
+          "metadataType": "ApkMetadata",
+          "metadata": {
+            "files": [
+              {
+                "path": "/etc"
+              },
+              {
+                "path": "/etc/ld.so.conf"
+              },
+              {
+                "path": "/etc/ld.so.conf.d"
+              },
+              {
+                "path": "/etc/ld.so.conf.d/libc.conf"
+              },
+              {
+                "path": "/usr"
+              },
+              {
+                "path": "/usr/lib"
+              },
+              {
+                "path": "/usr/lib/ld-linux-x86-64.so.2"
+              },
+              {
+                "path": "/var"
+              },
+              {
+                "path": "/var/lib"
+              },
+              {
+                "path": "/var/lib/db"
+              },
+              {
+                "path": "/var/lib/db/sbom"
+              },
+              {
+                "path": "/var/lib/db/sbom/ld-linux-2.44-2.44-r23.spdx.json"
+              }
+            ],
+            "Arch": "x86_64"
+          }
+        }
+      },
+      {
+        "vulnerability": {
           "id": "CVE-2026-121758",
           "dataSource": "https://images.chainguard.dev/security/CVE-2026-121758",
           "namespace": "wolfi:distro:wolfi:rolling",
@@ -29637,8 +30407,8 @@
             {
               "cve": "CVE-2026-121758",
               "epss": 0.00455,
-              "percentile": 0.41209,
-              "date": "2026-12-05"
+              "percentile": 0.41195,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -29694,8 +30464,8 @@
               {
                 "cve": "CVE-2026-121758",
                 "epss": 0.00455,
-                "percentile": 0.41209,
-                "date": "2026-12-05"
+                "percentile": 0.41195,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -29816,8 +30586,8 @@
             {
               "cve": "CVE-2026-124024",
               "epss": 0.00455,
-              "percentile": 0.41208,
-              "date": "2026-12-05"
+              "percentile": 0.41195,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -29873,778 +30643,8 @@
               {
                 "cve": "CVE-2026-124024",
                 "epss": 0.00455,
-                "percentile": 0.41208,
-                "date": "2026-12-05"
-              }
-            ],
-            "cwes": [
-              {
-                "cve": "CVE-2026-124024",
-                "cwe": "CWE-126",
-                "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
-                "type": "Secondary"
-              }
-            ]
-          }
-        ],
-        "matchDetails": [
-          {
-            "type": "exact-direct-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "glibc-2.44",
-                "version": "2.44-r23"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-124024",
-              "versionConstraint": "< 2.44-r30 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "2.44-r30"
-            }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "glibc-2.44",
-                "version": "2.44-r23"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-124024",
-              "versionConstraint": "< 2.44-r30 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "2.44-r30"
-            }
-          }
-        ],
-        "artifact": {
-          "id": "99e7d5f59d75d265",
-          "name": "glibc-2.44",
-          "version": "2.44-r23",
-          "type": "apk",
-          "locations": [
-            {
-              "path": "/usr/lib/apk/db/installed",
-              "layerID": "sha256:486b33d672384afaf9064b4230933ee4f97873c3c7be23de415f832cb0f8f9d8",
-              "accessPath": "/usr/lib/apk/db/installed",
-              "annotations": {
-                "evidence": "primary"
-              }
-            }
-          ],
-          "language": "",
-          "licenses": [
-            "LGPL-2.1-or-later"
-          ],
-          "cpes": [
-            "cpe:2.3:a:glibc-2.44:glibc-2.44:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc-2.44:glibc_2.44:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc_2.44:glibc-2.44:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc_2.44:glibc_2.44:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc-2.44:glibc:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc:glibc-2.44:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc:glibc_2.44:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc_2.44:glibc:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:gnu:glibc-2.44:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:gnu:glibc_2.44:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc:glibc:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:gnu:glibc:2.44-r23:*:*:*:*:*:*:*"
-          ],
-          "purl": "pkg:apk/wolfi/glibc-2.44@2.44-r23?arch=x86_64&distro=wolfi-20230201",
-          "upstreams": [
-            {
-              "name": "glibc-2.44"
-            }
-          ],
-          "metadataType": "ApkMetadata",
-          "metadata": {
-            "files": [
-              {
-                "path": "/etc"
-              },
-              {
-                "path": "/etc/rpc"
-              },
-              {
-                "path": "/etc/apk"
-              },
-              {
-                "path": "/etc/apk/commit_hooks.d"
-              },
-              {
-                "path": "/etc/apk/commit_hooks.d/ldconfig-commit.sh"
-              },
-              {
-                "path": "/usr"
-              },
-              {
-                "path": "/usr/bin"
-              },
-              {
-                "path": "/usr/bin/ld.so"
-              },
-              {
-                "path": "/usr/bin/ldconfig"
-              },
-              {
-                "path": "/usr/lib"
-              },
-              {
-                "path": "/usr/lib/libBrokenLocale.so.1"
-              },
-              {
-                "path": "/usr/lib/libanl.so.1"
-              },
-              {
-                "path": "/usr/lib/libc.so.6"
-              },
-              {
-                "path": "/usr/lib/libc_malloc_debug.so.0"
-              },
-              {
-                "path": "/usr/lib/libdl.so.2"
-              },
-              {
-                "path": "/usr/lib/libm.so.6"
-              },
-              {
-                "path": "/usr/lib/libmemusage.so"
-              },
-              {
-                "path": "/usr/lib/libmvec.so.1"
-              },
-              {
-                "path": "/usr/lib/libnsl.so.1"
-              },
-              {
-                "path": "/usr/lib/libnss_compat.so.2"
-              },
-              {
-                "path": "/usr/lib/libnss_dns.so.2"
-              },
-              {
-                "path": "/usr/lib/libnss_files.so.2"
-              },
-              {
-                "path": "/usr/lib/libpthread.so.0"
-              },
-              {
-                "path": "/usr/lib/libresolv.so.2"
-              },
-              {
-                "path": "/usr/lib/librt.so.1"
-              },
-              {
-                "path": "/usr/lib/libthread_db.so.1"
-              },
-              {
-                "path": "/usr/lib/libutil.so.1"
-              },
-              {
-                "path": "/usr/lib/audit"
-              },
-              {
-                "path": "/usr/lib/locale"
-              },
-              {
-                "path": "/usr/share"
-              },
-              {
-                "path": "/var"
-              },
-              {
-                "path": "/var/lib"
-              },
-              {
-                "path": "/var/lib/db"
-              },
-              {
-                "path": "/var/lib/db/sbom"
-              },
-              {
-                "path": "/var/lib/db/sbom/glibc-2.44-2.44-r23.spdx.json"
-              }
-            ],
-            "Arch": "x86_64"
-          }
-        }
-      },
-      {
-        "vulnerability": {
-          "id": "CVE-2026-124024",
-          "dataSource": "https://images.chainguard.dev/security/CVE-2026-124024",
-          "namespace": "wolfi:distro:wolfi:rolling",
-          "severity": "Medium",
-          "urls": [],
-          "cvss": [
-            {
-              "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
-              "type": "Secondary",
-              "version": "3.1",
-              "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
-              "metrics": {
-                "baseScore": 5.9,
-                "exploitabilityScore": 2.3,
-                "impactScore": 3.6
-              },
-              "vendorMetadata": {}
-            }
-          ],
-          "epss": [
-            {
-              "cve": "CVE-2026-124024",
-              "epss": 0.00455,
-              "percentile": 0.41208,
-              "date": "2026-12-05"
-            }
-          ],
-          "cwes": [
-            {
-              "cve": "CVE-2026-124024",
-              "cwe": "CWE-126",
-              "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
-              "type": "Secondary"
-            }
-          ],
-          "fix": {
-            "versions": [
-              "2.44-r30"
-            ],
-            "state": "fixed",
-            "available": [
-              {
-                "version": "2.44-r30",
-                "date": "2026-12-03",
-                "kind": "first-observed"
-              }
-            ]
-          },
-          "advisories": [],
-          "risk": 0.24797500000000003
-        },
-        "relatedVulnerabilities": [
-          {
-            "id": "CVE-2026-124024",
-            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-124024",
-            "namespace": "nvd:cpe",
-            "severity": "Medium",
-            "urls": [
-              "https://sourceware.org/bugzilla/show_bug.cgi?id=34914",
-              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00231"
-            ],
-            "description": "Converting crafted input from UCS-4 to IBM1390 or IBM1399 character encoding, in the GNU C Library version 2.3.3 and later may result in the converter reading past the end of the input buffer, causing the calling application to crash.\n\nWhen converting from UCS-4, these encoders may encounter a combining base such as U+00E6 and jump ahead by 4 bytes to check the next UCS-4 code point.  The check for end of buffer however does not account for this, which may result in a buffer overread if the following code point has less than 4 bytes remaining.  Exploitation of this bug not only requires attacker control of input and encoding, but also strict control over layout of the input in memory.",
-            "cvss": [
-              {
-                "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
-                "type": "Secondary",
-                "version": "3.1",
-                "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
-                "metrics": {
-                  "baseScore": 5.9,
-                  "exploitabilityScore": 2.3,
-                  "impactScore": 3.6
-                },
-                "vendorMetadata": {}
-              }
-            ],
-            "epss": [
-              {
-                "cve": "CVE-2026-124024",
-                "epss": 0.00455,
-                "percentile": 0.41208,
-                "date": "2026-12-05"
-              }
-            ],
-            "cwes": [
-              {
-                "cve": "CVE-2026-124024",
-                "cwe": "CWE-126",
-                "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
-                "type": "Secondary"
-              }
-            ]
-          }
-        ],
-        "matchDetails": [
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "glibc-2.44",
-                "version": "2.44-r23"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-124024",
-              "versionConstraint": "< 2.44-r30 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "2.44-r30"
-            }
-          }
-        ],
-        "artifact": {
-          "id": "414f41e10da6eb63",
-          "name": "glibc-2.44-locale-posix",
-          "version": "2.44-r23",
-          "type": "apk",
-          "locations": [
-            {
-              "path": "/usr/lib/apk/db/installed",
-              "layerID": "sha256:486b33d672384afaf9064b4230933ee4f97873c3c7be23de415f832cb0f8f9d8",
-              "accessPath": "/usr/lib/apk/db/installed",
-              "annotations": {
-                "evidence": "primary"
-              }
-            }
-          ],
-          "language": "",
-          "licenses": [
-            "LGPL-2.1-or-later"
-          ],
-          "cpes": [
-            "cpe:2.3:a:glibc-2.44-locale-posix:glibc-2.44-locale-posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc-2.44-locale-posix:glibc_2.44_locale_posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc_2.44_locale_posix:glibc-2.44-locale-posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc_2.44_locale_posix:glibc_2.44_locale_posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc-2.44-locale-posix:glibc-locale-posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc-2.44-locale-posix:glibc_locale_posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc-locale-posix:glibc-2.44-locale-posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc-locale-posix:glibc_2.44_locale_posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc_2.44_locale_posix:glibc-locale-posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc_2.44_locale_posix:glibc_locale_posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc_locale_posix:glibc-2.44-locale-posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc_locale_posix:glibc_2.44_locale_posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc-2.44-locale:glibc-2.44-locale-posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc-2.44-locale:glibc_2.44_locale_posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc_2.44_locale:glibc-2.44-locale-posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc_2.44_locale:glibc_2.44_locale_posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc-locale-posix:glibc-locale-posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc-locale-posix:glibc_locale_posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc_locale_posix:glibc-locale-posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc_locale_posix:glibc_locale_posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc-2.44-locale:glibc-locale-posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc-2.44-locale:glibc_locale_posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc-locale:glibc-2.44-locale-posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc-locale:glibc_2.44_locale_posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc_2.44_locale:glibc-locale-posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc_2.44_locale:glibc_locale_posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc_locale:glibc-2.44-locale-posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc_locale:glibc_2.44_locale_posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc-2.44:glibc-2.44-locale-posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc-2.44:glibc_2.44_locale_posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc_2.44:glibc-2.44-locale-posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc_2.44:glibc_2.44_locale_posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc-locale:glibc-locale-posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc-locale:glibc_locale_posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc_locale:glibc-locale-posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc_locale:glibc_locale_posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc-2.44:glibc-locale-posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc-2.44:glibc_locale_posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc:glibc-2.44-locale-posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc:glibc_2.44_locale_posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc_2.44:glibc-locale-posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc_2.44:glibc_locale_posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc:glibc-locale-posix:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:glibc:glibc_locale_posix:2.44-r23:*:*:*:*:*:*:*"
-          ],
-          "purl": "pkg:apk/wolfi/glibc-2.44-locale-posix@2.44-r23?arch=x86_64&distro=wolfi-20230201&upstream=glibc-2.44",
-          "upstreams": [
-            {
-              "name": "glibc-2.44"
-            }
-          ],
-          "metadataType": "ApkMetadata",
-          "metadata": {
-            "files": [
-              {
-                "path": "/usr"
-              },
-              {
-                "path": "/usr/lib"
-              },
-              {
-                "path": "/usr/lib/locale"
-              },
-              {
-                "path": "/usr/lib/locale/C.utf8"
-              },
-              {
-                "path": "/usr/lib/locale/C.utf8/LC_ADDRESS"
-              },
-              {
-                "path": "/usr/lib/locale/C.utf8/LC_COLLATE"
-              },
-              {
-                "path": "/usr/lib/locale/C.utf8/LC_CTYPE"
-              },
-              {
-                "path": "/usr/lib/locale/C.utf8/LC_IDENTIFICATION"
-              },
-              {
-                "path": "/usr/lib/locale/C.utf8/LC_MEASUREMENT"
-              },
-              {
-                "path": "/usr/lib/locale/C.utf8/LC_MONETARY"
-              },
-              {
-                "path": "/usr/lib/locale/C.utf8/LC_NAME"
-              },
-              {
-                "path": "/usr/lib/locale/C.utf8/LC_NUMERIC"
-              },
-              {
-                "path": "/usr/lib/locale/C.utf8/LC_PAPER"
-              },
-              {
-                "path": "/usr/lib/locale/C.utf8/LC_TELEPHONE"
-              },
-              {
-                "path": "/usr/lib/locale/C.utf8/LC_TIME"
-              },
-              {
-                "path": "/usr/lib/locale/C.utf8/LC_MESSAGES"
-              },
-              {
-                "path": "/usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES"
-              },
-              {
-                "path": "/var"
-              },
-              {
-                "path": "/var/lib"
-              },
-              {
-                "path": "/var/lib/db"
-              },
-              {
-                "path": "/var/lib/db/sbom"
-              },
-              {
-                "path": "/var/lib/db/sbom/glibc-2.44-locale-posix-2.44-r23.spdx.json"
-              }
-            ],
-            "Arch": "x86_64"
-          }
-        }
-      },
-      {
-        "vulnerability": {
-          "id": "CVE-2026-124024",
-          "dataSource": "https://images.chainguard.dev/security/CVE-2026-124024",
-          "namespace": "wolfi:distro:wolfi:rolling",
-          "severity": "Medium",
-          "urls": [],
-          "cvss": [
-            {
-              "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
-              "type": "Secondary",
-              "version": "3.1",
-              "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
-              "metrics": {
-                "baseScore": 5.9,
-                "exploitabilityScore": 2.3,
-                "impactScore": 3.6
-              },
-              "vendorMetadata": {}
-            }
-          ],
-          "epss": [
-            {
-              "cve": "CVE-2026-124024",
-              "epss": 0.00455,
-              "percentile": 0.41208,
-              "date": "2026-12-05"
-            }
-          ],
-          "cwes": [
-            {
-              "cve": "CVE-2026-124024",
-              "cwe": "CWE-126",
-              "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
-              "type": "Secondary"
-            }
-          ],
-          "fix": {
-            "versions": [
-              "2.44-r30"
-            ],
-            "state": "fixed",
-            "available": [
-              {
-                "version": "2.44-r30",
-                "date": "2026-12-03",
-                "kind": "first-observed"
-              }
-            ]
-          },
-          "advisories": [],
-          "risk": 0.24797500000000003
-        },
-        "relatedVulnerabilities": [
-          {
-            "id": "CVE-2026-124024",
-            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-124024",
-            "namespace": "nvd:cpe",
-            "severity": "Medium",
-            "urls": [
-              "https://sourceware.org/bugzilla/show_bug.cgi?id=34914",
-              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00231"
-            ],
-            "description": "Converting crafted input from UCS-4 to IBM1390 or IBM1399 character encoding, in the GNU C Library version 2.3.3 and later may result in the converter reading past the end of the input buffer, causing the calling application to crash.\n\nWhen converting from UCS-4, these encoders may encounter a combining base such as U+00E6 and jump ahead by 4 bytes to check the next UCS-4 code point.  The check for end of buffer however does not account for this, which may result in a buffer overread if the following code point has less than 4 bytes remaining.  Exploitation of this bug not only requires attacker control of input and encoding, but also strict control over layout of the input in memory.",
-            "cvss": [
-              {
-                "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
-                "type": "Secondary",
-                "version": "3.1",
-                "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
-                "metrics": {
-                  "baseScore": 5.9,
-                  "exploitabilityScore": 2.3,
-                  "impactScore": 3.6
-                },
-                "vendorMetadata": {}
-              }
-            ],
-            "epss": [
-              {
-                "cve": "CVE-2026-124024",
-                "epss": 0.00455,
-                "percentile": 0.41208,
-                "date": "2026-12-05"
-              }
-            ],
-            "cwes": [
-              {
-                "cve": "CVE-2026-124024",
-                "cwe": "CWE-126",
-                "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
-                "type": "Secondary"
-              }
-            ]
-          }
-        ],
-        "matchDetails": [
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "glibc-2.44",
-                "version": "2.44-r23"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-124024",
-              "versionConstraint": "< 2.44-r30 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "2.44-r30"
-            }
-          }
-        ],
-        "artifact": {
-          "id": "cb84dcb5bad074a4",
-          "name": "ld-linux-2.44",
-          "version": "2.44-r23",
-          "type": "apk",
-          "locations": [
-            {
-              "path": "/usr/lib/apk/db/installed",
-              "layerID": "sha256:486b33d672384afaf9064b4230933ee4f97873c3c7be23de415f832cb0f8f9d8",
-              "accessPath": "/usr/lib/apk/db/installed",
-              "annotations": {
-                "evidence": "primary"
-              }
-            }
-          ],
-          "language": "",
-          "licenses": [
-            "LGPL-2.1-or-later"
-          ],
-          "cpes": [
-            "cpe:2.3:a:ld-linux-2.44:ld-linux-2.44:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:ld-linux-2.44:ld_linux_2.44:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:ld_linux_2.44:ld-linux-2.44:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:ld_linux_2.44:ld_linux_2.44:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:ld-linux-2.44:ld-linux:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:ld-linux-2.44:ld_linux:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:ld-linux:ld-linux-2.44:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:ld-linux:ld_linux_2.44:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:ld_linux:ld-linux-2.44:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:ld_linux:ld_linux_2.44:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:ld_linux_2.44:ld-linux:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:ld_linux_2.44:ld_linux:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:ld-linux:ld-linux:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:ld-linux:ld_linux:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:ld_linux:ld-linux:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:ld_linux:ld_linux:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:ld:ld-linux-2.44:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:ld:ld_linux_2.44:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:ld:ld-linux:2.44-r23:*:*:*:*:*:*:*",
-            "cpe:2.3:a:ld:ld_linux:2.44-r23:*:*:*:*:*:*:*"
-          ],
-          "purl": "pkg:apk/wolfi/ld-linux-2.44@2.44-r23?arch=x86_64&distro=wolfi-20230201&upstream=glibc-2.44",
-          "upstreams": [
-            {
-              "name": "glibc-2.44"
-            }
-          ],
-          "metadataType": "ApkMetadata",
-          "metadata": {
-            "files": [
-              {
-                "path": "/etc"
-              },
-              {
-                "path": "/etc/ld.so.conf"
-              },
-              {
-                "path": "/etc/ld.so.conf.d"
-              },
-              {
-                "path": "/etc/ld.so.conf.d/libc.conf"
-              },
-              {
-                "path": "/usr"
-              },
-              {
-                "path": "/usr/lib"
-              },
-              {
-                "path": "/usr/lib/ld-linux-x86-64.so.2"
-              },
-              {
-                "path": "/var"
-              },
-              {
-                "path": "/var/lib"
-              },
-              {
-                "path": "/var/lib/db"
-              },
-              {
-                "path": "/var/lib/db/sbom"
-              },
-              {
-                "path": "/var/lib/db/sbom/ld-linux-2.44-2.44-r23.spdx.json"
-              }
-            ],
-            "Arch": "x86_64"
-          }
-        }
-      },
-      {
-        "vulnerability": {
-          "id": "CVE-2026-124024",
-          "dataSource": "https://images.chainguard.dev/security/CVE-2026-124024",
-          "namespace": "wolfi:distro:wolfi:rolling",
-          "severity": "Medium",
-          "urls": [],
-          "cvss": [
-            {
-              "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
-              "type": "Secondary",
-              "version": "3.1",
-              "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
-              "metrics": {
-                "baseScore": 5.9,
-                "exploitabilityScore": 2.3,
-                "impactScore": 3.6
-              },
-              "vendorMetadata": {}
-            }
-          ],
-          "epss": [
-            {
-              "cve": "CVE-2026-124024",
-              "epss": 0.00455,
-              "percentile": 0.41208,
-              "date": "2026-12-05"
-            }
-          ],
-          "cwes": [
-            {
-              "cve": "CVE-2026-124024",
-              "cwe": "CWE-126",
-              "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
-              "type": "Secondary"
-            }
-          ],
-          "fix": {
-            "versions": [
-              "2.44-r30"
-            ],
-            "state": "fixed",
-            "available": [
-              {
-                "version": "2.44-r30",
-                "date": "2026-12-03",
-                "kind": "first-observed"
-              }
-            ]
-          },
-          "advisories": [],
-          "risk": 0.24797500000000003
-        },
-        "relatedVulnerabilities": [
-          {
-            "id": "CVE-2026-124024",
-            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-124024",
-            "namespace": "nvd:cpe",
-            "severity": "Medium",
-            "urls": [
-              "https://sourceware.org/bugzilla/show_bug.cgi?id=34914",
-              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00231"
-            ],
-            "description": "Converting crafted input from UCS-4 to IBM1390 or IBM1399 character encoding, in the GNU C Library version 2.3.3 and later may result in the converter reading past the end of the input buffer, causing the calling application to crash.\n\nWhen converting from UCS-4, these encoders may encounter a combining base such as U+00E6 and jump ahead by 4 bytes to check the next UCS-4 code point.  The check for end of buffer however does not account for this, which may result in a buffer overread if the following code point has less than 4 bytes remaining.  Exploitation of this bug not only requires attacker control of input and encoding, but also strict control over layout of the input in memory.",
-            "cvss": [
-              {
-                "source": "3ff69d7a-14f2-4f67-a097-88dee7810d18",
-                "type": "Secondary",
-                "version": "3.1",
-                "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
-                "metrics": {
-                  "baseScore": 5.9,
-                  "exploitabilityScore": 2.3,
-                  "impactScore": 3.6
-                },
-                "vendorMetadata": {}
-              }
-            ],
-            "epss": [
-              {
-                "cve": "CVE-2026-124024",
-                "epss": 0.00455,
-                "percentile": 0.41208,
-                "date": "2026-12-05"
+                "percentile": 0.41195,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -30765,8 +30765,8 @@
             {
               "cve": "CVE-2026-84786",
               "epss": 0.00319,
-              "percentile": 0.26831,
-              "date": "2026-12-05"
+              "percentile": 0.26807,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -30830,8 +30830,8 @@
               {
                 "cve": "CVE-2026-84786",
                 "epss": 0.00319,
-                "percentile": 0.26831,
-                "date": "2026-12-05"
+                "percentile": 0.26807,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -31022,8 +31022,8 @@
             {
               "cve": "CVE-2026-84786",
               "epss": 0.00319,
-              "percentile": 0.26831,
-              "date": "2026-12-05"
+              "percentile": 0.26807,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -31087,8 +31087,8 @@
               {
                 "cve": "CVE-2026-84786",
                 "epss": 0.00319,
-                "percentile": 0.26831,
-                "date": "2026-12-05"
+                "percentile": 0.26807,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -31255,8 +31255,8 @@
             {
               "cve": "CVE-2026-84786",
               "epss": 0.00319,
-              "percentile": 0.26831,
-              "date": "2026-12-05"
+              "percentile": 0.26807,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -31320,8 +31320,8 @@
               {
                 "cve": "CVE-2026-84786",
                 "epss": 0.00319,
-                "percentile": 0.26831,
-                "date": "2026-12-05"
+                "percentile": 0.26807,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -31481,8 +31481,8 @@
             {
               "cve": "CVE-2026-128086",
               "epss": 0.00462,
-              "percentile": 0.41738,
-              "date": "2026-12-05"
+              "percentile": 0.41723,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -31546,8 +31546,8 @@
               {
                 "cve": "CVE-2026-128086",
                 "epss": 0.00462,
-                "percentile": 0.41738,
-                "date": "2026-12-05"
+                "percentile": 0.41723,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -31594,8 +31594,8 @@
               {
                 "cve": "CVE-2026-128086",
                 "epss": 0.00462,
-                "percentile": 0.41738,
-                "date": "2026-12-05"
+                "percentile": 0.41723,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -31695,8 +31695,8 @@
             {
               "cve": "CVE-2026-95691",
               "epss": 0.00285,
-              "percentile": 0.22535,
-              "date": "2026-12-05"
+              "percentile": 0.2251,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -31754,8 +31754,8 @@
               {
                 "cve": "CVE-2026-95691",
                 "epss": 0.00285,
-                "percentile": 0.22535,
-                "date": "2026-12-05"
+                "percentile": 0.2251,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -31940,8 +31940,8 @@
             {
               "cve": "CVE-2026-95691",
               "epss": 0.00285,
-              "percentile": 0.22535,
-              "date": "2026-12-05"
+              "percentile": 0.2251,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -31999,8 +31999,8 @@
               {
                 "cve": "CVE-2026-95691",
                 "epss": 0.00285,
-                "percentile": 0.22535,
-                "date": "2026-12-05"
+                "percentile": 0.2251,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -32161,8 +32161,8 @@
             {
               "cve": "CVE-2026-95691",
               "epss": 0.00285,
-              "percentile": 0.22535,
-              "date": "2026-12-05"
+              "percentile": 0.2251,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -32220,8 +32220,8 @@
               {
                 "cve": "CVE-2026-95691",
                 "epss": 0.00285,
-                "percentile": 0.22535,
-                "date": "2026-12-05"
+                "percentile": 0.2251,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -32374,8 +32374,8 @@
             {
               "cve": "CVE-2025-15367",
               "epss": 0.00377,
-              "percentile": 0.33739,
-              "date": "2026-12-05"
+              "percentile": 0.33721,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -32555,8 +32555,8 @@
             {
               "cve": "CVE-2026-88823",
               "epss": 0.00267,
-              "percentile": 0.19999,
-              "date": "2026-12-05"
+              "percentile": 0.19975,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -32614,8 +32614,8 @@
               {
                 "cve": "CVE-2026-88823",
                 "epss": 0.00267,
-                "percentile": 0.19999,
-                "date": "2026-12-05"
+                "percentile": 0.19975,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -32800,8 +32800,8 @@
             {
               "cve": "CVE-2026-88823",
               "epss": 0.00267,
-              "percentile": 0.19999,
-              "date": "2026-12-05"
+              "percentile": 0.19975,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -32859,8 +32859,8 @@
               {
                 "cve": "CVE-2026-88823",
                 "epss": 0.00267,
-                "percentile": 0.19999,
-                "date": "2026-12-05"
+                "percentile": 0.19975,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -33021,8 +33021,8 @@
             {
               "cve": "CVE-2026-88823",
               "epss": 0.00267,
-              "percentile": 0.19999,
-              "date": "2026-12-05"
+              "percentile": 0.19975,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -33080,8 +33080,8 @@
               {
                 "cve": "CVE-2026-88823",
                 "epss": 0.00267,
-                "percentile": 0.19999,
-                "date": "2026-12-05"
+                "percentile": 0.19975,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -33228,8 +33228,8 @@
             {
               "cve": "CVE-2026-124317",
               "epss": 0.00346,
-              "percentile": 0.30087,
-              "date": "2026-12-05"
+              "percentile": 0.30062,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -33297,8 +33297,8 @@
               {
                 "cve": "CVE-2026-124317",
                 "epss": 0.00346,
-                "percentile": 0.30087,
-                "date": "2026-12-05"
+                "percentile": 0.30062,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -33426,8 +33426,8 @@
             {
               "cve": "CVE-2026-126765",
               "epss": 0.00452,
-              "percentile": 0.40955,
-              "date": "2026-12-05"
+              "percentile": 0.40937,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -33485,8 +33485,8 @@
               {
                 "cve": "CVE-2026-126765",
                 "epss": 0.00452,
-                "percentile": 0.40955,
-                "date": "2026-12-05"
+                "percentile": 0.40937,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -33722,8 +33722,8 @@
             {
               "cve": "CVE-2026-126765",
               "epss": 0.00452,
-              "percentile": 0.40955,
-              "date": "2026-12-05"
+              "percentile": 0.40937,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -33781,8 +33781,8 @@
               {
                 "cve": "CVE-2026-126765",
                 "epss": 0.00452,
-                "percentile": 0.40955,
-                "date": "2026-12-05"
+                "percentile": 0.40937,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -33989,8 +33989,8 @@
             {
               "cve": "CVE-2026-126765",
               "epss": 0.00452,
-              "percentile": 0.40955,
-              "date": "2026-12-05"
+              "percentile": 0.40937,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -34048,8 +34048,8 @@
               {
                 "cve": "CVE-2026-126765",
                 "epss": 0.00452,
-                "percentile": 0.40955,
-                "date": "2026-12-05"
+                "percentile": 0.40937,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -34202,8 +34202,8 @@
             {
               "cve": "CVE-2026-126765",
               "epss": 0.00452,
-              "percentile": 0.40955,
-              "date": "2026-12-05"
+              "percentile": 0.40937,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -34261,8 +34261,8 @@
               {
                 "cve": "CVE-2026-126765",
                 "epss": 0.00452,
-                "percentile": 0.40955,
-                "date": "2026-12-05"
+                "percentile": 0.40937,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -34383,8 +34383,8 @@
             {
               "cve": "CVE-2026-88822",
               "epss": 0.0026,
-              "percentile": 0.18862,
-              "date": "2026-12-05"
+              "percentile": 0.18841,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -34442,8 +34442,8 @@
               {
                 "cve": "CVE-2026-88822",
                 "epss": 0.0026,
-                "percentile": 0.18862,
-                "date": "2026-12-05"
+                "percentile": 0.18841,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -34628,8 +34628,8 @@
             {
               "cve": "CVE-2026-88822",
               "epss": 0.0026,
-              "percentile": 0.18862,
-              "date": "2026-12-05"
+              "percentile": 0.18841,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -34687,8 +34687,8 @@
               {
                 "cve": "CVE-2026-88822",
                 "epss": 0.0026,
-                "percentile": 0.18862,
-                "date": "2026-12-05"
+                "percentile": 0.18841,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -34849,8 +34849,8 @@
             {
               "cve": "CVE-2026-88822",
               "epss": 0.0026,
-              "percentile": 0.18862,
-              "date": "2026-12-05"
+              "percentile": 0.18841,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -34908,8 +34908,8 @@
               {
                 "cve": "CVE-2026-88822",
                 "epss": 0.0026,
-                "percentile": 0.18862,
-                "date": "2026-12-05"
+                "percentile": 0.18841,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -35065,8 +35065,8 @@
             {
               "cve": "CVE-2026-124249",
               "epss": 0.00262,
-              "percentile": 0.19094,
-              "date": "2026-12-05"
+              "percentile": 0.19072,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -35246,8 +35246,8 @@
             {
               "cve": "CVE-2026-95690",
               "epss": 0.00273,
-              "percentile": 0.20985,
-              "date": "2026-12-05"
+              "percentile": 0.20963,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -35309,8 +35309,8 @@
               {
                 "cve": "CVE-2026-95690",
                 "epss": 0.00273,
-                "percentile": 0.20985,
-                "date": "2026-12-05"
+                "percentile": 0.20963,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -35501,8 +35501,8 @@
             {
               "cve": "CVE-2026-95690",
               "epss": 0.00273,
-              "percentile": 0.20985,
-              "date": "2026-12-05"
+              "percentile": 0.20963,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -35564,8 +35564,8 @@
               {
                 "cve": "CVE-2026-95690",
                 "epss": 0.00273,
-                "percentile": 0.20985,
-                "date": "2026-12-05"
+                "percentile": 0.20963,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -35732,8 +35732,8 @@
             {
               "cve": "CVE-2026-95690",
               "epss": 0.00273,
-              "percentile": 0.20985,
-              "date": "2026-12-05"
+              "percentile": 0.20963,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -35795,8 +35795,8 @@
               {
                 "cve": "CVE-2026-95690",
                 "epss": 0.00273,
-                "percentile": 0.20985,
-                "date": "2026-12-05"
+                "percentile": 0.20963,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -35951,8 +35951,8 @@
             {
               "cve": "CVE-2026-115819",
               "epss": 0.00279,
-              "percentile": 0.21694,
-              "date": "2026-12-05"
+              "percentile": 0.21669,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -36008,8 +36008,8 @@
               {
                 "cve": "CVE-2026-115819",
                 "epss": 0.00279,
-                "percentile": 0.21694,
-                "date": "2026-12-05"
+                "percentile": 0.21669,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -36245,8 +36245,8 @@
             {
               "cve": "CVE-2026-115819",
               "epss": 0.00279,
-              "percentile": 0.21694,
-              "date": "2026-12-05"
+              "percentile": 0.21669,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -36302,8 +36302,8 @@
               {
                 "cve": "CVE-2026-115819",
                 "epss": 0.00279,
-                "percentile": 0.21694,
-                "date": "2026-12-05"
+                "percentile": 0.21669,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -36510,8 +36510,8 @@
             {
               "cve": "CVE-2026-115819",
               "epss": 0.00279,
-              "percentile": 0.21694,
-              "date": "2026-12-05"
+              "percentile": 0.21669,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -36567,8 +36567,8 @@
               {
                 "cve": "CVE-2026-115819",
                 "epss": 0.00279,
-                "percentile": 0.21694,
-                "date": "2026-12-05"
+                "percentile": 0.21669,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -36721,8 +36721,8 @@
             {
               "cve": "CVE-2026-115819",
               "epss": 0.00279,
-              "percentile": 0.21694,
-              "date": "2026-12-05"
+              "percentile": 0.21669,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -36778,8 +36778,8 @@
               {
                 "cve": "CVE-2026-115819",
                 "epss": 0.00279,
-                "percentile": 0.21694,
-                "date": "2026-12-05"
+                "percentile": 0.21669,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -36905,8 +36905,8 @@
             {
               "cve": "CVE-2026-116566",
               "epss": 0.00258,
-              "percentile": 0.18595,
-              "date": "2026-12-05"
+              "percentile": 0.18573,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -37086,8 +37086,8 @@
             {
               "cve": "CVE-2026-35190",
               "epss": 0.00254,
-              "percentile": 0.17985,
-              "date": "2026-12-05"
+              "percentile": 0.17963,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -37145,8 +37145,8 @@
               {
                 "cve": "CVE-2026-35190",
                 "epss": 0.00254,
-                "percentile": 0.17985,
-                "date": "2026-12-05"
+                "percentile": 0.17963,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -37331,8 +37331,8 @@
             {
               "cve": "CVE-2026-35190",
               "epss": 0.00254,
-              "percentile": 0.17985,
-              "date": "2026-12-05"
+              "percentile": 0.17963,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -37390,8 +37390,8 @@
               {
                 "cve": "CVE-2026-35190",
                 "epss": 0.00254,
-                "percentile": 0.17985,
-                "date": "2026-12-05"
+                "percentile": 0.17963,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -37552,8 +37552,8 @@
             {
               "cve": "CVE-2026-35190",
               "epss": 0.00254,
-              "percentile": 0.17985,
-              "date": "2026-12-05"
+              "percentile": 0.17963,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -37611,8 +37611,8 @@
               {
                 "cve": "CVE-2026-35190",
                 "epss": 0.00254,
-                "percentile": 0.17985,
-                "date": "2026-12-05"
+                "percentile": 0.17963,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -37761,8 +37761,8 @@
             {
               "cve": "CVE-2026-100290",
               "epss": 0.00374,
-              "percentile": 0.33408,
-              "date": "2026-12-05"
+              "percentile": 0.33391,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -37819,8 +37819,8 @@
               {
                 "cve": "CVE-2026-100290",
                 "epss": 0.00374,
-                "percentile": 0.33408,
-                "date": "2026-12-05"
+                "percentile": 0.33391,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -38056,8 +38056,8 @@
             {
               "cve": "CVE-2026-100290",
               "epss": 0.00374,
-              "percentile": 0.33408,
-              "date": "2026-12-05"
+              "percentile": 0.33391,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -38114,8 +38114,8 @@
               {
                 "cve": "CVE-2026-100290",
                 "epss": 0.00374,
-                "percentile": 0.33408,
-                "date": "2026-12-05"
+                "percentile": 0.33391,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -38322,8 +38322,8 @@
             {
               "cve": "CVE-2026-100290",
               "epss": 0.00374,
-              "percentile": 0.33408,
-              "date": "2026-12-05"
+              "percentile": 0.33391,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -38380,8 +38380,8 @@
               {
                 "cve": "CVE-2026-100290",
                 "epss": 0.00374,
-                "percentile": 0.33408,
-                "date": "2026-12-05"
+                "percentile": 0.33391,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -38534,8 +38534,8 @@
             {
               "cve": "CVE-2026-100290",
               "epss": 0.00374,
-              "percentile": 0.33408,
-              "date": "2026-12-05"
+              "percentile": 0.33391,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -38592,8 +38592,8 @@
               {
                 "cve": "CVE-2026-100290",
                 "epss": 0.00374,
-                "percentile": 0.33408,
-                "date": "2026-12-05"
+                "percentile": 0.33391,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -38707,8 +38707,8 @@
             {
               "cve": "CVE-2026-120666",
               "epss": 0.00243,
-              "percentile": 0.16515,
-              "date": "2026-12-05"
+              "percentile": 0.16492,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -38876,8 +38876,8 @@
             {
               "cve": "CVE-2026-107493",
               "epss": 0.00156,
-              "percentile": 0.0494,
-              "date": "2026-12-05"
+              "percentile": 0.04928,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -38935,8 +38935,8 @@
               {
                 "cve": "CVE-2026-107493",
                 "epss": 0.00156,
-                "percentile": 0.0494,
-                "date": "2026-12-05"
+                "percentile": 0.04928,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -39121,8 +39121,8 @@
             {
               "cve": "CVE-2026-107493",
               "epss": 0.00156,
-              "percentile": 0.0494,
-              "date": "2026-12-05"
+              "percentile": 0.04928,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -39180,8 +39180,8 @@
               {
                 "cve": "CVE-2026-107493",
                 "epss": 0.00156,
-                "percentile": 0.0494,
-                "date": "2026-12-05"
+                "percentile": 0.04928,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -39342,8 +39342,8 @@
             {
               "cve": "CVE-2026-107493",
               "epss": 0.00156,
-              "percentile": 0.0494,
-              "date": "2026-12-05"
+              "percentile": 0.04928,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -39401,8 +39401,8 @@
               {
                 "cve": "CVE-2026-107493",
                 "epss": 0.00156,
-                "percentile": 0.0494,
-                "date": "2026-12-05"
+                "percentile": 0.04928,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -39543,8 +39543,8 @@
             {
               "cve": "CVE-2026-120665",
               "epss": 0.00228,
-              "percentile": 0.14373,
-              "date": "2026-12-05"
+              "percentile": 0.14354,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -39715,8 +39715,8 @@
             {
               "cve": "CVE-2026-115559",
               "epss": 0.00201,
-              "percentile": 0.10517,
-              "date": "2026-12-05"
+              "percentile": 0.10474,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -39899,8 +39899,8 @@
             {
               "cve": "CVE-2026-16052",
               "epss": 0.00376,
-              "percentile": 0.33658,
-              "date": "2026-12-05"
+              "percentile": 0.33641,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -40084,8 +40084,8 @@
             {
               "cve": "CVE-2026-103995",
               "epss": 0.00388,
-              "percentile": 0.35067,
-              "date": "2026-12-05"
+              "percentile": 0.35048,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -40269,8 +40269,8 @@
             {
               "cve": "CVE-2026-115791",
               "epss": 0.00161,
-              "percentile": 0.05442,
-              "date": "2026-12-05"
+              "percentile": 0.05425,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -40448,8 +40448,8 @@
             {
               "cve": "CVE-2026-128241",
               "epss": 0.00147,
-              "percentile": 0.04027,
-              "date": "2026-12-05"
+              "percentile": 0.04019,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -40518,8 +40518,8 @@
               {
                 "cve": "CVE-2026-128241",
                 "epss": 0.00147,
-                "percentile": 0.04027,
-                "date": "2026-12-05"
+                "percentile": 0.04019,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -40654,8 +40654,8 @@
             {
               "cve": "CVE-2026-114437",
               "epss": 0.00129,
-              "percentile": 0.02741,
-              "date": "2026-12-05"
+              "percentile": 0.02737,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -40721,8 +40721,8 @@
               {
                 "cve": "CVE-2026-114437",
                 "epss": 0.00129,
-                "percentile": 0.02741,
-                "date": "2026-12-05"
+                "percentile": 0.02737,
+                "date": "2026-12-06"
               }
             ],
             "cwes": [
@@ -40818,8 +40818,8 @@
             {
               "cve": "CVE-2026-19552",
               "epss": 0.0029,
-              "percentile": 0.2315,
-              "date": "2026-12-05"
+              "percentile": 0.23126,
+              "date": "2026-12-06"
             }
           ],
           "cwes": [
@@ -51080,7 +51080,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.SB3yMyUlNh/grype.json",
+        "file": "/tmp/tmp.c6YHedYGt2/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -51277,123 +51277,123 @@
       "db": {
         "status": {
           "schemaVersion": "v6.1.10",
-          "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-06T00:22:39Z_1796538004.tar.zst?checksum=sha256%3A0a1374c49ff7d19ba620501b73b6316fcac293a89651ed2dd2bd01dcf15c7e3c",
-          "built": "2026-12-06T06:20:04Z",
+          "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-07T00:24:14Z_1796624964.tar.zst?checksum=sha256%3A78c2acbe4df16b06bb03f7803e072cd852fcbfc24024b961954e92a123455205",
+          "built": "2026-12-07T06:29:24Z",
           "path": "/home/runner/.cache/grype/db/6/vulnerability.db",
           "valid": true
         },
         "providers": {
           "alma": {
-            "captured": "2026-12-06T00:23:12Z",
-            "input": "xxh64:506fd6757d904ada"
+            "captured": "2026-12-07T00:24:19Z",
+            "input": "xxh64:838c8722e381bd81"
           },
           "alpine": {
-            "captured": "2026-12-06T00:22:39Z",
-            "input": "xxh64:0953ee09bb06cafe"
+            "captured": "2026-12-07T00:24:45Z",
+            "input": "xxh64:b4328fb307c6c01f"
           },
           "amazon": {
-            "captured": "2026-12-06T00:23:26Z",
-            "input": "xxh64:50c05d4bd397c660"
+            "captured": "2026-12-07T00:24:40Z",
+            "input": "xxh64:d0fe33fd104a2065"
           },
           "arch": {
-            "captured": "2026-12-06T00:23:18Z",
-            "input": "xxh64:5b1e3055ca5d7306"
+            "captured": "2026-12-07T00:24:26Z",
+            "input": "xxh64:430c7c2f10f42575"
           },
           "bitnami": {
-            "captured": "2026-12-06T00:23:07Z",
-            "input": "xxh64:dbe92c8aefcc4edc"
+            "captured": "2026-12-07T00:25:11Z",
+            "input": "xxh64:4f695ed87958179e"
           },
           "chainguard": {
-            "captured": "2026-12-06T00:22:54Z",
-            "input": "xxh64:f9a2133ca22364f2"
+            "captured": "2026-12-07T00:24:54Z",
+            "input": "xxh64:8fb55e5931258b57"
           },
           "chainguard-libraries": {
-            "captured": "2026-12-06T00:22:57Z",
-            "input": "xxh64:86980b3a7bb9d451"
+            "captured": "2026-12-07T00:24:14Z",
+            "input": "xxh64:0af57937e76e3c67"
           },
           "debian": {
-            "captured": "2026-12-06T00:23:05Z",
-            "input": "xxh64:567a0ddcc095e9d9"
+            "captured": "2026-12-07T00:24:36Z",
+            "input": "xxh64:d4935d6a46ff41b7"
           },
           "dhi": {
-            "captured": "2026-12-06T00:23:58Z",
-            "input": "xxh64:7e195bb79991d6f4"
+            "captured": "2026-12-07T00:25:09Z",
+            "input": "xxh64:2f81c1c2d6912c18"
           },
           "echo": {
-            "captured": "2026-12-06T00:22:42Z",
-            "input": "xxh64:32058234c987045a"
+            "captured": "2026-12-07T00:24:15Z",
+            "input": "xxh64:90e016421805922e"
           },
           "eol": {
-            "captured": "2026-12-06T00:22:47Z",
-            "input": "xxh64:1aca70d7eb525510"
+            "captured": "2026-12-07T00:24:42Z",
+            "input": "xxh64:91717f7ce02888b1"
           },
           "epss": {
-            "captured": "2026-12-06T00:23:04Z",
-            "input": "xxh64:68f81d12886210b2"
+            "captured": "2026-12-07T00:24:43Z",
+            "input": "xxh64:788333304a379e54"
           },
           "fedora": {
-            "captured": "2026-12-06T00:22:54Z",
-            "input": "xxh64:25fc0a7e70c163c7"
+            "captured": "2026-12-07T00:25:15Z",
+            "input": "xxh64:aeac909ea27eb2c2"
           },
           "github": {
-            "captured": "2026-12-06T00:23:13Z",
-            "input": "xxh64:64b5072e8e70d7f6"
+            "captured": "2026-12-07T00:25:02Z",
+            "input": "xxh64:40df9dcbd7d93066"
           },
           "govulndb": {
-            "captured": "2026-12-06T00:23:02Z",
-            "input": "xxh64:4d42e8604f5f6a86"
+            "captured": "2026-12-07T00:24:40Z",
+            "input": "xxh64:398de2f22f359c32"
           },
           "hummingbird": {
-            "captured": "2026-12-06T00:25:03Z",
-            "input": "xxh64:4545cab3f4c94b1d"
+            "captured": "2026-12-07T00:27:49Z",
+            "input": "xxh64:ebab2248dbac39fe"
           },
           "kev": {
-            "captured": "2026-12-06T00:23:22Z",
+            "captured": "2026-12-07T00:24:16Z",
             "input": "xxh64:a91088735ace84da"
           },
           "mariner": {
-            "captured": "2026-12-06T00:23:05Z",
-            "input": "xxh64:517e663b93890a95"
+            "captured": "2026-12-07T00:24:38Z",
+            "input": "xxh64:a15bd099136946e7"
           },
           "minimos": {
-            "captured": "2026-12-06T00:22:49Z",
-            "input": "xxh64:94a89cfc348c5bec"
+            "captured": "2026-12-07T00:24:50Z",
+            "input": "xxh64:1c61edd02e4a7ad9"
           },
           "nvd": {
-            "captured": "2026-12-06T00:24:05Z",
-            "input": "xxh64:dcdfb744c02e0c9d"
+            "captured": "2026-12-07T00:25:45Z",
+            "input": "xxh64:6b288751e7687f48"
           },
           "oracle": {
-            "captured": "2026-12-06T00:23:04Z",
+            "captured": "2026-12-07T00:24:40Z",
             "input": "xxh64:03db94d9a634d12f"
           },
           "photon": {
-            "captured": "2026-12-06T00:22:42Z",
-            "input": "xxh64:dfeef9bc289585db"
+            "captured": "2026-12-07T00:25:13Z",
+            "input": "xxh64:206f469729793c1a"
           },
           "rhel": {
-            "captured": "2026-12-06T00:23:59Z",
-            "input": "xxh64:0f3358850b8f4ce9"
+            "captured": "2026-12-07T00:26:23Z",
+            "input": "xxh64:d642e544fce933d3"
           },
           "secureos": {
-            "captured": "2026-12-06T00:23:24Z",
-            "input": "xxh64:d1abb0b1c75400e0"
+            "captured": "2026-12-07T00:24:38Z",
+            "input": "xxh64:f8d4ce869a59fb67"
           },
           "sles": {
-            "captured": "2026-12-06T00:24:20Z",
-            "input": "xxh64:f6750883ef5b02ff"
+            "captured": "2026-12-07T00:26:49Z",
+            "input": "xxh64:4fc8b7f0c4dacb70"
           },
           "ubuntu": {
-            "captured": "2026-12-06T00:24:04Z",
-            "input": "xxh64:fe6af4594d6475a7"
+            "captured": "2026-12-07T00:25:43Z",
+            "input": "xxh64:af53468e9290a512"
           },
           "wolfi": {
-            "captured": "2026-12-06T00:22:49Z",
-            "input": "xxh64:3984d1cc4251bf75"
+            "captured": "2026-12-07T00:24:47Z",
+            "input": "xxh64:7d0ff907a1c96956"
           }
         }
       },
-      "timestamp": "2026-12-07T03:09:04.360979975Z"
+      "timestamp": "2026-12-07T12:09:29.211839931Z"
     }
   }
 }
