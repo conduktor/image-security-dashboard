@@ -56,5 +56,16 @@ if git -C "${WORK}" diff --cached --quiet; then
 fi
 
 git -C "${WORK}" commit -q -m "ci: refresh CVE scan results for ${IMAGE_KEY} [skip ci]"
-git -C "${WORK}" push origin "${BRANCH}"
-echo "Published ${IMAGE_KEY} data to ${BRANCH} branch"
+
+# Retry push up to 5 times to handle concurrent badge branch updates
+for attempt in 1 2 3 4 5; do
+  if git -C "${WORK}" push origin "${BRANCH}"; then
+    echo "Published ${IMAGE_KEY} data to ${BRANCH} branch"
+    exit 0
+  fi
+  echo "Push attempt ${attempt} failed (concurrent update?), retrying..."
+  git -C "${WORK}" fetch --depth=1 origin "${BRANCH}"
+  git -C "${WORK}" rebase "origin/${BRANCH}"
+done
+echo "Failed to push after 5 attempts" >&2
+exit 1
