@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-09T03:09:26Z",
+  "scanned_at": "2026-12-09T12:10:43Z",
   "image": "docker.io/conduktor/conduktor-console-cortex:1.49.0",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a258c6-0d8f-72a6-9683-4997a36344ab",
-    "CreatedAt": "2026-12-09T03:08:24.335175492Z",
+    "ReportID": "01a25ab5-8a4f-721d-8635-388530b3bee9",
+    "CreatedAt": "2026-12-09T12:09:36.591139993Z",
     "ArtifactID": "sha256:13df32b5b727c5a8fb9b3a097c3b4d126b029bd1ac96d37d1ef39e8836a7c2dc",
     "ArtifactName": "docker.io/conduktor/conduktor-console-cortex:1.49.0",
     "ArtifactType": "container_image",
@@ -6401,6 +6401,7 @@
               "https://nvd.nist.gov/vuln/detail/CVE-2026-115819",
               "https://sourceware.org/bugzilla/show_bug.cgi?id=34989",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0027",
+              "https://ubuntu.com/security/notices/USN-9730-1",
               "https://www.cve.org/CVERecord?id=CVE-2026-115819"
             ],
             "PublishedDate": "2026-11-11T16:17:24.98Z",
@@ -6450,6 +6451,7 @@
               "https://sourceware.org/bugzilla/show_bug.cgi?id=34774",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00230",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0030",
+              "https://ubuntu.com/security/notices/USN-9730-1",
               "https://www.cve.org/CVERecord?id=CVE-2026-121758",
               "https://www.openwall.com/lists/oss-security/2026/11/17/32"
             ],
@@ -6491,6 +6493,7 @@
               "https://sourceware.org/bugzilla/show_bug.cgi?id=34914",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00231",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0031",
+              "https://ubuntu.com/security/notices/USN-9730-1",
               "https://www.cve.org/CVERecord?id=CVE-2026-124024",
               "https://www.openwall.com/lists/oss-security/2026/11/17/32"
             ],
@@ -6541,6 +6544,7 @@
               "https://sourceware.org/bugzilla/show_bug.cgi?id=31935",
               "https://sourceware.org/bugzilla/show_bug.cgi?id=34991",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0028",
+              "https://ubuntu.com/security/notices/USN-9730-1",
               "https://www.cve.org/CVERecord?id=CVE-2026-100290"
             ],
             "PublishedDate": "2026-11-11T16:17:24.667Z",
@@ -6591,6 +6595,7 @@
               "https://sourceware.org/bugzilla/show_bug.cgi?id=34993",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0032",
               "https://sourceware.org/pipermail/libc-alpha/2026-November/182067.html",
+              "https://ubuntu.com/security/notices/USN-9730-1",
               "https://www.cve.org/CVERecord?id=CVE-2026-126765",
               "https://www.openwall.com/lists/oss-security/2026/11/19/9"
             ],
@@ -6640,6 +6645,7 @@
               "https://nvd.nist.gov/vuln/detail/CVE-2026-115819",
               "https://sourceware.org/bugzilla/show_bug.cgi?id=34989",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0027",
+              "https://ubuntu.com/security/notices/USN-9730-1",
               "https://www.cve.org/CVERecord?id=CVE-2026-115819"
             ],
             "PublishedDate": "2026-11-11T16:17:24.98Z",
@@ -6689,6 +6695,7 @@
               "https://sourceware.org/bugzilla/show_bug.cgi?id=34774",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00230",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0030",
+              "https://ubuntu.com/security/notices/USN-9730-1",
               "https://www.cve.org/CVERecord?id=CVE-2026-121758",
               "https://www.openwall.com/lists/oss-security/2026/11/17/32"
             ],
@@ -6730,6 +6737,7 @@
               "https://sourceware.org/bugzilla/show_bug.cgi?id=34914",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00231",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0031",
+              "https://ubuntu.com/security/notices/USN-9730-1",
               "https://www.cve.org/CVERecord?id=CVE-2026-124024",
               "https://www.openwall.com/lists/oss-security/2026/11/17/32"
             ],
@@ -6780,6 +6788,7 @@
               "https://sourceware.org/bugzilla/show_bug.cgi?id=31935",
               "https://sourceware.org/bugzilla/show_bug.cgi?id=34991",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0028",
+              "https://ubuntu.com/security/notices/USN-9730-1",
               "https://www.cve.org/CVERecord?id=CVE-2026-100290"
             ],
             "PublishedDate": "2026-11-11T16:17:24.667Z",
@@ -6830,6 +6839,7 @@
               "https://sourceware.org/bugzilla/show_bug.cgi?id=34993",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0032",
               "https://sourceware.org/pipermail/libc-alpha/2026-November/182067.html",
+              "https://ubuntu.com/security/notices/USN-9730-1",
               "https://www.cve.org/CVERecord?id=CVE-2026-126765",
               "https://www.openwall.com/lists/oss-security/2026/11/19/9"
             ],
@@ -6879,6 +6889,7 @@
               "https://nvd.nist.gov/vuln/detail/CVE-2026-115819",
               "https://sourceware.org/bugzilla/show_bug.cgi?id=34989",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0027",
+              "https://ubuntu.com/security/notices/USN-9730-1",
               "https://www.cve.org/CVERecord?id=CVE-2026-115819"
             ],
             "PublishedDate": "2026-11-11T16:17:24.98Z",
@@ -6928,6 +6939,7 @@
               "https://sourceware.org/bugzilla/show_bug.cgi?id=34774",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00230",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0030",
+              "https://ubuntu.com/security/notices/USN-9730-1",
               "https://www.cve.org/CVERecord?id=CVE-2026-121758",
               "https://www.openwall.com/lists/oss-security/2026/11/17/32"
             ],
@@ -6969,6 +6981,7 @@
               "https://sourceware.org/bugzilla/show_bug.cgi?id=34914",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00231",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0031",
+              "https://ubuntu.com/security/notices/USN-9730-1",
               "https://www.cve.org/CVERecord?id=CVE-2026-124024",
               "https://www.openwall.com/lists/oss-security/2026/11/17/32"
             ],
@@ -7019,6 +7032,7 @@
               "https://sourceware.org/bugzilla/show_bug.cgi?id=31935",
               "https://sourceware.org/bugzilla/show_bug.cgi?id=34991",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0028",
+              "https://ubuntu.com/security/notices/USN-9730-1",
               "https://www.cve.org/CVERecord?id=CVE-2026-100290"
             ],
             "PublishedDate": "2026-11-11T16:17:24.667Z",
@@ -7069,6 +7083,7 @@
               "https://sourceware.org/bugzilla/show_bug.cgi?id=34993",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0032",
               "https://sourceware.org/pipermail/libc-alpha/2026-November/182067.html",
+              "https://ubuntu.com/security/notices/USN-9730-1",
               "https://www.cve.org/CVERecord?id=CVE-2026-126765",
               "https://www.openwall.com/lists/oss-security/2026/11/19/9"
             ],
@@ -7118,6 +7133,7 @@
               "https://nvd.nist.gov/vuln/detail/CVE-2026-115819",
               "https://sourceware.org/bugzilla/show_bug.cgi?id=34989",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0027",
+              "https://ubuntu.com/security/notices/USN-9730-1",
               "https://www.cve.org/CVERecord?id=CVE-2026-115819"
             ],
             "PublishedDate": "2026-11-11T16:17:24.98Z",
@@ -7167,6 +7183,7 @@
               "https://sourceware.org/bugzilla/show_bug.cgi?id=34774",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00230",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0030",
+              "https://ubuntu.com/security/notices/USN-9730-1",
               "https://www.cve.org/CVERecord?id=CVE-2026-121758",
               "https://www.openwall.com/lists/oss-security/2026/11/17/32"
             ],
@@ -7208,6 +7225,7 @@
               "https://sourceware.org/bugzilla/show_bug.cgi?id=34914",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00231",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0031",
+              "https://ubuntu.com/security/notices/USN-9730-1",
               "https://www.cve.org/CVERecord?id=CVE-2026-124024",
               "https://www.openwall.com/lists/oss-security/2026/11/17/32"
             ],
@@ -7258,6 +7276,7 @@
               "https://sourceware.org/bugzilla/show_bug.cgi?id=31935",
               "https://sourceware.org/bugzilla/show_bug.cgi?id=34991",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0028",
+              "https://ubuntu.com/security/notices/USN-9730-1",
               "https://www.cve.org/CVERecord?id=CVE-2026-100290"
             ],
             "PublishedDate": "2026-11-11T16:17:24.667Z",
@@ -7308,6 +7327,7 @@
               "https://sourceware.org/bugzilla/show_bug.cgi?id=34993",
               "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0032",
               "https://sourceware.org/pipermail/libc-alpha/2026-November/182067.html",
+              "https://ubuntu.com/security/notices/USN-9730-1",
               "https://www.cve.org/CVERecord?id=CVE-2026-126765",
               "https://www.openwall.com/lists/oss-security/2026/11/19/9"
             ],
@@ -23386,8 +23406,8 @@
             {
               "cve": "CVE-2026-123780",
               "epss": 0.00808,
-              "percentile": 0.58282,
-              "date": "2026-12-07"
+              "percentile": 0.58301,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -23560,8 +23580,8 @@
             {
               "cve": "CVE-2026-120667",
               "epss": 0.00681,
-              "percentile": 0.53933,
-              "date": "2026-12-07"
+              "percentile": 0.53942,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -23706,6 +23726,180 @@
       },
       {
         "vulnerability": {
+          "id": "CVE-2026-120665",
+          "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-120665",
+          "namespace": "nvd:cpe",
+          "severity": "Critical",
+          "urls": [
+            "https://github.com/openssl/openssl/commit/335f8ecac66d8fdb4104f94a41fb81c582cf2de2",
+            "https://github.com/openssl/openssl/commit/d04683cbb0b31c64674921d5eaee83bccd515144",
+            "https://openssl-library.org/news/secadv/20261201.txt"
+          ],
+          "description": "Issue summary: A TLS client using Encrypted Client Hello (ECH) can be made to\naccept a certificate for a domain chosen by an attacker as valid for the\nserver name the application requested.\n\nImpact summary: An attacker who can forge DNS responses to a client can\nimpersonate any server the client connects to using ECH. The client then sends\nits application data to the attacker and accepts the attacker's responses as\ncoming from the requested server.\n\nCWE: CWE-295: Improper Certificate Validation\n\nDescription: When ECH is rejected, a client verifies the server's certificate\nagainst the public name in the ECH configuration, so that it can obtain a\ncorrected configuration, and then aborts the handshake. The server's first\nmessage decides whether ECH was accepted. If that message is a\nHelloRetryRequest which rejects ECH, the OpenSSL client switches certificate\nverification to the public name but does not treat the rejection as final. A\nfollowing ServerHello which signals ECH acceptance then causes the client to\ncomplete the handshake and report ECH success, while the certificate is still\nchecked against the public name instead of the name the application set with\nSSL_set1_dnsname(), SSL_set1_host() or X509_VERIFY_PARAM_set1_host().\n\nECH configurations are normally obtained from DNS HTTPS records, which are not\nauthenticated unless DNSSEC is used. An attacker who can forge those records\ncan give the client an ECH configuration for which it holds the private key,\nwith a public name for a domain it controls and holds a valid certificate\nfor. The same forged DNS responses can direct the client to connect to the\nattacker's own server. That server can then send a HelloRetryRequest that\nrejects ECH followed by a ServerHello that accepts it, and the client will\naccept its certificate as authenticating the requested server. The same\napplies to a client-facing server in a split-mode ECH deployment, which holds\nthe ECH private key and a certificate for the public name but must not be able\nto impersonate the backend servers.\n\nOnly TLS clients that are configured to use ECH are affected. Clients that\nsend only GREASE ECH and servers are not affected. ECH support was added in\nOpenSSL 4.0, it must be explicitly configured by the application, and the\nattacker must be able to forge DNS responses to the client or otherwise supply\nit with an ECH configuration. For these reasons this issue was assessed as\nModerate severity.\n\nFIPS impact: no\nNo FIPS modules are affected by this issue as the affected code is outside\nthe OpenSSL FIPS module boundary.",
+          "cvss": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "version": "3.1",
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+              "metrics": {
+                "baseScore": 9.8,
+                "exploitabilityScore": 3.9,
+                "impactScore": 5.9
+              },
+              "vendorMetadata": {}
+            }
+          ],
+          "epss": [
+            {
+              "cve": "CVE-2026-120665",
+              "epss": 0.00524,
+              "percentile": 0.45953,
+              "date": "2026-12-08"
+            }
+          ],
+          "cwes": [
+            {
+              "cve": "CVE-2026-120665",
+              "cwe": "CWE-295",
+              "source": "openssl-security@openssl.org",
+              "type": "Secondary"
+            }
+          ],
+          "fix": {
+            "versions": [],
+            "state": "unknown"
+          },
+          "advisories": [],
+          "risk": 0.49256000000000005
+        },
+        "relatedVulnerabilities": [],
+        "matchDetails": [
+          {
+            "type": "cpe-match",
+            "matcher": "apk-matcher",
+            "searchedBy": {
+              "namespace": "nvd:cpe",
+              "cpes": [
+                "cpe:2.3:a:openssl:openssl:4.0.3:*:*:*:*:*:*:*"
+              ],
+              "package": {
+                "name": "openssl-4.0",
+                "version": "4.0.3-r8"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "CVE-2026-120665",
+              "versionConstraint": ">= 4.0.0, < 4.0.4||>= 4.1.0, < 4.1.1 (unknown)",
+              "cpes": [
+                "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*"
+              ]
+            }
+          }
+        ],
+        "artifact": {
+          "id": "328c5e883714853d",
+          "name": "openssl-4.0",
+          "version": "4.0.3-r8",
+          "type": "apk",
+          "locations": [
+            {
+              "path": "/usr/lib/apk/db/installed",
+              "layerID": "sha256:486b33d672384afaf9064b4230933ee4f97873c3c7be23de415f832cb0f8f9d8",
+              "accessPath": "/usr/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "",
+          "licenses": [
+            "Apache-2.0"
+          ],
+          "cpes": [
+            "cpe:2.3:a:openssl-4.0:openssl-4.0:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-4.0:openssl_4.0:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0:openssl-4.0:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0:openssl_4.0:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-4.0:openssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl:openssl-4.0:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl:openssl_4.0:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0:openssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl:openssl:4.0.3-r8:*:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:apk/wolfi/openssl-4.0@4.0.3-r8?arch=x86_64&distro=wolfi-20230201",
+          "upstreams": [
+            {
+              "name": "openssl-4.0"
+            }
+          ],
+          "metadataType": "ApkMetadata",
+          "metadata": {
+            "files": [
+              {
+                "path": "/etc"
+              },
+              {
+                "path": "/etc/ssl"
+              },
+              {
+                "path": "/etc/ssl/certs"
+              },
+              {
+                "path": "/etc/ssl/misc"
+              },
+              {
+                "path": "/etc/ssl/misc/CA.pl"
+              },
+              {
+                "path": "/etc/ssl/misc/tsget"
+              },
+              {
+                "path": "/etc/ssl/misc/tsget.pl"
+              },
+              {
+                "path": "/etc/ssl/private"
+              },
+              {
+                "path": "/usr"
+              },
+              {
+                "path": "/usr/bin"
+              },
+              {
+                "path": "/usr/bin/openssl"
+              },
+              {
+                "path": "/usr/lib"
+              },
+              {
+                "path": "/usr/lib/ossl-modules"
+              },
+              {
+                "path": "/usr/share"
+              },
+              {
+                "path": "/var"
+              },
+              {
+                "path": "/var/lib"
+              },
+              {
+                "path": "/var/lib/db"
+              },
+              {
+                "path": "/var/lib/db/sbom"
+              },
+              {
+                "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
+              }
+            ],
+            "Arch": "x86_64"
+          }
+        }
+      },
+      {
+        "vulnerability": {
           "id": "CVE-2026-124709",
           "dataSource": "https://images.chainguard.dev/security/CVE-2026-124709",
           "namespace": "wolfi:distro:wolfi:rolling",
@@ -23729,8 +23923,8 @@
             {
               "cve": "CVE-2026-124709",
               "epss": 0.00649,
-              "percentile": 0.52616,
-              "date": "2026-12-07"
+              "percentile": 0.52622,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -23788,8 +23982,8 @@
               {
                 "cve": "CVE-2026-124709",
                 "epss": 0.00649,
-                "percentile": 0.52616,
-                "date": "2026-12-07"
+                "percentile": 0.52622,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -23974,8 +24168,8 @@
             {
               "cve": "CVE-2026-124709",
               "epss": 0.00649,
-              "percentile": 0.52616,
-              "date": "2026-12-07"
+              "percentile": 0.52622,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -24033,8 +24227,8 @@
               {
                 "cve": "CVE-2026-124709",
                 "epss": 0.00649,
-                "percentile": 0.52616,
-                "date": "2026-12-07"
+                "percentile": 0.52622,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -24195,8 +24389,8 @@
             {
               "cve": "CVE-2026-124709",
               "epss": 0.00649,
-              "percentile": 0.52616,
-              "date": "2026-12-07"
+              "percentile": 0.52622,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -24254,8 +24448,8 @@
               {
                 "cve": "CVE-2026-124709",
                 "epss": 0.00649,
-                "percentile": 0.52616,
-                "date": "2026-12-07"
+                "percentile": 0.52622,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -24410,8 +24604,8 @@
             {
               "cve": "CVE-2026-84785",
               "epss": 0.00746,
-              "percentile": 0.56299,
-              "date": "2026-12-07"
+              "percentile": 0.56314,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -24579,8 +24773,8 @@
             {
               "cve": "CVE-2026-107494",
               "epss": 0.00499,
-              "percentile": 0.44419,
-              "date": "2026-12-07"
+              "percentile": 0.44395,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -24638,8 +24832,8 @@
               {
                 "cve": "CVE-2026-107494",
                 "epss": 0.00499,
-                "percentile": 0.44419,
-                "date": "2026-12-07"
+                "percentile": 0.44395,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -24824,8 +25018,8 @@
             {
               "cve": "CVE-2026-107494",
               "epss": 0.00499,
-              "percentile": 0.44419,
-              "date": "2026-12-07"
+              "percentile": 0.44395,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -24883,8 +25077,8 @@
               {
                 "cve": "CVE-2026-107494",
                 "epss": 0.00499,
-                "percentile": 0.44419,
-                "date": "2026-12-07"
+                "percentile": 0.44395,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -25045,8 +25239,8 @@
             {
               "cve": "CVE-2026-107494",
               "epss": 0.00499,
-              "percentile": 0.44419,
-              "date": "2026-12-07"
+              "percentile": 0.44395,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -25104,8 +25298,8 @@
               {
                 "cve": "CVE-2026-107494",
                 "epss": 0.00499,
-                "percentile": 0.44419,
-                "date": "2026-12-07"
+                "percentile": 0.44395,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -25254,8 +25448,8 @@
             {
               "cve": "CVE-2026-95692",
               "epss": 0.00449,
-              "percentile": 0.40799,
-              "date": "2026-12-07"
+              "percentile": 0.40756,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -25313,8 +25507,8 @@
               {
                 "cve": "CVE-2026-95692",
                 "epss": 0.00449,
-                "percentile": 0.40799,
-                "date": "2026-12-07"
+                "percentile": 0.40756,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -25499,8 +25693,8 @@
             {
               "cve": "CVE-2026-95692",
               "epss": 0.00449,
-              "percentile": 0.40799,
-              "date": "2026-12-07"
+              "percentile": 0.40756,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -25558,8 +25752,8 @@
               {
                 "cve": "CVE-2026-95692",
                 "epss": 0.00449,
-                "percentile": 0.40799,
-                "date": "2026-12-07"
+                "percentile": 0.40756,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -25720,8 +25914,8 @@
             {
               "cve": "CVE-2026-95692",
               "epss": 0.00449,
-              "percentile": 0.40799,
-              "date": "2026-12-07"
+              "percentile": 0.40756,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -25779,8 +25973,8 @@
               {
                 "cve": "CVE-2026-95692",
                 "epss": 0.00449,
-                "percentile": 0.40799,
-                "date": "2026-12-07"
+                "percentile": 0.40756,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -25929,8 +26123,8 @@
             {
               "cve": "CVE-2026-121481",
               "epss": 0.00588,
-              "percentile": 0.4962,
-              "date": "2026-12-07"
+              "percentile": 0.49613,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -25988,8 +26182,8 @@
               {
                 "cve": "CVE-2026-121481",
                 "epss": 0.00588,
-                "percentile": 0.4962,
-                "date": "2026-12-07"
+                "percentile": 0.49613,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -26174,8 +26368,8 @@
             {
               "cve": "CVE-2026-121481",
               "epss": 0.00588,
-              "percentile": 0.4962,
-              "date": "2026-12-07"
+              "percentile": 0.49613,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -26233,8 +26427,8 @@
               {
                 "cve": "CVE-2026-121481",
                 "epss": 0.00588,
-                "percentile": 0.4962,
-                "date": "2026-12-07"
+                "percentile": 0.49613,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -26395,8 +26589,8 @@
             {
               "cve": "CVE-2026-121481",
               "epss": 0.00588,
-              "percentile": 0.4962,
-              "date": "2026-12-07"
+              "percentile": 0.49613,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -26454,8 +26648,8 @@
               {
                 "cve": "CVE-2026-121481",
                 "epss": 0.00588,
-                "percentile": 0.4962,
-                "date": "2026-12-07"
+                "percentile": 0.49613,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -26603,9 +26797,9 @@
           "epss": [
             {
               "cve": "CVE-2026-107496",
-              "epss": 0.00399,
-              "percentile": 0.36282,
-              "date": "2026-12-07"
+              "epss": 0.00414,
+              "percentile": 0.37731,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -26630,7 +26824,7 @@
             ]
           },
           "advisories": [],
-          "risk": 0.29924999999999996
+          "risk": 0.31049999999999994
         },
         "relatedVulnerabilities": [
           {
@@ -26662,9 +26856,9 @@
             "epss": [
               {
                 "cve": "CVE-2026-107496",
-                "epss": 0.00399,
-                "percentile": 0.36282,
-                "date": "2026-12-07"
+                "epss": 0.00414,
+                "percentile": 0.37731,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -26848,9 +27042,9 @@
           "epss": [
             {
               "cve": "CVE-2026-107496",
-              "epss": 0.00399,
-              "percentile": 0.36282,
-              "date": "2026-12-07"
+              "epss": 0.00414,
+              "percentile": 0.37731,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -26875,7 +27069,7 @@
             ]
           },
           "advisories": [],
-          "risk": 0.29924999999999996
+          "risk": 0.31049999999999994
         },
         "relatedVulnerabilities": [
           {
@@ -26907,9 +27101,9 @@
             "epss": [
               {
                 "cve": "CVE-2026-107496",
-                "epss": 0.00399,
-                "percentile": 0.36282,
-                "date": "2026-12-07"
+                "epss": 0.00414,
+                "percentile": 0.37731,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -27069,9 +27263,9 @@
           "epss": [
             {
               "cve": "CVE-2026-107496",
-              "epss": 0.00399,
-              "percentile": 0.36282,
-              "date": "2026-12-07"
+              "epss": 0.00414,
+              "percentile": 0.37731,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -27096,7 +27290,7 @@
             ]
           },
           "advisories": [],
-          "risk": 0.29924999999999996
+          "risk": 0.31049999999999994
         },
         "relatedVulnerabilities": [
           {
@@ -27128,9 +27322,9 @@
             "epss": [
               {
                 "cve": "CVE-2026-107496",
-                "epss": 0.00399,
-                "percentile": 0.36282,
-                "date": "2026-12-07"
+                "epss": 0.00414,
+                "percentile": 0.37731,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -27285,8 +27479,8 @@
             {
               "cve": "CVE-2026-128085",
               "epss": 0.00536,
-              "percentile": 0.46771,
-              "date": "2026-12-07"
+              "percentile": 0.46755,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -27351,8 +27545,8 @@
               {
                 "cve": "CVE-2026-128085",
                 "epss": 0.00536,
-                "percentile": 0.46771,
-                "date": "2026-12-07"
+                "percentile": 0.46755,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -27458,8 +27652,8 @@
             {
               "cve": "CVE-2026-128085",
               "epss": 0.00536,
-              "percentile": 0.46771,
-              "date": "2026-12-07"
+              "percentile": 0.46755,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -27524,8 +27718,8 @@
               {
                 "cve": "CVE-2026-128085",
                 "epss": 0.00536,
-                "percentile": 0.46771,
-                "date": "2026-12-07"
+                "percentile": 0.46755,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -27632,8 +27826,8 @@
             {
               "cve": "CVE-2026-128085",
               "epss": 0.00536,
-              "percentile": 0.46771,
-              "date": "2026-12-07"
+              "percentile": 0.46755,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -27698,8 +27892,8 @@
               {
                 "cve": "CVE-2026-128085",
                 "epss": 0.00536,
-                "percentile": 0.46771,
-                "date": "2026-12-07"
+                "percentile": 0.46755,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -27808,8 +28002,8 @@
             {
               "cve": "CVE-2026-128085",
               "epss": 0.00536,
-              "percentile": 0.46771,
-              "date": "2026-12-07"
+              "percentile": 0.46755,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -27874,8 +28068,8 @@
               {
                 "cve": "CVE-2026-128085",
                 "epss": 0.00536,
-                "percentile": 0.46771,
-                "date": "2026-12-07"
+                "percentile": 0.46755,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -27985,8 +28179,8 @@
             {
               "cve": "CVE-2026-128085",
               "epss": 0.00536,
-              "percentile": 0.46771,
-              "date": "2026-12-07"
+              "percentile": 0.46755,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -28051,8 +28245,8 @@
               {
                 "cve": "CVE-2026-128085",
                 "epss": 0.00536,
-                "percentile": 0.46771,
-                "date": "2026-12-07"
+                "percentile": 0.46755,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -28156,8 +28350,8 @@
             {
               "cve": "CVE-2026-121482",
               "epss": 0.00344,
-              "percentile": 0.29953,
-              "date": "2026-12-07"
+              "percentile": 0.29917,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -28221,8 +28415,8 @@
               {
                 "cve": "CVE-2026-121482",
                 "epss": 0.00344,
-                "percentile": 0.29953,
-                "date": "2026-12-07"
+                "percentile": 0.29917,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -28413,8 +28607,8 @@
             {
               "cve": "CVE-2026-121482",
               "epss": 0.00344,
-              "percentile": 0.29953,
-              "date": "2026-12-07"
+              "percentile": 0.29917,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -28478,8 +28672,8 @@
               {
                 "cve": "CVE-2026-121482",
                 "epss": 0.00344,
-                "percentile": 0.29953,
-                "date": "2026-12-07"
+                "percentile": 0.29917,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -28646,8 +28840,8 @@
             {
               "cve": "CVE-2026-121482",
               "epss": 0.00344,
-              "percentile": 0.29953,
-              "date": "2026-12-07"
+              "percentile": 0.29917,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -28711,8 +28905,8 @@
               {
                 "cve": "CVE-2026-121482",
                 "epss": 0.00344,
-                "percentile": 0.29953,
-                "date": "2026-12-07"
+                "percentile": 0.29917,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -28844,6 +29038,681 @@
       },
       {
         "vulnerability": {
+          "id": "CVE-2026-88823",
+          "dataSource": "https://images.chainguard.dev/security/CVE-2026-88823",
+          "namespace": "wolfi:distro:wolfi:rolling",
+          "severity": "High",
+          "urls": [],
+          "cvss": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "version": "3.1",
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+              "metrics": {
+                "baseScore": 7.5,
+                "exploitabilityScore": 3.9,
+                "impactScore": 3.6
+              },
+              "vendorMetadata": {}
+            }
+          ],
+          "epss": [
+            {
+              "cve": "CVE-2026-88823",
+              "epss": 0.0034,
+              "percentile": 0.29392,
+              "date": "2026-12-08"
+            }
+          ],
+          "cwes": [
+            {
+              "cve": "CVE-2026-88823",
+              "cwe": "CWE-325",
+              "source": "openssl-security@openssl.org",
+              "type": "Secondary"
+            }
+          ],
+          "fix": {
+            "versions": [
+              "4.0.4-r0"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "4.0.4-r0",
+                "date": "2026-12-03",
+                "kind": "first-observed"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0.25499999999999995
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-88823",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-88823",
+            "namespace": "nvd:cpe",
+            "severity": "High",
+            "urls": [
+              "https://github.com/openssl/openssl/commit/159e1de0c448d7b9f09ad768c8e141def4aa1eb4",
+              "https://github.com/openssl/openssl/commit/2f5fc833ff9b5bfe00b32f8b5c74f73c5773c682",
+              "https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90",
+              "https://openssl-library.org/news/secadv/20261110.txt"
+            ],
+            "description": "Issue summary: The AES-GCM-SIV implementation treats a zero-length Additional\nAuthenticated Data (AAD) update as a reset of all the AAD supplied so far,\ninstead of leaving the AAD unchanged. An application that supplies its AAD in\nseveral fragments, one of which is empty, therefore produces or verifies\nmessages whose authentication tag does not cover the AAD supplied before\nthe empty fragment.\n\nImpact summary: Data an application intended to authenticate alongside a\nmessage is silently left unauthenticated. An attacker can forge the AAD of such\na message.\n\nCWE: CWE-325: Missing Cryptographic Step\n\nDescription: An application passing AAD in multiple chunks of which some have\nzero length will have the previous AAD chunks effectively unauthenticated. Also,\non context re-initialisation, the AAD was not reset, which meant that any AAD\naccumulated from the previous context usage were also included in the AAD of the\nnew message.\n\nThe fix makes a zero-length AAD update a no-op and clears any accumulated AAD\nwhenever the context is re-initialised with a key or a nonce.\nA re-initialisation that only changes parameters keeps the AAD.\n\nFIPS impact: no\nThe FIPS modules are not affected, as AES-GCM-SIV is not a FIPS approved\nalgorithm and is implemented only in the default provider, outside the\nOpenSSL FIPS module boundary.",
+            "cvss": [
+              {
+                "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+                "type": "Secondary",
+                "version": "3.1",
+                "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+                "metrics": {
+                  "baseScore": 7.5,
+                  "exploitabilityScore": 3.9,
+                  "impactScore": 3.6
+                },
+                "vendorMetadata": {}
+              }
+            ],
+            "epss": [
+              {
+                "cve": "CVE-2026-88823",
+                "epss": 0.0034,
+                "percentile": 0.29392,
+                "date": "2026-12-08"
+              }
+            ],
+            "cwes": [
+              {
+                "cve": "CVE-2026-88823",
+                "cwe": "CWE-325",
+                "source": "openssl-security@openssl.org",
+                "type": "Secondary"
+              }
+            ]
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "apk-matcher",
+            "searchedBy": {
+              "distro": {
+                "type": "wolfi",
+                "version": "20230201"
+              },
+              "package": {
+                "name": "openssl-4.0",
+                "version": "4.0.3-r8"
+              },
+              "namespace": "wolfi:distro:wolfi:rolling"
+            },
+            "found": {
+              "vulnerabilityID": "CVE-2026-88823",
+              "versionConstraint": "< 4.0.4-r0 (apk)"
+            },
+            "fix": {
+              "suggestedVersion": "4.0.4-r0"
+            }
+          },
+          {
+            "type": "exact-indirect-match",
+            "matcher": "apk-matcher",
+            "searchedBy": {
+              "distro": {
+                "type": "wolfi",
+                "version": "20230201"
+              },
+              "package": {
+                "name": "openssl-4.0",
+                "version": "4.0.3-r8"
+              },
+              "namespace": "wolfi:distro:wolfi:rolling"
+            },
+            "found": {
+              "vulnerabilityID": "CVE-2026-88823",
+              "versionConstraint": "< 4.0.4-r0 (apk)"
+            },
+            "fix": {
+              "suggestedVersion": "4.0.4-r0"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "328c5e883714853d",
+          "name": "openssl-4.0",
+          "version": "4.0.3-r8",
+          "type": "apk",
+          "locations": [
+            {
+              "path": "/usr/lib/apk/db/installed",
+              "layerID": "sha256:486b33d672384afaf9064b4230933ee4f97873c3c7be23de415f832cb0f8f9d8",
+              "accessPath": "/usr/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "",
+          "licenses": [
+            "Apache-2.0"
+          ],
+          "cpes": [
+            "cpe:2.3:a:openssl-4.0:openssl-4.0:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-4.0:openssl_4.0:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0:openssl-4.0:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0:openssl_4.0:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-4.0:openssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl:openssl-4.0:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl:openssl_4.0:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0:openssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl:openssl:4.0.3-r8:*:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:apk/wolfi/openssl-4.0@4.0.3-r8?arch=x86_64&distro=wolfi-20230201",
+          "upstreams": [
+            {
+              "name": "openssl-4.0"
+            }
+          ],
+          "metadataType": "ApkMetadata",
+          "metadata": {
+            "files": [
+              {
+                "path": "/etc"
+              },
+              {
+                "path": "/etc/ssl"
+              },
+              {
+                "path": "/etc/ssl/certs"
+              },
+              {
+                "path": "/etc/ssl/misc"
+              },
+              {
+                "path": "/etc/ssl/misc/CA.pl"
+              },
+              {
+                "path": "/etc/ssl/misc/tsget"
+              },
+              {
+                "path": "/etc/ssl/misc/tsget.pl"
+              },
+              {
+                "path": "/etc/ssl/private"
+              },
+              {
+                "path": "/usr"
+              },
+              {
+                "path": "/usr/bin"
+              },
+              {
+                "path": "/usr/bin/openssl"
+              },
+              {
+                "path": "/usr/lib"
+              },
+              {
+                "path": "/usr/lib/ossl-modules"
+              },
+              {
+                "path": "/usr/share"
+              },
+              {
+                "path": "/var"
+              },
+              {
+                "path": "/var/lib"
+              },
+              {
+                "path": "/var/lib/db"
+              },
+              {
+                "path": "/var/lib/db/sbom"
+              },
+              {
+                "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
+              }
+            ],
+            "Arch": "x86_64"
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "CVE-2026-88823",
+          "dataSource": "https://images.chainguard.dev/security/CVE-2026-88823",
+          "namespace": "wolfi:distro:wolfi:rolling",
+          "severity": "High",
+          "urls": [],
+          "cvss": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "version": "3.1",
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+              "metrics": {
+                "baseScore": 7.5,
+                "exploitabilityScore": 3.9,
+                "impactScore": 3.6
+              },
+              "vendorMetadata": {}
+            }
+          ],
+          "epss": [
+            {
+              "cve": "CVE-2026-88823",
+              "epss": 0.0034,
+              "percentile": 0.29392,
+              "date": "2026-12-08"
+            }
+          ],
+          "cwes": [
+            {
+              "cve": "CVE-2026-88823",
+              "cwe": "CWE-325",
+              "source": "openssl-security@openssl.org",
+              "type": "Secondary"
+            }
+          ],
+          "fix": {
+            "versions": [
+              "4.0.4-r0"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "4.0.4-r0",
+                "date": "2026-12-03",
+                "kind": "first-observed"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0.25499999999999995
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-88823",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-88823",
+            "namespace": "nvd:cpe",
+            "severity": "High",
+            "urls": [
+              "https://github.com/openssl/openssl/commit/159e1de0c448d7b9f09ad768c8e141def4aa1eb4",
+              "https://github.com/openssl/openssl/commit/2f5fc833ff9b5bfe00b32f8b5c74f73c5773c682",
+              "https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90",
+              "https://openssl-library.org/news/secadv/20261110.txt"
+            ],
+            "description": "Issue summary: The AES-GCM-SIV implementation treats a zero-length Additional\nAuthenticated Data (AAD) update as a reset of all the AAD supplied so far,\ninstead of leaving the AAD unchanged. An application that supplies its AAD in\nseveral fragments, one of which is empty, therefore produces or verifies\nmessages whose authentication tag does not cover the AAD supplied before\nthe empty fragment.\n\nImpact summary: Data an application intended to authenticate alongside a\nmessage is silently left unauthenticated. An attacker can forge the AAD of such\na message.\n\nCWE: CWE-325: Missing Cryptographic Step\n\nDescription: An application passing AAD in multiple chunks of which some have\nzero length will have the previous AAD chunks effectively unauthenticated. Also,\non context re-initialisation, the AAD was not reset, which meant that any AAD\naccumulated from the previous context usage were also included in the AAD of the\nnew message.\n\nThe fix makes a zero-length AAD update a no-op and clears any accumulated AAD\nwhenever the context is re-initialised with a key or a nonce.\nA re-initialisation that only changes parameters keeps the AAD.\n\nFIPS impact: no\nThe FIPS modules are not affected, as AES-GCM-SIV is not a FIPS approved\nalgorithm and is implemented only in the default provider, outside the\nOpenSSL FIPS module boundary.",
+            "cvss": [
+              {
+                "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+                "type": "Secondary",
+                "version": "3.1",
+                "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+                "metrics": {
+                  "baseScore": 7.5,
+                  "exploitabilityScore": 3.9,
+                  "impactScore": 3.6
+                },
+                "vendorMetadata": {}
+              }
+            ],
+            "epss": [
+              {
+                "cve": "CVE-2026-88823",
+                "epss": 0.0034,
+                "percentile": 0.29392,
+                "date": "2026-12-08"
+              }
+            ],
+            "cwes": [
+              {
+                "cve": "CVE-2026-88823",
+                "cwe": "CWE-325",
+                "source": "openssl-security@openssl.org",
+                "type": "Secondary"
+              }
+            ]
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-indirect-match",
+            "matcher": "apk-matcher",
+            "searchedBy": {
+              "distro": {
+                "type": "wolfi",
+                "version": "20230201"
+              },
+              "package": {
+                "name": "openssl-4.0",
+                "version": "4.0.3-r8"
+              },
+              "namespace": "wolfi:distro:wolfi:rolling"
+            },
+            "found": {
+              "vulnerabilityID": "CVE-2026-88823",
+              "versionConstraint": "< 4.0.4-r0 (apk)"
+            },
+            "fix": {
+              "suggestedVersion": "4.0.4-r0"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "bbf242cb7ab6efe9",
+          "name": "openssl-4.0-libcrypto",
+          "version": "4.0.3-r8",
+          "type": "apk",
+          "locations": [
+            {
+              "path": "/usr/lib/apk/db/installed",
+              "layerID": "sha256:486b33d672384afaf9064b4230933ee4f97873c3c7be23de415f832cb0f8f9d8",
+              "accessPath": "/usr/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "",
+          "licenses": [
+            "Apache-2.0"
+          ],
+          "cpes": [
+            "cpe:2.3:a:openssl-4.0-libcrypto:openssl-4.0-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-4.0-libcrypto:openssl_4.0_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0_libcrypto:openssl-4.0-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0_libcrypto:openssl_4.0_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-4.0-libcrypto:openssl-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-4.0-libcrypto:openssl_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-libcrypto:openssl-4.0-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-libcrypto:openssl_4.0_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0_libcrypto:openssl-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0_libcrypto:openssl_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_libcrypto:openssl-4.0-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_libcrypto:openssl_4.0_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-libcrypto:openssl-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-libcrypto:openssl_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_libcrypto:openssl-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_libcrypto:openssl_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-4.0:openssl-4.0-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-4.0:openssl_4.0_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0:openssl-4.0-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0:openssl_4.0_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-4.0:openssl-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-4.0:openssl_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl:openssl-4.0-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl:openssl_4.0_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0:openssl-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0:openssl_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl:openssl-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl:openssl_libcrypto:4.0.3-r8:*:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:apk/wolfi/openssl-4.0-libcrypto@4.0.3-r8?arch=x86_64&distro=wolfi-20230201&upstream=openssl-4.0",
+          "upstreams": [
+            {
+              "name": "openssl-4.0"
+            }
+          ],
+          "metadataType": "ApkMetadata",
+          "metadata": {
+            "files": [
+              {
+                "path": "/etc"
+              },
+              {
+                "path": "/etc/ssl"
+              },
+              {
+                "path": "/etc/ssl/ca.cnf"
+              },
+              {
+                "path": "/etc/ssl/openssl.cnf"
+              },
+              {
+                "path": "/usr"
+              },
+              {
+                "path": "/usr/lib"
+              },
+              {
+                "path": "/usr/lib/libcrypto.so.4"
+              },
+              {
+                "path": "/var"
+              },
+              {
+                "path": "/var/lib"
+              },
+              {
+                "path": "/var/lib/db"
+              },
+              {
+                "path": "/var/lib/db/sbom"
+              },
+              {
+                "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
+              }
+            ],
+            "Arch": "x86_64"
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "CVE-2026-88823",
+          "dataSource": "https://images.chainguard.dev/security/CVE-2026-88823",
+          "namespace": "wolfi:distro:wolfi:rolling",
+          "severity": "High",
+          "urls": [],
+          "cvss": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "version": "3.1",
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+              "metrics": {
+                "baseScore": 7.5,
+                "exploitabilityScore": 3.9,
+                "impactScore": 3.6
+              },
+              "vendorMetadata": {}
+            }
+          ],
+          "epss": [
+            {
+              "cve": "CVE-2026-88823",
+              "epss": 0.0034,
+              "percentile": 0.29392,
+              "date": "2026-12-08"
+            }
+          ],
+          "cwes": [
+            {
+              "cve": "CVE-2026-88823",
+              "cwe": "CWE-325",
+              "source": "openssl-security@openssl.org",
+              "type": "Secondary"
+            }
+          ],
+          "fix": {
+            "versions": [
+              "4.0.4-r0"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "4.0.4-r0",
+                "date": "2026-12-03",
+                "kind": "first-observed"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0.25499999999999995
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-88823",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-88823",
+            "namespace": "nvd:cpe",
+            "severity": "High",
+            "urls": [
+              "https://github.com/openssl/openssl/commit/159e1de0c448d7b9f09ad768c8e141def4aa1eb4",
+              "https://github.com/openssl/openssl/commit/2f5fc833ff9b5bfe00b32f8b5c74f73c5773c682",
+              "https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90",
+              "https://openssl-library.org/news/secadv/20261110.txt"
+            ],
+            "description": "Issue summary: The AES-GCM-SIV implementation treats a zero-length Additional\nAuthenticated Data (AAD) update as a reset of all the AAD supplied so far,\ninstead of leaving the AAD unchanged. An application that supplies its AAD in\nseveral fragments, one of which is empty, therefore produces or verifies\nmessages whose authentication tag does not cover the AAD supplied before\nthe empty fragment.\n\nImpact summary: Data an application intended to authenticate alongside a\nmessage is silently left unauthenticated. An attacker can forge the AAD of such\na message.\n\nCWE: CWE-325: Missing Cryptographic Step\n\nDescription: An application passing AAD in multiple chunks of which some have\nzero length will have the previous AAD chunks effectively unauthenticated. Also,\non context re-initialisation, the AAD was not reset, which meant that any AAD\naccumulated from the previous context usage were also included in the AAD of the\nnew message.\n\nThe fix makes a zero-length AAD update a no-op and clears any accumulated AAD\nwhenever the context is re-initialised with a key or a nonce.\nA re-initialisation that only changes parameters keeps the AAD.\n\nFIPS impact: no\nThe FIPS modules are not affected, as AES-GCM-SIV is not a FIPS approved\nalgorithm and is implemented only in the default provider, outside the\nOpenSSL FIPS module boundary.",
+            "cvss": [
+              {
+                "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+                "type": "Secondary",
+                "version": "3.1",
+                "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+                "metrics": {
+                  "baseScore": 7.5,
+                  "exploitabilityScore": 3.9,
+                  "impactScore": 3.6
+                },
+                "vendorMetadata": {}
+              }
+            ],
+            "epss": [
+              {
+                "cve": "CVE-2026-88823",
+                "epss": 0.0034,
+                "percentile": 0.29392,
+                "date": "2026-12-08"
+              }
+            ],
+            "cwes": [
+              {
+                "cve": "CVE-2026-88823",
+                "cwe": "CWE-325",
+                "source": "openssl-security@openssl.org",
+                "type": "Secondary"
+              }
+            ]
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-indirect-match",
+            "matcher": "apk-matcher",
+            "searchedBy": {
+              "distro": {
+                "type": "wolfi",
+                "version": "20230201"
+              },
+              "package": {
+                "name": "openssl-4.0",
+                "version": "4.0.3-r8"
+              },
+              "namespace": "wolfi:distro:wolfi:rolling"
+            },
+            "found": {
+              "vulnerabilityID": "CVE-2026-88823",
+              "versionConstraint": "< 4.0.4-r0 (apk)"
+            },
+            "fix": {
+              "suggestedVersion": "4.0.4-r0"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "b8316453a3a2e43d",
+          "name": "openssl-4.0-libssl",
+          "version": "4.0.3-r8",
+          "type": "apk",
+          "locations": [
+            {
+              "path": "/usr/lib/apk/db/installed",
+              "layerID": "sha256:486b33d672384afaf9064b4230933ee4f97873c3c7be23de415f832cb0f8f9d8",
+              "accessPath": "/usr/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "",
+          "licenses": [
+            "Apache-2.0"
+          ],
+          "cpes": [
+            "cpe:2.3:a:openssl-4.0-libssl:openssl-4.0-libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-4.0-libssl:openssl_4.0_libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0_libssl:openssl-4.0-libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0_libssl:openssl_4.0_libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-4.0-libssl:openssl-libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-4.0-libssl:openssl_libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-libssl:openssl-4.0-libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-libssl:openssl_4.0_libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0_libssl:openssl-libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0_libssl:openssl_libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_libssl:openssl-4.0-libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_libssl:openssl_4.0_libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-4.0:openssl-4.0-libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-4.0:openssl_4.0_libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0:openssl-4.0-libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0:openssl_4.0_libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-libssl:openssl-libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-libssl:openssl_libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_libssl:openssl-libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_libssl:openssl_libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-4.0:openssl-libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-4.0:openssl_libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl:openssl-4.0-libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl:openssl_4.0_libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0:openssl-libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0:openssl_libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl:openssl-libssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl:openssl_libssl:4.0.3-r8:*:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:apk/wolfi/openssl-4.0-libssl@4.0.3-r8?arch=x86_64&distro=wolfi-20230201&upstream=openssl-4.0",
+          "upstreams": [
+            {
+              "name": "openssl-4.0"
+            }
+          ],
+          "metadataType": "ApkMetadata",
+          "metadata": {
+            "files": [
+              {
+                "path": "/usr"
+              },
+              {
+                "path": "/usr/lib"
+              },
+              {
+                "path": "/usr/lib/libssl.so.4"
+              },
+              {
+                "path": "/var"
+              },
+              {
+                "path": "/var/lib"
+              },
+              {
+                "path": "/var/lib/db"
+              },
+              {
+                "path": "/var/lib/db/sbom"
+              },
+              {
+                "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
+              }
+            ],
+            "Arch": "x86_64"
+          }
+        }
+      },
+      {
+        "vulnerability": {
           "id": "CVE-2026-121758",
           "dataSource": "https://images.chainguard.dev/security/CVE-2026-121758",
           "namespace": "wolfi:distro:wolfi:rolling",
@@ -28867,8 +29736,8 @@
             {
               "cve": "CVE-2026-121758",
               "epss": 0.00455,
-              "percentile": 0.41244,
-              "date": "2026-12-07"
+              "percentile": 0.41204,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -28924,8 +29793,8 @@
               {
                 "cve": "CVE-2026-121758",
                 "epss": 0.00455,
-                "percentile": 0.41244,
-                "date": "2026-12-07"
+                "percentile": 0.41204,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -29161,8 +30030,8 @@
             {
               "cve": "CVE-2026-124024",
               "epss": 0.00455,
-              "percentile": 0.41244,
-              "date": "2026-12-07"
+              "percentile": 0.41204,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -29218,8 +30087,8 @@
               {
                 "cve": "CVE-2026-124024",
                 "epss": 0.00455,
-                "percentile": 0.41244,
-                "date": "2026-12-07"
+                "percentile": 0.41204,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -29455,8 +30324,8 @@
             {
               "cve": "CVE-2026-121758",
               "epss": 0.00455,
-              "percentile": 0.41244,
-              "date": "2026-12-07"
+              "percentile": 0.41204,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -29512,8 +30381,8 @@
               {
                 "cve": "CVE-2026-121758",
                 "epss": 0.00455,
-                "percentile": 0.41244,
-                "date": "2026-12-07"
+                "percentile": 0.41204,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -29720,8 +30589,8 @@
             {
               "cve": "CVE-2026-124024",
               "epss": 0.00455,
-              "percentile": 0.41244,
-              "date": "2026-12-07"
+              "percentile": 0.41204,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -29777,8 +30646,8 @@
               {
                 "cve": "CVE-2026-124024",
                 "epss": 0.00455,
-                "percentile": 0.41244,
-                "date": "2026-12-07"
+                "percentile": 0.41204,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -29985,8 +30854,8 @@
             {
               "cve": "CVE-2026-121758",
               "epss": 0.00455,
-              "percentile": 0.41244,
-              "date": "2026-12-07"
+              "percentile": 0.41204,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -30042,8 +30911,8 @@
               {
                 "cve": "CVE-2026-121758",
                 "epss": 0.00455,
-                "percentile": 0.41244,
-                "date": "2026-12-07"
+                "percentile": 0.41204,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -30196,8 +31065,8 @@
             {
               "cve": "CVE-2026-124024",
               "epss": 0.00455,
-              "percentile": 0.41244,
-              "date": "2026-12-07"
+              "percentile": 0.41204,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -30253,8 +31122,8 @@
               {
                 "cve": "CVE-2026-124024",
                 "epss": 0.00455,
-                "percentile": 0.41244,
-                "date": "2026-12-07"
+                "percentile": 0.41204,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -30407,8 +31276,8 @@
             {
               "cve": "CVE-2026-121758",
               "epss": 0.00455,
-              "percentile": 0.41244,
-              "date": "2026-12-07"
+              "percentile": 0.41204,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -30464,8 +31333,8 @@
               {
                 "cve": "CVE-2026-121758",
                 "epss": 0.00455,
-                "percentile": 0.41244,
-                "date": "2026-12-07"
+                "percentile": 0.41204,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -30586,8 +31455,8 @@
             {
               "cve": "CVE-2026-124024",
               "epss": 0.00455,
-              "percentile": 0.41244,
-              "date": "2026-12-07"
+              "percentile": 0.41204,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -30643,8 +31512,8 @@
               {
                 "cve": "CVE-2026-124024",
                 "epss": 0.00455,
-                "percentile": 0.41244,
-                "date": "2026-12-07"
+                "percentile": 0.41204,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -30765,8 +31634,8 @@
             {
               "cve": "CVE-2026-84786",
               "epss": 0.00319,
-              "percentile": 0.26835,
-              "date": "2026-12-07"
+              "percentile": 0.26793,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -30830,8 +31699,8 @@
               {
                 "cve": "CVE-2026-84786",
                 "epss": 0.00319,
-                "percentile": 0.26835,
-                "date": "2026-12-07"
+                "percentile": 0.26793,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -31022,8 +31891,8 @@
             {
               "cve": "CVE-2026-84786",
               "epss": 0.00319,
-              "percentile": 0.26835,
-              "date": "2026-12-07"
+              "percentile": 0.26793,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -31087,8 +31956,8 @@
               {
                 "cve": "CVE-2026-84786",
                 "epss": 0.00319,
-                "percentile": 0.26835,
-                "date": "2026-12-07"
+                "percentile": 0.26793,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -31255,8 +32124,8 @@
             {
               "cve": "CVE-2026-84786",
               "epss": 0.00319,
-              "percentile": 0.26835,
-              "date": "2026-12-07"
+              "percentile": 0.26793,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -31320,8 +32189,8 @@
               {
                 "cve": "CVE-2026-84786",
                 "epss": 0.00319,
-                "percentile": 0.26835,
-                "date": "2026-12-07"
+                "percentile": 0.26793,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -31481,8 +32350,8 @@
             {
               "cve": "CVE-2026-128086",
               "epss": 0.00462,
-              "percentile": 0.41777,
-              "date": "2026-12-07"
+              "percentile": 0.41739,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -31546,8 +32415,8 @@
               {
                 "cve": "CVE-2026-128086",
                 "epss": 0.00462,
-                "percentile": 0.41777,
-                "date": "2026-12-07"
+                "percentile": 0.41739,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -31594,8 +32463,8 @@
               {
                 "cve": "CVE-2026-128086",
                 "epss": 0.00462,
-                "percentile": 0.41777,
-                "date": "2026-12-07"
+                "percentile": 0.41739,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -31672,6 +32541,181 @@
       },
       {
         "vulnerability": {
+          "id": "CVE-2026-120666",
+          "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-120666",
+          "namespace": "nvd:cpe",
+          "severity": "Medium",
+          "urls": [
+            "https://github.com/openssl/openssl/commit/429ed93eed02e337ac260d45a583353edab40070",
+            "https://github.com/openssl/openssl/commit/a35cd3a5625b83643e4896115683cc12f39a8df6",
+            "https://github.com/openssl/openssl/commit/d48c5f13ade12430eb6ada25224ba04261310c41",
+            "https://openssl-library.org/news/secadv/20261201.txt"
+          ],
+          "description": "Issue summary: An application that passes additional authenticated data to\nEVP_EncryptUpdate() or EVP_DecryptUpdate() after the plaintext when using\nAES-SIV may have that data excluded from authentication, while the call still\nreports success.\n\nImpact summary: Data an application intended to authenticate within a message\nis silently left unauthenticated. An attacker can forge the AAD in messages\nsent or received by such an application.\n\nCWE: CWE-345: Insufficient Verification of Data Authenticity\n\nDescription: AES-SIV in the default provider is an AEAD mode, and\nEVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to fold every piece\nof additional authenticated data (AAD) into the S2V state before the tag is\ncomputed. When an application supplies AAD after the plaintext,\naes_siv_cipher() still hands it to ossl_siv128_aad(), but the tag has already\nbeen computed and that state is never read again. The call returns success and\nleaves nothing on the error queue.\n\nOnly applications that use AES-SIV through the default provider and pass AAD\nin that order are exposed. The usual sequence, setting the tag and supplying\nAAD before the ciphertext, is unaffected, and OpenSSL's own TLS, QUIC and CMS\nimplementations do not use AES-SIV this way. Other AEAD ciphers either reject\nlate AAD or authenticate it.\n\nA signer that supplies AAD after the plaintext produces a tag covering only\nthe AAD sent before it, so an attacker can drop the later AAD and the message\nstill verifies. The severity is Low because the flaw depends on an unusual\ncall order chosen by the application.\n\nFIPS impact: no\nThe AES-SIV algorithms are not FIPS validated.",
+          "cvss": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "version": "3.1",
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+              "metrics": {
+                "baseScore": 6.5,
+                "exploitabilityScore": 2.9,
+                "impactScore": 3.6
+              },
+              "vendorMetadata": {}
+            }
+          ],
+          "epss": [
+            {
+              "cve": "CVE-2026-120666",
+              "epss": 0.00411,
+              "percentile": 0.37452,
+              "date": "2026-12-08"
+            }
+          ],
+          "cwes": [
+            {
+              "cve": "CVE-2026-120666",
+              "cwe": "CWE-345",
+              "source": "openssl-security@openssl.org",
+              "type": "Secondary"
+            }
+          ],
+          "fix": {
+            "versions": [],
+            "state": "unknown"
+          },
+          "advisories": [],
+          "risk": 0.23632499999999998
+        },
+        "relatedVulnerabilities": [],
+        "matchDetails": [
+          {
+            "type": "cpe-match",
+            "matcher": "apk-matcher",
+            "searchedBy": {
+              "namespace": "nvd:cpe",
+              "cpes": [
+                "cpe:2.3:a:openssl:openssl:4.0.3:*:*:*:*:*:*:*"
+              ],
+              "package": {
+                "name": "openssl-4.0",
+                "version": "4.0.3-r8"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "CVE-2026-120666",
+              "versionConstraint": ">= 3.0.0, < 3.0.24||>= 3.5.0, < 3.5.10||>= 4.0.0, < 4.0.4||>= 4.1.0, < 4.1.1 (unknown)",
+              "cpes": [
+                "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*"
+              ]
+            }
+          }
+        ],
+        "artifact": {
+          "id": "328c5e883714853d",
+          "name": "openssl-4.0",
+          "version": "4.0.3-r8",
+          "type": "apk",
+          "locations": [
+            {
+              "path": "/usr/lib/apk/db/installed",
+              "layerID": "sha256:486b33d672384afaf9064b4230933ee4f97873c3c7be23de415f832cb0f8f9d8",
+              "accessPath": "/usr/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "",
+          "licenses": [
+            "Apache-2.0"
+          ],
+          "cpes": [
+            "cpe:2.3:a:openssl-4.0:openssl-4.0:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-4.0:openssl_4.0:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0:openssl-4.0:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0:openssl_4.0:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl-4.0:openssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl:openssl-4.0:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl:openssl_4.0:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl_4.0:openssl:4.0.3-r8:*:*:*:*:*:*:*",
+            "cpe:2.3:a:openssl:openssl:4.0.3-r8:*:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:apk/wolfi/openssl-4.0@4.0.3-r8?arch=x86_64&distro=wolfi-20230201",
+          "upstreams": [
+            {
+              "name": "openssl-4.0"
+            }
+          ],
+          "metadataType": "ApkMetadata",
+          "metadata": {
+            "files": [
+              {
+                "path": "/etc"
+              },
+              {
+                "path": "/etc/ssl"
+              },
+              {
+                "path": "/etc/ssl/certs"
+              },
+              {
+                "path": "/etc/ssl/misc"
+              },
+              {
+                "path": "/etc/ssl/misc/CA.pl"
+              },
+              {
+                "path": "/etc/ssl/misc/tsget"
+              },
+              {
+                "path": "/etc/ssl/misc/tsget.pl"
+              },
+              {
+                "path": "/etc/ssl/private"
+              },
+              {
+                "path": "/usr"
+              },
+              {
+                "path": "/usr/bin"
+              },
+              {
+                "path": "/usr/bin/openssl"
+              },
+              {
+                "path": "/usr/lib"
+              },
+              {
+                "path": "/usr/lib/ossl-modules"
+              },
+              {
+                "path": "/usr/share"
+              },
+              {
+                "path": "/var"
+              },
+              {
+                "path": "/var/lib"
+              },
+              {
+                "path": "/var/lib/db"
+              },
+              {
+                "path": "/var/lib/db/sbom"
+              },
+              {
+                "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
+              }
+            ],
+            "Arch": "x86_64"
+          }
+        }
+      },
+      {
+        "vulnerability": {
           "id": "CVE-2026-95691",
           "dataSource": "https://images.chainguard.dev/security/CVE-2026-95691",
           "namespace": "wolfi:distro:wolfi:rolling",
@@ -31695,8 +32739,8 @@
             {
               "cve": "CVE-2026-95691",
               "epss": 0.00285,
-              "percentile": 0.22514,
-              "date": "2026-12-07"
+              "percentile": 0.22476,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -31754,8 +32798,8 @@
               {
                 "cve": "CVE-2026-95691",
                 "epss": 0.00285,
-                "percentile": 0.22514,
-                "date": "2026-12-07"
+                "percentile": 0.22476,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -31940,8 +32984,8 @@
             {
               "cve": "CVE-2026-95691",
               "epss": 0.00285,
-              "percentile": 0.22514,
-              "date": "2026-12-07"
+              "percentile": 0.22476,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -31999,8 +33043,8 @@
               {
                 "cve": "CVE-2026-95691",
                 "epss": 0.00285,
-                "percentile": 0.22514,
-                "date": "2026-12-07"
+                "percentile": 0.22476,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -32161,8 +33205,8 @@
             {
               "cve": "CVE-2026-95691",
               "epss": 0.00285,
-              "percentile": 0.22514,
-              "date": "2026-12-07"
+              "percentile": 0.22476,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -32220,8 +33264,8 @@
               {
                 "cve": "CVE-2026-95691",
                 "epss": 0.00285,
-                "percentile": 0.22514,
-                "date": "2026-12-07"
+                "percentile": 0.22476,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -32347,180 +33391,6 @@
       },
       {
         "vulnerability": {
-          "id": "CVE-2026-120665",
-          "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-120665",
-          "namespace": "nvd:cpe",
-          "severity": "Critical",
-          "urls": [
-            "https://github.com/openssl/openssl/commit/335f8ecac66d8fdb4104f94a41fb81c582cf2de2",
-            "https://github.com/openssl/openssl/commit/d04683cbb0b31c64674921d5eaee83bccd515144",
-            "https://openssl-library.org/news/secadv/20261201.txt"
-          ],
-          "description": "Issue summary: A TLS client using Encrypted Client Hello (ECH) can be made to\naccept a certificate for a domain chosen by an attacker as valid for the\nserver name the application requested.\n\nImpact summary: An attacker who can forge DNS responses to a client can\nimpersonate any server the client connects to using ECH. The client then sends\nits application data to the attacker and accepts the attacker's responses as\ncoming from the requested server.\n\nCWE: CWE-295: Improper Certificate Validation\n\nDescription: When ECH is rejected, a client verifies the server's certificate\nagainst the public name in the ECH configuration, so that it can obtain a\ncorrected configuration, and then aborts the handshake. The server's first\nmessage decides whether ECH was accepted. If that message is a\nHelloRetryRequest which rejects ECH, the OpenSSL client switches certificate\nverification to the public name but does not treat the rejection as final. A\nfollowing ServerHello which signals ECH acceptance then causes the client to\ncomplete the handshake and report ECH success, while the certificate is still\nchecked against the public name instead of the name the application set with\nSSL_set1_dnsname(), SSL_set1_host() or X509_VERIFY_PARAM_set1_host().\n\nECH configurations are normally obtained from DNS HTTPS records, which are not\nauthenticated unless DNSSEC is used. An attacker who can forge those records\ncan give the client an ECH configuration for which it holds the private key,\nwith a public name for a domain it controls and holds a valid certificate\nfor. The same forged DNS responses can direct the client to connect to the\nattacker's own server. That server can then send a HelloRetryRequest that\nrejects ECH followed by a ServerHello that accepts it, and the client will\naccept its certificate as authenticating the requested server. The same\napplies to a client-facing server in a split-mode ECH deployment, which holds\nthe ECH private key and a certificate for the public name but must not be able\nto impersonate the backend servers.\n\nOnly TLS clients that are configured to use ECH are affected. Clients that\nsend only GREASE ECH and servers are not affected. ECH support was added in\nOpenSSL 4.0, it must be explicitly configured by the application, and the\nattacker must be able to forge DNS responses to the client or otherwise supply\nit with an ECH configuration. For these reasons this issue was assessed as\nModerate severity.\n\nFIPS impact: no\nNo FIPS modules are affected by this issue as the affected code is outside\nthe OpenSSL FIPS module boundary.",
-          "cvss": [
-            {
-              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
-              "type": "Secondary",
-              "version": "3.1",
-              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-              "metrics": {
-                "baseScore": 9.8,
-                "exploitabilityScore": 3.9,
-                "impactScore": 5.9
-              },
-              "vendorMetadata": {}
-            }
-          ],
-          "epss": [
-            {
-              "cve": "CVE-2026-120665",
-              "epss": 0.00228,
-              "percentile": 0.14355,
-              "date": "2026-12-07"
-            }
-          ],
-          "cwes": [
-            {
-              "cve": "CVE-2026-120665",
-              "cwe": "CWE-295",
-              "source": "openssl-security@openssl.org",
-              "type": "Secondary"
-            }
-          ],
-          "fix": {
-            "versions": [],
-            "state": "unknown"
-          },
-          "advisories": [],
-          "risk": 0.21432
-        },
-        "relatedVulnerabilities": [],
-        "matchDetails": [
-          {
-            "type": "cpe-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "namespace": "nvd:cpe",
-              "cpes": [
-                "cpe:2.3:a:openssl:openssl:4.0.3:*:*:*:*:*:*:*"
-              ],
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              }
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-120665",
-              "versionConstraint": ">= 4.0.0, < 4.0.4||>= 4.1.0, < 4.1.1 (unknown)",
-              "cpes": [
-                "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*"
-              ]
-            }
-          }
-        ],
-        "artifact": {
-          "id": "328c5e883714853d",
-          "name": "openssl-4.0",
-          "version": "4.0.3-r8",
-          "type": "apk",
-          "locations": [
-            {
-              "path": "/usr/lib/apk/db/installed",
-              "layerID": "sha256:486b33d672384afaf9064b4230933ee4f97873c3c7be23de415f832cb0f8f9d8",
-              "accessPath": "/usr/lib/apk/db/installed",
-              "annotations": {
-                "evidence": "primary"
-              }
-            }
-          ],
-          "language": "",
-          "licenses": [
-            "Apache-2.0"
-          ],
-          "cpes": [
-            "cpe:2.3:a:openssl-4.0:openssl-4.0:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-4.0:openssl_4.0:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0:openssl-4.0:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0:openssl_4.0:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-4.0:openssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl:openssl-4.0:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl:openssl_4.0:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0:openssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl:openssl:4.0.3-r8:*:*:*:*:*:*:*"
-          ],
-          "purl": "pkg:apk/wolfi/openssl-4.0@4.0.3-r8?arch=x86_64&distro=wolfi-20230201",
-          "upstreams": [
-            {
-              "name": "openssl-4.0"
-            }
-          ],
-          "metadataType": "ApkMetadata",
-          "metadata": {
-            "files": [
-              {
-                "path": "/etc"
-              },
-              {
-                "path": "/etc/ssl"
-              },
-              {
-                "path": "/etc/ssl/certs"
-              },
-              {
-                "path": "/etc/ssl/misc"
-              },
-              {
-                "path": "/etc/ssl/misc/CA.pl"
-              },
-              {
-                "path": "/etc/ssl/misc/tsget"
-              },
-              {
-                "path": "/etc/ssl/misc/tsget.pl"
-              },
-              {
-                "path": "/etc/ssl/private"
-              },
-              {
-                "path": "/usr"
-              },
-              {
-                "path": "/usr/bin"
-              },
-              {
-                "path": "/usr/bin/openssl"
-              },
-              {
-                "path": "/usr/lib"
-              },
-              {
-                "path": "/usr/lib/ossl-modules"
-              },
-              {
-                "path": "/usr/share"
-              },
-              {
-                "path": "/var"
-              },
-              {
-                "path": "/var/lib"
-              },
-              {
-                "path": "/var/lib/db"
-              },
-              {
-                "path": "/var/lib/db/sbom"
-              },
-              {
-                "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
-              }
-            ],
-            "Arch": "x86_64"
-          }
-        }
-      },
-      {
-        "vulnerability": {
           "id": "CVE-2025-15367",
           "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2025-15367",
           "namespace": "nvd:cpe",
@@ -32548,8 +33418,8 @@
             {
               "cve": "CVE-2025-15367",
               "epss": 0.00377,
-              "percentile": 0.33764,
-              "date": "2026-12-07"
+              "percentile": 0.3372,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -32706,20 +33576,216 @@
       },
       {
         "vulnerability": {
-          "id": "CVE-2026-88823",
-          "dataSource": "https://images.chainguard.dev/security/CVE-2026-88823",
+          "id": "CVE-2026-124317",
+          "dataSource": "https://images.chainguard.dev/security/CVE-2026-124317",
           "namespace": "wolfi:distro:wolfi:rolling",
-          "severity": "High",
+          "severity": "Medium",
+          "urls": [],
+          "cvss": [
+            {
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary",
+              "version": "4.0",
+              "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+              "metrics": {
+                "baseScore": 6.3
+              },
+              "vendorMetadata": {}
+            }
+          ],
+          "epss": [
+            {
+              "cve": "CVE-2026-124317",
+              "epss": 0.00346,
+              "percentile": 0.30053,
+              "date": "2026-12-08"
+            }
+          ],
+          "cwes": [
+            {
+              "cve": "CVE-2026-124317",
+              "cwe": "CWE-126",
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary"
+            }
+          ],
+          "fix": {
+            "versions": [
+              "2.11.0-r0"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "2.11.0-r0",
+                "date": "2026-11-25",
+                "kind": "first-observed"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0.19549
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-124317",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-124317",
+            "namespace": "nvd:cpe",
+            "severity": "Medium",
+            "urls": [
+              "https://github.com/libexpat/libexpat",
+              "https://github.com/libexpat/libexpat/blob/a70841d9ffa64ddde29ab824ed6305035ebe4c47/expat/lib/xmltok.c#L1274-L1322",
+              "https://github.com/libexpat/libexpat/pull/1492",
+              "https://www.vulncheck.com/advisories/libexpat-through-2.10.0-out-of-bounds-read-via-unknown-toutf8-and-unknown-toutf16"
+            ],
+            "description": "libexpat through 2.10.0 contains an out-of-bounds read vulnerability in unknown_toUtf8() and unknown_toUtf16() in xmltok.c when handling application-registered unknown encodings. Attackers can supply a document ending in a truncated multibyte sequence so the convert callback reads past the parse buffer, leaking adjacent memory or crashing applications.",
+            "cvss": [
+              {
+                "source": "disclosure@vulncheck.com",
+                "type": "Secondary",
+                "version": "4.0",
+                "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+                "metrics": {
+                  "baseScore": 6.3
+                },
+                "vendorMetadata": {}
+              },
+              {
+                "source": "disclosure@vulncheck.com",
+                "type": "Secondary",
+                "version": "3.1",
+                "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:L",
+                "metrics": {
+                  "baseScore": 4.8,
+                  "exploitabilityScore": 2.3,
+                  "impactScore": 2.6
+                },
+                "vendorMetadata": {}
+              }
+            ],
+            "epss": [
+              {
+                "cve": "CVE-2026-124317",
+                "epss": 0.00346,
+                "percentile": 0.30053,
+                "date": "2026-12-08"
+              }
+            ],
+            "cwes": [
+              {
+                "cve": "CVE-2026-124317",
+                "cwe": "CWE-126",
+                "source": "disclosure@vulncheck.com",
+                "type": "Secondary"
+              }
+            ]
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-indirect-match",
+            "matcher": "apk-matcher",
+            "searchedBy": {
+              "distro": {
+                "type": "wolfi",
+                "version": "20230201"
+              },
+              "package": {
+                "name": "expat",
+                "version": "2.10.0-r1"
+              },
+              "namespace": "wolfi:distro:wolfi:rolling"
+            },
+            "found": {
+              "vulnerabilityID": "CVE-2026-124317",
+              "versionConstraint": "< 2.11.0-r0 (apk)"
+            },
+            "fix": {
+              "suggestedVersion": "2.11.0-r0"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "243c2e3b1c9e60d4",
+          "name": "libexpat1",
+          "version": "2.10.0-r1",
+          "type": "apk",
+          "locations": [
+            {
+              "path": "/usr/lib/apk/db/installed",
+              "layerID": "sha256:486b33d672384afaf9064b4230933ee4f97873c3c7be23de415f832cb0f8f9d8",
+              "accessPath": "/usr/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "",
+          "licenses": [
+            "MIT"
+          ],
+          "cpes": [
+            "cpe:2.3:a:libexpat1:libexpat1:2.10.0-r1:*:*:*:*:*:*:*",
+            "cpe:2.3:a:libexpat1:libexpat:2.10.0-r1:*:*:*:*:*:*:*",
+            "cpe:2.3:a:libexpat:libexpat1:2.10.0-r1:*:*:*:*:*:*:*",
+            "cpe:2.3:a:libexpat:libexpat:2.10.0-r1:*:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:apk/wolfi/libexpat1@2.10.0-r1?arch=x86_64&distro=wolfi-20230201&upstream=expat",
+          "upstreams": [
+            {
+              "name": "expat"
+            }
+          ],
+          "metadataType": "ApkMetadata",
+          "metadata": {
+            "files": [
+              {
+                "path": "/usr"
+              },
+              {
+                "path": "/usr/lib"
+              },
+              {
+                "path": "/usr/lib/libexpat.so.1"
+              },
+              {
+                "path": "/usr/lib/libexpat.so.1.13.1"
+              },
+              {
+                "path": "/var"
+              },
+              {
+                "path": "/var/lib"
+              },
+              {
+                "path": "/var/lib/db"
+              },
+              {
+                "path": "/var/lib/db/sbom"
+              },
+              {
+                "path": "/var/lib/db/sbom/libexpat1-2.10.0-r1.spdx.json"
+              }
+            ],
+            "Arch": "x86_64"
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "CVE-2026-88822",
+          "dataSource": "https://images.chainguard.dev/security/CVE-2026-88822",
+          "namespace": "wolfi:distro:wolfi:rolling",
+          "severity": "Medium",
           "urls": [],
           "cvss": [
             {
               "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
               "type": "Secondary",
               "version": "3.1",
-              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+              "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
               "metrics": {
-                "baseScore": 7.5,
-                "exploitabilityScore": 3.9,
+                "baseScore": 6.5,
+                "exploitabilityScore": 2.9,
                 "impactScore": 3.6
               },
               "vendorMetadata": {}
@@ -32727,16 +33793,16 @@
           ],
           "epss": [
             {
-              "cve": "CVE-2026-88823",
-              "epss": 0.00267,
-              "percentile": 0.1998,
-              "date": "2026-12-07"
+              "cve": "CVE-2026-88822",
+              "epss": 0.00305,
+              "percentile": 0.25013,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
             {
-              "cve": "CVE-2026-88823",
-              "cwe": "CWE-325",
+              "cve": "CVE-2026-88822",
+              "cwe": "CWE-457",
               "source": "openssl-security@openssl.org",
               "type": "Secondary"
             }
@@ -32755,30 +33821,30 @@
             ]
           },
           "advisories": [],
-          "risk": 0.20024999999999998
+          "risk": 0.17537499999999998
         },
         "relatedVulnerabilities": [
           {
-            "id": "CVE-2026-88823",
-            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-88823",
+            "id": "CVE-2026-88822",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-88822",
             "namespace": "nvd:cpe",
-            "severity": "High",
+            "severity": "Medium",
             "urls": [
-              "https://github.com/openssl/openssl/commit/159e1de0c448d7b9f09ad768c8e141def4aa1eb4",
-              "https://github.com/openssl/openssl/commit/2f5fc833ff9b5bfe00b32f8b5c74f73c5773c682",
-              "https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90",
+              "https://github.com/openssl/openssl/commit/1a73dc590cbad62d6f0329ea4779eadaa8d8fd75",
+              "https://github.com/openssl/openssl/commit/7b4f5344aa0401e7b777640050b5257ed2a70e88",
+              "https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3",
               "https://openssl-library.org/news/secadv/20261110.txt"
             ],
-            "description": "Issue summary: The AES-GCM-SIV implementation treats a zero-length Additional\nAuthenticated Data (AAD) update as a reset of all the AAD supplied so far,\ninstead of leaving the AAD unchanged. An application that supplies its AAD in\nseveral fragments, one of which is empty, therefore produces or verifies\nmessages whose authentication tag does not cover the AAD supplied before\nthe empty fragment.\n\nImpact summary: Data an application intended to authenticate alongside a\nmessage is silently left unauthenticated. An attacker can forge the AAD of such\na message.\n\nCWE: CWE-325: Missing Cryptographic Step\n\nDescription: An application passing AAD in multiple chunks of which some have\nzero length will have the previous AAD chunks effectively unauthenticated. Also,\non context re-initialisation, the AAD was not reset, which meant that any AAD\naccumulated from the previous context usage were also included in the AAD of the\nnew message.\n\nThe fix makes a zero-length AAD update a no-op and clears any accumulated AAD\nwhenever the context is re-initialised with a key or a nonce.\nA re-initialisation that only changes parameters keeps the AAD.\n\nFIPS impact: no\nThe FIPS modules are not affected, as AES-GCM-SIV is not a FIPS approved\nalgorithm and is implemented only in the default provider, outside the\nOpenSSL FIPS module boundary.",
+            "description": "Issue summary: QUIC, when performing automated peer detection, may allow\nuninitialized stack data to leak into the received address which is then used\nas the destination for outgoing packets.\n\nImpact summary: Applications using QUIC's automated peer detection mechanism\nmay receive an invalid address, leading to connection loss and disclosure of\nuninitialized stack data to an attacker observing the outgoing network traffic.\n\nCWE: CWE-457 (Use of Uninitialized Variable)\n\nDescription: The OpenSSL QUIC stack contains a feature in which, when using an\nalready connected socket, it will auto-detect the peer address during the SSL\nhandshake.  This feature uses the getpeername() function, passing a buffer of\nsufficient length to hold any supported address family, but passes a buffer\nlength that is only sized such that larger addresses, such as IPv6, cannot be\nretrieved. The getpeername() function however, still returns the full address\nlength, which is accepted as the valid input buffer length, leading to the\naddress buffer containing uninitialized stack data instead of the actual peer\naddress. The invalid peer address is then used as destination for the outgoing\npackets which leads to a connectivity breakage and a leakage of the\nuninitialized stack data to passive network observers.\n\nFIPS impact: no\nThe FIPS modules in 4.0, 3.6, 3.5, 3.4, and 3.0 are not affected by this CVE as\nthe affected protocol is not implemented in the FIPS module.",
             "cvss": [
               {
                 "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
                 "type": "Secondary",
                 "version": "3.1",
-                "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+                "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
                 "metrics": {
-                  "baseScore": 7.5,
-                  "exploitabilityScore": 3.9,
+                  "baseScore": 6.5,
+                  "exploitabilityScore": 2.9,
                   "impactScore": 3.6
                 },
                 "vendorMetadata": {}
@@ -32786,16 +33852,16 @@
             ],
             "epss": [
               {
-                "cve": "CVE-2026-88823",
-                "epss": 0.00267,
-                "percentile": 0.1998,
-                "date": "2026-12-07"
+                "cve": "CVE-2026-88822",
+                "epss": 0.00305,
+                "percentile": 0.25013,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
               {
-                "cve": "CVE-2026-88823",
-                "cwe": "CWE-325",
+                "cve": "CVE-2026-88822",
+                "cwe": "CWE-457",
                 "source": "openssl-security@openssl.org",
                 "type": "Secondary"
               }
@@ -32818,7 +33884,7 @@
               "namespace": "wolfi:distro:wolfi:rolling"
             },
             "found": {
-              "vulnerabilityID": "CVE-2026-88823",
+              "vulnerabilityID": "CVE-2026-88822",
               "versionConstraint": "< 4.0.4-r0 (apk)"
             },
             "fix": {
@@ -32840,7 +33906,7 @@
               "namespace": "wolfi:distro:wolfi:rolling"
             },
             "found": {
-              "vulnerabilityID": "CVE-2026-88823",
+              "vulnerabilityID": "CVE-2026-88822",
               "versionConstraint": "< 4.0.4-r0 (apk)"
             },
             "fix": {
@@ -32951,20 +34017,20 @@
       },
       {
         "vulnerability": {
-          "id": "CVE-2026-88823",
-          "dataSource": "https://images.chainguard.dev/security/CVE-2026-88823",
+          "id": "CVE-2026-88822",
+          "dataSource": "https://images.chainguard.dev/security/CVE-2026-88822",
           "namespace": "wolfi:distro:wolfi:rolling",
-          "severity": "High",
+          "severity": "Medium",
           "urls": [],
           "cvss": [
             {
               "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
               "type": "Secondary",
               "version": "3.1",
-              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+              "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
               "metrics": {
-                "baseScore": 7.5,
-                "exploitabilityScore": 3.9,
+                "baseScore": 6.5,
+                "exploitabilityScore": 2.9,
                 "impactScore": 3.6
               },
               "vendorMetadata": {}
@@ -32972,16 +34038,16 @@
           ],
           "epss": [
             {
-              "cve": "CVE-2026-88823",
-              "epss": 0.00267,
-              "percentile": 0.1998,
-              "date": "2026-12-07"
+              "cve": "CVE-2026-88822",
+              "epss": 0.00305,
+              "percentile": 0.25013,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
             {
-              "cve": "CVE-2026-88823",
-              "cwe": "CWE-325",
+              "cve": "CVE-2026-88822",
+              "cwe": "CWE-457",
               "source": "openssl-security@openssl.org",
               "type": "Secondary"
             }
@@ -33000,30 +34066,30 @@
             ]
           },
           "advisories": [],
-          "risk": 0.20024999999999998
+          "risk": 0.17537499999999998
         },
         "relatedVulnerabilities": [
           {
-            "id": "CVE-2026-88823",
-            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-88823",
+            "id": "CVE-2026-88822",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-88822",
             "namespace": "nvd:cpe",
-            "severity": "High",
+            "severity": "Medium",
             "urls": [
-              "https://github.com/openssl/openssl/commit/159e1de0c448d7b9f09ad768c8e141def4aa1eb4",
-              "https://github.com/openssl/openssl/commit/2f5fc833ff9b5bfe00b32f8b5c74f73c5773c682",
-              "https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90",
+              "https://github.com/openssl/openssl/commit/1a73dc590cbad62d6f0329ea4779eadaa8d8fd75",
+              "https://github.com/openssl/openssl/commit/7b4f5344aa0401e7b777640050b5257ed2a70e88",
+              "https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3",
               "https://openssl-library.org/news/secadv/20261110.txt"
             ],
-            "description": "Issue summary: The AES-GCM-SIV implementation treats a zero-length Additional\nAuthenticated Data (AAD) update as a reset of all the AAD supplied so far,\ninstead of leaving the AAD unchanged. An application that supplies its AAD in\nseveral fragments, one of which is empty, therefore produces or verifies\nmessages whose authentication tag does not cover the AAD supplied before\nthe empty fragment.\n\nImpact summary: Data an application intended to authenticate alongside a\nmessage is silently left unauthenticated. An attacker can forge the AAD of such\na message.\n\nCWE: CWE-325: Missing Cryptographic Step\n\nDescription: An application passing AAD in multiple chunks of which some have\nzero length will have the previous AAD chunks effectively unauthenticated. Also,\non context re-initialisation, the AAD was not reset, which meant that any AAD\naccumulated from the previous context usage were also included in the AAD of the\nnew message.\n\nThe fix makes a zero-length AAD update a no-op and clears any accumulated AAD\nwhenever the context is re-initialised with a key or a nonce.\nA re-initialisation that only changes parameters keeps the AAD.\n\nFIPS impact: no\nThe FIPS modules are not affected, as AES-GCM-SIV is not a FIPS approved\nalgorithm and is implemented only in the default provider, outside the\nOpenSSL FIPS module boundary.",
+            "description": "Issue summary: QUIC, when performing automated peer detection, may allow\nuninitialized stack data to leak into the received address which is then used\nas the destination for outgoing packets.\n\nImpact summary: Applications using QUIC's automated peer detection mechanism\nmay receive an invalid address, leading to connection loss and disclosure of\nuninitialized stack data to an attacker observing the outgoing network traffic.\n\nCWE: CWE-457 (Use of Uninitialized Variable)\n\nDescription: The OpenSSL QUIC stack contains a feature in which, when using an\nalready connected socket, it will auto-detect the peer address during the SSL\nhandshake.  This feature uses the getpeername() function, passing a buffer of\nsufficient length to hold any supported address family, but passes a buffer\nlength that is only sized such that larger addresses, such as IPv6, cannot be\nretrieved. The getpeername() function however, still returns the full address\nlength, which is accepted as the valid input buffer length, leading to the\naddress buffer containing uninitialized stack data instead of the actual peer\naddress. The invalid peer address is then used as destination for the outgoing\npackets which leads to a connectivity breakage and a leakage of the\nuninitialized stack data to passive network observers.\n\nFIPS impact: no\nThe FIPS modules in 4.0, 3.6, 3.5, 3.4, and 3.0 are not affected by this CVE as\nthe affected protocol is not implemented in the FIPS module.",
             "cvss": [
               {
                 "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
                 "type": "Secondary",
                 "version": "3.1",
-                "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+                "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
                 "metrics": {
-                  "baseScore": 7.5,
-                  "exploitabilityScore": 3.9,
+                  "baseScore": 6.5,
+                  "exploitabilityScore": 2.9,
                   "impactScore": 3.6
                 },
                 "vendorMetadata": {}
@@ -33031,16 +34097,16 @@
             ],
             "epss": [
               {
-                "cve": "CVE-2026-88823",
-                "epss": 0.00267,
-                "percentile": 0.1998,
-                "date": "2026-12-07"
+                "cve": "CVE-2026-88822",
+                "epss": 0.00305,
+                "percentile": 0.25013,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
               {
-                "cve": "CVE-2026-88823",
-                "cwe": "CWE-325",
+                "cve": "CVE-2026-88822",
+                "cwe": "CWE-457",
                 "source": "openssl-security@openssl.org",
                 "type": "Secondary"
               }
@@ -33063,7 +34129,7 @@
               "namespace": "wolfi:distro:wolfi:rolling"
             },
             "found": {
-              "vulnerabilityID": "CVE-2026-88823",
+              "vulnerabilityID": "CVE-2026-88822",
               "versionConstraint": "< 4.0.4-r0 (apk)"
             },
             "fix": {
@@ -33172,20 +34238,20 @@
       },
       {
         "vulnerability": {
-          "id": "CVE-2026-88823",
-          "dataSource": "https://images.chainguard.dev/security/CVE-2026-88823",
+          "id": "CVE-2026-88822",
+          "dataSource": "https://images.chainguard.dev/security/CVE-2026-88822",
           "namespace": "wolfi:distro:wolfi:rolling",
-          "severity": "High",
+          "severity": "Medium",
           "urls": [],
           "cvss": [
             {
               "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
               "type": "Secondary",
               "version": "3.1",
-              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+              "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
               "metrics": {
-                "baseScore": 7.5,
-                "exploitabilityScore": 3.9,
+                "baseScore": 6.5,
+                "exploitabilityScore": 2.9,
                 "impactScore": 3.6
               },
               "vendorMetadata": {}
@@ -33193,16 +34259,16 @@
           ],
           "epss": [
             {
-              "cve": "CVE-2026-88823",
-              "epss": 0.00267,
-              "percentile": 0.1998,
-              "date": "2026-12-07"
+              "cve": "CVE-2026-88822",
+              "epss": 0.00305,
+              "percentile": 0.25013,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
             {
-              "cve": "CVE-2026-88823",
-              "cwe": "CWE-325",
+              "cve": "CVE-2026-88822",
+              "cwe": "CWE-457",
               "source": "openssl-security@openssl.org",
               "type": "Secondary"
             }
@@ -33221,30 +34287,30 @@
             ]
           },
           "advisories": [],
-          "risk": 0.20024999999999998
+          "risk": 0.17537499999999998
         },
         "relatedVulnerabilities": [
           {
-            "id": "CVE-2026-88823",
-            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-88823",
+            "id": "CVE-2026-88822",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-88822",
             "namespace": "nvd:cpe",
-            "severity": "High",
+            "severity": "Medium",
             "urls": [
-              "https://github.com/openssl/openssl/commit/159e1de0c448d7b9f09ad768c8e141def4aa1eb4",
-              "https://github.com/openssl/openssl/commit/2f5fc833ff9b5bfe00b32f8b5c74f73c5773c682",
-              "https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90",
+              "https://github.com/openssl/openssl/commit/1a73dc590cbad62d6f0329ea4779eadaa8d8fd75",
+              "https://github.com/openssl/openssl/commit/7b4f5344aa0401e7b777640050b5257ed2a70e88",
+              "https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3",
               "https://openssl-library.org/news/secadv/20261110.txt"
             ],
-            "description": "Issue summary: The AES-GCM-SIV implementation treats a zero-length Additional\nAuthenticated Data (AAD) update as a reset of all the AAD supplied so far,\ninstead of leaving the AAD unchanged. An application that supplies its AAD in\nseveral fragments, one of which is empty, therefore produces or verifies\nmessages whose authentication tag does not cover the AAD supplied before\nthe empty fragment.\n\nImpact summary: Data an application intended to authenticate alongside a\nmessage is silently left unauthenticated. An attacker can forge the AAD of such\na message.\n\nCWE: CWE-325: Missing Cryptographic Step\n\nDescription: An application passing AAD in multiple chunks of which some have\nzero length will have the previous AAD chunks effectively unauthenticated. Also,\non context re-initialisation, the AAD was not reset, which meant that any AAD\naccumulated from the previous context usage were also included in the AAD of the\nnew message.\n\nThe fix makes a zero-length AAD update a no-op and clears any accumulated AAD\nwhenever the context is re-initialised with a key or a nonce.\nA re-initialisation that only changes parameters keeps the AAD.\n\nFIPS impact: no\nThe FIPS modules are not affected, as AES-GCM-SIV is not a FIPS approved\nalgorithm and is implemented only in the default provider, outside the\nOpenSSL FIPS module boundary.",
+            "description": "Issue summary: QUIC, when performing automated peer detection, may allow\nuninitialized stack data to leak into the received address which is then used\nas the destination for outgoing packets.\n\nImpact summary: Applications using QUIC's automated peer detection mechanism\nmay receive an invalid address, leading to connection loss and disclosure of\nuninitialized stack data to an attacker observing the outgoing network traffic.\n\nCWE: CWE-457 (Use of Uninitialized Variable)\n\nDescription: The OpenSSL QUIC stack contains a feature in which, when using an\nalready connected socket, it will auto-detect the peer address during the SSL\nhandshake.  This feature uses the getpeername() function, passing a buffer of\nsufficient length to hold any supported address family, but passes a buffer\nlength that is only sized such that larger addresses, such as IPv6, cannot be\nretrieved. The getpeername() function however, still returns the full address\nlength, which is accepted as the valid input buffer length, leading to the\naddress buffer containing uninitialized stack data instead of the actual peer\naddress. The invalid peer address is then used as destination for the outgoing\npackets which leads to a connectivity breakage and a leakage of the\nuninitialized stack data to passive network observers.\n\nFIPS impact: no\nThe FIPS modules in 4.0, 3.6, 3.5, 3.4, and 3.0 are not affected by this CVE as\nthe affected protocol is not implemented in the FIPS module.",
             "cvss": [
               {
                 "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
                 "type": "Secondary",
                 "version": "3.1",
-                "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+                "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
                 "metrics": {
-                  "baseScore": 7.5,
-                  "exploitabilityScore": 3.9,
+                  "baseScore": 6.5,
+                  "exploitabilityScore": 2.9,
                   "impactScore": 3.6
                 },
                 "vendorMetadata": {}
@@ -33252,16 +34318,16 @@
             ],
             "epss": [
               {
-                "cve": "CVE-2026-88823",
-                "epss": 0.00267,
-                "percentile": 0.1998,
-                "date": "2026-12-07"
+                "cve": "CVE-2026-88822",
+                "epss": 0.00305,
+                "percentile": 0.25013,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
               {
-                "cve": "CVE-2026-88823",
-                "cwe": "CWE-325",
+                "cve": "CVE-2026-88822",
+                "cwe": "CWE-457",
                 "source": "openssl-security@openssl.org",
                 "type": "Secondary"
               }
@@ -33284,7 +34350,7 @@
               "namespace": "wolfi:distro:wolfi:rolling"
             },
             "found": {
-              "vulnerabilityID": "CVE-2026-88823",
+              "vulnerabilityID": "CVE-2026-88822",
               "versionConstraint": "< 4.0.4-r0 (apk)"
             },
             "fix": {
@@ -33381,202 +34447,6 @@
       },
       {
         "vulnerability": {
-          "id": "CVE-2026-124317",
-          "dataSource": "https://images.chainguard.dev/security/CVE-2026-124317",
-          "namespace": "wolfi:distro:wolfi:rolling",
-          "severity": "Medium",
-          "urls": [],
-          "cvss": [
-            {
-              "source": "disclosure@vulncheck.com",
-              "type": "Secondary",
-              "version": "4.0",
-              "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-              "metrics": {
-                "baseScore": 6.3
-              },
-              "vendorMetadata": {}
-            }
-          ],
-          "epss": [
-            {
-              "cve": "CVE-2026-124317",
-              "epss": 0.00346,
-              "percentile": 0.30088,
-              "date": "2026-12-07"
-            }
-          ],
-          "cwes": [
-            {
-              "cve": "CVE-2026-124317",
-              "cwe": "CWE-126",
-              "source": "disclosure@vulncheck.com",
-              "type": "Secondary"
-            }
-          ],
-          "fix": {
-            "versions": [
-              "2.11.0-r0"
-            ],
-            "state": "fixed",
-            "available": [
-              {
-                "version": "2.11.0-r0",
-                "date": "2026-11-25",
-                "kind": "first-observed"
-              }
-            ]
-          },
-          "advisories": [],
-          "risk": 0.19549
-        },
-        "relatedVulnerabilities": [
-          {
-            "id": "CVE-2026-124317",
-            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-124317",
-            "namespace": "nvd:cpe",
-            "severity": "Medium",
-            "urls": [
-              "https://github.com/libexpat/libexpat",
-              "https://github.com/libexpat/libexpat/blob/a70841d9ffa64ddde29ab824ed6305035ebe4c47/expat/lib/xmltok.c#L1274-L1322",
-              "https://github.com/libexpat/libexpat/pull/1492",
-              "https://www.vulncheck.com/advisories/libexpat-through-2.10.0-out-of-bounds-read-via-unknown-toutf8-and-unknown-toutf16"
-            ],
-            "description": "libexpat through 2.10.0 contains an out-of-bounds read vulnerability in unknown_toUtf8() and unknown_toUtf16() in xmltok.c when handling application-registered unknown encodings. Attackers can supply a document ending in a truncated multibyte sequence so the convert callback reads past the parse buffer, leaking adjacent memory or crashing applications.",
-            "cvss": [
-              {
-                "source": "disclosure@vulncheck.com",
-                "type": "Secondary",
-                "version": "4.0",
-                "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-                "metrics": {
-                  "baseScore": 6.3
-                },
-                "vendorMetadata": {}
-              },
-              {
-                "source": "disclosure@vulncheck.com",
-                "type": "Secondary",
-                "version": "3.1",
-                "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:L",
-                "metrics": {
-                  "baseScore": 4.8,
-                  "exploitabilityScore": 2.3,
-                  "impactScore": 2.6
-                },
-                "vendorMetadata": {}
-              }
-            ],
-            "epss": [
-              {
-                "cve": "CVE-2026-124317",
-                "epss": 0.00346,
-                "percentile": 0.30088,
-                "date": "2026-12-07"
-              }
-            ],
-            "cwes": [
-              {
-                "cve": "CVE-2026-124317",
-                "cwe": "CWE-126",
-                "source": "disclosure@vulncheck.com",
-                "type": "Secondary"
-              }
-            ]
-          }
-        ],
-        "matchDetails": [
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "expat",
-                "version": "2.10.0-r1"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-124317",
-              "versionConstraint": "< 2.11.0-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "2.11.0-r0"
-            }
-          }
-        ],
-        "artifact": {
-          "id": "243c2e3b1c9e60d4",
-          "name": "libexpat1",
-          "version": "2.10.0-r1",
-          "type": "apk",
-          "locations": [
-            {
-              "path": "/usr/lib/apk/db/installed",
-              "layerID": "sha256:486b33d672384afaf9064b4230933ee4f97873c3c7be23de415f832cb0f8f9d8",
-              "accessPath": "/usr/lib/apk/db/installed",
-              "annotations": {
-                "evidence": "primary"
-              }
-            }
-          ],
-          "language": "",
-          "licenses": [
-            "MIT"
-          ],
-          "cpes": [
-            "cpe:2.3:a:libexpat1:libexpat1:2.10.0-r1:*:*:*:*:*:*:*",
-            "cpe:2.3:a:libexpat1:libexpat:2.10.0-r1:*:*:*:*:*:*:*",
-            "cpe:2.3:a:libexpat:libexpat1:2.10.0-r1:*:*:*:*:*:*:*",
-            "cpe:2.3:a:libexpat:libexpat:2.10.0-r1:*:*:*:*:*:*:*"
-          ],
-          "purl": "pkg:apk/wolfi/libexpat1@2.10.0-r1?arch=x86_64&distro=wolfi-20230201&upstream=expat",
-          "upstreams": [
-            {
-              "name": "expat"
-            }
-          ],
-          "metadataType": "ApkMetadata",
-          "metadata": {
-            "files": [
-              {
-                "path": "/usr"
-              },
-              {
-                "path": "/usr/lib"
-              },
-              {
-                "path": "/usr/lib/libexpat.so.1"
-              },
-              {
-                "path": "/usr/lib/libexpat.so.1.13.1"
-              },
-              {
-                "path": "/var"
-              },
-              {
-                "path": "/var/lib"
-              },
-              {
-                "path": "/var/lib/db"
-              },
-              {
-                "path": "/var/lib/db/sbom"
-              },
-              {
-                "path": "/var/lib/db/sbom/libexpat1-2.10.0-r1.spdx.json"
-              }
-            ],
-            "Arch": "x86_64"
-          }
-        }
-      },
-      {
-        "vulnerability": {
           "id": "CVE-2026-126765",
           "dataSource": "https://images.chainguard.dev/security/CVE-2026-126765",
           "namespace": "wolfi:distro:wolfi:rolling",
@@ -33600,8 +34470,8 @@
             {
               "cve": "CVE-2026-126765",
               "epss": 0.00452,
-              "percentile": 0.40987,
-              "date": "2026-12-07"
+              "percentile": 0.40944,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -33659,8 +34529,8 @@
               {
                 "cve": "CVE-2026-126765",
                 "epss": 0.00452,
-                "percentile": 0.40987,
-                "date": "2026-12-07"
+                "percentile": 0.40944,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -33896,8 +34766,8 @@
             {
               "cve": "CVE-2026-126765",
               "epss": 0.00452,
-              "percentile": 0.40987,
-              "date": "2026-12-07"
+              "percentile": 0.40944,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -33955,8 +34825,8 @@
               {
                 "cve": "CVE-2026-126765",
                 "epss": 0.00452,
-                "percentile": 0.40987,
-                "date": "2026-12-07"
+                "percentile": 0.40944,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -34163,8 +35033,8 @@
             {
               "cve": "CVE-2026-126765",
               "epss": 0.00452,
-              "percentile": 0.40987,
-              "date": "2026-12-07"
+              "percentile": 0.40944,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -34222,8 +35092,8 @@
               {
                 "cve": "CVE-2026-126765",
                 "epss": 0.00452,
-                "percentile": 0.40987,
-                "date": "2026-12-07"
+                "percentile": 0.40944,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -34376,8 +35246,8 @@
             {
               "cve": "CVE-2026-126765",
               "epss": 0.00452,
-              "percentile": 0.40987,
-              "date": "2026-12-07"
+              "percentile": 0.40944,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -34435,8 +35305,8 @@
               {
                 "cve": "CVE-2026-126765",
                 "epss": 0.00452,
-                "percentile": 0.40987,
-                "date": "2026-12-07"
+                "percentile": 0.40944,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -34534,681 +35404,6 @@
       },
       {
         "vulnerability": {
-          "id": "CVE-2026-88822",
-          "dataSource": "https://images.chainguard.dev/security/CVE-2026-88822",
-          "namespace": "wolfi:distro:wolfi:rolling",
-          "severity": "Medium",
-          "urls": [],
-          "cvss": [
-            {
-              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
-              "type": "Secondary",
-              "version": "3.1",
-              "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-              "metrics": {
-                "baseScore": 6.5,
-                "exploitabilityScore": 2.9,
-                "impactScore": 3.6
-              },
-              "vendorMetadata": {}
-            }
-          ],
-          "epss": [
-            {
-              "cve": "CVE-2026-88822",
-              "epss": 0.0026,
-              "percentile": 0.18837,
-              "date": "2026-12-07"
-            }
-          ],
-          "cwes": [
-            {
-              "cve": "CVE-2026-88822",
-              "cwe": "CWE-457",
-              "source": "openssl-security@openssl.org",
-              "type": "Secondary"
-            }
-          ],
-          "fix": {
-            "versions": [
-              "4.0.4-r0"
-            ],
-            "state": "fixed",
-            "available": [
-              {
-                "version": "4.0.4-r0",
-                "date": "2026-12-03",
-                "kind": "first-observed"
-              }
-            ]
-          },
-          "advisories": [],
-          "risk": 0.14949999999999997
-        },
-        "relatedVulnerabilities": [
-          {
-            "id": "CVE-2026-88822",
-            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-88822",
-            "namespace": "nvd:cpe",
-            "severity": "Medium",
-            "urls": [
-              "https://github.com/openssl/openssl/commit/1a73dc590cbad62d6f0329ea4779eadaa8d8fd75",
-              "https://github.com/openssl/openssl/commit/7b4f5344aa0401e7b777640050b5257ed2a70e88",
-              "https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3",
-              "https://openssl-library.org/news/secadv/20261110.txt"
-            ],
-            "description": "Issue summary: QUIC, when performing automated peer detection, may allow\nuninitialized stack data to leak into the received address which is then used\nas the destination for outgoing packets.\n\nImpact summary: Applications using QUIC's automated peer detection mechanism\nmay receive an invalid address, leading to connection loss and disclosure of\nuninitialized stack data to an attacker observing the outgoing network traffic.\n\nCWE: CWE-457 (Use of Uninitialized Variable)\n\nDescription: The OpenSSL QUIC stack contains a feature in which, when using an\nalready connected socket, it will auto-detect the peer address during the SSL\nhandshake.  This feature uses the getpeername() function, passing a buffer of\nsufficient length to hold any supported address family, but passes a buffer\nlength that is only sized such that larger addresses, such as IPv6, cannot be\nretrieved. The getpeername() function however, still returns the full address\nlength, which is accepted as the valid input buffer length, leading to the\naddress buffer containing uninitialized stack data instead of the actual peer\naddress. The invalid peer address is then used as destination for the outgoing\npackets which leads to a connectivity breakage and a leakage of the\nuninitialized stack data to passive network observers.\n\nFIPS impact: no\nThe FIPS modules in 4.0, 3.6, 3.5, 3.4, and 3.0 are not affected by this CVE as\nthe affected protocol is not implemented in the FIPS module.",
-            "cvss": [
-              {
-                "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
-                "type": "Secondary",
-                "version": "3.1",
-                "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-                "metrics": {
-                  "baseScore": 6.5,
-                  "exploitabilityScore": 2.9,
-                  "impactScore": 3.6
-                },
-                "vendorMetadata": {}
-              }
-            ],
-            "epss": [
-              {
-                "cve": "CVE-2026-88822",
-                "epss": 0.0026,
-                "percentile": 0.18837,
-                "date": "2026-12-07"
-              }
-            ],
-            "cwes": [
-              {
-                "cve": "CVE-2026-88822",
-                "cwe": "CWE-457",
-                "source": "openssl-security@openssl.org",
-                "type": "Secondary"
-              }
-            ]
-          }
-        ],
-        "matchDetails": [
-          {
-            "type": "exact-direct-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-88822",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-88822",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
-          }
-        ],
-        "artifact": {
-          "id": "328c5e883714853d",
-          "name": "openssl-4.0",
-          "version": "4.0.3-r8",
-          "type": "apk",
-          "locations": [
-            {
-              "path": "/usr/lib/apk/db/installed",
-              "layerID": "sha256:486b33d672384afaf9064b4230933ee4f97873c3c7be23de415f832cb0f8f9d8",
-              "accessPath": "/usr/lib/apk/db/installed",
-              "annotations": {
-                "evidence": "primary"
-              }
-            }
-          ],
-          "language": "",
-          "licenses": [
-            "Apache-2.0"
-          ],
-          "cpes": [
-            "cpe:2.3:a:openssl-4.0:openssl-4.0:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-4.0:openssl_4.0:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0:openssl-4.0:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0:openssl_4.0:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-4.0:openssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl:openssl-4.0:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl:openssl_4.0:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0:openssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl:openssl:4.0.3-r8:*:*:*:*:*:*:*"
-          ],
-          "purl": "pkg:apk/wolfi/openssl-4.0@4.0.3-r8?arch=x86_64&distro=wolfi-20230201",
-          "upstreams": [
-            {
-              "name": "openssl-4.0"
-            }
-          ],
-          "metadataType": "ApkMetadata",
-          "metadata": {
-            "files": [
-              {
-                "path": "/etc"
-              },
-              {
-                "path": "/etc/ssl"
-              },
-              {
-                "path": "/etc/ssl/certs"
-              },
-              {
-                "path": "/etc/ssl/misc"
-              },
-              {
-                "path": "/etc/ssl/misc/CA.pl"
-              },
-              {
-                "path": "/etc/ssl/misc/tsget"
-              },
-              {
-                "path": "/etc/ssl/misc/tsget.pl"
-              },
-              {
-                "path": "/etc/ssl/private"
-              },
-              {
-                "path": "/usr"
-              },
-              {
-                "path": "/usr/bin"
-              },
-              {
-                "path": "/usr/bin/openssl"
-              },
-              {
-                "path": "/usr/lib"
-              },
-              {
-                "path": "/usr/lib/ossl-modules"
-              },
-              {
-                "path": "/usr/share"
-              },
-              {
-                "path": "/var"
-              },
-              {
-                "path": "/var/lib"
-              },
-              {
-                "path": "/var/lib/db"
-              },
-              {
-                "path": "/var/lib/db/sbom"
-              },
-              {
-                "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
-              }
-            ],
-            "Arch": "x86_64"
-          }
-        }
-      },
-      {
-        "vulnerability": {
-          "id": "CVE-2026-88822",
-          "dataSource": "https://images.chainguard.dev/security/CVE-2026-88822",
-          "namespace": "wolfi:distro:wolfi:rolling",
-          "severity": "Medium",
-          "urls": [],
-          "cvss": [
-            {
-              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
-              "type": "Secondary",
-              "version": "3.1",
-              "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-              "metrics": {
-                "baseScore": 6.5,
-                "exploitabilityScore": 2.9,
-                "impactScore": 3.6
-              },
-              "vendorMetadata": {}
-            }
-          ],
-          "epss": [
-            {
-              "cve": "CVE-2026-88822",
-              "epss": 0.0026,
-              "percentile": 0.18837,
-              "date": "2026-12-07"
-            }
-          ],
-          "cwes": [
-            {
-              "cve": "CVE-2026-88822",
-              "cwe": "CWE-457",
-              "source": "openssl-security@openssl.org",
-              "type": "Secondary"
-            }
-          ],
-          "fix": {
-            "versions": [
-              "4.0.4-r0"
-            ],
-            "state": "fixed",
-            "available": [
-              {
-                "version": "4.0.4-r0",
-                "date": "2026-12-03",
-                "kind": "first-observed"
-              }
-            ]
-          },
-          "advisories": [],
-          "risk": 0.14949999999999997
-        },
-        "relatedVulnerabilities": [
-          {
-            "id": "CVE-2026-88822",
-            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-88822",
-            "namespace": "nvd:cpe",
-            "severity": "Medium",
-            "urls": [
-              "https://github.com/openssl/openssl/commit/1a73dc590cbad62d6f0329ea4779eadaa8d8fd75",
-              "https://github.com/openssl/openssl/commit/7b4f5344aa0401e7b777640050b5257ed2a70e88",
-              "https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3",
-              "https://openssl-library.org/news/secadv/20261110.txt"
-            ],
-            "description": "Issue summary: QUIC, when performing automated peer detection, may allow\nuninitialized stack data to leak into the received address which is then used\nas the destination for outgoing packets.\n\nImpact summary: Applications using QUIC's automated peer detection mechanism\nmay receive an invalid address, leading to connection loss and disclosure of\nuninitialized stack data to an attacker observing the outgoing network traffic.\n\nCWE: CWE-457 (Use of Uninitialized Variable)\n\nDescription: The OpenSSL QUIC stack contains a feature in which, when using an\nalready connected socket, it will auto-detect the peer address during the SSL\nhandshake.  This feature uses the getpeername() function, passing a buffer of\nsufficient length to hold any supported address family, but passes a buffer\nlength that is only sized such that larger addresses, such as IPv6, cannot be\nretrieved. The getpeername() function however, still returns the full address\nlength, which is accepted as the valid input buffer length, leading to the\naddress buffer containing uninitialized stack data instead of the actual peer\naddress. The invalid peer address is then used as destination for the outgoing\npackets which leads to a connectivity breakage and a leakage of the\nuninitialized stack data to passive network observers.\n\nFIPS impact: no\nThe FIPS modules in 4.0, 3.6, 3.5, 3.4, and 3.0 are not affected by this CVE as\nthe affected protocol is not implemented in the FIPS module.",
-            "cvss": [
-              {
-                "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
-                "type": "Secondary",
-                "version": "3.1",
-                "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-                "metrics": {
-                  "baseScore": 6.5,
-                  "exploitabilityScore": 2.9,
-                  "impactScore": 3.6
-                },
-                "vendorMetadata": {}
-              }
-            ],
-            "epss": [
-              {
-                "cve": "CVE-2026-88822",
-                "epss": 0.0026,
-                "percentile": 0.18837,
-                "date": "2026-12-07"
-              }
-            ],
-            "cwes": [
-              {
-                "cve": "CVE-2026-88822",
-                "cwe": "CWE-457",
-                "source": "openssl-security@openssl.org",
-                "type": "Secondary"
-              }
-            ]
-          }
-        ],
-        "matchDetails": [
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-88822",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
-          }
-        ],
-        "artifact": {
-          "id": "bbf242cb7ab6efe9",
-          "name": "openssl-4.0-libcrypto",
-          "version": "4.0.3-r8",
-          "type": "apk",
-          "locations": [
-            {
-              "path": "/usr/lib/apk/db/installed",
-              "layerID": "sha256:486b33d672384afaf9064b4230933ee4f97873c3c7be23de415f832cb0f8f9d8",
-              "accessPath": "/usr/lib/apk/db/installed",
-              "annotations": {
-                "evidence": "primary"
-              }
-            }
-          ],
-          "language": "",
-          "licenses": [
-            "Apache-2.0"
-          ],
-          "cpes": [
-            "cpe:2.3:a:openssl-4.0-libcrypto:openssl-4.0-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-4.0-libcrypto:openssl_4.0_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0_libcrypto:openssl-4.0-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0_libcrypto:openssl_4.0_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-4.0-libcrypto:openssl-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-4.0-libcrypto:openssl_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-libcrypto:openssl-4.0-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-libcrypto:openssl_4.0_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0_libcrypto:openssl-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0_libcrypto:openssl_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_libcrypto:openssl-4.0-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_libcrypto:openssl_4.0_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-libcrypto:openssl-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-libcrypto:openssl_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_libcrypto:openssl-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_libcrypto:openssl_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-4.0:openssl-4.0-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-4.0:openssl_4.0_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0:openssl-4.0-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0:openssl_4.0_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-4.0:openssl-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-4.0:openssl_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl:openssl-4.0-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl:openssl_4.0_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0:openssl-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0:openssl_libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl:openssl-libcrypto:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl:openssl_libcrypto:4.0.3-r8:*:*:*:*:*:*:*"
-          ],
-          "purl": "pkg:apk/wolfi/openssl-4.0-libcrypto@4.0.3-r8?arch=x86_64&distro=wolfi-20230201&upstream=openssl-4.0",
-          "upstreams": [
-            {
-              "name": "openssl-4.0"
-            }
-          ],
-          "metadataType": "ApkMetadata",
-          "metadata": {
-            "files": [
-              {
-                "path": "/etc"
-              },
-              {
-                "path": "/etc/ssl"
-              },
-              {
-                "path": "/etc/ssl/ca.cnf"
-              },
-              {
-                "path": "/etc/ssl/openssl.cnf"
-              },
-              {
-                "path": "/usr"
-              },
-              {
-                "path": "/usr/lib"
-              },
-              {
-                "path": "/usr/lib/libcrypto.so.4"
-              },
-              {
-                "path": "/var"
-              },
-              {
-                "path": "/var/lib"
-              },
-              {
-                "path": "/var/lib/db"
-              },
-              {
-                "path": "/var/lib/db/sbom"
-              },
-              {
-                "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
-              }
-            ],
-            "Arch": "x86_64"
-          }
-        }
-      },
-      {
-        "vulnerability": {
-          "id": "CVE-2026-88822",
-          "dataSource": "https://images.chainguard.dev/security/CVE-2026-88822",
-          "namespace": "wolfi:distro:wolfi:rolling",
-          "severity": "Medium",
-          "urls": [],
-          "cvss": [
-            {
-              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
-              "type": "Secondary",
-              "version": "3.1",
-              "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-              "metrics": {
-                "baseScore": 6.5,
-                "exploitabilityScore": 2.9,
-                "impactScore": 3.6
-              },
-              "vendorMetadata": {}
-            }
-          ],
-          "epss": [
-            {
-              "cve": "CVE-2026-88822",
-              "epss": 0.0026,
-              "percentile": 0.18837,
-              "date": "2026-12-07"
-            }
-          ],
-          "cwes": [
-            {
-              "cve": "CVE-2026-88822",
-              "cwe": "CWE-457",
-              "source": "openssl-security@openssl.org",
-              "type": "Secondary"
-            }
-          ],
-          "fix": {
-            "versions": [
-              "4.0.4-r0"
-            ],
-            "state": "fixed",
-            "available": [
-              {
-                "version": "4.0.4-r0",
-                "date": "2026-12-03",
-                "kind": "first-observed"
-              }
-            ]
-          },
-          "advisories": [],
-          "risk": 0.14949999999999997
-        },
-        "relatedVulnerabilities": [
-          {
-            "id": "CVE-2026-88822",
-            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-88822",
-            "namespace": "nvd:cpe",
-            "severity": "Medium",
-            "urls": [
-              "https://github.com/openssl/openssl/commit/1a73dc590cbad62d6f0329ea4779eadaa8d8fd75",
-              "https://github.com/openssl/openssl/commit/7b4f5344aa0401e7b777640050b5257ed2a70e88",
-              "https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3",
-              "https://openssl-library.org/news/secadv/20261110.txt"
-            ],
-            "description": "Issue summary: QUIC, when performing automated peer detection, may allow\nuninitialized stack data to leak into the received address which is then used\nas the destination for outgoing packets.\n\nImpact summary: Applications using QUIC's automated peer detection mechanism\nmay receive an invalid address, leading to connection loss and disclosure of\nuninitialized stack data to an attacker observing the outgoing network traffic.\n\nCWE: CWE-457 (Use of Uninitialized Variable)\n\nDescription: The OpenSSL QUIC stack contains a feature in which, when using an\nalready connected socket, it will auto-detect the peer address during the SSL\nhandshake.  This feature uses the getpeername() function, passing a buffer of\nsufficient length to hold any supported address family, but passes a buffer\nlength that is only sized such that larger addresses, such as IPv6, cannot be\nretrieved. The getpeername() function however, still returns the full address\nlength, which is accepted as the valid input buffer length, leading to the\naddress buffer containing uninitialized stack data instead of the actual peer\naddress. The invalid peer address is then used as destination for the outgoing\npackets which leads to a connectivity breakage and a leakage of the\nuninitialized stack data to passive network observers.\n\nFIPS impact: no\nThe FIPS modules in 4.0, 3.6, 3.5, 3.4, and 3.0 are not affected by this CVE as\nthe affected protocol is not implemented in the FIPS module.",
-            "cvss": [
-              {
-                "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
-                "type": "Secondary",
-                "version": "3.1",
-                "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-                "metrics": {
-                  "baseScore": 6.5,
-                  "exploitabilityScore": 2.9,
-                  "impactScore": 3.6
-                },
-                "vendorMetadata": {}
-              }
-            ],
-            "epss": [
-              {
-                "cve": "CVE-2026-88822",
-                "epss": 0.0026,
-                "percentile": 0.18837,
-                "date": "2026-12-07"
-              }
-            ],
-            "cwes": [
-              {
-                "cve": "CVE-2026-88822",
-                "cwe": "CWE-457",
-                "source": "openssl-security@openssl.org",
-                "type": "Secondary"
-              }
-            ]
-          }
-        ],
-        "matchDetails": [
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-88822",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
-          }
-        ],
-        "artifact": {
-          "id": "b8316453a3a2e43d",
-          "name": "openssl-4.0-libssl",
-          "version": "4.0.3-r8",
-          "type": "apk",
-          "locations": [
-            {
-              "path": "/usr/lib/apk/db/installed",
-              "layerID": "sha256:486b33d672384afaf9064b4230933ee4f97873c3c7be23de415f832cb0f8f9d8",
-              "accessPath": "/usr/lib/apk/db/installed",
-              "annotations": {
-                "evidence": "primary"
-              }
-            }
-          ],
-          "language": "",
-          "licenses": [
-            "Apache-2.0"
-          ],
-          "cpes": [
-            "cpe:2.3:a:openssl-4.0-libssl:openssl-4.0-libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-4.0-libssl:openssl_4.0_libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0_libssl:openssl-4.0-libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0_libssl:openssl_4.0_libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-4.0-libssl:openssl-libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-4.0-libssl:openssl_libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-libssl:openssl-4.0-libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-libssl:openssl_4.0_libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0_libssl:openssl-libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0_libssl:openssl_libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_libssl:openssl-4.0-libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_libssl:openssl_4.0_libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-4.0:openssl-4.0-libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-4.0:openssl_4.0_libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0:openssl-4.0-libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0:openssl_4.0_libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-libssl:openssl-libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-libssl:openssl_libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_libssl:openssl-libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_libssl:openssl_libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-4.0:openssl-libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-4.0:openssl_libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl:openssl-4.0-libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl:openssl_4.0_libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0:openssl-libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0:openssl_libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl:openssl-libssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl:openssl_libssl:4.0.3-r8:*:*:*:*:*:*:*"
-          ],
-          "purl": "pkg:apk/wolfi/openssl-4.0-libssl@4.0.3-r8?arch=x86_64&distro=wolfi-20230201&upstream=openssl-4.0",
-          "upstreams": [
-            {
-              "name": "openssl-4.0"
-            }
-          ],
-          "metadataType": "ApkMetadata",
-          "metadata": {
-            "files": [
-              {
-                "path": "/usr"
-              },
-              {
-                "path": "/usr/lib"
-              },
-              {
-                "path": "/usr/lib/libssl.so.4"
-              },
-              {
-                "path": "/var"
-              },
-              {
-                "path": "/var/lib"
-              },
-              {
-                "path": "/var/lib/db"
-              },
-              {
-                "path": "/var/lib/db/sbom"
-              },
-              {
-                "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
-              }
-            ],
-            "Arch": "x86_64"
-          }
-        }
-      },
-      {
-        "vulnerability": {
           "id": "CVE-2026-124249",
           "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-124249",
           "namespace": "nvd:cpe",
@@ -35239,8 +35434,8 @@
             {
               "cve": "CVE-2026-124249",
               "epss": 0.00262,
-              "percentile": 0.1907,
-              "date": "2026-12-07"
+              "percentile": 0.19037,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -35420,8 +35615,8 @@
             {
               "cve": "CVE-2026-95690",
               "epss": 0.00273,
-              "percentile": 0.20961,
-              "date": "2026-12-07"
+              "percentile": 0.20922,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -35483,8 +35678,8 @@
               {
                 "cve": "CVE-2026-95690",
                 "epss": 0.00273,
-                "percentile": 0.20961,
-                "date": "2026-12-07"
+                "percentile": 0.20922,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -35675,8 +35870,8 @@
             {
               "cve": "CVE-2026-95690",
               "epss": 0.00273,
-              "percentile": 0.20961,
-              "date": "2026-12-07"
+              "percentile": 0.20922,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -35738,8 +35933,8 @@
               {
                 "cve": "CVE-2026-95690",
                 "epss": 0.00273,
-                "percentile": 0.20961,
-                "date": "2026-12-07"
+                "percentile": 0.20922,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -35906,8 +36101,8 @@
             {
               "cve": "CVE-2026-95690",
               "epss": 0.00273,
-              "percentile": 0.20961,
-              "date": "2026-12-07"
+              "percentile": 0.20922,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -35969,8 +36164,8 @@
               {
                 "cve": "CVE-2026-95690",
                 "epss": 0.00273,
-                "percentile": 0.20961,
-                "date": "2026-12-07"
+                "percentile": 0.20922,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -36102,181 +36297,6 @@
       },
       {
         "vulnerability": {
-          "id": "CVE-2026-120666",
-          "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-120666",
-          "namespace": "nvd:cpe",
-          "severity": "Medium",
-          "urls": [
-            "https://github.com/openssl/openssl/commit/429ed93eed02e337ac260d45a583353edab40070",
-            "https://github.com/openssl/openssl/commit/a35cd3a5625b83643e4896115683cc12f39a8df6",
-            "https://github.com/openssl/openssl/commit/d48c5f13ade12430eb6ada25224ba04261310c41",
-            "https://openssl-library.org/news/secadv/20261201.txt"
-          ],
-          "description": "Issue summary: An application that passes additional authenticated data to\nEVP_EncryptUpdate() or EVP_DecryptUpdate() after the plaintext when using\nAES-SIV may have that data excluded from authentication, while the call still\nreports success.\n\nImpact summary: Data an application intended to authenticate within a message\nis silently left unauthenticated. An attacker can forge the AAD in messages\nsent or received by such an application.\n\nCWE: CWE-345: Insufficient Verification of Data Authenticity\n\nDescription: AES-SIV in the default provider is an AEAD mode, and\nEVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to fold every piece\nof additional authenticated data (AAD) into the S2V state before the tag is\ncomputed. When an application supplies AAD after the plaintext,\naes_siv_cipher() still hands it to ossl_siv128_aad(), but the tag has already\nbeen computed and that state is never read again. The call returns success and\nleaves nothing on the error queue.\n\nOnly applications that use AES-SIV through the default provider and pass AAD\nin that order are exposed. The usual sequence, setting the tag and supplying\nAAD before the ciphertext, is unaffected, and OpenSSL's own TLS, QUIC and CMS\nimplementations do not use AES-SIV this way. Other AEAD ciphers either reject\nlate AAD or authenticate it.\n\nA signer that supplies AAD after the plaintext produces a tag covering only\nthe AAD sent before it, so an attacker can drop the later AAD and the message\nstill verifies. The severity is Low because the flaw depends on an unusual\ncall order chosen by the application.\n\nFIPS impact: no\nThe AES-SIV algorithms are not FIPS validated.",
-          "cvss": [
-            {
-              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
-              "type": "Secondary",
-              "version": "3.1",
-              "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
-              "metrics": {
-                "baseScore": 6.5,
-                "exploitabilityScore": 2.9,
-                "impactScore": 3.6
-              },
-              "vendorMetadata": {}
-            }
-          ],
-          "epss": [
-            {
-              "cve": "CVE-2026-120666",
-              "epss": 0.00243,
-              "percentile": 0.16492,
-              "date": "2026-12-07"
-            }
-          ],
-          "cwes": [
-            {
-              "cve": "CVE-2026-120666",
-              "cwe": "CWE-345",
-              "source": "openssl-security@openssl.org",
-              "type": "Secondary"
-            }
-          ],
-          "fix": {
-            "versions": [],
-            "state": "unknown"
-          },
-          "advisories": [],
-          "risk": 0.139725
-        },
-        "relatedVulnerabilities": [],
-        "matchDetails": [
-          {
-            "type": "cpe-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "namespace": "nvd:cpe",
-              "cpes": [
-                "cpe:2.3:a:openssl:openssl:4.0.3:*:*:*:*:*:*:*"
-              ],
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              }
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-120666",
-              "versionConstraint": ">= 3.0.0, < 3.0.24||>= 3.5.0, < 3.5.10||>= 4.0.0, < 4.0.4||>= 4.1.0, < 4.1.1 (unknown)",
-              "cpes": [
-                "cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*"
-              ]
-            }
-          }
-        ],
-        "artifact": {
-          "id": "328c5e883714853d",
-          "name": "openssl-4.0",
-          "version": "4.0.3-r8",
-          "type": "apk",
-          "locations": [
-            {
-              "path": "/usr/lib/apk/db/installed",
-              "layerID": "sha256:486b33d672384afaf9064b4230933ee4f97873c3c7be23de415f832cb0f8f9d8",
-              "accessPath": "/usr/lib/apk/db/installed",
-              "annotations": {
-                "evidence": "primary"
-              }
-            }
-          ],
-          "language": "",
-          "licenses": [
-            "Apache-2.0"
-          ],
-          "cpes": [
-            "cpe:2.3:a:openssl-4.0:openssl-4.0:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-4.0:openssl_4.0:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0:openssl-4.0:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0:openssl_4.0:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl-4.0:openssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl:openssl-4.0:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl:openssl_4.0:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl_4.0:openssl:4.0.3-r8:*:*:*:*:*:*:*",
-            "cpe:2.3:a:openssl:openssl:4.0.3-r8:*:*:*:*:*:*:*"
-          ],
-          "purl": "pkg:apk/wolfi/openssl-4.0@4.0.3-r8?arch=x86_64&distro=wolfi-20230201",
-          "upstreams": [
-            {
-              "name": "openssl-4.0"
-            }
-          ],
-          "metadataType": "ApkMetadata",
-          "metadata": {
-            "files": [
-              {
-                "path": "/etc"
-              },
-              {
-                "path": "/etc/ssl"
-              },
-              {
-                "path": "/etc/ssl/certs"
-              },
-              {
-                "path": "/etc/ssl/misc"
-              },
-              {
-                "path": "/etc/ssl/misc/CA.pl"
-              },
-              {
-                "path": "/etc/ssl/misc/tsget"
-              },
-              {
-                "path": "/etc/ssl/misc/tsget.pl"
-              },
-              {
-                "path": "/etc/ssl/private"
-              },
-              {
-                "path": "/usr"
-              },
-              {
-                "path": "/usr/bin"
-              },
-              {
-                "path": "/usr/bin/openssl"
-              },
-              {
-                "path": "/usr/lib"
-              },
-              {
-                "path": "/usr/lib/ossl-modules"
-              },
-              {
-                "path": "/usr/share"
-              },
-              {
-                "path": "/var"
-              },
-              {
-                "path": "/var/lib"
-              },
-              {
-                "path": "/var/lib/db"
-              },
-              {
-                "path": "/var/lib/db/sbom"
-              },
-              {
-                "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
-              }
-            ],
-            "Arch": "x86_64"
-          }
-        }
-      },
-      {
-        "vulnerability": {
           "id": "CVE-2026-115819",
           "dataSource": "https://images.chainguard.dev/security/CVE-2026-115819",
           "namespace": "wolfi:distro:wolfi:rolling",
@@ -36300,8 +36320,8 @@
             {
               "cve": "CVE-2026-115819",
               "epss": 0.00279,
-              "percentile": 0.21671,
-              "date": "2026-12-07"
+              "percentile": 0.21638,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -36357,8 +36377,8 @@
               {
                 "cve": "CVE-2026-115819",
                 "epss": 0.00279,
-                "percentile": 0.21671,
-                "date": "2026-12-07"
+                "percentile": 0.21638,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -36594,8 +36614,8 @@
             {
               "cve": "CVE-2026-115819",
               "epss": 0.00279,
-              "percentile": 0.21671,
-              "date": "2026-12-07"
+              "percentile": 0.21638,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -36651,8 +36671,8 @@
               {
                 "cve": "CVE-2026-115819",
                 "epss": 0.00279,
-                "percentile": 0.21671,
-                "date": "2026-12-07"
+                "percentile": 0.21638,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -36859,8 +36879,8 @@
             {
               "cve": "CVE-2026-115819",
               "epss": 0.00279,
-              "percentile": 0.21671,
-              "date": "2026-12-07"
+              "percentile": 0.21638,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -36916,8 +36936,8 @@
               {
                 "cve": "CVE-2026-115819",
                 "epss": 0.00279,
-                "percentile": 0.21671,
-                "date": "2026-12-07"
+                "percentile": 0.21638,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -37070,8 +37090,8 @@
             {
               "cve": "CVE-2026-115819",
               "epss": 0.00279,
-              "percentile": 0.21671,
-              "date": "2026-12-07"
+              "percentile": 0.21638,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -37127,8 +37147,8 @@
               {
                 "cve": "CVE-2026-115819",
                 "epss": 0.00279,
-                "percentile": 0.21671,
-                "date": "2026-12-07"
+                "percentile": 0.21638,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -37254,8 +37274,8 @@
             {
               "cve": "CVE-2026-116566",
               "epss": 0.00258,
-              "percentile": 0.18574,
-              "date": "2026-12-07"
+              "percentile": 0.1854,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -37435,8 +37455,8 @@
             {
               "cve": "CVE-2026-35190",
               "epss": 0.00254,
-              "percentile": 0.17959,
-              "date": "2026-12-07"
+              "percentile": 0.17927,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -37494,8 +37514,8 @@
               {
                 "cve": "CVE-2026-35190",
                 "epss": 0.00254,
-                "percentile": 0.17959,
-                "date": "2026-12-07"
+                "percentile": 0.17927,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -37680,8 +37700,8 @@
             {
               "cve": "CVE-2026-35190",
               "epss": 0.00254,
-              "percentile": 0.17959,
-              "date": "2026-12-07"
+              "percentile": 0.17927,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -37739,8 +37759,8 @@
               {
                 "cve": "CVE-2026-35190",
                 "epss": 0.00254,
-                "percentile": 0.17959,
-                "date": "2026-12-07"
+                "percentile": 0.17927,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -37901,8 +37921,8 @@
             {
               "cve": "CVE-2026-35190",
               "epss": 0.00254,
-              "percentile": 0.17959,
-              "date": "2026-12-07"
+              "percentile": 0.17927,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -37960,8 +37980,8 @@
               {
                 "cve": "CVE-2026-35190",
                 "epss": 0.00254,
-                "percentile": 0.17959,
-                "date": "2026-12-07"
+                "percentile": 0.17927,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -38110,8 +38130,8 @@
             {
               "cve": "CVE-2026-100290",
               "epss": 0.00374,
-              "percentile": 0.33435,
-              "date": "2026-12-07"
+              "percentile": 0.33387,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -38168,8 +38188,8 @@
               {
                 "cve": "CVE-2026-100290",
                 "epss": 0.00374,
-                "percentile": 0.33435,
-                "date": "2026-12-07"
+                "percentile": 0.33387,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -38405,8 +38425,8 @@
             {
               "cve": "CVE-2026-100290",
               "epss": 0.00374,
-              "percentile": 0.33435,
-              "date": "2026-12-07"
+              "percentile": 0.33387,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -38463,8 +38483,8 @@
               {
                 "cve": "CVE-2026-100290",
                 "epss": 0.00374,
-                "percentile": 0.33435,
-                "date": "2026-12-07"
+                "percentile": 0.33387,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -38671,8 +38691,8 @@
             {
               "cve": "CVE-2026-100290",
               "epss": 0.00374,
-              "percentile": 0.33435,
-              "date": "2026-12-07"
+              "percentile": 0.33387,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -38729,8 +38749,8 @@
               {
                 "cve": "CVE-2026-100290",
                 "epss": 0.00374,
-                "percentile": 0.33435,
-                "date": "2026-12-07"
+                "percentile": 0.33387,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -38883,8 +38903,8 @@
             {
               "cve": "CVE-2026-100290",
               "epss": 0.00374,
-              "percentile": 0.33435,
-              "date": "2026-12-07"
+              "percentile": 0.33387,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -38941,8 +38961,8 @@
               {
                 "cve": "CVE-2026-100290",
                 "epss": 0.00374,
-                "percentile": 0.33435,
-                "date": "2026-12-07"
+                "percentile": 0.33387,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -39062,9 +39082,9 @@
           "epss": [
             {
               "cve": "CVE-2026-107493",
-              "epss": 0.00156,
-              "percentile": 0.04914,
-              "date": "2026-12-07"
+              "epss": 0.0015,
+              "percentile": 0.0433,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -39089,7 +39109,7 @@
             ]
           },
           "advisories": [],
-          "risk": 0.11856
+          "risk": 0.11399999999999999
         },
         "relatedVulnerabilities": [
           {
@@ -39121,9 +39141,9 @@
             "epss": [
               {
                 "cve": "CVE-2026-107493",
-                "epss": 0.00156,
-                "percentile": 0.04914,
-                "date": "2026-12-07"
+                "epss": 0.0015,
+                "percentile": 0.0433,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -39307,9 +39327,9 @@
           "epss": [
             {
               "cve": "CVE-2026-107493",
-              "epss": 0.00156,
-              "percentile": 0.04914,
-              "date": "2026-12-07"
+              "epss": 0.0015,
+              "percentile": 0.0433,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -39334,7 +39354,7 @@
             ]
           },
           "advisories": [],
-          "risk": 0.11856
+          "risk": 0.11399999999999999
         },
         "relatedVulnerabilities": [
           {
@@ -39366,9 +39386,9 @@
             "epss": [
               {
                 "cve": "CVE-2026-107493",
-                "epss": 0.00156,
-                "percentile": 0.04914,
-                "date": "2026-12-07"
+                "epss": 0.0015,
+                "percentile": 0.0433,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -39528,9 +39548,9 @@
           "epss": [
             {
               "cve": "CVE-2026-107493",
-              "epss": 0.00156,
-              "percentile": 0.04914,
-              "date": "2026-12-07"
+              "epss": 0.0015,
+              "percentile": 0.0433,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -39555,7 +39575,7 @@
             ]
           },
           "advisories": [],
-          "risk": 0.11856
+          "risk": 0.11399999999999999
         },
         "relatedVulnerabilities": [
           {
@@ -39587,9 +39607,9 @@
             "epss": [
               {
                 "cve": "CVE-2026-107493",
-                "epss": 0.00156,
-                "percentile": 0.04914,
-                "date": "2026-12-07"
+                "epss": 0.0015,
+                "percentile": 0.0433,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -39741,8 +39761,8 @@
             {
               "cve": "CVE-2026-115559",
               "epss": 0.00201,
-              "percentile": 0.10466,
-              "date": "2026-12-07"
+              "percentile": 0.10447,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -39925,8 +39945,8 @@
             {
               "cve": "CVE-2026-16052",
               "epss": 0.00376,
-              "percentile": 0.33685,
-              "date": "2026-12-07"
+              "percentile": 0.33641,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -40110,8 +40130,8 @@
             {
               "cve": "CVE-2026-103995",
               "epss": 0.00388,
-              "percentile": 0.35095,
-              "date": "2026-12-07"
+              "percentile": 0.35051,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -40295,8 +40315,8 @@
             {
               "cve": "CVE-2026-115791",
               "epss": 0.00161,
-              "percentile": 0.054,
-              "date": "2026-12-07"
+              "percentile": 0.05391,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -40474,8 +40494,8 @@
             {
               "cve": "CVE-2026-128241",
               "epss": 0.00147,
-              "percentile": 0.0401,
-              "date": "2026-12-07"
+              "percentile": 0.04002,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -40544,8 +40564,8 @@
               {
                 "cve": "CVE-2026-128241",
                 "epss": 0.00147,
-                "percentile": 0.0401,
-                "date": "2026-12-07"
+                "percentile": 0.04002,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -40680,8 +40700,8 @@
             {
               "cve": "CVE-2026-114437",
               "epss": 0.00129,
-              "percentile": 0.02729,
-              "date": "2026-12-07"
+              "percentile": 0.02724,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -40747,8 +40767,8 @@
               {
                 "cve": "CVE-2026-114437",
                 "epss": 0.00129,
-                "percentile": 0.02729,
-                "date": "2026-12-07"
+                "percentile": 0.02724,
+                "date": "2026-12-08"
               }
             ],
             "cwes": [
@@ -40844,8 +40864,8 @@
             {
               "cve": "CVE-2026-19552",
               "epss": 0.0029,
-              "percentile": 0.23131,
-              "date": "2026-12-07"
+              "percentile": 0.23092,
+              "date": "2026-12-08"
             }
           ],
           "cwes": [
@@ -51106,7 +51126,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.QENEhN3IBA/grype.json",
+        "file": "/tmp/tmp.tyLc25AnZ9/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -51303,123 +51323,123 @@
       "db": {
         "status": {
           "schemaVersion": "v6.1.10",
-          "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-08T00:21:22Z_1796710903.tar.zst?checksum=sha256%3Adde51daeefba96b3f8c70babb9c74dd5014aeb2c4c20a9d8e2fada011cb92f42",
-          "built": "2026-12-08T06:21:43Z",
+          "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-09T00:21:03Z_1796797493.tar.zst?checksum=sha256%3A121946c114908aa6ac94916f4d4e650947df92213bfd5e3bba74aac36f58c907",
+          "built": "2026-12-09T06:24:53Z",
           "path": "/home/runner/.cache/grype/db/6/vulnerability.db",
           "valid": true
         },
         "providers": {
           "alma": {
-            "captured": "2026-12-08T00:21:30Z",
-            "input": "xxh64:5d2402f3dfc730a1"
+            "captured": "2026-12-09T00:21:30Z",
+            "input": "xxh64:e30f20111a9df8b7"
           },
           "alpine": {
-            "captured": "2026-12-08T00:21:30Z",
-            "input": "xxh64:5a866d019bd43929"
+            "captured": "2026-12-09T00:21:11Z",
+            "input": "xxh64:cc23080cdc4ee8b9"
           },
           "amazon": {
-            "captured": "2026-12-08T00:21:34Z",
-            "input": "xxh64:48f6a007a1e794ac"
+            "captured": "2026-12-09T00:21:09Z",
+            "input": "xxh64:fbdaf3892e28ebee"
           },
           "arch": {
-            "captured": "2026-12-08T00:21:46Z",
-            "input": "xxh64:96c8d2ae8bb26cb0"
+            "captured": "2026-12-09T00:21:09Z",
+            "input": "xxh64:ab8b4f7dc8801c9b"
           },
           "bitnami": {
-            "captured": "2026-12-08T00:21:56Z",
-            "input": "xxh64:55a43e876d6c55e7"
+            "captured": "2026-12-09T00:21:18Z",
+            "input": "xxh64:0c686c56bda86ee7"
           },
           "chainguard": {
-            "captured": "2026-12-08T00:21:49Z",
-            "input": "xxh64:4441ecaf5e070ff1"
+            "captured": "2026-12-09T00:21:28Z",
+            "input": "xxh64:ec353413e96c2558"
           },
           "chainguard-libraries": {
-            "captured": "2026-12-08T00:21:59Z",
-            "input": "xxh64:1b28dd6240367c66"
+            "captured": "2026-12-09T00:21:08Z",
+            "input": "xxh64:ac45e2b046fc90bb"
           },
           "debian": {
-            "captured": "2026-12-08T00:22:12Z",
-            "input": "xxh64:bf08eafb07c1c09c"
+            "captured": "2026-12-09T00:21:21Z",
+            "input": "xxh64:8a63b0b10480e13f"
           },
           "dhi": {
-            "captured": "2026-12-08T00:21:49Z",
-            "input": "xxh64:966e665a0b22c113"
+            "captured": "2026-12-09T00:21:36Z",
+            "input": "xxh64:de8b867329e1b16e"
           },
           "echo": {
-            "captured": "2026-12-08T00:21:24Z",
-            "input": "xxh64:7efe139c316017fa"
+            "captured": "2026-12-09T00:21:03Z",
+            "input": "xxh64:8b944569b557fdf3"
           },
           "eol": {
-            "captured": "2026-12-08T00:21:23Z",
-            "input": "xxh64:e289b62ae7b373f5"
+            "captured": "2026-12-09T00:21:59Z",
+            "input": "xxh64:d2f44ff39c2cb80e"
           },
           "epss": {
-            "captured": "2026-12-08T00:21:51Z",
-            "input": "xxh64:9e51b2614489e277"
+            "captured": "2026-12-09T00:21:11Z",
+            "input": "xxh64:867b759b3dbf7c38"
           },
           "fedora": {
-            "captured": "2026-12-08T00:21:31Z",
-            "input": "xxh64:8385afeb2e18d1b5"
+            "captured": "2026-12-09T00:21:27Z",
+            "input": "xxh64:b98f3f6826d87886"
           },
           "github": {
-            "captured": "2026-12-08T00:21:52Z",
-            "input": "xxh64:040da8c8678d67ce"
+            "captured": "2026-12-09T00:23:12Z",
+            "input": "xxh64:f84acc6af4d2b3e7"
           },
           "govulndb": {
-            "captured": "2026-12-08T00:22:07Z",
-            "input": "xxh64:4022d424368ffc62"
+            "captured": "2026-12-09T00:21:16Z",
+            "input": "xxh64:3cbb7a589f00f8a7"
           },
           "hummingbird": {
-            "captured": "2026-12-08T00:24:00Z",
-            "input": "xxh64:4fd10c243e514cb5"
+            "captured": "2026-12-09T00:24:34Z",
+            "input": "xxh64:4b51216c9870d09e"
           },
           "kev": {
-            "captured": "2026-12-08T00:22:18Z",
-            "input": "xxh64:579c8c200b2250d7"
+            "captured": "2026-12-09T00:21:13Z",
+            "input": "xxh64:c1a852173fdf37e0"
           },
           "mariner": {
-            "captured": "2026-12-08T00:21:27Z",
-            "input": "xxh64:4cbd9e3e108da8f9"
+            "captured": "2026-12-09T00:21:29Z",
+            "input": "xxh64:71e56c0b6118999d"
           },
           "minimos": {
-            "captured": "2026-12-08T00:21:31Z",
-            "input": "xxh64:09f394438b7132f2"
+            "captured": "2026-12-09T00:21:15Z",
+            "input": "xxh64:cfa4a9d511505466"
           },
           "nvd": {
-            "captured": "2026-12-08T00:23:13Z",
-            "input": "xxh64:adea0d49544e4570"
+            "captured": "2026-12-09T00:22:33Z",
+            "input": "xxh64:90d2a481fbcc351c"
           },
           "oracle": {
-            "captured": "2026-12-08T00:21:50Z",
-            "input": "xxh64:8fad6a8be6655362"
+            "captured": "2026-12-09T00:22:00Z",
+            "input": "xxh64:0577330c2f39ca61"
           },
           "photon": {
-            "captured": "2026-12-08T00:21:34Z",
-            "input": "xxh64:1edd625e3d616078"
+            "captured": "2026-12-09T00:21:14Z",
+            "input": "xxh64:0dc8c6f37d4fab58"
           },
           "rhel": {
-            "captured": "2026-12-08T00:23:39Z",
-            "input": "xxh64:c4efdd6329ec6792"
+            "captured": "2026-12-09T00:22:45Z",
+            "input": "xxh64:c49320cd61ac6f67"
           },
           "secureos": {
-            "captured": "2026-12-08T00:21:22Z",
-            "input": "xxh64:75ccb67329115d61"
+            "captured": "2026-12-09T00:21:09Z",
+            "input": "xxh64:0d20aa163103115c"
           },
           "sles": {
-            "captured": "2026-12-08T00:24:08Z",
-            "input": "xxh64:6161013dbf2decde"
+            "captured": "2026-12-09T00:23:26Z",
+            "input": "xxh64:6d7179dd3bac6b1e"
           },
           "ubuntu": {
-            "captured": "2026-12-08T00:22:20Z",
-            "input": "xxh64:e18955e240bf644f"
+            "captured": "2026-12-09T00:22:32Z",
+            "input": "xxh64:83bfba8e3fe067a0"
           },
           "wolfi": {
-            "captured": "2026-12-08T00:21:46Z",
-            "input": "xxh64:59fa3d68ff7f2b85"
+            "captured": "2026-12-09T00:21:16Z",
+            "input": "xxh64:4834c71487cef73e"
           }
         }
       },
-      "timestamp": "2026-12-09T03:09:26.794454266Z"
+      "timestamp": "2026-12-09T12:10:43.778546571Z"
     }
   }
 }
