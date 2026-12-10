@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T14:38:17Z",
+  "updated_at": "2026-12-10T16:30:31Z",
   "products": {
     "console": {
-      "latest": "1.49.0",
+      "latest": "1.49.1",
       "latest_lts": null,
       "lines": [
         {
@@ -17,11 +17,31 @@
           "compat": null,
           "releases": [
             {
+              "version": "1.49.1",
+              "released_at": "2026-12-04T17:13:16Z",
+              "tags": [
+                "1.49.1",
+                "latest"
+              ],
+              "git": {
+                "platform-build": "73149ea642d1f6fbfed19019c2203aca3d2a2864",
+                "console": "914607590e4f71544cb96891024da45113397435",
+                "console-plus-web": "4645eaa142b0a394f8c7f7e837feea8bac4689a1",
+                "debug-tools": "3ec1d2e7dae0c3ea58b29ecde80d04268ee26f6d"
+              },
+              "images": null,
+              "base_image": {
+                "name": "base-jre-25",
+                "tag": "2026.12.04",
+                "digest": "sha256:642d3a87d8fe24fa22ac674f86d07613750d9621c645c6673dca012169c0c968"
+              },
+              "fixes": []
+            },
+            {
               "version": "1.49.0",
               "released_at": "2026-11-19T13:30:42Z",
               "tags": [
-                "1.49.0",
-                "latest"
+                "1.49.0"
               ],
               "git": {
                 "platform-build": "73149ea642d1f6fbfed19019c2203aca3d2a2864",
