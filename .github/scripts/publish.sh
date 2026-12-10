@@ -57,15 +57,30 @@ fi
 
 git -C "${WORK}" commit -q -m "ci: refresh CVE scan results for ${IMAGE_KEY} [skip ci]"
 
-# Retry push up to 5 times to handle concurrent badge branch updates
-for attempt in 1 2 3 4 5; do
-  if git -C "${WORK}" push origin "${BRANCH}"; then
+# Push with retry: on conflict, re-fetch latest branch state, re-apply this
+# image's directory on top, and try again. No rebase — avoids merge conflicts
+# when multiple scan jobs push to the same branch concurrently.
+MAX_RETRIES=5
+for attempt in $(seq 1 "${MAX_RETRIES}"); do
+  if git -C "${WORK}" push origin "${BRANCH}" 2>&1; then
     echo "Published ${IMAGE_KEY} data to ${BRANCH} branch"
-    exit 0
+    break
+  fi
+  if [ "${attempt}" -eq "${MAX_RETRIES}" ]; then
+    echo "Failed to push after ${MAX_RETRIES} attempts" >&2
+    exit 1
   fi
   echo "Push attempt ${attempt} failed (concurrent update?), retrying..."
+  sleep $(( attempt * 2 ))
   git -C "${WORK}" fetch --depth=1 origin "${BRANCH}"
-  git -C "${WORK}" rebase "origin/${BRANCH}"
+  git -C "${WORK}" reset --hard "origin/${BRANCH}"
+  rm -rf "${WORK}/${DEST_SUBDIR}"
+  mkdir -p "${WORK}/${DEST_SUBDIR}"
+  cp -R "${SRC_DATA_DIR}/." "${WORK}/${DEST_SUBDIR}/"
+  git -C "${WORK}" add -A
+  if git -C "${WORK}" diff --cached --quiet; then
+    echo "no changes for ${IMAGE_KEY} after re-fetch — skipping"
+    break
+  fi
+  git -C "${WORK}" commit -q -m "ci: refresh CVE scan results for ${IMAGE_KEY} [skip ci]"
 done
-echo "Failed to push after 5 attempts" >&2
-exit 1

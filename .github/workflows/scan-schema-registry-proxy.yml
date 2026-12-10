@@ -2,8 +2,9 @@
 name: scan-schema-registry-proxy
 
 on:
-  schedule:
-    - cron: "0 3,12,18 * * *"
+  workflow_run:
+    workflows: ["update-catalog"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       version:
@@ -73,7 +74,6 @@ jobs:
         env:
           REMOTE_URL: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
         run: |
-          bash .github/scripts/publish-catalog.sh catalog.json "${REMOTE_URL}"
           bash .github/scripts/publish.sh \
             data/schema-registry-proxy \
             schema-registry-proxy \
