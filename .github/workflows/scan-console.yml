@@ -2,8 +2,9 @@
 name: scan-console
 
 on:
-  schedule:
-    - cron: "0 3,12,18 * * *"
+  workflow_run:
+    workflows: ["update-catalog"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       version:
@@ -51,12 +52,6 @@ jobs:
 
           VERSIONS_JSON="$(echo "${VERSIONS}" | jq -R -s -c 'split("\n") | map(select(length > 0))')"
           echo "versions=${VERSIONS_JSON}" >> "$GITHUB_OUTPUT"
-
-      - name: Publish catalog to badges branch
-        env:
-          REMOTE_URL: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
-        run: |
-          bash .github/scripts/publish-catalog.sh catalog.json "${REMOTE_URL}"
 
   scan-console:
     needs: get-versions
