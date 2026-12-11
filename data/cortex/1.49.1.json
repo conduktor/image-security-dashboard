@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-11T03:10:08Z",
+  "scanned_at": "2026-12-11T12:10:46Z",
   "image": "docker.io/conduktor/conduktor-console-cortex:1.49.1",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a26313-2856-78eb-b6cb-5dd6ce91c285",
-    "CreatedAt": "2026-12-11T03:08:49.622585665Z",
+    "ReportID": "01a26502-1e0d-71a6-baac-13cde75e2e23",
+    "CreatedAt": "2026-12-11T12:09:27.3091097Z",
     "ArtifactID": "sha256:3bab01f64e1ae9bc013670a5beeb2ea94b376505392c8700ba5344c8e8c2c286",
     "ArtifactName": "docker.io/conduktor/conduktor-console-cortex:1.49.1",
     "ArtifactType": "container_image",
@@ -19395,8 +19395,8 @@
             {
               "cve": "CVE-2025-15367",
               "epss": 0.00377,
-              "percentile": 0.33774,
-              "date": "2026-12-09"
+              "percentile": 0.33691,
+              "date": "2026-12-10"
             }
           ],
           "cwes": [
@@ -19559,8 +19559,10 @@
           "severity": "Medium",
           "urls": [
             "https://github.com/python/cpython/commit/4e9d037f1cfc8e29efcb1f67bc668e06ff2b6643",
+            "https://github.com/python/cpython/commit/56d893d8d44b75f2bd70d41d4a943346247d4603",
             "https://github.com/python/cpython/commit/8eb3d2c1c41ca7ce628554413981c1eb763a1494",
             "https://github.com/python/cpython/commit/ac1d49f4fbb33941475c5aa3cb663ab39d64cb73",
+            "https://github.com/python/cpython/commit/c43d8adf46d7a73d9d8d4a671aa8d3f15467aca4",
             "https://github.com/python/cpython/issues/161569",
             "https://github.com/python/cpython/pull/161570",
             "https://mail.python.org/archives/list/security-announce@python.org/thread/Y6IKNZ2VZUS2L6CLQICSFUEMCLT7OLTY/",
@@ -19582,9 +19584,9 @@
           "epss": [
             {
               "cve": "CVE-2026-124249",
-              "epss": 0.00262,
-              "percentile": 0.19001,
-              "date": "2026-12-09"
+              "epss": 0.00306,
+              "percentile": 0.24991,
+              "date": "2026-12-10"
             }
           ],
           "cwes": [
@@ -19600,7 +19602,7 @@
             "state": "unknown"
           },
           "advisories": [],
-          "risk": 0.14802999999999997
+          "risk": 0.17289
         },
         "relatedVulnerabilities": [],
         "matchDetails": [
@@ -19769,8 +19771,8 @@
             {
               "cve": "CVE-2026-116566",
               "epss": 0.00258,
-              "percentile": 0.18507,
-              "date": "2026-12-09"
+              "percentile": 0.18426,
+              "date": "2026-12-10"
             }
           ],
           "cwes": [
@@ -19953,8 +19955,8 @@
             {
               "cve": "CVE-2026-115559",
               "epss": 0.00201,
-              "percentile": 0.10395,
-              "date": "2026-12-09"
+              "percentile": 0.10348,
+              "date": "2026-12-10"
             }
           ],
           "cwes": [
@@ -20137,8 +20139,8 @@
             {
               "cve": "CVE-2026-16052",
               "epss": 0.00376,
-              "percentile": 0.33693,
-              "date": "2026-12-09"
+              "percentile": 0.33612,
+              "date": "2026-12-10"
             }
           ],
           "cwes": [
@@ -20322,8 +20324,8 @@
             {
               "cve": "CVE-2026-103995",
               "epss": 0.00388,
-              "percentile": 0.35109,
-              "date": "2026-12-09"
+              "percentile": 0.35024,
+              "date": "2026-12-10"
             }
           ],
           "cwes": [
@@ -20507,8 +20509,8 @@
             {
               "cve": "CVE-2026-115791",
               "epss": 0.00161,
-              "percentile": 0.05345,
-              "date": "2026-12-09"
+              "percentile": 0.05326,
+              "date": "2026-12-10"
             }
           ],
           "cwes": [
@@ -20693,8 +20695,8 @@
             {
               "cve": "CVE-2026-19552",
               "epss": 0.0029,
-              "percentile": 0.23085,
-              "date": "2026-12-09"
+              "percentile": 0.22996,
+              "date": "2026-12-10"
             }
           ],
           "cwes": [
@@ -20848,6 +20850,2018 @@
             "Arch": "x86_64"
           }
         }
+      },
+      {
+        "vulnerability": {
+          "id": "GO-2026-7051",
+          "dataSource": "https://go.dev/cl/851666",
+          "namespace": "govulndb:language:go",
+          "severity": "Unknown",
+          "urls": [
+            "https://go.dev/cl/851765",
+            "https://go.dev/cl/868821",
+            "https://go.dev/cl/868822",
+            "https://go.dev/issue/82374",
+            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+          ],
+          "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+          "cvss": [],
+          "fix": {
+            "versions": [
+              "0.64.0"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "0.64.0",
+                "date": "2026-12-08",
+                "kind": "advisory"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-97044",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97044",
+            "namespace": "nvd:cpe",
+            "severity": "Unknown",
+            "urls": [
+              "https://go.dev/cl/851666",
+              "https://go.dev/cl/851765",
+              "https://go.dev/cl/868821",
+              "https://go.dev/cl/868822",
+              "https://go.dev/issue/82374",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7051"
+            ],
+            "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+            "cvss": []
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "go-module-matcher",
+            "searchedBy": {
+              "language": "go",
+              "namespace": "govulndb:language:go",
+              "package": {
+                "name": "golang.org/x/net",
+                "version": "v0.62.0"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "GO-2026-7051",
+              "versionConstraint": "<0.64.0 (go)",
+              "matchedSymbols": [
+                "golang.org/x/net/idna.Profile.ToASCII",
+                "golang.org/x/net/idna.ToASCII",
+                "golang.org/x/net/idna.encode"
+              ]
+            },
+            "fix": {
+              "suggestedVersion": "0.64.0"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "96709e77096ab233",
+          "name": "golang.org/x/net",
+          "version": "v0.62.0",
+          "type": "go-module",
+          "locations": [
+            {
+              "path": "/opt/monitoring/prometheus/prometheus",
+              "layerID": "sha256:4fb84f3216c896bb284684c03c8ca47b1b6cfeae122a710562ce880dd0ca3824",
+              "accessPath": "/opt/monitoring/prometheus/prometheus",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "go",
+          "licenses": [],
+          "cpes": [
+            "cpe:2.3:a:golang:networking:v0.62.0:*:*:*:*:go:*:*",
+            "cpe:2.3:a:golang:net:v0.62.0:*:*:*:*:go:*:*"
+          ],
+          "purl": "pkg:golang/golang.org/x/net@v0.62.0",
+          "upstreams": [],
+          "metadataType": "GolangBinMetadata",
+          "metadata": {
+            "goCompiledVersion": "go1.26.11",
+            "architecture": "amd64",
+            "h1Digest": "h1:18ELalfM5+XNRwzM2nYqXsZQ9ByS1uhj2O/U7+5jqRY=",
+            "mainModule": "github.com/prometheus/prometheus"
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "GO-2026-7051",
+          "dataSource": "https://go.dev/cl/851666",
+          "namespace": "govulndb:language:go",
+          "severity": "Unknown",
+          "urls": [
+            "https://go.dev/cl/851765",
+            "https://go.dev/cl/868821",
+            "https://go.dev/cl/868822",
+            "https://go.dev/issue/82374",
+            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+          ],
+          "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+          "cvss": [],
+          "fix": {
+            "versions": [
+              "0.64.0"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "0.64.0",
+                "date": "2026-12-08",
+                "kind": "advisory"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-97044",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97044",
+            "namespace": "nvd:cpe",
+            "severity": "Unknown",
+            "urls": [
+              "https://go.dev/cl/851666",
+              "https://go.dev/cl/851765",
+              "https://go.dev/cl/868821",
+              "https://go.dev/cl/868822",
+              "https://go.dev/issue/82374",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7051"
+            ],
+            "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+            "cvss": []
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "go-module-matcher",
+            "searchedBy": {
+              "language": "go",
+              "namespace": "govulndb:language:go",
+              "package": {
+                "name": "golang.org/x/net",
+                "version": "v0.62.0"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "GO-2026-7051",
+              "versionConstraint": "<0.64.0 (go)",
+              "matchedSymbols": [
+                "golang.org/x/net/idna.Profile.ToASCII",
+                "golang.org/x/net/idna.ToASCII",
+                "golang.org/x/net/idna.encode"
+              ]
+            },
+            "fix": {
+              "suggestedVersion": "0.64.0"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "091ca3877cd7c7eb",
+          "name": "golang.org/x/net",
+          "version": "v0.62.0",
+          "type": "go-module",
+          "locations": [
+            {
+              "path": "/opt/monitoring/cortex/cortex",
+              "layerID": "sha256:4fb84f3216c896bb284684c03c8ca47b1b6cfeae122a710562ce880dd0ca3824",
+              "accessPath": "/opt/monitoring/cortex/cortex",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "go",
+          "licenses": [],
+          "cpes": [
+            "cpe:2.3:a:golang:networking:v0.62.0:*:*:*:*:go:*:*",
+            "cpe:2.3:a:golang:net:v0.62.0:*:*:*:*:go:*:*"
+          ],
+          "purl": "pkg:golang/golang.org/x/net@v0.62.0",
+          "upstreams": [],
+          "metadataType": "GolangBinMetadata",
+          "metadata": {
+            "goCompiledVersion": "go1.26.11",
+            "architecture": "amd64",
+            "mainModule": "github.com/cortexproject/cortex"
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "GO-2026-7051",
+          "dataSource": "https://go.dev/cl/851666",
+          "namespace": "govulndb:language:go",
+          "severity": "Unknown",
+          "urls": [
+            "https://go.dev/cl/851765",
+            "https://go.dev/cl/868821",
+            "https://go.dev/cl/868822",
+            "https://go.dev/issue/82374",
+            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+          ],
+          "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+          "cvss": [],
+          "fix": {
+            "versions": [
+              "0.64.0"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "0.64.0",
+                "date": "2026-12-08",
+                "kind": "advisory"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-97044",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97044",
+            "namespace": "nvd:cpe",
+            "severity": "Unknown",
+            "urls": [
+              "https://go.dev/cl/851666",
+              "https://go.dev/cl/851765",
+              "https://go.dev/cl/868821",
+              "https://go.dev/cl/868822",
+              "https://go.dev/issue/82374",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7051"
+            ],
+            "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+            "cvss": []
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "go-module-matcher",
+            "searchedBy": {
+              "language": "go",
+              "namespace": "govulndb:language:go",
+              "package": {
+                "name": "golang.org/x/net",
+                "version": "v0.62.0"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "GO-2026-7051",
+              "versionConstraint": "<0.64.0 (go)",
+              "matchedSymbols": [
+                "golang.org/x/net/idna.Profile.ToASCII",
+                "golang.org/x/net/idna.ToASCII",
+                "golang.org/x/net/idna.encode"
+              ]
+            },
+            "fix": {
+              "suggestedVersion": "0.64.0"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "635c3004992fe599",
+          "name": "golang.org/x/net",
+          "version": "v0.62.0",
+          "type": "go-module",
+          "locations": [
+            {
+              "path": "/opt/monitoring/prometheus/promtool",
+              "layerID": "sha256:4fb84f3216c896bb284684c03c8ca47b1b6cfeae122a710562ce880dd0ca3824",
+              "accessPath": "/opt/monitoring/prometheus/promtool",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "go",
+          "licenses": [],
+          "cpes": [
+            "cpe:2.3:a:golang:networking:v0.62.0:*:*:*:*:go:*:*",
+            "cpe:2.3:a:golang:net:v0.62.0:*:*:*:*:go:*:*"
+          ],
+          "purl": "pkg:golang/golang.org/x/net@v0.62.0",
+          "upstreams": [],
+          "metadataType": "GolangBinMetadata",
+          "metadata": {
+            "goCompiledVersion": "go1.26.11",
+            "architecture": "amd64",
+            "h1Digest": "h1:18ELalfM5+XNRwzM2nYqXsZQ9ByS1uhj2O/U7+5jqRY=",
+            "mainModule": "github.com/prometheus/prometheus"
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "GO-2026-7037",
+          "dataSource": "https://go.dev/cl/870223",
+          "namespace": "govulndb:language:go",
+          "severity": "Unknown",
+          "urls": [
+            "https://go.dev/issue/83243",
+            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+          ],
+          "description": "A maliciously-crafted Content-Type or Content-Disposition header could cause excessive allocations in parsing, by including large numbers of unused RFC 2231 continuation parameters. This affects net/http.Request form parsing, net/http/httputil.ReverseProxy, and mime/multipart.Reader.",
+          "cvss": [],
+          "fix": {
+            "versions": [
+              "1.26.12",
+              "1.27.5"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "1.26.12",
+                "date": "2026-12-08",
+                "kind": "release"
+              },
+              {
+                "version": "1.27.5",
+                "date": "2026-12-08",
+                "kind": "release"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-97048",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97048",
+            "namespace": "nvd:cpe",
+            "severity": "Unknown",
+            "urls": [
+              "https://go.dev/cl/870223",
+              "https://go.dev/issue/83243",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7037"
+            ],
+            "description": "A maliciously-crafted Content-Type or Content-Disposition header could cause excessive allocations in parsing, by including large numbers of unused RFC 2231 continuation parameters. This affects net/http.Request form parsing, net/http/httputil.ReverseProxy, and mime/multipart.Reader.",
+            "cvss": []
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "go-module-matcher",
+            "searchedBy": {
+              "language": "go",
+              "namespace": "govulndb:language:go",
+              "package": {
+                "name": "stdlib",
+                "version": "go1.26.11"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "GO-2026-7037",
+              "versionConstraint": "<1.26.12||>=1.27.0-0,<1.27.5 (go)",
+              "matchedSymbols": [
+                "mime/multipart.Part.FileName",
+                "mime/multipart.Part.FormName",
+                "mime/multipart.Part.parseContentDisposition",
+                "mime/multipart.Reader.ReadForm",
+                "net/http.Request.FormFile",
+                "net/http.Request.FormValue",
+                "net/http.Request.MultipartReader",
+                "net/http.Request.ParseForm",
+                "net/http.Request.ParseMultipartForm",
+                "net/http.Request.PostFormValue",
+                "net/http.Request.multipartReader",
+                "net/http.parsePostForm"
+              ]
+            },
+            "fix": {
+              "suggestedVersion": "1.26.12"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "6092e65148ff8229",
+          "name": "stdlib",
+          "version": "go1.26.11",
+          "type": "go-module",
+          "locations": [
+            {
+              "path": "/opt/monitoring/prometheus/promtool",
+              "layerID": "sha256:4fb84f3216c896bb284684c03c8ca47b1b6cfeae122a710562ce880dd0ca3824",
+              "accessPath": "/opt/monitoring/prometheus/promtool",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "go",
+          "licenses": [
+            "BSD-3-Clause"
+          ],
+          "cpes": [
+            "cpe:2.3:a:golang:go:1.26.11:-:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:golang/stdlib@1.26.11",
+          "upstreams": [],
+          "metadataType": "GolangBinMetadata",
+          "metadata": {
+            "goCompiledVersion": "go1.26.11",
+            "architecture": ""
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "GO-2026-7037",
+          "dataSource": "https://go.dev/cl/870223",
+          "namespace": "govulndb:language:go",
+          "severity": "Unknown",
+          "urls": [
+            "https://go.dev/issue/83243",
+            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+          ],
+          "description": "A maliciously-crafted Content-Type or Content-Disposition header could cause excessive allocations in parsing, by including large numbers of unused RFC 2231 continuation parameters. This affects net/http.Request form parsing, net/http/httputil.ReverseProxy, and mime/multipart.Reader.",
+          "cvss": [],
+          "fix": {
+            "versions": [
+              "1.26.12",
+              "1.27.5"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "1.26.12",
+                "date": "2026-12-08",
+                "kind": "release"
+              },
+              {
+                "version": "1.27.5",
+                "date": "2026-12-08",
+                "kind": "release"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-97048",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97048",
+            "namespace": "nvd:cpe",
+            "severity": "Unknown",
+            "urls": [
+              "https://go.dev/cl/870223",
+              "https://go.dev/issue/83243",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7037"
+            ],
+            "description": "A maliciously-crafted Content-Type or Content-Disposition header could cause excessive allocations in parsing, by including large numbers of unused RFC 2231 continuation parameters. This affects net/http.Request form parsing, net/http/httputil.ReverseProxy, and mime/multipart.Reader.",
+            "cvss": []
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "go-module-matcher",
+            "searchedBy": {
+              "language": "go",
+              "namespace": "govulndb:language:go",
+              "package": {
+                "name": "stdlib",
+                "version": "go1.26.11"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "GO-2026-7037",
+              "versionConstraint": "<1.26.12||>=1.27.0-0,<1.27.5 (go)",
+              "matchedSymbols": [
+                "mime/multipart.Part.FileName",
+                "mime/multipart.Part.FormName",
+                "mime/multipart.Part.parseContentDisposition",
+                "mime/multipart.Reader.ReadForm",
+                "net/http.Request.FormFile",
+                "net/http.Request.FormValue",
+                "net/http.Request.MultipartReader",
+                "net/http.Request.ParseForm",
+                "net/http.Request.ParseMultipartForm",
+                "net/http.Request.PostFormValue",
+                "net/http.Request.multipartReader",
+                "net/http.parsePostForm"
+              ]
+            },
+            "fix": {
+              "suggestedVersion": "1.26.12"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "04cdf145cd8876ee",
+          "name": "stdlib",
+          "version": "go1.26.11",
+          "type": "go-module",
+          "locations": [
+            {
+              "path": "/opt/monitoring/cortex/cortex",
+              "layerID": "sha256:4fb84f3216c896bb284684c03c8ca47b1b6cfeae122a710562ce880dd0ca3824",
+              "accessPath": "/opt/monitoring/cortex/cortex",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "go",
+          "licenses": [
+            "BSD-3-Clause"
+          ],
+          "cpes": [
+            "cpe:2.3:a:golang:go:1.26.11:-:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:golang/stdlib@1.26.11",
+          "upstreams": [],
+          "metadataType": "GolangBinMetadata",
+          "metadata": {
+            "goCompiledVersion": "go1.26.11",
+            "architecture": ""
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "GO-2026-7037",
+          "dataSource": "https://go.dev/cl/870223",
+          "namespace": "govulndb:language:go",
+          "severity": "Unknown",
+          "urls": [
+            "https://go.dev/issue/83243",
+            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+          ],
+          "description": "A maliciously-crafted Content-Type or Content-Disposition header could cause excessive allocations in parsing, by including large numbers of unused RFC 2231 continuation parameters. This affects net/http.Request form parsing, net/http/httputil.ReverseProxy, and mime/multipart.Reader.",
+          "cvss": [],
+          "fix": {
+            "versions": [
+              "1.26.12",
+              "1.27.5"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "1.26.12",
+                "date": "2026-12-08",
+                "kind": "release"
+              },
+              {
+                "version": "1.27.5",
+                "date": "2026-12-08",
+                "kind": "release"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-97048",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97048",
+            "namespace": "nvd:cpe",
+            "severity": "Unknown",
+            "urls": [
+              "https://go.dev/cl/870223",
+              "https://go.dev/issue/83243",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7037"
+            ],
+            "description": "A maliciously-crafted Content-Type or Content-Disposition header could cause excessive allocations in parsing, by including large numbers of unused RFC 2231 continuation parameters. This affects net/http.Request form parsing, net/http/httputil.ReverseProxy, and mime/multipart.Reader.",
+            "cvss": []
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "go-module-matcher",
+            "searchedBy": {
+              "language": "go",
+              "namespace": "govulndb:language:go",
+              "package": {
+                "name": "stdlib",
+                "version": "go1.26.11"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "GO-2026-7037",
+              "versionConstraint": "<1.26.12||>=1.27.0-0,<1.27.5 (go)",
+              "matchedSymbols": [
+                "mime/multipart.Part.FileName",
+                "mime/multipart.Part.FormName",
+                "mime/multipart.Part.parseContentDisposition",
+                "mime/multipart.Reader.ReadForm",
+                "net/http.Request.FormFile",
+                "net/http.Request.FormValue",
+                "net/http.Request.MultipartReader",
+                "net/http.Request.ParseForm",
+                "net/http.Request.ParseMultipartForm",
+                "net/http.Request.PostFormValue",
+                "net/http.Request.multipartReader",
+                "net/http.parsePostForm"
+              ]
+            },
+            "fix": {
+              "suggestedVersion": "1.26.12"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "4571c62207d9039e",
+          "name": "stdlib",
+          "version": "go1.26.11",
+          "type": "go-module",
+          "locations": [
+            {
+              "path": "/opt/monitoring/prometheus/prometheus",
+              "layerID": "sha256:4fb84f3216c896bb284684c03c8ca47b1b6cfeae122a710562ce880dd0ca3824",
+              "accessPath": "/opt/monitoring/prometheus/prometheus",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "go",
+          "licenses": [
+            "BSD-3-Clause"
+          ],
+          "cpes": [
+            "cpe:2.3:a:golang:go:1.26.11:-:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:golang/stdlib@1.26.11",
+          "upstreams": [],
+          "metadataType": "GolangBinMetadata",
+          "metadata": {
+            "goCompiledVersion": "go1.26.11",
+            "architecture": ""
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "GO-2026-7039",
+          "dataSource": "https://go.dev/cl/870224",
+          "namespace": "govulndb:language:go",
+          "severity": "Unknown",
+          "urls": [
+            "https://go.dev/issue/83244",
+            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+          ],
+          "description": "A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.",
+          "cvss": [],
+          "fix": {
+            "versions": [
+              "1.26.12",
+              "1.27.5"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "1.26.12",
+                "date": "2026-12-08",
+                "kind": "release"
+              },
+              {
+                "version": "1.27.5",
+                "date": "2026-12-08",
+                "kind": "release"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-97049",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97049",
+            "namespace": "nvd:cpe",
+            "severity": "Unknown",
+            "urls": [
+              "https://go.dev/cl/870224",
+              "https://go.dev/issue/83244",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7039"
+            ],
+            "description": "A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.",
+            "cvss": []
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "go-module-matcher",
+            "searchedBy": {
+              "language": "go",
+              "namespace": "govulndb:language:go",
+              "package": {
+                "name": "stdlib",
+                "version": "go1.26.11"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "GO-2026-7039",
+              "versionConstraint": "<1.26.12||>=1.27.0-0,<1.27.5 (go)",
+              "matchedSymbols": [
+                "mime/multipart.Part.FileName",
+                "mime/multipart.Part.FormName",
+                "mime/multipart.Part.parseContentDisposition",
+                "mime/multipart.Reader.ReadForm"
+              ]
+            },
+            "fix": {
+              "suggestedVersion": "1.26.12"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "6092e65148ff8229",
+          "name": "stdlib",
+          "version": "go1.26.11",
+          "type": "go-module",
+          "locations": [
+            {
+              "path": "/opt/monitoring/prometheus/promtool",
+              "layerID": "sha256:4fb84f3216c896bb284684c03c8ca47b1b6cfeae122a710562ce880dd0ca3824",
+              "accessPath": "/opt/monitoring/prometheus/promtool",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "go",
+          "licenses": [
+            "BSD-3-Clause"
+          ],
+          "cpes": [
+            "cpe:2.3:a:golang:go:1.26.11:-:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:golang/stdlib@1.26.11",
+          "upstreams": [],
+          "metadataType": "GolangBinMetadata",
+          "metadata": {
+            "goCompiledVersion": "go1.26.11",
+            "architecture": ""
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "GO-2026-7039",
+          "dataSource": "https://go.dev/cl/870224",
+          "namespace": "govulndb:language:go",
+          "severity": "Unknown",
+          "urls": [
+            "https://go.dev/issue/83244",
+            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+          ],
+          "description": "A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.",
+          "cvss": [],
+          "fix": {
+            "versions": [
+              "1.26.12",
+              "1.27.5"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "1.26.12",
+                "date": "2026-12-08",
+                "kind": "release"
+              },
+              {
+                "version": "1.27.5",
+                "date": "2026-12-08",
+                "kind": "release"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-97049",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97049",
+            "namespace": "nvd:cpe",
+            "severity": "Unknown",
+            "urls": [
+              "https://go.dev/cl/870224",
+              "https://go.dev/issue/83244",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7039"
+            ],
+            "description": "A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.",
+            "cvss": []
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "go-module-matcher",
+            "searchedBy": {
+              "language": "go",
+              "namespace": "govulndb:language:go",
+              "package": {
+                "name": "stdlib",
+                "version": "go1.26.11"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "GO-2026-7039",
+              "versionConstraint": "<1.26.12||>=1.27.0-0,<1.27.5 (go)",
+              "matchedSymbols": [
+                "mime/multipart.Part.FileName",
+                "mime/multipart.Part.FormName",
+                "mime/multipart.Part.parseContentDisposition",
+                "mime/multipart.Reader.ReadForm"
+              ]
+            },
+            "fix": {
+              "suggestedVersion": "1.26.12"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "4571c62207d9039e",
+          "name": "stdlib",
+          "version": "go1.26.11",
+          "type": "go-module",
+          "locations": [
+            {
+              "path": "/opt/monitoring/prometheus/prometheus",
+              "layerID": "sha256:4fb84f3216c896bb284684c03c8ca47b1b6cfeae122a710562ce880dd0ca3824",
+              "accessPath": "/opt/monitoring/prometheus/prometheus",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "go",
+          "licenses": [
+            "BSD-3-Clause"
+          ],
+          "cpes": [
+            "cpe:2.3:a:golang:go:1.26.11:-:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:golang/stdlib@1.26.11",
+          "upstreams": [],
+          "metadataType": "GolangBinMetadata",
+          "metadata": {
+            "goCompiledVersion": "go1.26.11",
+            "architecture": ""
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "GO-2026-7039",
+          "dataSource": "https://go.dev/cl/870224",
+          "namespace": "govulndb:language:go",
+          "severity": "Unknown",
+          "urls": [
+            "https://go.dev/issue/83244",
+            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+          ],
+          "description": "A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.",
+          "cvss": [],
+          "fix": {
+            "versions": [
+              "1.26.12",
+              "1.27.5"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "1.26.12",
+                "date": "2026-12-08",
+                "kind": "release"
+              },
+              {
+                "version": "1.27.5",
+                "date": "2026-12-08",
+                "kind": "release"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-97049",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97049",
+            "namespace": "nvd:cpe",
+            "severity": "Unknown",
+            "urls": [
+              "https://go.dev/cl/870224",
+              "https://go.dev/issue/83244",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7039"
+            ],
+            "description": "A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or other parameters) pinned the entire header in memory while only counting the field and file name against parsing limits.",
+            "cvss": []
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "go-module-matcher",
+            "searchedBy": {
+              "language": "go",
+              "namespace": "govulndb:language:go",
+              "package": {
+                "name": "stdlib",
+                "version": "go1.26.11"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "GO-2026-7039",
+              "versionConstraint": "<1.26.12||>=1.27.0-0,<1.27.5 (go)",
+              "matchedSymbols": [
+                "mime/multipart.Part.FileName",
+                "mime/multipart.Part.FormName",
+                "mime/multipart.Part.parseContentDisposition",
+                "mime/multipart.Reader.ReadForm"
+              ]
+            },
+            "fix": {
+              "suggestedVersion": "1.26.12"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "04cdf145cd8876ee",
+          "name": "stdlib",
+          "version": "go1.26.11",
+          "type": "go-module",
+          "locations": [
+            {
+              "path": "/opt/monitoring/cortex/cortex",
+              "layerID": "sha256:4fb84f3216c896bb284684c03c8ca47b1b6cfeae122a710562ce880dd0ca3824",
+              "accessPath": "/opt/monitoring/cortex/cortex",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "go",
+          "licenses": [
+            "BSD-3-Clause"
+          ],
+          "cpes": [
+            "cpe:2.3:a:golang:go:1.26.11:-:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:golang/stdlib@1.26.11",
+          "upstreams": [],
+          "metadataType": "GolangBinMetadata",
+          "metadata": {
+            "goCompiledVersion": "go1.26.11",
+            "architecture": ""
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "GO-2026-7049",
+          "dataSource": "https://go.dev/cl/865947",
+          "namespace": "govulndb:language:go",
+          "severity": "Unknown",
+          "urls": [
+            "https://go.dev/cl/867325",
+            "https://go.dev/cl/865664",
+            "https://go.dev/issue/83349",
+            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+          ],
+          "description": "Under certain circumstances, an HTTPS proxy could observe the content of HTTPS requests sent by a net/http client. If the client is configured to use an https:// proxy, and the client sends an unencrypted HTTP request to some target host via the proxy, the encrypted connection to the proxy was improperly placed in the client connection pool under the address of the target host. A subsequent encrypted HTTPS request to that target would then be sent directly to the proxy.",
+          "cvss": [],
+          "fix": {
+            "versions": [
+              "1.26.12",
+              "1.27.5"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "1.26.12",
+                "date": "2026-12-08",
+                "kind": "release"
+              },
+              {
+                "version": "1.27.5",
+                "date": "2026-12-08",
+                "kind": "release"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-97053",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97053",
+            "namespace": "nvd:cpe",
+            "severity": "Unknown",
+            "urls": [
+              "https://go.dev/cl/865664",
+              "https://go.dev/cl/865947",
+              "https://go.dev/cl/867325",
+              "https://go.dev/issue/83349",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7049"
+            ],
+            "description": "Under certain circumstances, an HTTPS proxy could observe the content of HTTPS requests sent by a net/http client. If the client is configured to use an https:// proxy, and the client sends an unencrypted HTTP request to some target host via the proxy, the encrypted connection to the proxy was improperly placed in the client connection pool under the address of the target host. A subsequent encrypted HTTPS request to that target would then be sent directly to the proxy.",
+            "cvss": []
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "go-module-matcher",
+            "searchedBy": {
+              "language": "go",
+              "namespace": "govulndb:language:go",
+              "package": {
+                "name": "stdlib",
+                "version": "go1.26.11"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "GO-2026-7049",
+              "versionConstraint": "<1.26.12||>=1.27.0-0,<1.27.5 (go)",
+              "matchedSymbols": [
+                "net/http.Client.CloseIdleConnections",
+                "net/http.Client.Do",
+                "net/http.Client.Get",
+                "net/http.Client.Head",
+                "net/http.Client.Post",
+                "net/http.Client.PostForm",
+                "net/http.ClientConn.Close",
+                "net/http.ClientConn.RoundTrip",
+                "net/http.Get",
+                "net/http.Transport.CloseIdleConnections",
+                "net/http.Transport.NewClientConn",
+                "net/http.Transport.RoundTrip",
+                "net/http.Transport.dialConn",
+                "net/http.http1ClientConn.Close",
+                "net/http.http1ClientConn.RoundTrip",
+                "net/http.persistConn.addTLS"
+              ]
+            },
+            "fix": {
+              "suggestedVersion": "1.26.12"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "4571c62207d9039e",
+          "name": "stdlib",
+          "version": "go1.26.11",
+          "type": "go-module",
+          "locations": [
+            {
+              "path": "/opt/monitoring/prometheus/prometheus",
+              "layerID": "sha256:4fb84f3216c896bb284684c03c8ca47b1b6cfeae122a710562ce880dd0ca3824",
+              "accessPath": "/opt/monitoring/prometheus/prometheus",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "go",
+          "licenses": [
+            "BSD-3-Clause"
+          ],
+          "cpes": [
+            "cpe:2.3:a:golang:go:1.26.11:-:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:golang/stdlib@1.26.11",
+          "upstreams": [],
+          "metadataType": "GolangBinMetadata",
+          "metadata": {
+            "goCompiledVersion": "go1.26.11",
+            "architecture": ""
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "GO-2026-7049",
+          "dataSource": "https://go.dev/cl/865947",
+          "namespace": "govulndb:language:go",
+          "severity": "Unknown",
+          "urls": [
+            "https://go.dev/cl/867325",
+            "https://go.dev/cl/865664",
+            "https://go.dev/issue/83349",
+            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+          ],
+          "description": "Under certain circumstances, an HTTPS proxy could observe the content of HTTPS requests sent by a net/http client. If the client is configured to use an https:// proxy, and the client sends an unencrypted HTTP request to some target host via the proxy, the encrypted connection to the proxy was improperly placed in the client connection pool under the address of the target host. A subsequent encrypted HTTPS request to that target would then be sent directly to the proxy.",
+          "cvss": [],
+          "fix": {
+            "versions": [
+              "1.26.12",
+              "1.27.5"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "1.26.12",
+                "date": "2026-12-08",
+                "kind": "release"
+              },
+              {
+                "version": "1.27.5",
+                "date": "2026-12-08",
+                "kind": "release"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-97053",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97053",
+            "namespace": "nvd:cpe",
+            "severity": "Unknown",
+            "urls": [
+              "https://go.dev/cl/865664",
+              "https://go.dev/cl/865947",
+              "https://go.dev/cl/867325",
+              "https://go.dev/issue/83349",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7049"
+            ],
+            "description": "Under certain circumstances, an HTTPS proxy could observe the content of HTTPS requests sent by a net/http client. If the client is configured to use an https:// proxy, and the client sends an unencrypted HTTP request to some target host via the proxy, the encrypted connection to the proxy was improperly placed in the client connection pool under the address of the target host. A subsequent encrypted HTTPS request to that target would then be sent directly to the proxy.",
+            "cvss": []
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "go-module-matcher",
+            "searchedBy": {
+              "language": "go",
+              "namespace": "govulndb:language:go",
+              "package": {
+                "name": "stdlib",
+                "version": "go1.26.11"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "GO-2026-7049",
+              "versionConstraint": "<1.26.12||>=1.27.0-0,<1.27.5 (go)",
+              "matchedSymbols": [
+                "net/http.Client.CloseIdleConnections",
+                "net/http.Client.Do",
+                "net/http.Client.Get",
+                "net/http.Client.Head",
+                "net/http.Client.Post",
+                "net/http.Client.PostForm",
+                "net/http.ClientConn.Close",
+                "net/http.ClientConn.RoundTrip",
+                "net/http.Get",
+                "net/http.Transport.CloseIdleConnections",
+                "net/http.Transport.NewClientConn",
+                "net/http.Transport.RoundTrip",
+                "net/http.Transport.dialConn",
+                "net/http.http1ClientConn.Close",
+                "net/http.http1ClientConn.RoundTrip",
+                "net/http.persistConn.addTLS"
+              ]
+            },
+            "fix": {
+              "suggestedVersion": "1.26.12"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "6092e65148ff8229",
+          "name": "stdlib",
+          "version": "go1.26.11",
+          "type": "go-module",
+          "locations": [
+            {
+              "path": "/opt/monitoring/prometheus/promtool",
+              "layerID": "sha256:4fb84f3216c896bb284684c03c8ca47b1b6cfeae122a710562ce880dd0ca3824",
+              "accessPath": "/opt/monitoring/prometheus/promtool",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "go",
+          "licenses": [
+            "BSD-3-Clause"
+          ],
+          "cpes": [
+            "cpe:2.3:a:golang:go:1.26.11:-:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:golang/stdlib@1.26.11",
+          "upstreams": [],
+          "metadataType": "GolangBinMetadata",
+          "metadata": {
+            "goCompiledVersion": "go1.26.11",
+            "architecture": ""
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "GO-2026-7049",
+          "dataSource": "https://go.dev/cl/865947",
+          "namespace": "govulndb:language:go",
+          "severity": "Unknown",
+          "urls": [
+            "https://go.dev/cl/867325",
+            "https://go.dev/cl/865664",
+            "https://go.dev/issue/83349",
+            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+          ],
+          "description": "Under certain circumstances, an HTTPS proxy could observe the content of HTTPS requests sent by a net/http client. If the client is configured to use an https:// proxy, and the client sends an unencrypted HTTP request to some target host via the proxy, the encrypted connection to the proxy was improperly placed in the client connection pool under the address of the target host. A subsequent encrypted HTTPS request to that target would then be sent directly to the proxy.",
+          "cvss": [],
+          "fix": {
+            "versions": [
+              "1.26.12",
+              "1.27.5"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "1.26.12",
+                "date": "2026-12-08",
+                "kind": "release"
+              },
+              {
+                "version": "1.27.5",
+                "date": "2026-12-08",
+                "kind": "release"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-97053",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97053",
+            "namespace": "nvd:cpe",
+            "severity": "Unknown",
+            "urls": [
+              "https://go.dev/cl/865664",
+              "https://go.dev/cl/865947",
+              "https://go.dev/cl/867325",
+              "https://go.dev/issue/83349",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7049"
+            ],
+            "description": "Under certain circumstances, an HTTPS proxy could observe the content of HTTPS requests sent by a net/http client. If the client is configured to use an https:// proxy, and the client sends an unencrypted HTTP request to some target host via the proxy, the encrypted connection to the proxy was improperly placed in the client connection pool under the address of the target host. A subsequent encrypted HTTPS request to that target would then be sent directly to the proxy.",
+            "cvss": []
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "go-module-matcher",
+            "searchedBy": {
+              "language": "go",
+              "namespace": "govulndb:language:go",
+              "package": {
+                "name": "stdlib",
+                "version": "go1.26.11"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "GO-2026-7049",
+              "versionConstraint": "<1.26.12||>=1.27.0-0,<1.27.5 (go)",
+              "matchedSymbols": [
+                "net/http.Client.CloseIdleConnections",
+                "net/http.Client.Do",
+                "net/http.Client.Get",
+                "net/http.Client.Head",
+                "net/http.Client.Post",
+                "net/http.Client.PostForm",
+                "net/http.ClientConn.Close",
+                "net/http.ClientConn.RoundTrip",
+                "net/http.Get",
+                "net/http.Transport.CloseIdleConnections",
+                "net/http.Transport.NewClientConn",
+                "net/http.Transport.RoundTrip",
+                "net/http.Transport.dialConn",
+                "net/http.http1ClientConn.Close",
+                "net/http.http1ClientConn.RoundTrip",
+                "net/http.persistConn.addTLS"
+              ]
+            },
+            "fix": {
+              "suggestedVersion": "1.26.12"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "04cdf145cd8876ee",
+          "name": "stdlib",
+          "version": "go1.26.11",
+          "type": "go-module",
+          "locations": [
+            {
+              "path": "/opt/monitoring/cortex/cortex",
+              "layerID": "sha256:4fb84f3216c896bb284684c03c8ca47b1b6cfeae122a710562ce880dd0ca3824",
+              "accessPath": "/opt/monitoring/cortex/cortex",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "go",
+          "licenses": [
+            "BSD-3-Clause"
+          ],
+          "cpes": [
+            "cpe:2.3:a:golang:go:1.26.11:-:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:golang/stdlib@1.26.11",
+          "upstreams": [],
+          "metadataType": "GolangBinMetadata",
+          "metadata": {
+            "goCompiledVersion": "go1.26.11",
+            "architecture": ""
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "GO-2026-7051",
+          "dataSource": "https://go.dev/cl/851666",
+          "namespace": "govulndb:language:go",
+          "severity": "Unknown",
+          "urls": [
+            "https://go.dev/cl/851765",
+            "https://go.dev/cl/868821",
+            "https://go.dev/cl/868822",
+            "https://go.dev/issue/82374",
+            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+          ],
+          "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+          "cvss": [],
+          "fix": {
+            "versions": [
+              "1.26.12"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "1.26.12",
+                "date": "2026-12-08",
+                "kind": "release"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-97044",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97044",
+            "namespace": "nvd:cpe",
+            "severity": "Unknown",
+            "urls": [
+              "https://go.dev/cl/851666",
+              "https://go.dev/cl/851765",
+              "https://go.dev/cl/868821",
+              "https://go.dev/cl/868822",
+              "https://go.dev/issue/82374",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7051"
+            ],
+            "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+            "cvss": []
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "go-module-matcher",
+            "searchedBy": {
+              "language": "go",
+              "namespace": "govulndb:language:go",
+              "package": {
+                "name": "stdlib",
+                "version": "go1.26.11"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "GO-2026-7051",
+              "versionConstraint": "<1.26.12 (go)",
+              "matchedSymbols": [
+                "net/http.Request.write",
+                "net/http.http2authorityAddr",
+                "net/http.idnaASCII",
+                "net/http/internal/httpcommon.EncodeHeaders"
+              ]
+            },
+            "fix": {
+              "suggestedVersion": "1.26.12"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "04cdf145cd8876ee",
+          "name": "stdlib",
+          "version": "go1.26.11",
+          "type": "go-module",
+          "locations": [
+            {
+              "path": "/opt/monitoring/cortex/cortex",
+              "layerID": "sha256:4fb84f3216c896bb284684c03c8ca47b1b6cfeae122a710562ce880dd0ca3824",
+              "accessPath": "/opt/monitoring/cortex/cortex",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "go",
+          "licenses": [
+            "BSD-3-Clause"
+          ],
+          "cpes": [
+            "cpe:2.3:a:golang:go:1.26.11:-:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:golang/stdlib@1.26.11",
+          "upstreams": [],
+          "metadataType": "GolangBinMetadata",
+          "metadata": {
+            "goCompiledVersion": "go1.26.11",
+            "architecture": ""
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "GO-2026-7051",
+          "dataSource": "https://go.dev/cl/851666",
+          "namespace": "govulndb:language:go",
+          "severity": "Unknown",
+          "urls": [
+            "https://go.dev/cl/851765",
+            "https://go.dev/cl/868821",
+            "https://go.dev/cl/868822",
+            "https://go.dev/issue/82374",
+            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+          ],
+          "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+          "cvss": [],
+          "fix": {
+            "versions": [
+              "1.26.12"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "1.26.12",
+                "date": "2026-12-08",
+                "kind": "release"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-97044",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97044",
+            "namespace": "nvd:cpe",
+            "severity": "Unknown",
+            "urls": [
+              "https://go.dev/cl/851666",
+              "https://go.dev/cl/851765",
+              "https://go.dev/cl/868821",
+              "https://go.dev/cl/868822",
+              "https://go.dev/issue/82374",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7051"
+            ],
+            "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+            "cvss": []
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "go-module-matcher",
+            "searchedBy": {
+              "language": "go",
+              "namespace": "govulndb:language:go",
+              "package": {
+                "name": "stdlib",
+                "version": "go1.26.11"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "GO-2026-7051",
+              "versionConstraint": "<1.26.12 (go)",
+              "matchedSymbols": [
+                "net/http.Request.write",
+                "net/http.http2authorityAddr",
+                "net/http.idnaASCII",
+                "net/http/internal/httpcommon.EncodeHeaders"
+              ]
+            },
+            "fix": {
+              "suggestedVersion": "1.26.12"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "4571c62207d9039e",
+          "name": "stdlib",
+          "version": "go1.26.11",
+          "type": "go-module",
+          "locations": [
+            {
+              "path": "/opt/monitoring/prometheus/prometheus",
+              "layerID": "sha256:4fb84f3216c896bb284684c03c8ca47b1b6cfeae122a710562ce880dd0ca3824",
+              "accessPath": "/opt/monitoring/prometheus/prometheus",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "go",
+          "licenses": [
+            "BSD-3-Clause"
+          ],
+          "cpes": [
+            "cpe:2.3:a:golang:go:1.26.11:-:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:golang/stdlib@1.26.11",
+          "upstreams": [],
+          "metadataType": "GolangBinMetadata",
+          "metadata": {
+            "goCompiledVersion": "go1.26.11",
+            "architecture": ""
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "GO-2026-7051",
+          "dataSource": "https://go.dev/cl/851666",
+          "namespace": "govulndb:language:go",
+          "severity": "Unknown",
+          "urls": [
+            "https://go.dev/cl/851765",
+            "https://go.dev/cl/868821",
+            "https://go.dev/cl/868822",
+            "https://go.dev/issue/82374",
+            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+          ],
+          "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+          "cvss": [],
+          "fix": {
+            "versions": [
+              "1.26.12"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "1.26.12",
+                "date": "2026-12-08",
+                "kind": "release"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-97044",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97044",
+            "namespace": "nvd:cpe",
+            "severity": "Unknown",
+            "urls": [
+              "https://go.dev/cl/851666",
+              "https://go.dev/cl/851765",
+              "https://go.dev/cl/868821",
+              "https://go.dev/cl/868822",
+              "https://go.dev/issue/82374",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7051"
+            ],
+            "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+            "cvss": []
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "go-module-matcher",
+            "searchedBy": {
+              "language": "go",
+              "namespace": "govulndb:language:go",
+              "package": {
+                "name": "stdlib",
+                "version": "go1.26.11"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "GO-2026-7051",
+              "versionConstraint": "<1.26.12 (go)",
+              "matchedSymbols": [
+                "net/http.Request.write",
+                "net/http.http2authorityAddr",
+                "net/http.idnaASCII",
+                "net/http/internal/httpcommon.EncodeHeaders"
+              ]
+            },
+            "fix": {
+              "suggestedVersion": "1.26.12"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "6092e65148ff8229",
+          "name": "stdlib",
+          "version": "go1.26.11",
+          "type": "go-module",
+          "locations": [
+            {
+              "path": "/opt/monitoring/prometheus/promtool",
+              "layerID": "sha256:4fb84f3216c896bb284684c03c8ca47b1b6cfeae122a710562ce880dd0ca3824",
+              "accessPath": "/opt/monitoring/prometheus/promtool",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "go",
+          "licenses": [
+            "BSD-3-Clause"
+          ],
+          "cpes": [
+            "cpe:2.3:a:golang:go:1.26.11:-:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:golang/stdlib@1.26.11",
+          "upstreams": [],
+          "metadataType": "GolangBinMetadata",
+          "metadata": {
+            "goCompiledVersion": "go1.26.11",
+            "architecture": ""
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "GO-2026-7052",
+          "dataSource": "https://go.dev/cl/862201",
+          "namespace": "govulndb:language:go",
+          "severity": "Unknown",
+          "urls": [
+            "https://go.dev/cl/868107",
+            "https://go.dev/cl/868481",
+            "https://go.dev/cl/868821",
+            "https://go.dev/issue/82948",
+            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+          ],
+          "description": "A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.",
+          "cvss": [],
+          "fix": {
+            "versions": [
+              "1.26.12"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "1.26.12",
+                "date": "2026-12-08",
+                "kind": "release"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-97047",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97047",
+            "namespace": "nvd:cpe",
+            "severity": "Unknown",
+            "urls": [
+              "https://go.dev/cl/862201",
+              "https://go.dev/cl/868107",
+              "https://go.dev/cl/868481",
+              "https://go.dev/cl/868821",
+              "https://go.dev/issue/82948",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7052"
+            ],
+            "description": "A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.",
+            "cvss": []
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "go-module-matcher",
+            "searchedBy": {
+              "language": "go",
+              "namespace": "govulndb:language:go",
+              "package": {
+                "name": "stdlib",
+                "version": "go1.26.11"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "GO-2026-7052",
+              "versionConstraint": "<1.26.12 (go)",
+              "matchedSymbols": [
+                "net/http.http2responseWriterState.declareTrailer",
+                "net/http.http2responseWriterState.promoteUndeclaredTrailers",
+                "net/http.http2responseWriterState.writeChunk"
+              ]
+            },
+            "fix": {
+              "suggestedVersion": "1.26.12"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "04cdf145cd8876ee",
+          "name": "stdlib",
+          "version": "go1.26.11",
+          "type": "go-module",
+          "locations": [
+            {
+              "path": "/opt/monitoring/cortex/cortex",
+              "layerID": "sha256:4fb84f3216c896bb284684c03c8ca47b1b6cfeae122a710562ce880dd0ca3824",
+              "accessPath": "/opt/monitoring/cortex/cortex",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "go",
+          "licenses": [
+            "BSD-3-Clause"
+          ],
+          "cpes": [
+            "cpe:2.3:a:golang:go:1.26.11:-:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:golang/stdlib@1.26.11",
+          "upstreams": [],
+          "metadataType": "GolangBinMetadata",
+          "metadata": {
+            "goCompiledVersion": "go1.26.11",
+            "architecture": ""
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "GO-2026-7052",
+          "dataSource": "https://go.dev/cl/862201",
+          "namespace": "govulndb:language:go",
+          "severity": "Unknown",
+          "urls": [
+            "https://go.dev/cl/868107",
+            "https://go.dev/cl/868481",
+            "https://go.dev/cl/868821",
+            "https://go.dev/issue/82948",
+            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+          ],
+          "description": "A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.",
+          "cvss": [],
+          "fix": {
+            "versions": [
+              "1.26.12"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "1.26.12",
+                "date": "2026-12-08",
+                "kind": "release"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-97047",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97047",
+            "namespace": "nvd:cpe",
+            "severity": "Unknown",
+            "urls": [
+              "https://go.dev/cl/862201",
+              "https://go.dev/cl/868107",
+              "https://go.dev/cl/868481",
+              "https://go.dev/cl/868821",
+              "https://go.dev/issue/82948",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7052"
+            ],
+            "description": "A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.",
+            "cvss": []
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "go-module-matcher",
+            "searchedBy": {
+              "language": "go",
+              "namespace": "govulndb:language:go",
+              "package": {
+                "name": "stdlib",
+                "version": "go1.26.11"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "GO-2026-7052",
+              "versionConstraint": "<1.26.12 (go)",
+              "matchedSymbols": [
+                "net/http.http2responseWriterState.declareTrailer",
+                "net/http.http2responseWriterState.promoteUndeclaredTrailers",
+                "net/http.http2responseWriterState.writeChunk"
+              ]
+            },
+            "fix": {
+              "suggestedVersion": "1.26.12"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "4571c62207d9039e",
+          "name": "stdlib",
+          "version": "go1.26.11",
+          "type": "go-module",
+          "locations": [
+            {
+              "path": "/opt/monitoring/prometheus/prometheus",
+              "layerID": "sha256:4fb84f3216c896bb284684c03c8ca47b1b6cfeae122a710562ce880dd0ca3824",
+              "accessPath": "/opt/monitoring/prometheus/prometheus",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "go",
+          "licenses": [
+            "BSD-3-Clause"
+          ],
+          "cpes": [
+            "cpe:2.3:a:golang:go:1.26.11:-:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:golang/stdlib@1.26.11",
+          "upstreams": [],
+          "metadataType": "GolangBinMetadata",
+          "metadata": {
+            "goCompiledVersion": "go1.26.11",
+            "architecture": ""
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "GO-2026-7052",
+          "dataSource": "https://go.dev/cl/862201",
+          "namespace": "govulndb:language:go",
+          "severity": "Unknown",
+          "urls": [
+            "https://go.dev/cl/868107",
+            "https://go.dev/cl/868481",
+            "https://go.dev/cl/868821",
+            "https://go.dev/issue/82948",
+            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+          ],
+          "description": "A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.",
+          "cvss": [],
+          "fix": {
+            "versions": [
+              "1.26.12"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "1.26.12",
+                "date": "2026-12-08",
+                "kind": "release"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-97047",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97047",
+            "namespace": "nvd:cpe",
+            "severity": "Unknown",
+            "urls": [
+              "https://go.dev/cl/862201",
+              "https://go.dev/cl/868107",
+              "https://go.dev/cl/868481",
+              "https://go.dev/cl/868821",
+              "https://go.dev/issue/82948",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7052"
+            ],
+            "description": "A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.",
+            "cvss": []
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "go-module-matcher",
+            "searchedBy": {
+              "language": "go",
+              "namespace": "govulndb:language:go",
+              "package": {
+                "name": "stdlib",
+                "version": "go1.26.11"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "GO-2026-7052",
+              "versionConstraint": "<1.26.12 (go)",
+              "matchedSymbols": [
+                "net/http.http2responseWriterState.declareTrailer",
+                "net/http.http2responseWriterState.promoteUndeclaredTrailers",
+                "net/http.http2responseWriterState.writeChunk"
+              ]
+            },
+            "fix": {
+              "suggestedVersion": "1.26.12"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "6092e65148ff8229",
+          "name": "stdlib",
+          "version": "go1.26.11",
+          "type": "go-module",
+          "locations": [
+            {
+              "path": "/opt/monitoring/prometheus/promtool",
+              "layerID": "sha256:4fb84f3216c896bb284684c03c8ca47b1b6cfeae122a710562ce880dd0ca3824",
+              "accessPath": "/opt/monitoring/prometheus/promtool",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "go",
+          "licenses": [
+            "BSD-3-Clause"
+          ],
+          "cpes": [
+            "cpe:2.3:a:golang:go:1.26.11:-:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:golang/stdlib@1.26.11",
+          "upstreams": [],
+          "metadataType": "GolangBinMetadata",
+          "metadata": {
+            "goCompiledVersion": "go1.26.11",
+            "architecture": ""
+          }
+        }
       }
     ],
     "source": {
@@ -20923,7 +22937,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.FfMPyASGrr/grype.json",
+        "file": "/tmp/tmp.pkHP7vKe5m/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -21120,123 +23134,123 @@
       "db": {
         "status": {
           "schemaVersion": "v6.1.10",
-          "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-10T00:23:01Z_1796883983.tar.zst?checksum=sha256%3A802da4e27959be6148a6a74a39e21c20661cc05d83be2547617027b7164377ac",
-          "built": "2026-12-10T06:26:23Z",
+          "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-11T00:23:50Z_1796970272.tar.zst?checksum=sha256%3A9a4ea755ebbc775633c45dd986d829701e37d1a52c34e83f472eec23e192a882",
+          "built": "2026-12-11T06:24:32Z",
           "path": "/home/runner/.cache/grype/db/6/vulnerability.db",
           "valid": true
         },
         "providers": {
           "alma": {
-            "captured": "2026-12-10T00:23:19Z",
-            "input": "xxh64:327590cda332223d"
+            "captured": "2026-12-11T00:24:06Z",
+            "input": "xxh64:a1f3a85934328799"
           },
           "alpine": {
-            "captured": "2026-12-10T00:23:17Z",
-            "input": "xxh64:77d23c6d2c92275a"
+            "captured": "2026-12-11T00:23:54Z",
+            "input": "xxh64:801b871ac7330e28"
           },
           "amazon": {
-            "captured": "2026-12-10T00:23:31Z",
-            "input": "xxh64:7ed0df8739adfee9"
+            "captured": "2026-12-11T00:24:05Z",
+            "input": "xxh64:e910d0695a74a5d8"
           },
           "arch": {
-            "captured": "2026-12-10T00:25:19Z",
-            "input": "xxh64:39435a622205ea32"
+            "captured": "2026-12-11T00:23:55Z",
+            "input": "xxh64:ad7fcbfd7dad6f7d"
           },
           "bitnami": {
-            "captured": "2026-12-10T00:23:15Z",
-            "input": "xxh64:183f4f02d1a01daa"
+            "captured": "2026-12-11T00:24:02Z",
+            "input": "xxh64:f9c6f71693162905"
           },
           "chainguard": {
-            "captured": "2026-12-10T00:23:23Z",
-            "input": "xxh64:805e32e87b5fbef5"
+            "captured": "2026-12-11T00:24:32Z",
+            "input": "xxh64:5599a851d29b3d33"
           },
           "chainguard-libraries": {
-            "captured": "2026-12-10T00:23:17Z",
-            "input": "xxh64:c6514c2bab2ee6c8"
+            "captured": "2026-12-11T00:24:00Z",
+            "input": "xxh64:600ce8545c3ec424"
           },
           "debian": {
-            "captured": "2026-12-10T00:23:52Z",
-            "input": "xxh64:c20807e86e3c504b"
+            "captured": "2026-12-11T00:24:04Z",
+            "input": "xxh64:fd449738a3e93c74"
           },
           "dhi": {
-            "captured": "2026-12-10T00:23:33Z",
-            "input": "xxh64:ab5e2954dfa96f1e"
+            "captured": "2026-12-11T00:25:01Z",
+            "input": "xxh64:f9977046375e216f"
           },
           "echo": {
-            "captured": "2026-12-10T00:23:19Z",
-            "input": "xxh64:f97f3ddbb5515860"
+            "captured": "2026-12-11T00:24:01Z",
+            "input": "xxh64:58503382944f911d"
           },
           "eol": {
-            "captured": "2026-12-10T00:23:16Z",
-            "input": "xxh64:cda3c817824839a4"
+            "captured": "2026-12-11T00:24:10Z",
+            "input": "xxh64:74d4d087dedc0bf8"
           },
           "epss": {
-            "captured": "2026-12-10T00:23:18Z",
-            "input": "xxh64:ed60d232ad404d1c"
+            "captured": "2026-12-11T00:24:01Z",
+            "input": "xxh64:5a5b72b90b0e9138"
           },
           "fedora": {
-            "captured": "2026-12-10T00:23:19Z",
-            "input": "xxh64:9a1292b4fde1adcd"
+            "captured": "2026-12-11T00:24:08Z",
+            "input": "xxh64:2837cdf8138500da"
           },
           "github": {
-            "captured": "2026-12-10T00:23:24Z",
-            "input": "xxh64:ec36ef433591f5bb"
+            "captured": "2026-12-11T00:24:30Z",
+            "input": "xxh64:d9f75857ed331e02"
           },
           "govulndb": {
-            "captured": "2026-12-10T00:23:19Z",
-            "input": "xxh64:6e86dba8e34e1224"
+            "captured": "2026-12-11T00:24:03Z",
+            "input": "xxh64:0cece33caf45f0b1"
           },
           "hummingbird": {
-            "captured": "2026-12-10T00:26:23Z",
-            "input": "xxh64:b6e78ef297f5347c"
+            "captured": "2026-12-11T00:27:09Z",
+            "input": "xxh64:debe2d93d2c6c542"
           },
           "kev": {
-            "captured": "2026-12-10T00:23:08Z",
-            "input": "xxh64:09b31249aa00cdcb"
+            "captured": "2026-12-11T00:23:50Z",
+            "input": "xxh64:c7a03eef77312ad0"
           },
           "mariner": {
-            "captured": "2026-12-10T00:23:10Z",
-            "input": "xxh64:a9c4081a4395f937"
+            "captured": "2026-12-11T00:24:36Z",
+            "input": "xxh64:464ceb72dea77e14"
           },
           "minimos": {
-            "captured": "2026-12-10T00:23:12Z",
-            "input": "xxh64:2a4e70f413a065ec"
+            "captured": "2026-12-11T00:23:53Z",
+            "input": "xxh64:06041796a60b09ea"
           },
           "nvd": {
-            "captured": "2026-12-10T00:25:01Z",
-            "input": "xxh64:59226fca51006983"
+            "captured": "2026-12-11T00:25:02Z",
+            "input": "xxh64:f7bf20f00e5c2523"
           },
           "oracle": {
-            "captured": "2026-12-10T00:23:16Z",
-            "input": "xxh64:a86c6b934ebc4c9f"
+            "captured": "2026-12-11T00:23:57Z",
+            "input": "xxh64:f31ee0e406679460"
           },
           "photon": {
-            "captured": "2026-12-10T00:23:01Z",
-            "input": "xxh64:fc877af8457b4148"
+            "captured": "2026-12-11T00:23:59Z",
+            "input": "xxh64:3b4224e3b3e7836e"
           },
           "rhel": {
-            "captured": "2026-12-10T00:25:28Z",
-            "input": "xxh64:790eade50fe4336f"
+            "captured": "2026-12-11T01:33:48Z",
+            "input": "xxh64:2f61c305af41461f"
           },
           "secureos": {
-            "captured": "2026-12-10T00:23:16Z",
-            "input": "xxh64:62433d0fc75f1d97"
+            "captured": "2026-12-11T00:24:00Z",
+            "input": "xxh64:92652ca8c25ec1dc"
           },
           "sles": {
-            "captured": "2026-12-10T00:25:51Z",
-            "input": "xxh64:97ebb93d9a25c305"
+            "captured": "2026-12-11T00:27:02Z",
+            "input": "xxh64:357cd9a2fb4e9158"
           },
           "ubuntu": {
-            "captured": "2026-12-10T00:23:54Z",
-            "input": "xxh64:fe1ce34eb8adad64"
+            "captured": "2026-12-11T00:25:20Z",
+            "input": "xxh64:4452c3c2b8d7d3ad"
           },
           "wolfi": {
-            "captured": "2026-12-10T00:23:58Z",
-            "input": "xxh64:04f8cb45ba4a3e34"
+            "captured": "2026-12-11T00:24:00Z",
+            "input": "xxh64:63acacb8930f5668"
           }
         }
       },
-      "timestamp": "2026-12-11T03:10:08.576586117Z"
+      "timestamp": "2026-12-11T12:10:46.372331332Z"
     }
   }
 }
