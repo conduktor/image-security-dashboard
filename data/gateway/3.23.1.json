@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-11T12:10:27Z",
+  "scanned_at": "2026-12-11T18:09:07Z",
   "image": "docker.io/conduktor/conduktor-gateway:3.23.1",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a26502-2c10-7892-87e4-76df5ee47df8",
-    "CreatedAt": "2026-12-11T12:09:30.896563773Z",
+    "ReportID": "01a2664a-5065-7aac-92dd-e654bff4ec36",
+    "CreatedAt": "2026-12-11T18:07:56.005701771Z",
     "ArtifactID": "sha256:15d818603bf92301ed2513403659822c365f883f29522f67585ecd51b266864b",
     "ArtifactName": "docker.io/conduktor/conduktor-gateway:3.23.1",
     "ArtifactType": "container_image",
@@ -6402,7 +6402,6 @@
               "alma": 3,
               "amazon": 2,
               "julia": 3,
-              "photon": 3,
               "redhat": 3,
               "rocky": 3,
               "ubuntu": 2
@@ -6418,7 +6417,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-107494",
               "https://bugzilla.redhat.com/2570341",
@@ -6461,7 +6459,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-9x26-7724-x23j",
               "https://github.com/openssl/openssl/commit/734c6cd7444bdbf589bfec917e47598c1b21ddd3",
@@ -6524,7 +6522,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-124709",
               "https://bugzilla.redhat.com/2570341",
@@ -6567,7 +6564,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-v2xh-2vwr-xq7g",
               "https://github.com/openssl/openssl/commit/22291a6af12f158fbb13bfbd572a33dbdbf290d2",
@@ -6631,7 +6628,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-107496",
               "https://bugzilla.redhat.com/2570341",
@@ -6674,7 +6670,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-vv67-6crp-mvmp",
               "https://github.com/openssl/openssl/commit/36e15b618decdff1b116eead6747718e6e729ad2",
@@ -6722,7 +6718,6 @@
               "alma": 3,
               "amazon": 2,
               "julia": 3,
-              "photon": 3,
               "redhat": 2,
               "rocky": 3,
               "ubuntu": 2
@@ -6738,7 +6733,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-121482",
               "https://bugzilla.redhat.com/2570341",
@@ -6781,7 +6775,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-frqh-hqg8-j36v",
               "https://github.com/openssl/openssl/commit/14a9f9ad6e8a17437fb75545f33e4fc56e9d41f6",
@@ -6844,7 +6838,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-35190",
               "https://bugzilla.redhat.com/2570341",
@@ -6887,7 +6880,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-r3mj-hq6x-h82q",
               "https://github.com/openssl/openssl/commit/9491b0d9cc7950af1f3dc89499bd5433b9cd4f43",
@@ -6933,7 +6926,6 @@
               "alma": 3,
               "amazon": 2,
               "julia": 3,
-              "photon": 3,
               "redhat": 2,
               "rocky": 3,
               "ubuntu": 2
@@ -6949,7 +6941,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-84786",
               "https://bugzilla.redhat.com/2570341",
@@ -6992,7 +6983,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-fwhc-6r4g-7gqw",
               "https://github.com/openssl/openssl/commit/1ad851363d5b8588b0d40edcc045fd633e93f0c2",
@@ -7055,7 +7046,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-95690",
               "https://bugzilla.redhat.com/2570341",
@@ -7098,7 +7088,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-g3cx-p9rc-jf32",
               "https://github.com/openssl/openssl/pull/33620",
@@ -7159,7 +7149,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-95691",
               "https://bugzilla.redhat.com/2570341",
@@ -7202,7 +7191,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-q8c3-jq6j-fc5f",
               "https://github.com/openssl/openssl/commit/dd90ceb99a3c2ddba336bb4a00be9ebabd84c2a1",
@@ -7250,7 +7239,6 @@
               "amazon": 2,
               "azure": 2,
               "julia": 3,
-              "photon": 3,
               "redhat": 2,
               "rocky": 3,
               "ubuntu": 2
@@ -7266,7 +7254,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-95692",
               "https://bugzilla.redhat.com/2570341",
@@ -7309,7 +7296,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-529p-7xq5-2rq6",
               "https://github.com/openssl/openssl/commit/257a3427aa0ef8d9dd2ef5b3e2d1c021a221b116",
@@ -7373,7 +7360,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-107493",
               "https://bugzilla.redhat.com/2570341",
@@ -7416,7 +7402,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-jvvm-vvmf-jf3r",
               "https://github.com/openssl/openssl/commit/0486dfadfec558e1808f59d35a8d79e541c4e7d7",
@@ -7529,7 +7515,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-88822",
               "https://bugzilla.redhat.com/2570341",
@@ -7572,7 +7557,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-m2vh-6qf5-47p9",
               "https://github.com/openssl/openssl/commit/1a73dc590cbad62d6f0329ea4779eadaa8d8fd75",
@@ -7619,7 +7604,6 @@
               "amazon": 2,
               "azure": 2,
               "julia": 3,
-              "photon": 3,
               "redhat": 1,
               "rocky": 3,
               "ubuntu": 2
@@ -7635,7 +7619,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-88823",
               "https://bugzilla.redhat.com/2570341",
@@ -7678,7 +7661,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-mwpv-32cf-mj9v",
               "https://github.com/openssl/openssl/commit/159e1de0c448d7b9f09ad768c8e141def4aa1eb4",
@@ -7725,7 +7708,6 @@
               "alma": 3,
               "amazon": 2,
               "julia": 3,
-              "photon": 3,
               "redhat": 3,
               "rocky": 3,
               "ubuntu": 2
@@ -7741,7 +7723,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-107494",
               "https://bugzilla.redhat.com/2570341",
@@ -7784,7 +7765,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-9x26-7724-x23j",
               "https://github.com/openssl/openssl/commit/734c6cd7444bdbf589bfec917e47598c1b21ddd3",
@@ -7847,7 +7828,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-124709",
               "https://bugzilla.redhat.com/2570341",
@@ -7890,7 +7870,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-v2xh-2vwr-xq7g",
               "https://github.com/openssl/openssl/commit/22291a6af12f158fbb13bfbd572a33dbdbf290d2",
@@ -7954,7 +7934,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-107496",
               "https://bugzilla.redhat.com/2570341",
@@ -7997,7 +7976,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-vv67-6crp-mvmp",
               "https://github.com/openssl/openssl/commit/36e15b618decdff1b116eead6747718e6e729ad2",
@@ -8045,7 +8024,6 @@
               "alma": 3,
               "amazon": 2,
               "julia": 3,
-              "photon": 3,
               "redhat": 2,
               "rocky": 3,
               "ubuntu": 2
@@ -8061,7 +8039,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-121482",
               "https://bugzilla.redhat.com/2570341",
@@ -8104,7 +8081,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-frqh-hqg8-j36v",
               "https://github.com/openssl/openssl/commit/14a9f9ad6e8a17437fb75545f33e4fc56e9d41f6",
@@ -8167,7 +8144,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-35190",
               "https://bugzilla.redhat.com/2570341",
@@ -8210,7 +8186,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-r3mj-hq6x-h82q",
               "https://github.com/openssl/openssl/commit/9491b0d9cc7950af1f3dc89499bd5433b9cd4f43",
@@ -8256,7 +8232,6 @@
               "alma": 3,
               "amazon": 2,
               "julia": 3,
-              "photon": 3,
               "redhat": 2,
               "rocky": 3,
               "ubuntu": 2
@@ -8272,7 +8247,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-84786",
               "https://bugzilla.redhat.com/2570341",
@@ -8315,7 +8289,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-fwhc-6r4g-7gqw",
               "https://github.com/openssl/openssl/commit/1ad851363d5b8588b0d40edcc045fd633e93f0c2",
@@ -8378,7 +8352,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-95690",
               "https://bugzilla.redhat.com/2570341",
@@ -8421,7 +8394,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-g3cx-p9rc-jf32",
               "https://github.com/openssl/openssl/pull/33620",
@@ -8482,7 +8455,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-95691",
               "https://bugzilla.redhat.com/2570341",
@@ -8525,7 +8497,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-q8c3-jq6j-fc5f",
               "https://github.com/openssl/openssl/commit/dd90ceb99a3c2ddba336bb4a00be9ebabd84c2a1",
@@ -8573,7 +8545,6 @@
               "amazon": 2,
               "azure": 2,
               "julia": 3,
-              "photon": 3,
               "redhat": 2,
               "rocky": 3,
               "ubuntu": 2
@@ -8589,7 +8560,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-95692",
               "https://bugzilla.redhat.com/2570341",
@@ -8632,7 +8602,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-529p-7xq5-2rq6",
               "https://github.com/openssl/openssl/commit/257a3427aa0ef8d9dd2ef5b3e2d1c021a221b116",
@@ -8696,7 +8666,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-107493",
               "https://bugzilla.redhat.com/2570341",
@@ -8739,7 +8708,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-jvvm-vvmf-jf3r",
               "https://github.com/openssl/openssl/commit/0486dfadfec558e1808f59d35a8d79e541c4e7d7",
@@ -8852,7 +8821,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-88822",
               "https://bugzilla.redhat.com/2570341",
@@ -8895,7 +8863,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-m2vh-6qf5-47p9",
               "https://github.com/openssl/openssl/commit/1a73dc590cbad62d6f0329ea4779eadaa8d8fd75",
@@ -8942,7 +8910,6 @@
               "amazon": 2,
               "azure": 2,
               "julia": 3,
-              "photon": 3,
               "redhat": 1,
               "rocky": 3,
               "ubuntu": 2
@@ -8958,7 +8925,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-88823",
               "https://bugzilla.redhat.com/2570341",
@@ -9001,7 +8967,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-mwpv-32cf-mj9v",
               "https://github.com/openssl/openssl/commit/159e1de0c448d7b9f09ad768c8e141def4aa1eb4",
@@ -9048,7 +9014,6 @@
               "alma": 3,
               "amazon": 2,
               "julia": 3,
-              "photon": 3,
               "redhat": 3,
               "rocky": 3,
               "ubuntu": 2
@@ -9064,7 +9029,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-107494",
               "https://bugzilla.redhat.com/2570341",
@@ -9107,7 +9071,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-9x26-7724-x23j",
               "https://github.com/openssl/openssl/commit/734c6cd7444bdbf589bfec917e47598c1b21ddd3",
@@ -9170,7 +9134,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-124709",
               "https://bugzilla.redhat.com/2570341",
@@ -9213,7 +9176,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-v2xh-2vwr-xq7g",
               "https://github.com/openssl/openssl/commit/22291a6af12f158fbb13bfbd572a33dbdbf290d2",
@@ -9277,7 +9240,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-107496",
               "https://bugzilla.redhat.com/2570341",
@@ -9320,7 +9282,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-vv67-6crp-mvmp",
               "https://github.com/openssl/openssl/commit/36e15b618decdff1b116eead6747718e6e729ad2",
@@ -9368,7 +9330,6 @@
               "alma": 3,
               "amazon": 2,
               "julia": 3,
-              "photon": 3,
               "redhat": 2,
               "rocky": 3,
               "ubuntu": 2
@@ -9384,7 +9345,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-121482",
               "https://bugzilla.redhat.com/2570341",
@@ -9427,7 +9387,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-frqh-hqg8-j36v",
               "https://github.com/openssl/openssl/commit/14a9f9ad6e8a17437fb75545f33e4fc56e9d41f6",
@@ -9490,7 +9450,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-35190",
               "https://bugzilla.redhat.com/2570341",
@@ -9533,7 +9492,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-r3mj-hq6x-h82q",
               "https://github.com/openssl/openssl/commit/9491b0d9cc7950af1f3dc89499bd5433b9cd4f43",
@@ -9579,7 +9538,6 @@
               "alma": 3,
               "amazon": 2,
               "julia": 3,
-              "photon": 3,
               "redhat": 2,
               "rocky": 3,
               "ubuntu": 2
@@ -9595,7 +9553,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-84786",
               "https://bugzilla.redhat.com/2570341",
@@ -9638,7 +9595,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-fwhc-6r4g-7gqw",
               "https://github.com/openssl/openssl/commit/1ad851363d5b8588b0d40edcc045fd633e93f0c2",
@@ -9701,7 +9658,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-95690",
               "https://bugzilla.redhat.com/2570341",
@@ -9744,7 +9700,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-g3cx-p9rc-jf32",
               "https://github.com/openssl/openssl/pull/33620",
@@ -9805,7 +9761,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-95691",
               "https://bugzilla.redhat.com/2570341",
@@ -9848,7 +9803,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-q8c3-jq6j-fc5f",
               "https://github.com/openssl/openssl/commit/dd90ceb99a3c2ddba336bb4a00be9ebabd84c2a1",
@@ -9896,7 +9851,6 @@
               "amazon": 2,
               "azure": 2,
               "julia": 3,
-              "photon": 3,
               "redhat": 2,
               "rocky": 3,
               "ubuntu": 2
@@ -9912,7 +9866,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-95692",
               "https://bugzilla.redhat.com/2570341",
@@ -9955,7 +9908,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-529p-7xq5-2rq6",
               "https://github.com/openssl/openssl/commit/257a3427aa0ef8d9dd2ef5b3e2d1c021a221b116",
@@ -10019,7 +9972,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-107493",
               "https://bugzilla.redhat.com/2570341",
@@ -10062,7 +10014,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-jvvm-vvmf-jf3r",
               "https://github.com/openssl/openssl/commit/0486dfadfec558e1808f59d35a8d79e541c4e7d7",
@@ -10175,7 +10127,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-88822",
               "https://bugzilla.redhat.com/2570341",
@@ -10218,7 +10169,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-m2vh-6qf5-47p9",
               "https://github.com/openssl/openssl/commit/1a73dc590cbad62d6f0329ea4779eadaa8d8fd75",
@@ -10265,7 +10216,6 @@
               "amazon": 2,
               "azure": 2,
               "julia": 3,
-              "photon": 3,
               "redhat": 1,
               "rocky": 3,
               "ubuntu": 2
@@ -10281,7 +10231,6 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:111466",
               "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-88823",
               "https://bugzilla.redhat.com/2570341",
@@ -10324,7 +10273,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111468",
               "https://github.com/advisories/GHSA-mwpv-32cf-mj9v",
               "https://github.com/openssl/openssl/commit/159e1de0c448d7b9f09ad768c8e141def4aa1eb4",
@@ -38273,7 +38222,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.K3QiOxPhHI/grype.json",
+        "file": "/tmp/tmp.88PurnqXJz/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -38586,7 +38535,7 @@
           }
         }
       },
-      "timestamp": "2026-12-11T12:10:27.223402433Z"
+      "timestamp": "2026-12-11T18:09:07.226943022Z"
     }
   }
 }
