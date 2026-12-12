@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-11T18:09:22Z",
+  "scanned_at": "2026-12-12T03:09:08Z",
   "image": "docker.io/conduktor/conduktor-console-cortex:1.49.1",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a2664a-6bd2-75cf-b4f8-48ba537cc1e3",
-    "CreatedAt": "2026-12-11T18:08:03.02638259Z",
+    "ReportID": "01a26838-99e6-7b56-9b3e-45dfb3bdca21",
+    "CreatedAt": "2026-12-12T03:07:49.606744443Z",
     "ArtifactID": "sha256:3bab01f64e1ae9bc013670a5beeb2ea94b376505392c8700ba5344c8e8c2c286",
     "ArtifactName": "docker.io/conduktor/conduktor-console-cortex:1.49.1",
     "ArtifactType": "container_image",
@@ -10833,6 +10833,60 @@
               "DiffID": "sha256:4fb84f3216c896bb284684c03c8ca47b1b6cfeae122a710562ce880dd0ca3824"
             },
             "AnalyzedBy": "gobinary"
+          }
+        ],
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2026-85280",
+            "VendorIDs": [
+              "GHSA-hwp8-w8pv-xq8f"
+            ],
+            "PkgID": "github.com/go-openapi/swag/yamlutils@v0.25.4",
+            "PkgName": "github.com/go-openapi/swag/yamlutils",
+            "PkgIdentifier": {
+              "PURL": "pkg:golang/github.com/go-openapi/swag/yamlutils@v0.25.4",
+              "UID": "742c65f146eca7db"
+            },
+            "InstalledVersion": "v0.25.4",
+            "FixedVersion": "0.27.1",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:038ecd8aaf6b621bccc9a21de84b1d042459f4f9cda7f455e414ad7e3916fc88",
+              "DiffID": "sha256:4fb84f3216c896bb284684c03c8ca47b1b6cfeae122a710562ce880dd0ca3824"
+            },
+            "SeveritySource": "ghsa",
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-85280",
+            "DataSource": {
+              "ID": "ghsa",
+              "Name": "GitHub Security Advisory Go",
+              "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Ago"
+            },
+            "Fingerprint": "sha256:d9070a206c8bcfa4e9eeef6e4190f4de64ff6d0e2b37887b5f04f700fa1387b4",
+            "Title": "go-openapi swag: Uncontrolled resource consumption via YAML anchor/alias expansion in YAMLToJSON (\"billion laughs\") (DoS)",
+            "Description": "go-openapi swag provides utility packages used by go-openapi projects. Prior to 0.27.1, yamlutils.YAMLToJSON repeatedly expands the subtree referenced by each YAML alias without bounding cumulative alias expansion, and its yamlNode AliasNode handling re-walks and re-expands the aliased node tree on every reference rather than memoizing resolved aliases. An unauthenticated attacker who can supply YAML to an application that uses YAMLToJSON directly or through a go-openapi or go-swagger consumer can submit a compact chain of anchors whose repeated aliases expand disproportionately, exhausting resources and causing a fatal runtime error that terminates the process and its in-flight requests. This issue is fixed in 0.27.1.",
+            "Severity": "HIGH",
+            "CweIDs": [
+              "CWE-776"
+            ],
+            "VendorSeverity": {
+              "ghsa": 3
+            },
+            "CVSS": {
+              "ghsa": {
+                "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+                "V40Score": 8.2
+              }
+            },
+            "References": [
+              "https://github.com/go-openapi/swag",
+              "https://github.com/go-openapi/swag/commit/bba3dcff9adadd0fcfc5a4c424828865baa95ba5",
+              "https://github.com/go-openapi/swag/pull/220",
+              "https://github.com/go-openapi/swag/releases/tag/v0.27.1",
+              "https://github.com/go-openapi/swag/security/advisories/GHSA-hwp8-w8pv-xq8f",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-85280"
+            ],
+            "PublishedDate": "2026-12-10T23:17:33.22Z",
+            "LastModifiedDate": "2026-12-11T19:18:21.58Z"
           }
         ]
       },
@@ -22937,7 +22991,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.u5Vsbpm5lf/grype.json",
+        "file": "/tmp/tmp.a2HEanRmMB/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -23250,7 +23304,7 @@
           }
         }
       },
-      "timestamp": "2026-12-11T18:09:22.35881337Z"
+      "timestamp": "2026-12-12T03:09:08.714045319Z"
     }
   }
 }
