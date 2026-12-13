@@ -1,14 +1,14 @@
 {
-  "scanned_at": "2026-12-12T18:09:26Z",
+  "scanned_at": "2026-12-13T03:10:58Z",
   "image": "docker.io/conduktor/conduktor-gateway:nightly",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a26b71-b621-7142-9a4f-661a5a73a497",
-    "CreatedAt": "2026-12-12T18:09:04.033085225Z",
-    "ArtifactID": "sha256:b4e0c49bb54be7083ca535ae8bfe0ca01c10b21738f0ec08c8b768360d2160c8",
+    "ReportID": "01a26d61-8376-7df5-88a5-6fa7707716e3",
+    "CreatedAt": "2026-12-13T03:10:36.918916683Z",
+    "ArtifactID": "sha256:3fe67ba38d578195c3b3bf75962aa9054b8649865100642f24c4f457f0c6ff9a",
     "ArtifactName": "docker.io/conduktor/conduktor-gateway:nightly",
     "ArtifactType": "container_image",
     "Metadata": {
@@ -17,7 +17,7 @@
         "Family": "wolfi",
         "Name": "20230201"
       },
-      "ImageID": "sha256:a7369cda5bc671ac69c93f7d5376f736327ac5e38d700b6d6531e8289fe187b6",
+      "ImageID": "sha256:f82baa8481e085d68443654a57126ef9daf49ed259e1674d84d9b69769ae6627",
       "DiffIDs": [
         "sha256:9cb78669d5053c160dcd08ed46de53462d08c6144f431409e0eceb8ec849d380",
         "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
@@ -31,7 +31,7 @@
         "conduktor/conduktor-gateway:nightly"
       ],
       "RepoDigests": [
-        "conduktor/conduktor-gateway@sha256:52c949cfd57a1e3834570eb9f56ad53714fdf37228e8fc131570182a45610349"
+        "conduktor/conduktor-gateway@sha256:7e10b39fac9a69e8fb1a54359b0397bd0eb84bf29c2e3532822d0d94104f6576"
       ],
       "Reference": "conduktor/conduktor-gateway:nightly",
       "ImageConfig": {
@@ -137,7 +137,7 @@
           ],
           "Labels": {
             "org.opencontainers.image.authors": "Conduktor <support@conduktor.io>",
-            "org.opencontainers.image.created": "2026-12-12T02:26:48.847Z",
+            "org.opencontainers.image.created": "2026-12-13T02:16:23.437Z",
             "org.opencontainers.image.description": "An abstraction layer that gives platform teams the Kafka controls they've always wanted without asking developers to change a single line of code.",
             "org.opencontainers.image.documentation": "https://docs.conduktor.io/gateway",
             "org.opencontainers.image.licenses": "",
@@ -146,7 +146,7 @@
             "org.opencontainers.image.title": "Conduktor Gateway",
             "org.opencontainers.image.url": "https://github.com/conduktor/conduktor-proxy",
             "org.opencontainers.image.vendor": "Conduktor.io",
-            "org.opencontainers.image.version": "nightly-1797042090"
+            "org.opencontainers.image.version": "nightly-1797127997"
           },
           "User": "conduktor",
           "WorkingDir": "/home/conduktor"
@@ -14974,8 +14974,8 @@
       "type": "image",
       "target": {
         "userInput": "docker.io/conduktor/conduktor-gateway:nightly",
-        "imageID": "sha256:a7369cda5bc671ac69c93f7d5376f736327ac5e38d700b6d6531e8289fe187b6",
-        "manifestDigest": "sha256:fb0bec4e471cb657e07362d95c22c0c6f1715e964e13ad4fda98ed3f3140a8ee",
+        "imageID": "sha256:f82baa8481e085d68443654a57126ef9daf49ed259e1674d84d9b69769ae6627",
+        "manifestDigest": "sha256:7c15898f62b88ef8cdb40c22e3a0e5c63d17ad7b18f2009461c7d858b97ffcdd",
         "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
         "tags": [
           "conduktor/conduktor-gateway:nightly"
@@ -15018,16 +15018,16 @@
             "size": 47227
           }
         ],
-        "manifest": "eyJzY2hlbWFWZXJzaW9uIjoyLCJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmRpc3RyaWJ1dGlvbi5tYW5pZmVzdC52Mitqc29uIiwiY29uZmlnIjp7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuY29udGFpbmVyLmltYWdlLnYxK2pzb24iLCJzaXplIjozODAxLCJkaWdlc3QiOiJzaGEyNTY6YTczNjljZGE1YmM2NzFhYzY5YzkzZjdkNTM3NmY3MzYzMjdhYzVlMzhkNzAwYjZkNjUzMWU4Mjg5ZmUxODdiNiJ9LCJsYXllcnMiOlt7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjoxMDEyNDIyMzIsImRpZ2VzdCI6InNoYTI1Njo5Y2I3ODY2OWQ1MDUzYzE2MGRjZDA4ZWQ0NmRlNTM0NjJkMDhjNjE0NGY0MzE0MDllMGVjZWI4ZWM4NDlkMzgwIn0seyJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwic2l6ZSI6MzIsImRpZ2VzdCI6InNoYTI1Njo1ZjcwYmYxOGEwODYwMDcwMTZlOTQ4YjA0YWVkM2I4MjEwM2EzNmJlYTQxNzU1YjZjZGRmYWYxMGFjZTNjNmVmIn0seyJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwic2l6ZSI6NzY3LCJkaWdlc3QiOiJzaGEyNTY6ZjY2M2ZkOTQxZjVkYzFhNGFjZTc2YjY4YmM5ZDAwOTAxNDFiMWY4NDI5NTg2YzFlNTMwOTk1NzFmODdmYTRlMiJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjU5NCwiZGlnZXN0Ijoic2hhMjU2OmEzNzI0YjQ3ZmYyNzUyZGQ1OTg3MjFkMzc0Y2RmZGRjMTgzMTk4M2U2NzBjNzlkNmU4MzZmMzVlZWJjNDQwZjIifSx7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjo1ODAsImRpZ2VzdCI6InNoYTI1NjoyMTkyNjJjMWE1NWUyZmZlZGM2NzMzN2Q0ZWFjMmM2ZWQzY2I0YmVhNjhmMTI4Zjg3ZjQ3NjA5ZmFhMmIwNjJjIn0seyJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwic2l6ZSI6MzI3NzEyNTQwLCJkaWdlc3QiOiJzaGEyNTY6MGQxM2UxODA1YWRjYmYxMDBlZGI4ODUzMjE4NGQ5MmJlZTE4Y2Q1ZTUyMTZmYjdkNjkyOGIwYTA2NGM4OWMyYSJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjQ1NDIzLCJkaWdlc3QiOiJzaGEyNTY6NzNmOTA4NzgyOTY3ODQxMDA0OWQwZWMxOGI2YzkxN2NlOWEzMzU1NTYwZmQ2ZTY0NzQ3YTVjMWMxNGJmZWZlYiJ9XX0=",
-        "config": "eyJhcmNoaXRlY3R1cmUiOiJhbWQ2NCIsImF1dGhvciI6ImdpdGh1Yi5jb20vY2hhaW5ndWFyZC1kZXYvYXBrbyIsImNvbmZpZyI6eyJVc2VyIjoiY29uZHVrdG9yIiwiRW52IjpbIkpBVkFfSE9NRT0vdXNyL2xpYi9qdm0vamF2YS0yNS1vcGVuamRrIiwiTEFORz1DLlVURi04IiwiUEFUSD0vdXNyL2xpYi9qdm0vamF2YS0yNS1vcGVuamRrL2JpbjovdXNyL3NiaW46L3NiaW46L3Vzci9iaW46L2JpbiIsIlNTTF9DRVJUX0ZJTEU9L2V0Yy9zc2wvY2VydHMvY2EtY2VydGlmaWNhdGVzLmNydCIsIlRaPVVUQyIsIkdBVEVXQVlfRkVBVFVSRV9GTEFHU19BTkFMWVRJQ1M9dHJ1ZSJdLCJFbnRyeXBvaW50IjpbIi9lbnRyeXBvaW50LnNoIl0sIldvcmtpbmdEaXIiOiIvaG9tZS9jb25kdWt0b3IiLCJMYWJlbHMiOnsib3JnLm9wZW5jb250YWluZXJzLmltYWdlLmF1dGhvcnMiOiJDb25kdWt0b3IgXHUwMDNjc3VwcG9ydEBjb25kdWt0b3IuaW9cdTAwM2UiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UuY3JlYXRlZCI6IjIwMjYtMTItMTJUMDI6MjY6NDguODQ3WiIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5kZXNjcmlwdGlvbiI6IkFuIGFic3RyYWN0aW9uIGxheWVyIHRoYXQgZ2l2ZXMgcGxhdGZvcm0gdGVhbXMgdGhlIEthZmthIGNvbnRyb2xzIHRoZXkndmUgYWx3YXlzIHdhbnRlZCB3aXRob3V0IGFza2luZyBkZXZlbG9wZXJzIHRvIGNoYW5nZSBhIHNpbmdsZSBsaW5lIG9mIGNvZGUuIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLmRvY3VtZW50YXRpb24iOiJodHRwczovL2RvY3MuY29uZHVrdG9yLmlvL2dhdGV3YXkiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UubGljZW5zZXMiOiIiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UucmV2aXNpb24iOiIzNjcxNzE2YjE5ZjQzMDVhYWRmNGFiODgxNzA2NGRlMGJhZjgzYzgwIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLnNvdXJjZSI6Imh0dHBzOi8vZ2l0aHViLmNvbS9jb25kdWt0b3IvY29uZHVrdG9yLXByb3h5Iiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLnRpdGxlIjoiQ29uZHVrdG9yIEdhdGV3YXkiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL2NvbmR1a3Rvci9jb25kdWt0b3ItcHJveHkiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudmVuZG9yIjoiQ29uZHVrdG9yLmlvIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLnZlcnNpb24iOiJuaWdodGx5LTE3OTcwNDIwOTAifSwiSGVhbHRoY2hlY2siOnsiVGVzdCI6WyJDTUQiLCIuL3NjcmlwdHMvaGVhbHRoY2hlY2suc2giXSwiSW50ZXJ2YWwiOjUwMDAwMDAwMDAsIlRpbWVvdXQiOjUwMDAwMDAwMDAsIlN0YXJ0UGVyaW9kIjozMDAwMDAwMDAwMCwiUmV0cmllcyI6MTB9fSwiY3JlYXRlZCI6IjIwMjYtMTItMTJUMDI6MTU6NDYuNDA1OTQ4N1oiLCJoaXN0b3J5IjpbeyJjcmVhdGVkIjoiMjAyNi0xMi0xMVQxODozNjo0MFoiLCJjcmVhdGVkX2J5IjoiYXBrbyIsImF1dGhvciI6ImFwa28iLCJjb21tZW50IjoiQ29uZHVrdG9yIEpSRS0yNSBiYXNlIGltYWdlIChXb2xmaS9hcGtvKSBieSBDb25kdWt0b3IifSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTEyVDAyOjE1OjQ1LjAyOTg1NTYxNloiLCJjcmVhdGVkX2J5IjoiVVNFUiBjb25kdWt0b3IiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTEyVDAyOjE1OjQ1LjAyOTg1NTYxNloiLCJjcmVhdGVkX2J5IjoiV09SS0RJUiAvaG9tZS9jb25kdWt0b3IiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCJ9LHsiY3JlYXRlZCI6IjIwMjYtMTItMTJUMDI6MTU6NDUuMDg3ODY0NTQxWiIsImNyZWF0ZWRfYnkiOiJDT1BZIC0tY2hvd249MDowIC0tY2htb2Q9NjQ0IGRvY2tlci9iYXNoLmJhc2hyYyAvZXRjL2Jhc2guYmFzaHJjICMgYnVpbGRraXQiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCJ9LHsiY3JlYXRlZCI6IjIwMjYtMTItMTJUMDI6MTU6NDUuMTYzMjYyMzMzWiIsImNyZWF0ZWRfYnkiOiJDT1BZIC0tY2hvd249Y29uZHVrdG9yOmNvbmR1a3RvciAtLWNobW9kPTc1NSBkb2NrZXIvZW50cnlwb2ludC5zaCAvZW50cnlwb2ludC5zaCAjIGJ1aWxka2l0IiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTEyVDAyOjE1OjQ1LjE2MzI2MjMzM1oiLCJjcmVhdGVkX2J5IjoiRU5WIEdBVEVXQVlfRkVBVFVSRV9GTEFHU19BTkFMWVRJQ1M9dHJ1ZSIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMTJUMDI6MTU6NDUuMjM4MDcxODk5WiIsImNyZWF0ZWRfYnkiOiJDT1BZIC0tY2hvd249Y29uZHVrdG9yOmNvbmR1a3RvciAtLWNobW9kPTc1NSBkb2NrZXIvc2NyaXB0cy8gLi9zY3JpcHRzLyAjIGJ1aWxka2l0IiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTEyVDAyOjE1OjQ2LjMyNTk3NTEzM1oiLCJjcmVhdGVkX2J5IjoiQ09QWSAtLWNob3duPWNvbmR1a3Rvcjpjb25kdWt0b3IgYXBwL3RhcmdldC9kZXBlbmRlbmN5LyAvYXBwL2xpYi8gIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0xMlQwMjoxNTo0Ni40MDU5NDg3WiIsImNyZWF0ZWRfYnkiOiJDT1BZIC0tY2hvd249Y29uZHVrdG9yOmNvbmR1a3RvciBhcHAvdGFyZ2V0L2FwcC0qLmphciAvYXBwL2FwcC5qYXIgIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0xMlQwMjoxNTo0Ni40MDU5NDg3WiIsImNyZWF0ZWRfYnkiOiJIRUFMVEhDSEVDSyB7VGVzdDpbQ01EIC4vc2NyaXB0cy9oZWFsdGhjaGVjay5zaF0gSW50ZXJ2YWw6NXMgVGltZW91dDo1cyBTdGFydFBlcmlvZDozMHMgU3RhcnRJbnRlcnZhbDowcyBSZXRyaWVzOjEwfSIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMTJUMDI6MTU6NDYuNDA1OTQ4N1oiLCJjcmVhdGVkX2J5IjoiRU5UUllQT0lOVCBbXCIvZW50cnlwb2ludC5zaFwiXSIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9XSwib3MiOiJsaW51eCIsInJvb3RmcyI6eyJ0eXBlIjoibGF5ZXJzIiwiZGlmZl9pZHMiOlsic2hhMjU2OjljYjc4NjY5ZDUwNTNjMTYwZGNkMDhlZDQ2ZGU1MzQ2MmQwOGM2MTQ0ZjQzMTQwOWUwZWNlYjhlYzg0OWQzODAiLCJzaGEyNTY6NWY3MGJmMThhMDg2MDA3MDE2ZTk0OGIwNGFlZDNiODIxMDNhMzZiZWE0MTc1NWI2Y2RkZmFmMTBhY2UzYzZlZiIsInNoYTI1NjpmNjYzZmQ5NDFmNWRjMWE0YWNlNzZiNjhiYzlkMDA5MDE0MWIxZjg0Mjk1ODZjMWU1MzA5OTU3MWY4N2ZhNGUyIiwic2hhMjU2OmEzNzI0YjQ3ZmYyNzUyZGQ1OTg3MjFkMzc0Y2RmZGRjMTgzMTk4M2U2NzBjNzlkNmU4MzZmMzVlZWJjNDQwZjIiLCJzaGEyNTY6MjE5MjYyYzFhNTVlMmZmZWRjNjczMzdkNGVhYzJjNmVkM2NiNGJlYTY4ZjEyOGY4N2Y0NzYwOWZhYTJiMDYyYyIsInNoYTI1NjowZDEzZTE4MDVhZGNiZjEwMGVkYjg4NTMyMTg0ZDkyYmVlMThjZDVlNTIxNmZiN2Q2OTI4YjBhMDY0Yzg5YzJhIiwic2hhMjU2OjczZjkwODc4Mjk2Nzg0MTAwNDlkMGVjMThiNmM5MTdjZTlhMzM1NTU2MGZkNmU2NDc0N2E1YzFjMTRiZmVmZWIiXX19",
+        "manifest": "eyJzY2hlbWFWZXJzaW9uIjoyLCJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmRpc3RyaWJ1dGlvbi5tYW5pZmVzdC52Mitqc29uIiwiY29uZmlnIjp7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuY29udGFpbmVyLmltYWdlLnYxK2pzb24iLCJzaXplIjozODAxLCJkaWdlc3QiOiJzaGEyNTY6ZjgyYmFhODQ4MWUwODVkNjg0NDM2NTRhNTcxMjZlZjlkYWY0OWVkMjU5ZTE2NzRkODRkOWI2OTc2OWFlNjYyNyJ9LCJsYXllcnMiOlt7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjoxMDEyNDIyMzIsImRpZ2VzdCI6InNoYTI1Njo5Y2I3ODY2OWQ1MDUzYzE2MGRjZDA4ZWQ0NmRlNTM0NjJkMDhjNjE0NGY0MzE0MDllMGVjZWI4ZWM4NDlkMzgwIn0seyJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwic2l6ZSI6MzIsImRpZ2VzdCI6InNoYTI1Njo1ZjcwYmYxOGEwODYwMDcwMTZlOTQ4YjA0YWVkM2I4MjEwM2EzNmJlYTQxNzU1YjZjZGRmYWYxMGFjZTNjNmVmIn0seyJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwic2l6ZSI6NzY3LCJkaWdlc3QiOiJzaGEyNTY6ZjY2M2ZkOTQxZjVkYzFhNGFjZTc2YjY4YmM5ZDAwOTAxNDFiMWY4NDI5NTg2YzFlNTMwOTk1NzFmODdmYTRlMiJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjU5NCwiZGlnZXN0Ijoic2hhMjU2OmEzNzI0YjQ3ZmYyNzUyZGQ1OTg3MjFkMzc0Y2RmZGRjMTgzMTk4M2U2NzBjNzlkNmU4MzZmMzVlZWJjNDQwZjIifSx7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjo1ODAsImRpZ2VzdCI6InNoYTI1NjoyMTkyNjJjMWE1NWUyZmZlZGM2NzMzN2Q0ZWFjMmM2ZWQzY2I0YmVhNjhmMTI4Zjg3ZjQ3NjA5ZmFhMmIwNjJjIn0seyJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwic2l6ZSI6MzI3NzEyNTQwLCJkaWdlc3QiOiJzaGEyNTY6MGQxM2UxODA1YWRjYmYxMDBlZGI4ODUzMjE4NGQ5MmJlZTE4Y2Q1ZTUyMTZmYjdkNjkyOGIwYTA2NGM4OWMyYSJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjQ1NDIzLCJkaWdlc3QiOiJzaGEyNTY6NzNmOTA4NzgyOTY3ODQxMDA0OWQwZWMxOGI2YzkxN2NlOWEzMzU1NTYwZmQ2ZTY0NzQ3YTVjMWMxNGJmZWZlYiJ9XX0=",
+        "config": "eyJhcmNoaXRlY3R1cmUiOiJhbWQ2NCIsImF1dGhvciI6ImdpdGh1Yi5jb20vY2hhaW5ndWFyZC1kZXYvYXBrbyIsImNvbmZpZyI6eyJVc2VyIjoiY29uZHVrdG9yIiwiRW52IjpbIkpBVkFfSE9NRT0vdXNyL2xpYi9qdm0vamF2YS0yNS1vcGVuamRrIiwiTEFORz1DLlVURi04IiwiUEFUSD0vdXNyL2xpYi9qdm0vamF2YS0yNS1vcGVuamRrL2JpbjovdXNyL3NiaW46L3NiaW46L3Vzci9iaW46L2JpbiIsIlNTTF9DRVJUX0ZJTEU9L2V0Yy9zc2wvY2VydHMvY2EtY2VydGlmaWNhdGVzLmNydCIsIlRaPVVUQyIsIkdBVEVXQVlfRkVBVFVSRV9GTEFHU19BTkFMWVRJQ1M9dHJ1ZSJdLCJFbnRyeXBvaW50IjpbIi9lbnRyeXBvaW50LnNoIl0sIldvcmtpbmdEaXIiOiIvaG9tZS9jb25kdWt0b3IiLCJMYWJlbHMiOnsib3JnLm9wZW5jb250YWluZXJzLmltYWdlLmF1dGhvcnMiOiJDb25kdWt0b3IgXHUwMDNjc3VwcG9ydEBjb25kdWt0b3IuaW9cdTAwM2UiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UuY3JlYXRlZCI6IjIwMjYtMTItMTNUMDI6MTY6MjMuNDM3WiIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5kZXNjcmlwdGlvbiI6IkFuIGFic3RyYWN0aW9uIGxheWVyIHRoYXQgZ2l2ZXMgcGxhdGZvcm0gdGVhbXMgdGhlIEthZmthIGNvbnRyb2xzIHRoZXkndmUgYWx3YXlzIHdhbnRlZCB3aXRob3V0IGFza2luZyBkZXZlbG9wZXJzIHRvIGNoYW5nZSBhIHNpbmdsZSBsaW5lIG9mIGNvZGUuIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLmRvY3VtZW50YXRpb24iOiJodHRwczovL2RvY3MuY29uZHVrdG9yLmlvL2dhdGV3YXkiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UubGljZW5zZXMiOiIiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UucmV2aXNpb24iOiIzNjcxNzE2YjE5ZjQzMDVhYWRmNGFiODgxNzA2NGRlMGJhZjgzYzgwIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLnNvdXJjZSI6Imh0dHBzOi8vZ2l0aHViLmNvbS9jb25kdWt0b3IvY29uZHVrdG9yLXByb3h5Iiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLnRpdGxlIjoiQ29uZHVrdG9yIEdhdGV3YXkiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL2NvbmR1a3Rvci9jb25kdWt0b3ItcHJveHkiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudmVuZG9yIjoiQ29uZHVrdG9yLmlvIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLnZlcnNpb24iOiJuaWdodGx5LTE3OTcxMjc5OTcifSwiSGVhbHRoY2hlY2siOnsiVGVzdCI6WyJDTUQiLCIuL3NjcmlwdHMvaGVhbHRoY2hlY2suc2giXSwiSW50ZXJ2YWwiOjUwMDAwMDAwMDAsIlRpbWVvdXQiOjUwMDAwMDAwMDAsIlN0YXJ0UGVyaW9kIjozMDAwMDAwMDAwMCwiUmV0cmllcyI6MTB9fSwiY3JlYXRlZCI6IjIwMjYtMTItMTJUMDI6MTU6NDYuNDA1OTQ4N1oiLCJoaXN0b3J5IjpbeyJjcmVhdGVkIjoiMjAyNi0xMi0xMVQxODozNjo0MFoiLCJjcmVhdGVkX2J5IjoiYXBrbyIsImF1dGhvciI6ImFwa28iLCJjb21tZW50IjoiQ29uZHVrdG9yIEpSRS0yNSBiYXNlIGltYWdlIChXb2xmaS9hcGtvKSBieSBDb25kdWt0b3IifSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTEyVDAyOjE1OjQ1LjAyOTg1NTYxNloiLCJjcmVhdGVkX2J5IjoiVVNFUiBjb25kdWt0b3IiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTEyVDAyOjE1OjQ1LjAyOTg1NTYxNloiLCJjcmVhdGVkX2J5IjoiV09SS0RJUiAvaG9tZS9jb25kdWt0b3IiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCJ9LHsiY3JlYXRlZCI6IjIwMjYtMTItMTJUMDI6MTU6NDUuMDg3ODY0NTQxWiIsImNyZWF0ZWRfYnkiOiJDT1BZIC0tY2hvd249MDowIC0tY2htb2Q9NjQ0IGRvY2tlci9iYXNoLmJhc2hyYyAvZXRjL2Jhc2guYmFzaHJjICMgYnVpbGRraXQiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCJ9LHsiY3JlYXRlZCI6IjIwMjYtMTItMTJUMDI6MTU6NDUuMTYzMjYyMzMzWiIsImNyZWF0ZWRfYnkiOiJDT1BZIC0tY2hvd249Y29uZHVrdG9yOmNvbmR1a3RvciAtLWNobW9kPTc1NSBkb2NrZXIvZW50cnlwb2ludC5zaCAvZW50cnlwb2ludC5zaCAjIGJ1aWxka2l0IiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTEyVDAyOjE1OjQ1LjE2MzI2MjMzM1oiLCJjcmVhdGVkX2J5IjoiRU5WIEdBVEVXQVlfRkVBVFVSRV9GTEFHU19BTkFMWVRJQ1M9dHJ1ZSIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMTJUMDI6MTU6NDUuMjM4MDcxODk5WiIsImNyZWF0ZWRfYnkiOiJDT1BZIC0tY2hvd249Y29uZHVrdG9yOmNvbmR1a3RvciAtLWNobW9kPTc1NSBkb2NrZXIvc2NyaXB0cy8gLi9zY3JpcHRzLyAjIGJ1aWxka2l0IiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTEyVDAyOjE1OjQ2LjMyNTk3NTEzM1oiLCJjcmVhdGVkX2J5IjoiQ09QWSAtLWNob3duPWNvbmR1a3Rvcjpjb25kdWt0b3IgYXBwL3RhcmdldC9kZXBlbmRlbmN5LyAvYXBwL2xpYi8gIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0xMlQwMjoxNTo0Ni40MDU5NDg3WiIsImNyZWF0ZWRfYnkiOiJDT1BZIC0tY2hvd249Y29uZHVrdG9yOmNvbmR1a3RvciBhcHAvdGFyZ2V0L2FwcC0qLmphciAvYXBwL2FwcC5qYXIgIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0xMlQwMjoxNTo0Ni40MDU5NDg3WiIsImNyZWF0ZWRfYnkiOiJIRUFMVEhDSEVDSyB7VGVzdDpbQ01EIC4vc2NyaXB0cy9oZWFsdGhjaGVjay5zaF0gSW50ZXJ2YWw6NXMgVGltZW91dDo1cyBTdGFydFBlcmlvZDozMHMgU3RhcnRJbnRlcnZhbDowcyBSZXRyaWVzOjEwfSIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMTJUMDI6MTU6NDYuNDA1OTQ4N1oiLCJjcmVhdGVkX2J5IjoiRU5UUllQT0lOVCBbXCIvZW50cnlwb2ludC5zaFwiXSIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9XSwib3MiOiJsaW51eCIsInJvb3RmcyI6eyJ0eXBlIjoibGF5ZXJzIiwiZGlmZl9pZHMiOlsic2hhMjU2OjljYjc4NjY5ZDUwNTNjMTYwZGNkMDhlZDQ2ZGU1MzQ2MmQwOGM2MTQ0ZjQzMTQwOWUwZWNlYjhlYzg0OWQzODAiLCJzaGEyNTY6NWY3MGJmMThhMDg2MDA3MDE2ZTk0OGIwNGFlZDNiODIxMDNhMzZiZWE0MTc1NWI2Y2RkZmFmMTBhY2UzYzZlZiIsInNoYTI1NjpmNjYzZmQ5NDFmNWRjMWE0YWNlNzZiNjhiYzlkMDA5MDE0MWIxZjg0Mjk1ODZjMWU1MzA5OTU3MWY4N2ZhNGUyIiwic2hhMjU2OmEzNzI0YjQ3ZmYyNzUyZGQ1OTg3MjFkMzc0Y2RmZGRjMTgzMTk4M2U2NzBjNzlkNmU4MzZmMzVlZWJjNDQwZjIiLCJzaGEyNTY6MjE5MjYyYzFhNTVlMmZmZWRjNjczMzdkNGVhYzJjNmVkM2NiNGJlYTY4ZjEyOGY4N2Y0NzYwOWZhYTJiMDYyYyIsInNoYTI1NjowZDEzZTE4MDVhZGNiZjEwMGVkYjg4NTMyMTg0ZDkyYmVlMThjZDVlNTIxNmZiN2Q2OTI4YjBhMDY0Yzg5YzJhIiwic2hhMjU2OjczZjkwODc4Mjk2Nzg0MTAwNDlkMGVjMThiNmM5MTdjZTlhMzM1NTU2MGZkNmU2NDc0N2E1YzFjMTRiZmVmZWIiXX19",
         "repoDigests": [
-          "conduktor/conduktor-gateway@sha256:52c949cfd57a1e3834570eb9f56ad53714fdf37228e8fc131570182a45610349"
+          "conduktor/conduktor-gateway@sha256:7e10b39fac9a69e8fb1a54359b0397bd0eb84bf29c2e3532822d0d94104f6576"
         ],
         "architecture": "amd64",
         "os": "linux",
         "labels": {
           "org.opencontainers.image.authors": "Conduktor <support@conduktor.io>",
-          "org.opencontainers.image.created": "2026-12-12T02:26:48.847Z",
+          "org.opencontainers.image.created": "2026-12-13T02:16:23.437Z",
           "org.opencontainers.image.description": "An abstraction layer that gives platform teams the Kafka controls they've always wanted without asking developers to change a single line of code.",
           "org.opencontainers.image.documentation": "https://docs.conduktor.io/gateway",
           "org.opencontainers.image.licenses": "",
@@ -15036,7 +15036,7 @@
           "org.opencontainers.image.title": "Conduktor Gateway",
           "org.opencontainers.image.url": "https://github.com/conduktor/conduktor-proxy",
           "org.opencontainers.image.vendor": "Conduktor.io",
-          "org.opencontainers.image.version": "nightly-1797042090"
+          "org.opencontainers.image.version": "nightly-1797127997"
         }
       }
     },
@@ -15052,7 +15052,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.CdUsKCVIzw/grype.json",
+        "file": "/tmp/tmp.cFFyqvVu9S/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -15365,7 +15365,7 @@
           }
         }
       },
-      "timestamp": "2026-12-12T18:09:25.994662406Z"
+      "timestamp": "2026-12-13T03:10:58.003671731Z"
     }
   }
 }
