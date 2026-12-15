@@ -2,9 +2,8 @@
 name: scan-schema-registry-proxy
 
 on:
-  workflow_run:
-    workflows: ["update-catalog"]
-    types: [completed]
+  schedule:
+    - cron: "0 3,12,18 * * *"
   workflow_dispatch:
     inputs:
       version:

@@ -3,7 +3,7 @@
 
 const BADGES_BASE =
   'https://raw.githubusercontent.com/conduktor/image-security-dashboard/badges';
-const CATALOG_URL = `${BADGES_BASE}/catalog.json`;
+const CATALOG_URL = 'https://cdn-conduktor-io.s3.eu-west-1.amazonaws.com/catalog/catalog.json';
 const STALE_MS = 25 * 60 * 60 * 1000; // 25 hours
 
 // Map catalog product keys → display config
