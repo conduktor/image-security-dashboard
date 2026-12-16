@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-16T12:03:51Z",
+  "scanned_at": "2026-12-16T18:03:57Z",
   "image": "docker.io/conduktor/conduktor-schema-registry-proxy:1.0.2",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a27ebb-962c-7dca-a1d2-1413df02d1e7",
-    "CreatedAt": "2026-12-16T12:02:32.620905442Z",
+    "ReportID": "01a28005-64cd-713a-9d63-df727fe58517",
+    "CreatedAt": "2026-12-16T18:02:46.861082788Z",
     "ArtifactID": "sha256:df3f4514a98dd6b3b9fc3c70b6015c3f55b165bb8231b9381c9f6d63870f3b16",
     "ArtifactName": "docker.io/conduktor/conduktor-schema-registry-proxy:1.0.2",
     "ArtifactType": "container_image",
@@ -6451,6 +6451,7 @@
               "azure": 2,
               "oracle-oval": 3,
               "redhat": 2,
+              "rocky": 3,
               "ubuntu": 2
             },
             "CVSS": {
@@ -6464,7 +6465,13 @@
               "https://access.redhat.com/security/cve/CVE-2026-128241",
               "https://bugzilla.redhat.com/2573051",
               "https://bugzilla.redhat.com/2585559",
+              "https://bugzilla.redhat.com/show_bug.cgi?id=2573051",
+              "https://bugzilla.redhat.com/show_bug.cgi?id=2585559",
+              "https://creativecommons.org/licenses/by/4.0/",
+              "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-128241",
+              "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-137992",
               "https://errata.almalinux.org/8/ALSA-2026-114262.html",
+              "https://errata.rockylinux.org/RLSA-2026:114262",
               "https://github.com/libexpat/libexpat",
               "https://github.com/libexpat/libexpat/blob/R_2_10_0/expat/xmlwf/xmlwf.c#L1272-L1275",
               "https://github.com/libexpat/libexpat/blob/R_2_10_0/expat/xmlwf/xmlwf.c#L1338-L1347",
@@ -37286,7 +37293,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.c58LOVf4l5/grype.json",
+        "file": "/tmp/tmp.BnD9ec8Vtf/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -37599,7 +37606,7 @@
           }
         }
       },
-      "timestamp": "2026-12-16T12:03:51.189403237Z"
+      "timestamp": "2026-12-16T18:03:57.447519129Z"
     }
   }
 }
