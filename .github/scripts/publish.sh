@@ -44,8 +44,9 @@ if git -C "${WORK}" fetch --depth=1 origin "${BRANCH}" 2>/dev/null; then
   git -C "${WORK}" reset --hard "origin/${BRANCH}"
 fi
 
-# Replace only this image's subdirectory
-rm -rf "${WORK}/${DEST_SUBDIR}"
+# Merge scanned files into this image's subdirectory, leaving other versions untouched.
+# (rm -rf would wipe versions that weren't included in this run, e.g. when a single
+# version is dispatched manually.)
 mkdir -p "${WORK}/${DEST_SUBDIR}"
 cp -R "${SRC_DATA_DIR}/." "${WORK}/${DEST_SUBDIR}/"
 
@@ -74,7 +75,6 @@ for attempt in $(seq 1 "${MAX_RETRIES}"); do
   sleep $(( attempt * 2 ))
   git -C "${WORK}" fetch --depth=1 origin "${BRANCH}"
   git -C "${WORK}" reset --hard "origin/${BRANCH}"
-  rm -rf "${WORK}/${DEST_SUBDIR}"
   mkdir -p "${WORK}/${DEST_SUBDIR}"
   cp -R "${SRC_DATA_DIR}/." "${WORK}/${DEST_SUBDIR}/"
   git -C "${WORK}" add -A
