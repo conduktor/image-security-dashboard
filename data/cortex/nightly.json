@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-16T03:07:48Z",
+  "scanned_at": "2026-12-16T10:54:02Z",
   "image": "docker.io/conduktor/conduktor-console-cortex:nightly",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a27cd1-cdeb-719e-a98f-01d2c0881a2f",
-    "CreatedAt": "2026-12-16T03:07:34.251107324Z",
+    "ReportID": "01a27e7c-86eb-7bad-ac73-607cee215e93",
+    "CreatedAt": "2026-12-16T10:53:39.947767529Z",
     "ArtifactID": "sha256:2f0a5983a61a32dd0baec6e88206d3804254e4f035b21a6f74fbc4863ba24ca6",
     "ArtifactName": "docker.io/conduktor/conduktor-console-cortex:nightly",
     "ArtifactType": "container_image",
@@ -10920,6 +10920,100 @@
             ],
             "PublishedDate": "2026-12-10T23:17:33.22Z",
             "LastModifiedDate": "2026-12-11T19:18:21.58Z"
+          },
+          {
+            "VulnerabilityID": "CVE-2026-97044",
+            "VendorIDs": [
+              "GO-2026-7051"
+            ],
+            "PkgID": "golang.org/x/net@v0.62.0",
+            "PkgName": "golang.org/x/net",
+            "PkgIdentifier": {
+              "PURL": "pkg:golang/golang.org/x/net@v0.62.0",
+              "UID": "73de7063e5e573c"
+            },
+            "InstalledVersion": "v0.62.0",
+            "FixedVersion": "0.64.0",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:1332f0d79c90096cba646df9ff457c264817eafed57a6edbd12bf892ead9e813",
+              "DiffID": "sha256:25f819722ac692310f4f71ce542129b2a3b641472a7ebc0b7b9d276aa79835db"
+            },
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-97044",
+            "DataSource": {
+              "ID": "govulndb",
+              "Name": "The Go Vulnerability Database",
+              "URL": "https://pkg.go.dev/vuln/"
+            },
+            "Fingerprint": "sha256:a6256981033fb443de7a9c302ffc4a6c9d3b2264ea9ffa6b54352701b4570747",
+            "Title": "Conversion of Unicode hostnames to ASCII did not limit the maximum siz ...",
+            "Description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+            "Severity": "HIGH",
+            "CweIDs": [
+              "CWE-770"
+            ],
+            "VendorSeverity": {
+              "amazon": 3
+            },
+            "References": [
+              "https://advisory.echohq.com/cve/CVE-2026-97044",
+              "https://go.dev/cl/851666",
+              "https://go.dev/cl/851765",
+              "https://go.dev/cl/868821",
+              "https://go.dev/cl/868822",
+              "https://go.dev/issue/82374",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7051"
+            ],
+            "PublishedDate": "2026-12-10T22:21:08.41Z",
+            "LastModifiedDate": "2026-12-15T19:19:46.767Z"
+          },
+          {
+            "VulnerabilityID": "CVE-2026-97047",
+            "VendorIDs": [
+              "GO-2026-7052"
+            ],
+            "PkgID": "golang.org/x/net@v0.62.0",
+            "PkgName": "golang.org/x/net",
+            "PkgIdentifier": {
+              "PURL": "pkg:golang/golang.org/x/net@v0.62.0",
+              "UID": "73de7063e5e573c"
+            },
+            "InstalledVersion": "v0.62.0",
+            "FixedVersion": "0.64.0",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:1332f0d79c90096cba646df9ff457c264817eafed57a6edbd12bf892ead9e813",
+              "DiffID": "sha256:25f819722ac692310f4f71ce542129b2a3b641472a7ebc0b7b9d276aa79835db"
+            },
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-97047",
+            "DataSource": {
+              "ID": "govulndb",
+              "Name": "The Go Vulnerability Database",
+              "URL": "https://pkg.go.dev/vuln/"
+            },
+            "Fingerprint": "sha256:8c4b6f6d3d40b34cfc851ca49437900fdb338eda0d9954381584de08107b84eb",
+            "Title": "A malicious backend returning a very large number of trailers could ca ...",
+            "Description": "A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.",
+            "Severity": "HIGH",
+            "CweIDs": [
+              "CWE-407"
+            ],
+            "VendorSeverity": {
+              "amazon": 3
+            },
+            "References": [
+              "https://advisory.echohq.com/cve/CVE-2026-97047",
+              "https://go.dev/cl/862201",
+              "https://go.dev/cl/868107",
+              "https://go.dev/cl/868481",
+              "https://go.dev/cl/868821",
+              "https://go.dev/issue/82948",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7052"
+            ],
+            "PublishedDate": "2026-12-10T22:21:08.54Z",
+            "LastModifiedDate": "2026-12-15T19:19:47.487Z"
           }
         ]
       },
@@ -15540,6 +15634,100 @@
             ],
             "PublishedDate": "2026-04-15T23:16:09.87Z",
             "LastModifiedDate": "2026-06-17T10:44:49.617Z"
+          },
+          {
+            "VulnerabilityID": "CVE-2026-97044",
+            "VendorIDs": [
+              "GO-2026-7051"
+            ],
+            "PkgID": "golang.org/x/net@v0.62.0",
+            "PkgName": "golang.org/x/net",
+            "PkgIdentifier": {
+              "PURL": "pkg:golang/golang.org/x/net@v0.62.0",
+              "UID": "c9953a8fe655f700"
+            },
+            "InstalledVersion": "v0.62.0",
+            "FixedVersion": "0.64.0",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:1332f0d79c90096cba646df9ff457c264817eafed57a6edbd12bf892ead9e813",
+              "DiffID": "sha256:25f819722ac692310f4f71ce542129b2a3b641472a7ebc0b7b9d276aa79835db"
+            },
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-97044",
+            "DataSource": {
+              "ID": "govulndb",
+              "Name": "The Go Vulnerability Database",
+              "URL": "https://pkg.go.dev/vuln/"
+            },
+            "Fingerprint": "sha256:1842bc0ff419f92c155090f8ce84caf0db4c6c3bd683b5cd3088e7fe289a43ca",
+            "Title": "Conversion of Unicode hostnames to ASCII did not limit the maximum siz ...",
+            "Description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+            "Severity": "HIGH",
+            "CweIDs": [
+              "CWE-770"
+            ],
+            "VendorSeverity": {
+              "amazon": 3
+            },
+            "References": [
+              "https://advisory.echohq.com/cve/CVE-2026-97044",
+              "https://go.dev/cl/851666",
+              "https://go.dev/cl/851765",
+              "https://go.dev/cl/868821",
+              "https://go.dev/cl/868822",
+              "https://go.dev/issue/82374",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7051"
+            ],
+            "PublishedDate": "2026-12-10T22:21:08.41Z",
+            "LastModifiedDate": "2026-12-15T19:19:46.767Z"
+          },
+          {
+            "VulnerabilityID": "CVE-2026-97047",
+            "VendorIDs": [
+              "GO-2026-7052"
+            ],
+            "PkgID": "golang.org/x/net@v0.62.0",
+            "PkgName": "golang.org/x/net",
+            "PkgIdentifier": {
+              "PURL": "pkg:golang/golang.org/x/net@v0.62.0",
+              "UID": "c9953a8fe655f700"
+            },
+            "InstalledVersion": "v0.62.0",
+            "FixedVersion": "0.64.0",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:1332f0d79c90096cba646df9ff457c264817eafed57a6edbd12bf892ead9e813",
+              "DiffID": "sha256:25f819722ac692310f4f71ce542129b2a3b641472a7ebc0b7b9d276aa79835db"
+            },
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-97047",
+            "DataSource": {
+              "ID": "govulndb",
+              "Name": "The Go Vulnerability Database",
+              "URL": "https://pkg.go.dev/vuln/"
+            },
+            "Fingerprint": "sha256:542c7e82de76b2278955e49b9f1e571580ef87c170f33e5fe34eabce2c706102",
+            "Title": "A malicious backend returning a very large number of trailers could ca ...",
+            "Description": "A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.",
+            "Severity": "HIGH",
+            "CweIDs": [
+              "CWE-407"
+            ],
+            "VendorSeverity": {
+              "amazon": 3
+            },
+            "References": [
+              "https://advisory.echohq.com/cve/CVE-2026-97047",
+              "https://go.dev/cl/862201",
+              "https://go.dev/cl/868107",
+              "https://go.dev/cl/868481",
+              "https://go.dev/cl/868821",
+              "https://go.dev/issue/82948",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7052"
+            ],
+            "PublishedDate": "2026-12-10T22:21:08.54Z",
+            "LastModifiedDate": "2026-12-15T19:19:47.487Z"
           }
         ]
       },
@@ -19446,6 +19634,100 @@
             ],
             "PublishedDate": "2026-04-15T23:16:09.87Z",
             "LastModifiedDate": "2026-06-17T10:44:49.617Z"
+          },
+          {
+            "VulnerabilityID": "CVE-2026-97044",
+            "VendorIDs": [
+              "GO-2026-7051"
+            ],
+            "PkgID": "golang.org/x/net@v0.62.0",
+            "PkgName": "golang.org/x/net",
+            "PkgIdentifier": {
+              "PURL": "pkg:golang/golang.org/x/net@v0.62.0",
+              "UID": "970e929ed8809f21"
+            },
+            "InstalledVersion": "v0.62.0",
+            "FixedVersion": "0.64.0",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:1332f0d79c90096cba646df9ff457c264817eafed57a6edbd12bf892ead9e813",
+              "DiffID": "sha256:25f819722ac692310f4f71ce542129b2a3b641472a7ebc0b7b9d276aa79835db"
+            },
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-97044",
+            "DataSource": {
+              "ID": "govulndb",
+              "Name": "The Go Vulnerability Database",
+              "URL": "https://pkg.go.dev/vuln/"
+            },
+            "Fingerprint": "sha256:1a4114f1c26546fa56f7c91c379059c38be7f0e433cdb1bf0959fbe0741b146f",
+            "Title": "Conversion of Unicode hostnames to ASCII did not limit the maximum siz ...",
+            "Description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+            "Severity": "HIGH",
+            "CweIDs": [
+              "CWE-770"
+            ],
+            "VendorSeverity": {
+              "amazon": 3
+            },
+            "References": [
+              "https://advisory.echohq.com/cve/CVE-2026-97044",
+              "https://go.dev/cl/851666",
+              "https://go.dev/cl/851765",
+              "https://go.dev/cl/868821",
+              "https://go.dev/cl/868822",
+              "https://go.dev/issue/82374",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7051"
+            ],
+            "PublishedDate": "2026-12-10T22:21:08.41Z",
+            "LastModifiedDate": "2026-12-15T19:19:46.767Z"
+          },
+          {
+            "VulnerabilityID": "CVE-2026-97047",
+            "VendorIDs": [
+              "GO-2026-7052"
+            ],
+            "PkgID": "golang.org/x/net@v0.62.0",
+            "PkgName": "golang.org/x/net",
+            "PkgIdentifier": {
+              "PURL": "pkg:golang/golang.org/x/net@v0.62.0",
+              "UID": "970e929ed8809f21"
+            },
+            "InstalledVersion": "v0.62.0",
+            "FixedVersion": "0.64.0",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:1332f0d79c90096cba646df9ff457c264817eafed57a6edbd12bf892ead9e813",
+              "DiffID": "sha256:25f819722ac692310f4f71ce542129b2a3b641472a7ebc0b7b9d276aa79835db"
+            },
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-97047",
+            "DataSource": {
+              "ID": "govulndb",
+              "Name": "The Go Vulnerability Database",
+              "URL": "https://pkg.go.dev/vuln/"
+            },
+            "Fingerprint": "sha256:ac4715a23a8a6c2f2ac1c6b7f1de235aa6bfa127b89058dcda25e40f1b08070c",
+            "Title": "A malicious backend returning a very large number of trailers could ca ...",
+            "Description": "A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to inefficient trailer deduplication in the net/http server. The server now handles deduplication of large numbers of trailers more efficiently.",
+            "Severity": "HIGH",
+            "CweIDs": [
+              "CWE-407"
+            ],
+            "VendorSeverity": {
+              "amazon": 3
+            },
+            "References": [
+              "https://advisory.echohq.com/cve/CVE-2026-97047",
+              "https://go.dev/cl/862201",
+              "https://go.dev/cl/868107",
+              "https://go.dev/cl/868481",
+              "https://go.dev/cl/868821",
+              "https://go.dev/issue/82948",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7052"
+            ],
+            "PublishedDate": "2026-12-10T22:21:08.54Z",
+            "LastModifiedDate": "2026-12-15T19:19:47.487Z"
           }
         ]
       }
@@ -19482,8 +19764,8 @@
             {
               "cve": "CVE-2026-85280",
               "epss": 0.00561,
-              "percentile": 0.4826,
-              "date": "2026-12-14"
+              "percentile": 0.48221,
+              "date": "2026-12-15"
             }
           ],
           "cwes": [
@@ -19539,8 +19821,8 @@
               {
                 "cve": "CVE-2026-85280",
                 "epss": 0.00561,
-                "percentile": 0.4826,
-                "date": "2026-12-14"
+                "percentile": 0.48221,
+                "date": "2026-12-15"
               }
             ],
             "cwes": [
@@ -19608,6 +19890,503 @@
       },
       {
         "vulnerability": {
+          "id": "GO-2026-7051",
+          "dataSource": "https://go.dev/cl/851666",
+          "namespace": "govulndb:language:go",
+          "severity": "High",
+          "urls": [
+            "https://go.dev/cl/851765",
+            "https://go.dev/cl/868821",
+            "https://go.dev/cl/868822",
+            "https://go.dev/issue/82374",
+            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+          ],
+          "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+          "cvss": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "version": "3.1",
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "metrics": {
+                "baseScore": 7.5,
+                "exploitabilityScore": 3.9,
+                "impactScore": 3.6
+              },
+              "vendorMetadata": {}
+            }
+          ],
+          "epss": [
+            {
+              "cve": "CVE-2026-97044",
+              "epss": 0.00398,
+              "percentile": 0.36037,
+              "date": "2026-12-15"
+            }
+          ],
+          "cwes": [
+            {
+              "cve": "CVE-2026-97044",
+              "cwe": "CWE-770",
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary"
+            }
+          ],
+          "fix": {
+            "versions": [
+              "0.64.0"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "0.64.0",
+                "date": "2026-12-08",
+                "kind": "advisory"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0.2985
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-97044",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97044",
+            "namespace": "nvd:cpe",
+            "severity": "High",
+            "urls": [
+              "https://go.dev/cl/851666",
+              "https://go.dev/cl/851765",
+              "https://go.dev/cl/868821",
+              "https://go.dev/cl/868822",
+              "https://go.dev/issue/82374",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7051"
+            ],
+            "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+            "cvss": [
+              {
+                "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+                "type": "Secondary",
+                "version": "3.1",
+                "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                "metrics": {
+                  "baseScore": 7.5,
+                  "exploitabilityScore": 3.9,
+                  "impactScore": 3.6
+                },
+                "vendorMetadata": {}
+              }
+            ],
+            "epss": [
+              {
+                "cve": "CVE-2026-97044",
+                "epss": 0.00398,
+                "percentile": 0.36037,
+                "date": "2026-12-15"
+              }
+            ],
+            "cwes": [
+              {
+                "cve": "CVE-2026-97044",
+                "cwe": "CWE-770",
+                "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+                "type": "Secondary"
+              }
+            ]
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "go-module-matcher",
+            "searchedBy": {
+              "language": "go",
+              "namespace": "govulndb:language:go",
+              "package": {
+                "name": "golang.org/x/net",
+                "version": "v0.62.0"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "GO-2026-7051",
+              "versionConstraint": "<0.64.0 (go)",
+              "matchedSymbols": [
+                "golang.org/x/net/idna.Profile.ToASCII",
+                "golang.org/x/net/idna.ToASCII",
+                "golang.org/x/net/idna.encode"
+              ]
+            },
+            "fix": {
+              "suggestedVersion": "0.64.0"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "3ae4200e3f89ccd8",
+          "name": "golang.org/x/net",
+          "version": "v0.62.0",
+          "type": "go-module",
+          "locations": [
+            {
+              "path": "/opt/monitoring/cortex/cortex",
+              "layerID": "sha256:25f819722ac692310f4f71ce542129b2a3b641472a7ebc0b7b9d276aa79835db",
+              "accessPath": "/opt/monitoring/cortex/cortex",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "go",
+          "licenses": [],
+          "cpes": [
+            "cpe:2.3:a:golang:networking:v0.62.0:*:*:*:*:go:*:*",
+            "cpe:2.3:a:golang:net:v0.62.0:*:*:*:*:go:*:*"
+          ],
+          "purl": "pkg:golang/golang.org/x/net@v0.62.0",
+          "upstreams": [],
+          "metadataType": "GolangBinMetadata",
+          "metadata": {
+            "goCompiledVersion": "go1.26.12",
+            "architecture": "amd64",
+            "mainModule": "github.com/cortexproject/cortex"
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "GO-2026-7051",
+          "dataSource": "https://go.dev/cl/851666",
+          "namespace": "govulndb:language:go",
+          "severity": "High",
+          "urls": [
+            "https://go.dev/cl/851765",
+            "https://go.dev/cl/868821",
+            "https://go.dev/cl/868822",
+            "https://go.dev/issue/82374",
+            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+          ],
+          "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+          "cvss": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "version": "3.1",
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "metrics": {
+                "baseScore": 7.5,
+                "exploitabilityScore": 3.9,
+                "impactScore": 3.6
+              },
+              "vendorMetadata": {}
+            }
+          ],
+          "epss": [
+            {
+              "cve": "CVE-2026-97044",
+              "epss": 0.00398,
+              "percentile": 0.36037,
+              "date": "2026-12-15"
+            }
+          ],
+          "cwes": [
+            {
+              "cve": "CVE-2026-97044",
+              "cwe": "CWE-770",
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary"
+            }
+          ],
+          "fix": {
+            "versions": [
+              "0.64.0"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "0.64.0",
+                "date": "2026-12-08",
+                "kind": "advisory"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0.2985
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-97044",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97044",
+            "namespace": "nvd:cpe",
+            "severity": "High",
+            "urls": [
+              "https://go.dev/cl/851666",
+              "https://go.dev/cl/851765",
+              "https://go.dev/cl/868821",
+              "https://go.dev/cl/868822",
+              "https://go.dev/issue/82374",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7051"
+            ],
+            "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+            "cvss": [
+              {
+                "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+                "type": "Secondary",
+                "version": "3.1",
+                "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                "metrics": {
+                  "baseScore": 7.5,
+                  "exploitabilityScore": 3.9,
+                  "impactScore": 3.6
+                },
+                "vendorMetadata": {}
+              }
+            ],
+            "epss": [
+              {
+                "cve": "CVE-2026-97044",
+                "epss": 0.00398,
+                "percentile": 0.36037,
+                "date": "2026-12-15"
+              }
+            ],
+            "cwes": [
+              {
+                "cve": "CVE-2026-97044",
+                "cwe": "CWE-770",
+                "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+                "type": "Secondary"
+              }
+            ]
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "go-module-matcher",
+            "searchedBy": {
+              "language": "go",
+              "namespace": "govulndb:language:go",
+              "package": {
+                "name": "golang.org/x/net",
+                "version": "v0.62.0"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "GO-2026-7051",
+              "versionConstraint": "<0.64.0 (go)",
+              "matchedSymbols": [
+                "golang.org/x/net/idna.Profile.ToASCII",
+                "golang.org/x/net/idna.ToASCII",
+                "golang.org/x/net/idna.encode"
+              ]
+            },
+            "fix": {
+              "suggestedVersion": "0.64.0"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "94016c3233ebf3e6",
+          "name": "golang.org/x/net",
+          "version": "v0.62.0",
+          "type": "go-module",
+          "locations": [
+            {
+              "path": "/opt/monitoring/prometheus/prometheus",
+              "layerID": "sha256:25f819722ac692310f4f71ce542129b2a3b641472a7ebc0b7b9d276aa79835db",
+              "accessPath": "/opt/monitoring/prometheus/prometheus",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "go",
+          "licenses": [],
+          "cpes": [
+            "cpe:2.3:a:golang:networking:v0.62.0:*:*:*:*:go:*:*",
+            "cpe:2.3:a:golang:net:v0.62.0:*:*:*:*:go:*:*"
+          ],
+          "purl": "pkg:golang/golang.org/x/net@v0.62.0",
+          "upstreams": [],
+          "metadataType": "GolangBinMetadata",
+          "metadata": {
+            "goCompiledVersion": "go1.26.12",
+            "architecture": "amd64",
+            "h1Digest": "h1:18ELalfM5+XNRwzM2nYqXsZQ9ByS1uhj2O/U7+5jqRY=",
+            "mainModule": "github.com/prometheus/prometheus"
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "GO-2026-7051",
+          "dataSource": "https://go.dev/cl/851666",
+          "namespace": "govulndb:language:go",
+          "severity": "High",
+          "urls": [
+            "https://go.dev/cl/851765",
+            "https://go.dev/cl/868821",
+            "https://go.dev/cl/868822",
+            "https://go.dev/issue/82374",
+            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
+          ],
+          "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+          "cvss": [
+            {
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary",
+              "version": "3.1",
+              "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+              "metrics": {
+                "baseScore": 7.5,
+                "exploitabilityScore": 3.9,
+                "impactScore": 3.6
+              },
+              "vendorMetadata": {}
+            }
+          ],
+          "epss": [
+            {
+              "cve": "CVE-2026-97044",
+              "epss": 0.00398,
+              "percentile": 0.36037,
+              "date": "2026-12-15"
+            }
+          ],
+          "cwes": [
+            {
+              "cve": "CVE-2026-97044",
+              "cwe": "CWE-770",
+              "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+              "type": "Secondary"
+            }
+          ],
+          "fix": {
+            "versions": [
+              "0.64.0"
+            ],
+            "state": "fixed",
+            "available": [
+              {
+                "version": "0.64.0",
+                "date": "2026-12-08",
+                "kind": "advisory"
+              }
+            ]
+          },
+          "advisories": [],
+          "risk": 0.2985
+        },
+        "relatedVulnerabilities": [
+          {
+            "id": "CVE-2026-97044",
+            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97044",
+            "namespace": "nvd:cpe",
+            "severity": "High",
+            "urls": [
+              "https://go.dev/cl/851666",
+              "https://go.dev/cl/851765",
+              "https://go.dev/cl/868821",
+              "https://go.dev/cl/868822",
+              "https://go.dev/issue/82374",
+              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
+              "https://pkg.go.dev/vuln/GO-2026-7051"
+            ],
+            "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
+            "cvss": [
+              {
+                "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+                "type": "Secondary",
+                "version": "3.1",
+                "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                "metrics": {
+                  "baseScore": 7.5,
+                  "exploitabilityScore": 3.9,
+                  "impactScore": 3.6
+                },
+                "vendorMetadata": {}
+              }
+            ],
+            "epss": [
+              {
+                "cve": "CVE-2026-97044",
+                "epss": 0.00398,
+                "percentile": 0.36037,
+                "date": "2026-12-15"
+              }
+            ],
+            "cwes": [
+              {
+                "cve": "CVE-2026-97044",
+                "cwe": "CWE-770",
+                "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+                "type": "Secondary"
+              }
+            ]
+          }
+        ],
+        "matchDetails": [
+          {
+            "type": "exact-direct-match",
+            "matcher": "go-module-matcher",
+            "searchedBy": {
+              "language": "go",
+              "namespace": "govulndb:language:go",
+              "package": {
+                "name": "golang.org/x/net",
+                "version": "v0.62.0"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "GO-2026-7051",
+              "versionConstraint": "<0.64.0 (go)",
+              "matchedSymbols": [
+                "golang.org/x/net/idna.Profile.ToASCII",
+                "golang.org/x/net/idna.ToASCII",
+                "golang.org/x/net/idna.encode"
+              ]
+            },
+            "fix": {
+              "suggestedVersion": "0.64.0"
+            }
+          }
+        ],
+        "artifact": {
+          "id": "8ae54f100eec98a8",
+          "name": "golang.org/x/net",
+          "version": "v0.62.0",
+          "type": "go-module",
+          "locations": [
+            {
+              "path": "/opt/monitoring/prometheus/promtool",
+              "layerID": "sha256:25f819722ac692310f4f71ce542129b2a3b641472a7ebc0b7b9d276aa79835db",
+              "accessPath": "/opt/monitoring/prometheus/promtool",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "go",
+          "licenses": [],
+          "cpes": [
+            "cpe:2.3:a:golang:networking:v0.62.0:*:*:*:*:go:*:*",
+            "cpe:2.3:a:golang:net:v0.62.0:*:*:*:*:go:*:*"
+          ],
+          "purl": "pkg:golang/golang.org/x/net@v0.62.0",
+          "upstreams": [],
+          "metadataType": "GolangBinMetadata",
+          "metadata": {
+            "goCompiledVersion": "go1.26.12",
+            "architecture": "amd64",
+            "h1Digest": "h1:18ELalfM5+XNRwzM2nYqXsZQ9ByS1uhj2O/U7+5jqRY=",
+            "mainModule": "github.com/prometheus/prometheus"
+          }
+        }
+      },
+      {
+        "vulnerability": {
           "id": "CVE-2025-15367",
           "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2025-15367",
           "namespace": "nvd:cpe",
@@ -19635,8 +20414,8 @@
             {
               "cve": "CVE-2025-15367",
               "epss": 0.00377,
-              "percentile": 0.33669,
-              "date": "2026-12-14"
+              "percentile": 0.33629,
+              "date": "2026-12-15"
             }
           ],
           "cwes": [
@@ -19793,377 +20572,6 @@
       },
       {
         "vulnerability": {
-          "id": "GO-2026-7051",
-          "dataSource": "https://go.dev/cl/851666",
-          "namespace": "govulndb:language:go",
-          "severity": "Unknown",
-          "urls": [
-            "https://go.dev/cl/851765",
-            "https://go.dev/cl/868821",
-            "https://go.dev/cl/868822",
-            "https://go.dev/issue/82374",
-            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
-          ],
-          "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
-          "cvss": [],
-          "epss": [
-            {
-              "cve": "CVE-2026-97044",
-              "epss": 0.00398,
-              "percentile": 0.36082,
-              "date": "2026-12-14"
-            }
-          ],
-          "fix": {
-            "versions": [
-              "0.64.0"
-            ],
-            "state": "fixed",
-            "available": [
-              {
-                "version": "0.64.0",
-                "date": "2026-12-08",
-                "kind": "advisory"
-              }
-            ]
-          },
-          "advisories": [],
-          "risk": 0.199
-        },
-        "relatedVulnerabilities": [
-          {
-            "id": "CVE-2026-97044",
-            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97044",
-            "namespace": "nvd:cpe",
-            "severity": "Unknown",
-            "urls": [
-              "https://go.dev/cl/851666",
-              "https://go.dev/cl/851765",
-              "https://go.dev/cl/868821",
-              "https://go.dev/cl/868822",
-              "https://go.dev/issue/82374",
-              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
-              "https://pkg.go.dev/vuln/GO-2026-7051"
-            ],
-            "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
-            "cvss": [],
-            "epss": [
-              {
-                "cve": "CVE-2026-97044",
-                "epss": 0.00398,
-                "percentile": 0.36082,
-                "date": "2026-12-14"
-              }
-            ]
-          }
-        ],
-        "matchDetails": [
-          {
-            "type": "exact-direct-match",
-            "matcher": "go-module-matcher",
-            "searchedBy": {
-              "language": "go",
-              "namespace": "govulndb:language:go",
-              "package": {
-                "name": "golang.org/x/net",
-                "version": "v0.62.0"
-              }
-            },
-            "found": {
-              "vulnerabilityID": "GO-2026-7051",
-              "versionConstraint": "<0.64.0 (go)",
-              "matchedSymbols": [
-                "golang.org/x/net/idna.Profile.ToASCII",
-                "golang.org/x/net/idna.ToASCII",
-                "golang.org/x/net/idna.encode"
-              ]
-            },
-            "fix": {
-              "suggestedVersion": "0.64.0"
-            }
-          }
-        ],
-        "artifact": {
-          "id": "3ae4200e3f89ccd8",
-          "name": "golang.org/x/net",
-          "version": "v0.62.0",
-          "type": "go-module",
-          "locations": [
-            {
-              "path": "/opt/monitoring/cortex/cortex",
-              "layerID": "sha256:25f819722ac692310f4f71ce542129b2a3b641472a7ebc0b7b9d276aa79835db",
-              "accessPath": "/opt/monitoring/cortex/cortex",
-              "annotations": {
-                "evidence": "primary"
-              }
-            }
-          ],
-          "language": "go",
-          "licenses": [],
-          "cpes": [
-            "cpe:2.3:a:golang:networking:v0.62.0:*:*:*:*:go:*:*",
-            "cpe:2.3:a:golang:net:v0.62.0:*:*:*:*:go:*:*"
-          ],
-          "purl": "pkg:golang/golang.org/x/net@v0.62.0",
-          "upstreams": [],
-          "metadataType": "GolangBinMetadata",
-          "metadata": {
-            "goCompiledVersion": "go1.26.12",
-            "architecture": "amd64",
-            "mainModule": "github.com/cortexproject/cortex"
-          }
-        }
-      },
-      {
-        "vulnerability": {
-          "id": "GO-2026-7051",
-          "dataSource": "https://go.dev/cl/851666",
-          "namespace": "govulndb:language:go",
-          "severity": "Unknown",
-          "urls": [
-            "https://go.dev/cl/851765",
-            "https://go.dev/cl/868821",
-            "https://go.dev/cl/868822",
-            "https://go.dev/issue/82374",
-            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
-          ],
-          "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
-          "cvss": [],
-          "epss": [
-            {
-              "cve": "CVE-2026-97044",
-              "epss": 0.00398,
-              "percentile": 0.36082,
-              "date": "2026-12-14"
-            }
-          ],
-          "fix": {
-            "versions": [
-              "0.64.0"
-            ],
-            "state": "fixed",
-            "available": [
-              {
-                "version": "0.64.0",
-                "date": "2026-12-08",
-                "kind": "advisory"
-              }
-            ]
-          },
-          "advisories": [],
-          "risk": 0.199
-        },
-        "relatedVulnerabilities": [
-          {
-            "id": "CVE-2026-97044",
-            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97044",
-            "namespace": "nvd:cpe",
-            "severity": "Unknown",
-            "urls": [
-              "https://go.dev/cl/851666",
-              "https://go.dev/cl/851765",
-              "https://go.dev/cl/868821",
-              "https://go.dev/cl/868822",
-              "https://go.dev/issue/82374",
-              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
-              "https://pkg.go.dev/vuln/GO-2026-7051"
-            ],
-            "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
-            "cvss": [],
-            "epss": [
-              {
-                "cve": "CVE-2026-97044",
-                "epss": 0.00398,
-                "percentile": 0.36082,
-                "date": "2026-12-14"
-              }
-            ]
-          }
-        ],
-        "matchDetails": [
-          {
-            "type": "exact-direct-match",
-            "matcher": "go-module-matcher",
-            "searchedBy": {
-              "language": "go",
-              "namespace": "govulndb:language:go",
-              "package": {
-                "name": "golang.org/x/net",
-                "version": "v0.62.0"
-              }
-            },
-            "found": {
-              "vulnerabilityID": "GO-2026-7051",
-              "versionConstraint": "<0.64.0 (go)",
-              "matchedSymbols": [
-                "golang.org/x/net/idna.Profile.ToASCII",
-                "golang.org/x/net/idna.ToASCII",
-                "golang.org/x/net/idna.encode"
-              ]
-            },
-            "fix": {
-              "suggestedVersion": "0.64.0"
-            }
-          }
-        ],
-        "artifact": {
-          "id": "94016c3233ebf3e6",
-          "name": "golang.org/x/net",
-          "version": "v0.62.0",
-          "type": "go-module",
-          "locations": [
-            {
-              "path": "/opt/monitoring/prometheus/prometheus",
-              "layerID": "sha256:25f819722ac692310f4f71ce542129b2a3b641472a7ebc0b7b9d276aa79835db",
-              "accessPath": "/opt/monitoring/prometheus/prometheus",
-              "annotations": {
-                "evidence": "primary"
-              }
-            }
-          ],
-          "language": "go",
-          "licenses": [],
-          "cpes": [
-            "cpe:2.3:a:golang:networking:v0.62.0:*:*:*:*:go:*:*",
-            "cpe:2.3:a:golang:net:v0.62.0:*:*:*:*:go:*:*"
-          ],
-          "purl": "pkg:golang/golang.org/x/net@v0.62.0",
-          "upstreams": [],
-          "metadataType": "GolangBinMetadata",
-          "metadata": {
-            "goCompiledVersion": "go1.26.12",
-            "architecture": "amd64",
-            "h1Digest": "h1:18ELalfM5+XNRwzM2nYqXsZQ9ByS1uhj2O/U7+5jqRY=",
-            "mainModule": "github.com/prometheus/prometheus"
-          }
-        }
-      },
-      {
-        "vulnerability": {
-          "id": "GO-2026-7051",
-          "dataSource": "https://go.dev/cl/851666",
-          "namespace": "govulndb:language:go",
-          "severity": "Unknown",
-          "urls": [
-            "https://go.dev/cl/851765",
-            "https://go.dev/cl/868821",
-            "https://go.dev/cl/868822",
-            "https://go.dev/issue/82374",
-            "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI"
-          ],
-          "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
-          "cvss": [],
-          "epss": [
-            {
-              "cve": "CVE-2026-97044",
-              "epss": 0.00398,
-              "percentile": 0.36082,
-              "date": "2026-12-14"
-            }
-          ],
-          "fix": {
-            "versions": [
-              "0.64.0"
-            ],
-            "state": "fixed",
-            "available": [
-              {
-                "version": "0.64.0",
-                "date": "2026-12-08",
-                "kind": "advisory"
-              }
-            ]
-          },
-          "advisories": [],
-          "risk": 0.199
-        },
-        "relatedVulnerabilities": [
-          {
-            "id": "CVE-2026-97044",
-            "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-97044",
-            "namespace": "nvd:cpe",
-            "severity": "Unknown",
-            "urls": [
-              "https://go.dev/cl/851666",
-              "https://go.dev/cl/851765",
-              "https://go.dev/cl/868821",
-              "https://go.dev/cl/868822",
-              "https://go.dev/issue/82374",
-              "https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI",
-              "https://pkg.go.dev/vuln/GO-2026-7051"
-            ],
-            "description": "Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive CPU consumption while processing a long, invalid hostname. IDNA processing now checks the length of labels for validity before conversion.",
-            "cvss": [],
-            "epss": [
-              {
-                "cve": "CVE-2026-97044",
-                "epss": 0.00398,
-                "percentile": 0.36082,
-                "date": "2026-12-14"
-              }
-            ]
-          }
-        ],
-        "matchDetails": [
-          {
-            "type": "exact-direct-match",
-            "matcher": "go-module-matcher",
-            "searchedBy": {
-              "language": "go",
-              "namespace": "govulndb:language:go",
-              "package": {
-                "name": "golang.org/x/net",
-                "version": "v0.62.0"
-              }
-            },
-            "found": {
-              "vulnerabilityID": "GO-2026-7051",
-              "versionConstraint": "<0.64.0 (go)",
-              "matchedSymbols": [
-                "golang.org/x/net/idna.Profile.ToASCII",
-                "golang.org/x/net/idna.ToASCII",
-                "golang.org/x/net/idna.encode"
-              ]
-            },
-            "fix": {
-              "suggestedVersion": "0.64.0"
-            }
-          }
-        ],
-        "artifact": {
-          "id": "8ae54f100eec98a8",
-          "name": "golang.org/x/net",
-          "version": "v0.62.0",
-          "type": "go-module",
-          "locations": [
-            {
-              "path": "/opt/monitoring/prometheus/promtool",
-              "layerID": "sha256:25f819722ac692310f4f71ce542129b2a3b641472a7ebc0b7b9d276aa79835db",
-              "accessPath": "/opt/monitoring/prometheus/promtool",
-              "annotations": {
-                "evidence": "primary"
-              }
-            }
-          ],
-          "language": "go",
-          "licenses": [],
-          "cpes": [
-            "cpe:2.3:a:golang:networking:v0.62.0:*:*:*:*:go:*:*",
-            "cpe:2.3:a:golang:net:v0.62.0:*:*:*:*:go:*:*"
-          ],
-          "purl": "pkg:golang/golang.org/x/net@v0.62.0",
-          "upstreams": [],
-          "metadataType": "GolangBinMetadata",
-          "metadata": {
-            "goCompiledVersion": "go1.26.12",
-            "architecture": "amd64",
-            "h1Digest": "h1:18ELalfM5+XNRwzM2nYqXsZQ9ByS1uhj2O/U7+5jqRY=",
-            "mainModule": "github.com/prometheus/prometheus"
-          }
-        }
-      },
-      {
-        "vulnerability": {
           "id": "CVE-2026-124249",
           "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-124249",
           "namespace": "nvd:cpe",
@@ -20196,8 +20604,8 @@
             {
               "cve": "CVE-2026-124249",
               "epss": 0.00306,
-              "percentile": 0.24955,
-              "date": "2026-12-14"
+              "percentile": 0.24932,
+              "date": "2026-12-15"
             }
           ],
           "cwes": [
@@ -20382,8 +20790,8 @@
             {
               "cve": "CVE-2026-116566",
               "epss": 0.00258,
-              "percentile": 0.18408,
-              "date": "2026-12-14"
+              "percentile": 0.18389,
+              "date": "2026-12-15"
             }
           ],
           "cwes": [
@@ -20567,7 +20975,7 @@
               "cve": "CVE-2026-115559",
               "epss": 0.00201,
               "percentile": 0.10316,
-              "date": "2026-12-14"
+              "date": "2026-12-15"
             }
           ],
           "cwes": [
@@ -20750,8 +21158,8 @@
             {
               "cve": "CVE-2026-16052",
               "epss": 0.00376,
-              "percentile": 0.33593,
-              "date": "2026-12-14"
+              "percentile": 0.33551,
+              "date": "2026-12-15"
             }
           ],
           "cwes": [
@@ -20935,8 +21343,8 @@
             {
               "cve": "CVE-2026-103995",
               "epss": 0.00388,
-              "percentile": 0.35007,
-              "date": "2026-12-14"
+              "percentile": 0.34967,
+              "date": "2026-12-15"
             }
           ],
           "cwes": [
@@ -21120,8 +21528,8 @@
             {
               "cve": "CVE-2026-115791",
               "epss": 0.00161,
-              "percentile": 0.05306,
-              "date": "2026-12-14"
+              "percentile": 0.05279,
+              "date": "2026-12-15"
             }
           ],
           "cwes": [
@@ -21306,8 +21714,8 @@
             {
               "cve": "CVE-2026-19552",
               "epss": 0.0029,
-              "percentile": 0.2296,
-              "date": "2026-12-14"
+              "percentile": 0.22937,
+              "date": "2026-12-15"
             }
           ],
           "cwes": [
@@ -21536,7 +21944,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.lXIB7nIend/grype.json",
+        "file": "/tmp/tmp.QxAG8axtyD/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -21733,123 +22141,123 @@
       "db": {
         "status": {
           "schemaVersion": "v6.1.10",
-          "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-15T00:24:49Z_1797315918.tar.zst?checksum=sha256%3A12fa62a9471914b1380ed63adce1fa09f16b3d7fdbe176120aea25fa204e164f",
-          "built": "2026-12-15T06:25:18Z",
+          "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.10_2026-12-16T00:22:14Z_1797401990.tar.zst?checksum=sha256%3Ab652f900ed9d0be778d34dd788c8fbb4f0f4930feb44163492fee811181e3170",
+          "built": "2026-12-16T06:19:50Z",
           "path": "/home/runner/.cache/grype/db/6/vulnerability.db",
           "valid": true
         },
         "providers": {
           "alma": {
-            "captured": "2026-12-15T00:24:54Z",
-            "input": "xxh64:3030eba9e9cd4727"
+            "captured": "2026-12-16T00:22:39Z",
+            "input": "xxh64:e8480f4af784abef"
           },
           "alpine": {
-            "captured": "2026-12-15T00:24:53Z",
-            "input": "xxh64:79f7ea87fac08e52"
+            "captured": "2026-12-16T00:22:28Z",
+            "input": "xxh64:96fa1be28b80a02a"
           },
           "amazon": {
-            "captured": "2026-12-15T00:25:00Z",
-            "input": "xxh64:bc76da8b448cff7e"
+            "captured": "2026-12-16T00:22:44Z",
+            "input": "xxh64:b6c25f3d8291d8e4"
           },
           "arch": {
-            "captured": "2026-12-15T00:24:56Z",
-            "input": "xxh64:1849e82e4ebda610"
+            "captured": "2026-12-16T00:22:26Z",
+            "input": "xxh64:62eaca28b95b0a9b"
           },
           "bitnami": {
-            "captured": "2026-12-15T00:24:57Z",
-            "input": "xxh64:45dda3e3bdaf9e69"
+            "captured": "2026-12-16T00:22:35Z",
+            "input": "xxh64:bde9df559eb2e8cb"
           },
           "chainguard": {
-            "captured": "2026-12-15T00:25:01Z",
-            "input": "xxh64:8966675fd0d6e0b3"
+            "captured": "2026-12-16T00:22:34Z",
+            "input": "xxh64:66b1d63d69a505ae"
           },
           "chainguard-libraries": {
-            "captured": "2026-12-15T00:24:54Z",
-            "input": "xxh64:baa9ba30cec75371"
+            "captured": "2026-12-16T00:22:28Z",
+            "input": "xxh64:277a2387d807f7b4"
           },
           "debian": {
-            "captured": "2026-12-15T00:25:09Z",
-            "input": "xxh64:4b52db69515d0d52"
+            "captured": "2026-12-16T00:22:58Z",
+            "input": "xxh64:2e11d1e841614193"
           },
           "dhi": {
-            "captured": "2026-12-15T00:25:23Z",
-            "input": "xxh64:634d1dc30435a883"
+            "captured": "2026-12-16T00:22:50Z",
+            "input": "xxh64:8130c5bc5166298b"
           },
           "echo": {
-            "captured": "2026-12-15T00:24:53Z",
-            "input": "xxh64:4a7683bca008c8f9"
+            "captured": "2026-12-16T00:23:24Z",
+            "input": "xxh64:49a63d511ae3f367"
           },
           "eol": {
-            "captured": "2026-12-15T00:25:04Z",
-            "input": "xxh64:14993868395f29bc"
+            "captured": "2026-12-16T00:22:21Z",
+            "input": "xxh64:001e333a83babbea"
           },
           "epss": {
-            "captured": "2026-12-15T00:25:07Z",
-            "input": "xxh64:01aee2743103c13a"
+            "captured": "2026-12-16T00:23:06Z",
+            "input": "xxh64:f5c692618836190c"
           },
           "fedora": {
-            "captured": "2026-12-15T00:25:22Z",
-            "input": "xxh64:c9d473636ba73506"
+            "captured": "2026-12-16T00:22:52Z",
+            "input": "xxh64:164d829c50ca991d"
           },
           "github": {
-            "captured": "2026-12-15T00:25:52Z",
-            "input": "xxh64:e46cbb1c85a7ac0f"
+            "captured": "2026-12-16T00:23:15Z",
+            "input": "xxh64:700ec928ddb8ae19"
           },
           "govulndb": {
-            "captured": "2026-12-15T00:24:49Z",
-            "input": "xxh64:b29adca43995b870"
+            "captured": "2026-12-16T00:22:31Z",
+            "input": "xxh64:06760688a658d35f"
           },
           "hummingbird": {
-            "captured": "2026-12-15T00:28:04Z",
-            "input": "xxh64:7bb43a201242d418"
+            "captured": "2026-12-16T01:18:30Z",
+            "input": "xxh64:a7bf29aee549cfc3"
           },
           "kev": {
-            "captured": "2026-12-15T00:25:27Z",
-            "input": "xxh64:e8ddc2564eef92f7"
+            "captured": "2026-12-16T00:22:14Z",
+            "input": "xxh64:d07d8f671454044c"
           },
           "mariner": {
-            "captured": "2026-12-15T00:27:32Z",
-            "input": "xxh64:bd6777ff5262feee"
+            "captured": "2026-12-16T00:22:35Z",
+            "input": "xxh64:b94beb098dc8d991"
           },
           "minimos": {
-            "captured": "2026-12-15T00:24:54Z",
-            "input": "xxh64:11512e4b1cb3194e"
+            "captured": "2026-12-16T00:22:41Z",
+            "input": "xxh64:f2c2ffc11a8b7fd1"
           },
           "nvd": {
-            "captured": "2026-12-15T00:26:30Z",
-            "input": "xxh64:169baa395e51611c"
+            "captured": "2026-12-16T00:23:31Z",
+            "input": "xxh64:9050b35bf2dd0ab9"
           },
           "oracle": {
-            "captured": "2026-12-15T00:25:06Z",
-            "input": "xxh64:a760084e6f971200"
+            "captured": "2026-12-16T00:22:24Z",
+            "input": "xxh64:799b061e479b2a0b"
           },
           "photon": {
-            "captured": "2026-12-15T00:25:28Z",
-            "input": "xxh64:dcd36e5180ba3a73"
+            "captured": "2026-12-16T00:22:27Z",
+            "input": "xxh64:bb85f3febada2f95"
           },
           "rhel": {
-            "captured": "2026-12-15T00:26:56Z",
-            "input": "xxh64:bb7f3f2c48819836"
+            "captured": "2026-12-16T00:24:09Z",
+            "input": "xxh64:8fc198b8ed93274e"
           },
           "secureos": {
-            "captured": "2026-12-15T00:25:13Z",
-            "input": "xxh64:c63e8ee067288a49"
+            "captured": "2026-12-16T00:22:18Z",
+            "input": "xxh64:99bfafb342f05f98"
           },
           "sles": {
-            "captured": "2026-12-15T00:27:25Z",
-            "input": "xxh64:a26a344aec0ac12a"
+            "captured": "2026-12-16T00:24:39Z",
+            "input": "xxh64:23ee4e5adf8e79b2"
           },
           "ubuntu": {
-            "captured": "2026-12-15T00:26:28Z",
-            "input": "xxh64:c163fbfe2457b797"
+            "captured": "2026-12-16T00:23:39Z",
+            "input": "xxh64:bcae6179e6cbc936"
           },
           "wolfi": {
-            "captured": "2026-12-15T00:25:01Z",
-            "input": "xxh64:cc6cc4df0bbf175e"
+            "captured": "2026-12-16T00:22:17Z",
+            "input": "xxh64:7aa42ed429ad7fa0"
           }
         }
       },
-      "timestamp": "2026-12-16T03:07:48.230508989Z"
+      "timestamp": "2026-12-16T10:54:02.04737061Z"
     }
   }
 }
