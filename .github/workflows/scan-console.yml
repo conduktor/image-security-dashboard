@@ -25,7 +25,7 @@ jobs:
       versions: ${{ steps.versions.outputs.versions }}
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Fetch catalog and determine versions
         id: versions
@@ -52,18 +52,12 @@ jobs:
           VERSIONS_JSON="$(echo "${VERSIONS}" | jq -R -s -c 'split("\n") | map(select(length > 0))')"
           echo "versions=${VERSIONS_JSON}" >> "$GITHUB_OUTPUT"
 
-      - name: Publish catalog to badges branch
-        env:
-          REMOTE_URL: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
-        run: |
-          bash .github/scripts/publish-catalog.sh catalog.json "${REMOTE_URL}"
-
   scan-console:
     needs: get-versions
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Install Trivy and Grype
         run: |
@@ -95,7 +89,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Install Trivy and Grype
         run: |
