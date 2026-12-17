@@ -27,6 +27,7 @@ runs:
     - name: Install Trivy and Grype
       shell: bash
       run: |
+        set -euo pipefail
         curl -sfL https://raw.githubusercontent.com/aquasecurity/trivy/main/contrib/install.sh | sh -s -- -b /usr/local/bin
         curl -sSfL https://raw.githubusercontent.com/anchore/grype/main/install.sh | sh -s -- -b /usr/local/bin
 
