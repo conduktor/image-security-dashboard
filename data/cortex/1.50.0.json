@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-17T12:07:31Z",
+  "scanned_at": "2026-12-17T18:06:22Z",
   "image": "docker.io/conduktor/conduktor-console-cortex:1.50.0",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a283e5-8b58-71f3-8be5-98b0d9f507ad",
-    "CreatedAt": "2026-12-17T12:06:28.440129461Z",
+    "ReportID": "01a2852e-3324-77f0-a374-801d1a77dc4e",
+    "CreatedAt": "2026-12-17T18:05:27.204522548Z",
     "ArtifactID": "sha256:3ad114d4dd94898d591445f744cb05e0a4dd38203abf1de98d965dadd617243f",
     "ArtifactName": "docker.io/conduktor/conduktor-console-cortex:1.50.0",
     "ArtifactType": "container_image",
@@ -19492,6 +19492,7 @@
           "name": "glibc-2.44",
           "version": "2.44-r35",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -19634,8 +19635,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-2.44-r35.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -19737,6 +19737,7 @@
           "name": "python-3.13",
           "version": "3.13.18_git20261215-r0",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -19819,8 +19820,7 @@
               {
                 "path": "/var/lib/db/sbom/python-3.13-3.13.18_git20261215-r0.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -19907,6 +19907,7 @@
           "name": "glibc-2.44",
           "version": "2.44-r35",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -20049,8 +20050,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-2.44-r35.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -20157,6 +20157,7 @@
           "name": "python-3.13",
           "version": "3.13.18_git20261215-r0",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -20239,8 +20240,7 @@
               {
                 "path": "/var/lib/db/sbom/python-3.13-3.13.18_git20261215-r0.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -20321,6 +20321,7 @@
           "name": "glibc-2.44",
           "version": "2.44-r35",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -20463,8 +20464,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-2.44-r35.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -20567,6 +20567,7 @@
           "name": "python-3.13",
           "version": "3.13.18_git20261215-r0",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -20649,8 +20650,7 @@
               {
                 "path": "/var/lib/db/sbom/python-3.13-3.13.18_git20261215-r0.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -20731,6 +20731,7 @@
           "name": "glibc-2.44",
           "version": "2.44-r35",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -20873,8 +20874,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-2.44-r35.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -20975,6 +20975,7 @@
           "name": "python-3.13",
           "version": "3.13.18_git20261215-r0",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -21057,8 +21058,7 @@
               {
                 "path": "/var/lib/db/sbom/python-3.13-3.13.18_git20261215-r0.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -21159,6 +21159,7 @@
           "name": "python-3.13",
           "version": "3.13.18_git20261215-r0",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -21241,8 +21242,7 @@
               {
                 "path": "/var/lib/db/sbom/python-3.13-3.13.18_git20261215-r0.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -21344,6 +21344,7 @@
           "name": "python-3.13",
           "version": "3.13.18_git20261215-r0",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -21426,8 +21427,7 @@
               {
                 "path": "/var/lib/db/sbom/python-3.13-3.13.18_git20261215-r0.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -21529,6 +21529,7 @@
           "name": "python-3.13",
           "version": "3.13.18_git20261215-r0",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -21611,8 +21612,7 @@
               {
                 "path": "/var/lib/db/sbom/python-3.13-3.13.18_git20261215-r0.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -21715,6 +21715,7 @@
           "name": "python-3.13",
           "version": "3.13.18_git20261215-r0",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -21797,8 +21798,7 @@
               {
                 "path": "/var/lib/db/sbom/python-3.13-3.13.18_git20261215-r0.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       }
@@ -21871,12 +21871,12 @@
     },
     "descriptor": {
       "name": "grype",
-      "version": "0.122.1",
+      "version": "0.124.0",
       "configuration": {
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.USglWSCRQz/grype.json",
+        "file": "/tmp/tmp.becnzNYdwW/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -22046,6 +22046,11 @@
             "versions": ""
           }
         },
+        "distro-identifier": {
+          "rapidfort": {
+            "apply": "auto"
+          }
+        },
         "timestamp": true,
         "alerts": {
           "enable-eol-distro-warnings": true
@@ -22193,7 +22198,7 @@
           }
         }
       },
-      "timestamp": "2026-12-17T12:07:31.002352688Z"
+      "timestamp": "2026-12-17T18:06:22.234932282Z"
     }
   }
 }
