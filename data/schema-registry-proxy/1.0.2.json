@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-17T12:03:28Z",
+  "scanned_at": "2026-12-17T18:03:25Z",
   "image": "docker.io/conduktor/conduktor-schema-registry-proxy:1.0.2",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a283e1-bd9a-75cb-b049-c90e7778bcb4",
-    "CreatedAt": "2026-12-17T12:02:19.162382581Z",
+    "ReportID": "01a2852b-2d32-7e2a-b35f-d861c2597cdf",
+    "CreatedAt": "2026-12-17T18:02:09.074930478Z",
     "ArtifactID": "sha256:df3f4514a98dd6b3b9fc3c70b6015c3f55b165bb8231b9381c9f6d63870f3b16",
     "ArtifactName": "docker.io/conduktor/conduktor-schema-registry-proxy:1.0.2",
     "ArtifactType": "container_image",
@@ -6461,7 +6461,7 @@
               }
             },
             "References": [
-              "https://access.redhat.com/errata/RHSA-2026:114262",
+              "https://access.redhat.com/errata/RHSA-2026:114365",
               "https://access.redhat.com/errata/RHSA-2026:115016",
               "https://access.redhat.com/security/cve/CVE-2026-128241",
               "https://bugzilla.redhat.com/2573051",
@@ -6472,7 +6472,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-128241",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-137992",
               "https://errata.almalinux.org/9/ALSA-2026-115016.html",
-              "https://errata.rockylinux.org/RLSA-2026:114262",
+              "https://errata.rockylinux.org/RLSA-2026:114365",
               "https://github.com/libexpat/libexpat",
               "https://github.com/libexpat/libexpat/blob/R_2_10_0/expat/xmlwf/xmlwf.c#L1272-L1275",
               "https://github.com/libexpat/libexpat/blob/R_2_10_0/expat/xmlwf/xmlwf.c#L1338-L1347",
@@ -14333,8 +14333,8 @@
               "github.com/google/guava/commit/b931fe9d6d5cf00bc55714ad3308d086f71850fe",
               "github.com/google/guava/releases/tag/v33.7.2",
               "github.com/google/guava/security/advisories/ghsa-xxph-c9ww-hj94",
-              "https://access.redhat.com/errata/RHSA-2026:110596",
               "https://access.redhat.com/errata/RHSA-2026:98498",
+              "https://access.redhat.com/errata/RHSA-2026:98602",
               "https://access.redhat.com/security/cve/CVE-2026-102554",
               "https://advisory.echohq.com/cve/CVE-2026-102554",
               "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1150495",
@@ -14343,7 +14343,7 @@
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102554",
               "https://errata.almalinux.org/9/ALSA-2026-98498.html",
-              "https://errata.rockylinux.org/RLSA-2026:110596",
+              "https://errata.rockylinux.org/RLSA-2026:98602",
               "https://github.com/advisories/GHSA-xxph-c9ww-hj94",
               "https://github.com/google/guava",
               "https://github.com/google/guava/commit/b931fe9d6d5cf00bc55714ad3308d086f71850fe",
@@ -14422,8 +14422,8 @@
               "github.com/google/guava/commit/b931fe9d6d5cf00bc55714ad3308d086f71850fe",
               "github.com/google/guava/releases/tag/v33.7.2",
               "github.com/google/guava/security/advisories/ghsa-xxph-c9ww-hj94",
-              "https://access.redhat.com/errata/RHSA-2026:110596",
               "https://access.redhat.com/errata/RHSA-2026:98498",
+              "https://access.redhat.com/errata/RHSA-2026:98602",
               "https://access.redhat.com/security/cve/CVE-2026-102554",
               "https://advisory.echohq.com/cve/CVE-2026-102554",
               "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1150495",
@@ -14432,7 +14432,7 @@
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102554",
               "https://errata.almalinux.org/9/ALSA-2026-98498.html",
-              "https://errata.rockylinux.org/RLSA-2026:110596",
+              "https://errata.rockylinux.org/RLSA-2026:98602",
               "https://github.com/advisories/GHSA-xxph-c9ww-hj94",
               "https://github.com/google/guava",
               "https://github.com/google/guava/commit/b931fe9d6d5cf00bc55714ad3308d086f71850fe",
@@ -14511,8 +14511,8 @@
               "github.com/google/guava/commit/b931fe9d6d5cf00bc55714ad3308d086f71850fe",
               "github.com/google/guava/releases/tag/v33.7.2",
               "github.com/google/guava/security/advisories/ghsa-xxph-c9ww-hj94",
-              "https://access.redhat.com/errata/RHSA-2026:110596",
               "https://access.redhat.com/errata/RHSA-2026:98498",
+              "https://access.redhat.com/errata/RHSA-2026:98602",
               "https://access.redhat.com/security/cve/CVE-2026-102554",
               "https://advisory.echohq.com/cve/CVE-2026-102554",
               "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1150495",
@@ -14521,7 +14521,7 @@
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102554",
               "https://errata.almalinux.org/9/ALSA-2026-98498.html",
-              "https://errata.rockylinux.org/RLSA-2026:110596",
+              "https://errata.rockylinux.org/RLSA-2026:98602",
               "https://github.com/advisories/GHSA-xxph-c9ww-hj94",
               "https://github.com/google/guava",
               "https://github.com/google/guava/commit/b931fe9d6d5cf00bc55714ad3308d086f71850fe",
@@ -14937,6 +14937,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -15028,8 +15029,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -15111,6 +15111,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -15202,8 +15203,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -15285,6 +15285,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -15376,8 +15377,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -15460,6 +15460,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -15551,8 +15552,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -15676,28 +15676,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-124709",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -15705,6 +15683,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -15796,8 +15775,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -15928,6 +15906,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -16017,8 +15996,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -16149,6 +16127,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -16226,8 +16205,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -16351,28 +16329,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-107494",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -16380,6 +16336,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -16471,8 +16428,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -16603,6 +16559,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -16692,8 +16649,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -16824,6 +16780,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -16901,8 +16858,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -17561,28 +17517,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-95692",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -17590,6 +17524,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -17681,8 +17616,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -17813,6 +17747,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -17902,8 +17837,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -18034,6 +17968,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -18111,8 +18046,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -18236,28 +18170,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-121481",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -18265,6 +18177,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -18356,8 +18269,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -18488,6 +18400,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -18577,8 +18490,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -18709,6 +18621,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -18786,8 +18699,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -18911,28 +18823,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-107496",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -18940,6 +18830,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -19031,8 +18922,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -19163,6 +19053,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -19252,8 +19143,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -19384,6 +19274,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -19461,8 +19352,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -19975,6 +19865,7 @@
           "name": "glibc-2.44",
           "version": "2.44-r23",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -20117,8 +20008,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-2.44-r23.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -20242,28 +20132,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-88823",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -20271,6 +20139,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -20362,8 +20231,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -20494,6 +20362,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -20583,8 +20452,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -20715,6 +20583,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -20792,8 +20661,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -20929,28 +20797,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-121482",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -20958,6 +20804,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -21049,8 +20896,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -21193,6 +21039,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -21282,8 +21129,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -21426,6 +21272,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -21503,8 +21350,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -21640,28 +21486,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-84786",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -21669,6 +21493,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -21760,8 +21585,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -21904,6 +21728,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -21993,8 +21818,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -22137,6 +21961,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -22214,8 +22039,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -22337,28 +22161,6 @@
             "fix": {
               "suggestedVersion": "2.44-r30"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "glibc-2.44",
-                "version": "2.44-r23"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-124024",
-              "versionConstraint": "< 2.44-r30 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "2.44-r30"
-            }
           }
         ],
         "artifact": {
@@ -22366,6 +22168,7 @@
           "name": "glibc-2.44",
           "version": "2.44-r23",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -22508,8 +22311,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-2.44-r23.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -22638,6 +22440,7 @@
           "name": "glibc-2.44-locale-posix",
           "version": "2.44-r23",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -22773,8 +22576,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-locale-posix-2.44-r23.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -22903,6 +22705,7 @@
           "name": "ld-linux-2.44",
           "version": "2.44-r23",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -22984,8 +22787,7 @@
               {
                 "path": "/var/lib/db/sbom/ld-linux-2.44-2.44-r23.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -23114,6 +22916,7 @@
           "name": "libcrypt1-2.44",
           "version": "2.44-r23",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -23163,8 +22966,7 @@
               {
                 "path": "/var/lib/db/sbom/libcrypt1-2.44-2.44-r23.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -23247,6 +23049,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -23338,8 +23141,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -23463,28 +23265,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-95691",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -23492,6 +23272,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -23583,8 +23364,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -23715,6 +23495,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -23804,8 +23585,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -23936,6 +23716,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -24013,8 +23794,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -24369,6 +24149,7 @@
           "name": "libexpat1",
           "version": "2.10.0-r1",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -24425,8 +24206,7 @@
               {
                 "path": "/var/lib/db/sbom/libexpat1-2.10.0-r1.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -24513,6 +24293,7 @@
           "name": "glibc-2.44",
           "version": "2.44-r23",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -24655,8 +24436,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-2.44-r23.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -24780,28 +24560,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-88822",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -24809,6 +24567,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -24900,8 +24659,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -25032,6 +24790,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -25121,8 +24880,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -25253,6 +25011,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -25330,8 +25089,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -25412,6 +25170,7 @@
           "name": "glibc-2.44",
           "version": "2.44-r23",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -25554,8 +25313,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-2.44-r23.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -25679,28 +25437,6 @@
             "fix": {
               "suggestedVersion": "2.44-r26"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "glibc-2.44",
-                "version": "2.44-r23"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-126765",
-              "versionConstraint": "< 2.44-r26 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "2.44-r26"
-            }
           }
         ],
         "artifact": {
@@ -25708,6 +25444,7 @@
           "name": "glibc-2.44",
           "version": "2.44-r23",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -25850,8 +25587,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-2.44-r23.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -25982,6 +25718,7 @@
           "name": "glibc-2.44-locale-posix",
           "version": "2.44-r23",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -26117,8 +25854,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-locale-posix-2.44-r23.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -26249,6 +25985,7 @@
           "name": "ld-linux-2.44",
           "version": "2.44-r23",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -26330,8 +26067,7 @@
               {
                 "path": "/var/lib/db/sbom/ld-linux-2.44-2.44-r23.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -26462,6 +26198,7 @@
           "name": "libcrypt1-2.44",
           "version": "2.44-r23",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -26511,8 +26248,7 @@
               {
                 "path": "/var/lib/db/sbom/libcrypt1-2.44-2.44-r23.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -26646,28 +26382,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-95690",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -26675,6 +26389,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -26766,8 +26481,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -26908,6 +26622,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -26997,8 +26712,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -27139,6 +26853,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -27216,8 +26931,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -27341,28 +27055,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-35190",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -27370,6 +27062,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -27461,8 +27154,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -27593,6 +27285,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -27682,8 +27375,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -27814,6 +27506,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -27891,8 +27584,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -27973,6 +27665,7 @@
           "name": "glibc-2.44",
           "version": "2.44-r23",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -28115,8 +27808,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-2.44-r23.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -28240,28 +27932,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "CVE-2026-107493",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -28269,6 +27939,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -28360,8 +28031,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -28492,6 +28162,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -28581,8 +28252,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -28713,6 +28383,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -28790,8 +28461,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -28885,6 +28555,7 @@
           "name": "alsa-lib",
           "version": "1.2.16.1-r6",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -29208,8 +28879,7 @@
               {
                 "path": "/var/lib/db/sbom/alsa-lib-1.2.16.1-r6.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -29349,6 +29019,7 @@
           "name": "libexpat1",
           "version": "2.10.0-r1",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -29405,8 +29076,7 @@
               {
                 "path": "/var/lib/db/sbom/libexpat1-2.10.0-r1.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -29501,6 +29171,7 @@
           "name": "alsa-lib",
           "version": "1.2.16.1-r6",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -29824,8 +29495,7 @@
               {
                 "path": "/var/lib/db/sbom/alsa-lib-1.2.16.1-r6.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -29918,6 +29588,7 @@
           "name": "alsa-lib",
           "version": "1.2.16.1-r6",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -30241,8 +29912,7 @@
               {
                 "path": "/var/lib/db/sbom/alsa-lib-1.2.16.1-r6.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -30302,28 +29972,6 @@
             "fix": {
               "suggestedVersion": "2.44-r30"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "glibc-2.44",
-                "version": "2.44-r23"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "GHSA-357v-hpjh-7cmw",
-              "versionConstraint": "< 2.44-r30 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "2.44-r30"
-            }
           }
         ],
         "artifact": {
@@ -30331,6 +29979,7 @@
           "name": "glibc-2.44",
           "version": "2.44-r23",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -30473,8 +30122,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-2.44-r23.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -30534,28 +30182,6 @@
             "fix": {
               "suggestedVersion": "2.44-r26"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "glibc-2.44",
-                "version": "2.44-r23"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "GHSA-4rvq-wr96-324w",
-              "versionConstraint": "< 2.44-r26 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "2.44-r26"
-            }
           }
         ],
         "artifact": {
@@ -30563,6 +30189,7 @@
           "name": "glibc-2.44",
           "version": "2.44-r23",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -30705,8 +30332,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-2.44-r23.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -30773,6 +30399,7 @@
           "name": "glibc-2.44-locale-posix",
           "version": "2.44-r23",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -30908,8 +30535,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-locale-posix-2.44-r23.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -30976,6 +30602,7 @@
           "name": "glibc-2.44-locale-posix",
           "version": "2.44-r23",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -31111,8 +30738,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-locale-posix-2.44-r23.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -31179,6 +30805,7 @@
           "name": "ld-linux-2.44",
           "version": "2.44-r23",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -31260,8 +30887,7 @@
               {
                 "path": "/var/lib/db/sbom/ld-linux-2.44-2.44-r23.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -31328,6 +30954,7 @@
           "name": "ld-linux-2.44",
           "version": "2.44-r23",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -31409,8 +31036,7 @@
               {
                 "path": "/var/lib/db/sbom/ld-linux-2.44-2.44-r23.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -31477,6 +31103,7 @@
           "name": "libcrypt1-2.44",
           "version": "2.44-r23",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -31526,8 +31153,7 @@
               {
                 "path": "/var/lib/db/sbom/libcrypt1-2.44-2.44-r23.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -31594,6 +31220,7 @@
           "name": "libcrypt1-2.44",
           "version": "2.44-r23",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -31643,8 +31270,7 @@
               {
                 "path": "/var/lib/db/sbom/libcrypt1-2.44-2.44-r23.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -31711,6 +31337,7 @@
           "name": "libexpat1",
           "version": "2.10.0-r1",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -31767,8 +31394,7 @@
               {
                 "path": "/var/lib/db/sbom/libexpat1-2.10.0-r1.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -31835,6 +31461,7 @@
           "name": "libexpat1",
           "version": "2.10.0-r1",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -31891,8 +31518,7 @@
               {
                 "path": "/var/lib/db/sbom/libexpat1-2.10.0-r1.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -31952,28 +31578,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "GHSA-529p-7xq5-2rq6",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -31981,6 +31585,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -32072,8 +31677,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -32133,28 +31737,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "GHSA-83xj-7xh4-4p7x",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -32162,6 +31744,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -32253,8 +31836,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -32314,28 +31896,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "GHSA-9x26-7724-x23j",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -32343,6 +31903,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -32434,8 +31995,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -32495,28 +32055,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "GHSA-frqh-hqg8-j36v",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -32524,6 +32062,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -32615,8 +32154,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -32676,28 +32214,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "GHSA-fwhc-6r4g-7gqw",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -32705,6 +32221,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -32796,8 +32313,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -32857,28 +32373,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "GHSA-g3cx-p9rc-jf32",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -32886,6 +32380,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -32977,8 +32472,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -33038,28 +32532,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "GHSA-jvvm-vvmf-jf3r",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -33067,6 +32539,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -33158,8 +32631,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -33219,28 +32691,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "GHSA-m2vh-6qf5-47p9",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -33248,6 +32698,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -33339,8 +32790,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -33400,28 +32850,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "GHSA-mwpv-32cf-mj9v",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -33429,6 +32857,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -33520,8 +32949,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -33581,28 +33009,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "GHSA-q8c3-jq6j-fc5f",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -33610,6 +33016,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -33701,8 +33108,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -33762,28 +33168,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "GHSA-r3mj-hq6x-h82q",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -33791,6 +33175,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -33882,8 +33267,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -33943,28 +33327,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "GHSA-v2xh-2vwr-xq7g",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -33972,6 +33334,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -34063,8 +33426,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -34124,28 +33486,6 @@
             "fix": {
               "suggestedVersion": "4.0.4-r0"
             }
-          },
-          {
-            "type": "exact-indirect-match",
-            "matcher": "apk-matcher",
-            "searchedBy": {
-              "distro": {
-                "type": "wolfi",
-                "version": "20230201"
-              },
-              "package": {
-                "name": "openssl-4.0",
-                "version": "4.0.3-r8"
-              },
-              "namespace": "wolfi:distro:wolfi:rolling"
-            },
-            "found": {
-              "vulnerabilityID": "GHSA-vv67-6crp-mvmp",
-              "versionConstraint": "< 4.0.4-r0 (apk)"
-            },
-            "fix": {
-              "suggestedVersion": "4.0.4-r0"
-            }
           }
         ],
         "artifact": {
@@ -34153,6 +33493,7 @@
           "name": "openssl-4.0",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -34244,8 +33585,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -34312,6 +33652,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -34401,8 +33742,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -34469,6 +33809,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -34558,8 +33899,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -34626,6 +33966,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -34715,8 +34056,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -34783,6 +34123,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -34872,8 +34213,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -34940,6 +34280,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -35029,8 +34370,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -35097,6 +34437,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -35186,8 +34527,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -35254,6 +34594,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -35343,8 +34684,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -35411,6 +34751,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -35500,8 +34841,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -35568,6 +34908,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -35657,8 +34998,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -35725,6 +35065,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -35814,8 +35155,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -35882,6 +35222,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -35971,8 +35312,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -36039,6 +35379,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -36128,8 +35469,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -36196,6 +35536,7 @@
           "name": "openssl-4.0-libcrypto",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -36285,8 +35626,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libcrypto-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -36353,6 +35693,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -36430,8 +35771,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -36498,6 +35838,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -36575,8 +35916,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -36643,6 +35983,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -36720,8 +36061,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -36788,6 +36128,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -36865,8 +36206,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -36933,6 +36273,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -37010,8 +36351,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -37078,6 +36418,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -37155,8 +36496,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -37223,6 +36563,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -37300,8 +36641,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -37368,6 +36708,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -37445,8 +36786,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -37513,6 +36853,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -37590,8 +36931,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -37658,6 +36998,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -37735,8 +37076,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -37803,6 +37143,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -37880,8 +37221,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -37948,6 +37288,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -38025,8 +37366,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -38093,6 +37433,7 @@
           "name": "openssl-4.0-libssl",
           "version": "4.0.3-r8",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -38170,8 +37511,7 @@
               {
                 "path": "/var/lib/db/sbom/openssl-4.0-libssl-4.0.3-r8.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       }
@@ -38238,12 +37578,12 @@
     },
     "descriptor": {
       "name": "grype",
-      "version": "0.122.1",
+      "version": "0.124.0",
       "configuration": {
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.S3orT7XxLy/grype.json",
+        "file": "/tmp/tmp.Y43LJZXQ8M/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -38413,6 +37753,11 @@
             "versions": ""
           }
         },
+        "distro-identifier": {
+          "rapidfort": {
+            "apply": "auto"
+          }
+        },
         "timestamp": true,
         "alerts": {
           "enable-eol-distro-warnings": true
@@ -38560,7 +37905,7 @@
           }
         }
       },
-      "timestamp": "2026-12-17T12:03:28.785807293Z"
+      "timestamp": "2026-12-17T18:03:25.529780978Z"
     }
   }
 }

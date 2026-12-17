@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-17T12:03:44Z",
+  "scanned_at": "2026-12-17T18:03:44Z",
   "image": "docker.io/conduktor/conduktor-schema-registry-proxy:nightly",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a283e2-d9fc-7d43-8517-1d417765b090",
-    "CreatedAt": "2026-12-17T12:03:31.964872741Z",
+    "ReportID": "01a2852c-65f1-7354-b1e1-4fb025da1016",
+    "CreatedAt": "2026-12-17T18:03:29.137219965Z",
     "ArtifactID": "sha256:4a935182d2f995c757c43b7f48c3c413e1a2fa230d3f85baa9b79db9d2af0312",
     "ArtifactName": "docker.io/conduktor/conduktor-schema-registry-proxy:nightly",
     "ArtifactType": "container_image",
@@ -9806,8 +9806,8 @@
               "github.com/google/guava/commit/b931fe9d6d5cf00bc55714ad3308d086f71850fe",
               "github.com/google/guava/releases/tag/v33.7.2",
               "github.com/google/guava/security/advisories/ghsa-xxph-c9ww-hj94",
-              "https://access.redhat.com/errata/RHSA-2026:110596",
               "https://access.redhat.com/errata/RHSA-2026:98498",
+              "https://access.redhat.com/errata/RHSA-2026:98602",
               "https://access.redhat.com/security/cve/CVE-2026-102554",
               "https://advisory.echohq.com/cve/CVE-2026-102554",
               "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1150495",
@@ -9816,7 +9816,7 @@
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102554",
               "https://errata.almalinux.org/9/ALSA-2026-98498.html",
-              "https://errata.rockylinux.org/RLSA-2026:110596",
+              "https://errata.rockylinux.org/RLSA-2026:98602",
               "https://github.com/advisories/GHSA-xxph-c9ww-hj94",
               "https://github.com/google/guava",
               "https://github.com/google/guava/commit/b931fe9d6d5cf00bc55714ad3308d086f71850fe",
@@ -9895,8 +9895,8 @@
               "github.com/google/guava/commit/b931fe9d6d5cf00bc55714ad3308d086f71850fe",
               "github.com/google/guava/releases/tag/v33.7.2",
               "github.com/google/guava/security/advisories/ghsa-xxph-c9ww-hj94",
-              "https://access.redhat.com/errata/RHSA-2026:110596",
               "https://access.redhat.com/errata/RHSA-2026:98498",
+              "https://access.redhat.com/errata/RHSA-2026:98602",
               "https://access.redhat.com/security/cve/CVE-2026-102554",
               "https://advisory.echohq.com/cve/CVE-2026-102554",
               "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1150495",
@@ -9905,7 +9905,7 @@
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102554",
               "https://errata.almalinux.org/9/ALSA-2026-98498.html",
-              "https://errata.rockylinux.org/RLSA-2026:110596",
+              "https://errata.rockylinux.org/RLSA-2026:98602",
               "https://github.com/advisories/GHSA-xxph-c9ww-hj94",
               "https://github.com/google/guava",
               "https://github.com/google/guava/commit/b931fe9d6d5cf00bc55714ad3308d086f71850fe",
@@ -9984,8 +9984,8 @@
               "github.com/google/guava/commit/b931fe9d6d5cf00bc55714ad3308d086f71850fe",
               "github.com/google/guava/releases/tag/v33.7.2",
               "github.com/google/guava/security/advisories/ghsa-xxph-c9ww-hj94",
-              "https://access.redhat.com/errata/RHSA-2026:110596",
               "https://access.redhat.com/errata/RHSA-2026:98498",
+              "https://access.redhat.com/errata/RHSA-2026:98602",
               "https://access.redhat.com/security/cve/CVE-2026-102554",
               "https://advisory.echohq.com/cve/CVE-2026-102554",
               "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1150495",
@@ -9994,7 +9994,7 @@
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102554",
               "https://errata.almalinux.org/9/ALSA-2026-98498.html",
-              "https://errata.rockylinux.org/RLSA-2026:110596",
+              "https://errata.rockylinux.org/RLSA-2026:98602",
               "https://github.com/advisories/GHSA-xxph-c9ww-hj94",
               "https://github.com/google/guava",
               "https://github.com/google/guava/commit/b931fe9d6d5cf00bc55714ad3308d086f71850fe",
@@ -11376,6 +11376,7 @@
           "name": "glibc-2.44",
           "version": "2.44-r35",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -11518,8 +11519,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-2.44-r35.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -11822,6 +11822,7 @@
           "name": "glibc-2.44",
           "version": "2.44-r35",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -11964,8 +11965,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-2.44-r35.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -12046,6 +12046,7 @@
           "name": "glibc-2.44",
           "version": "2.44-r35",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -12188,8 +12189,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-2.44-r35.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -12270,6 +12270,7 @@
           "name": "glibc-2.44",
           "version": "2.44-r35",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -12412,8 +12413,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-2.44-r35.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -12507,6 +12507,7 @@
           "name": "alsa-lib",
           "version": "1.2.16.1-r6",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -12830,8 +12831,7 @@
               {
                 "path": "/var/lib/db/sbom/alsa-lib-1.2.16.1-r6.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -12926,6 +12926,7 @@
           "name": "alsa-lib",
           "version": "1.2.16.1-r6",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -13249,8 +13250,7 @@
               {
                 "path": "/var/lib/db/sbom/alsa-lib-1.2.16.1-r6.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -13343,6 +13343,7 @@
           "name": "alsa-lib",
           "version": "1.2.16.1-r6",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -13666,8 +13667,7 @@
               {
                 "path": "/var/lib/db/sbom/alsa-lib-1.2.16.1-r6.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       }
@@ -13734,12 +13734,12 @@
     },
     "descriptor": {
       "name": "grype",
-      "version": "0.122.1",
+      "version": "0.124.0",
       "configuration": {
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.O40QRN6vCg/grype.json",
+        "file": "/tmp/tmp.u9UTNG5kp5/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -13909,6 +13909,11 @@
             "versions": ""
           }
         },
+        "distro-identifier": {
+          "rapidfort": {
+            "apply": "auto"
+          }
+        },
         "timestamp": true,
         "alerts": {
           "enable-eol-distro-warnings": true
@@ -14056,7 +14061,7 @@
           }
         }
       },
-      "timestamp": "2026-12-17T12:03:44.861171586Z"
+      "timestamp": "2026-12-17T18:03:44.392063696Z"
     }
   }
 }
