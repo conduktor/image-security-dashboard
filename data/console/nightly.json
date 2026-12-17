@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-17T12:08:52Z",
+  "scanned_at": "2026-12-17T18:07:43Z",
   "image": "docker.io/conduktor/conduktor-console:nightly",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a283e7-6cef-762a-84dc-5e9df06de184",
-    "CreatedAt": "2026-12-17T12:08:31.727405737Z",
+    "ReportID": "01a2852f-e99a-77d7-86e4-52cd9921327b",
+    "CreatedAt": "2026-12-17T18:07:19.45051908Z",
     "ArtifactID": "sha256:d1a5225415db44dadbffc3ffa128fec90ef34f7eff166a3768e57276329d8dcc",
     "ArtifactName": "docker.io/conduktor/conduktor-console:nightly",
     "ArtifactType": "container_image",
@@ -13964,6 +13964,7 @@
           "name": "glibc-2.44",
           "version": "2.44-r35",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -14106,8 +14107,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-2.44-r35.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -14358,6 +14358,7 @@
           "name": "glibc-2.44",
           "version": "2.44-r35",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -14500,8 +14501,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-2.44-r35.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -14582,6 +14582,7 @@
           "name": "glibc-2.44",
           "version": "2.44-r35",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -14724,8 +14725,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-2.44-r35.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -14806,6 +14806,7 @@
           "name": "glibc-2.44",
           "version": "2.44-r35",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -14948,8 +14949,7 @@
               {
                 "path": "/var/lib/db/sbom/glibc-2.44-2.44-r35.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -15043,6 +15043,7 @@
           "name": "alsa-lib",
           "version": "1.2.16.1-r6",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -15366,8 +15367,7 @@
               {
                 "path": "/var/lib/db/sbom/alsa-lib-1.2.16.1-r6.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -15462,6 +15462,7 @@
           "name": "alsa-lib",
           "version": "1.2.16.1-r6",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -15785,8 +15786,7 @@
               {
                 "path": "/var/lib/db/sbom/alsa-lib-1.2.16.1-r6.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       },
@@ -15879,6 +15879,7 @@
           "name": "alsa-lib",
           "version": "1.2.16.1-r6",
           "type": "apk",
+          "architecture": "x86_64",
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
@@ -16202,8 +16203,7 @@
               {
                 "path": "/var/lib/db/sbom/alsa-lib-1.2.16.1-r6.spdx.json"
               }
-            ],
-            "Arch": "x86_64"
+            ]
           }
         }
       }
@@ -16291,12 +16291,12 @@
     },
     "descriptor": {
       "name": "grype",
-      "version": "0.122.1",
+      "version": "0.124.0",
       "configuration": {
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.88sGD9wPkW/grype.json",
+        "file": "/tmp/tmp.uFukiDfrhy/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -16466,6 +16466,11 @@
             "versions": ""
           }
         },
+        "distro-identifier": {
+          "rapidfort": {
+            "apply": "auto"
+          }
+        },
         "timestamp": true,
         "alerts": {
           "enable-eol-distro-warnings": true
@@ -16613,7 +16618,7 @@
           }
         }
       },
-      "timestamp": "2026-12-17T12:08:52.632475933Z"
+      "timestamp": "2026-12-17T18:07:43.523736737Z"
     }
   }
 }
