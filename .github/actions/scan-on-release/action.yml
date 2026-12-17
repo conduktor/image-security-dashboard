@@ -74,7 +74,7 @@ runs:
               break
             fi
             if [ "${attempt}" -eq "${MAX}" ]; then
-              echo "ERROR: ${IMAGE_REF}:${VERSION} not available after $((MAX * DELAY))s" >&2
+              echo "ERROR: ${IMAGE_REF}:${VERSION} not available after $(( (MAX - 1) * DELAY ))s" >&2
               exit 1
             fi
             echo "  Not yet available (attempt ${attempt}/${MAX}), sleeping ${DELAY}s..."
@@ -101,11 +101,11 @@ runs:
     - name: Publish to badges branch
       shell: bash
       env:
-        VERSION: ${{ inputs.version }}
         IMAGE_KEYS: ${{ steps.images.outputs.keys }}
-        REMOTE_URL: https://x-access-token:${{ inputs.github_token }}@github.com/conduktor/image-security-dashboard.git
+        GH_TOKEN: ${{ inputs.github_token }}
       run: |
         set -euo pipefail
+        REMOTE_URL="https://x-access-token:${GH_TOKEN}@github.com/conduktor/image-security-dashboard.git"
         read -r -a KEYS <<< "${IMAGE_KEYS}"
         for KEY in "${KEYS[@]}"; do
           echo "--- Publishing ${KEY} ---"
