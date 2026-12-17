@@ -1,0 +1,20 @@
+name: test-scan-on-release
+
+on:
+  workflow_dispatch:
+    inputs:
+      product:
+        description: "Product to test (console, gateway, schema-registry-proxy)"
+        required: true
+        default: gateway
+      version:
+        description: "Known-published version to scan"
+        required: true
+        default: "3.6.0"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
