@@ -1,0 +1,113 @@
+name: Scan image on release
+description: >
+  Scan one product's Docker image(s) immediately after a release is recorded
+  in the catalog. Polls Docker Hub for image availability before scanning,
+  then publishes results to the badges branch of image-security-dashboard.
+
+inputs:
+  product:
+    description: "Product key: console, gateway, or schema-registry-proxy"
+    required: true
+  version:
+    description: "Version to scan, e.g. 1.52.3"
+    required: true
+  github_token:
+    description: "Token with contents:write on image-security-dashboard (use CONDUKTORBOT_REPO_WRITE)"
+    required: true
+
+runs:
+  using: composite
+  steps:
+    - name: Checkout image-security-dashboard
+      uses: actions/checkout@v7.0.1
+      with:
+        repository: conduktor/image-security-dashboard
+        token: ${{ inputs.github_token }}
+
+    - name: Install Trivy and Grype
+      shell: bash
+      run: |
+        set -euo pipefail
+        curl -sfL https://raw.githubusercontent.com/aquasecurity/trivy/main/contrib/install.sh | sh -s -- -b /usr/local/bin
+        curl -sSfL https://raw.githubusercontent.com/anchore/grype/main/install.sh | sh -s -- -b /usr/local/bin
+
+    - name: Resolve images for product
+      id: images
+      shell: bash
+      env:
+        PRODUCT: ${{ inputs.product }}
+      run: |
+        set -euo pipefail
+        case "${PRODUCT}" in
+          console)
+            echo "refs=conduktor/conduktor-console conduktor/conduktor-console-cortex" >> "$GITHUB_OUTPUT"
+            echo "keys=console cortex" >> "$GITHUB_OUTPUT"
+            ;;
+          gateway)
+            echo "refs=conduktor/conduktor-gateway" >> "$GITHUB_OUTPUT"
+            echo "keys=gateway" >> "$GITHUB_OUTPUT"
+            ;;
+          schema-registry-proxy)
+            echo "refs=conduktor/conduktor-schema-registry-proxy" >> "$GITHUB_OUTPUT"
+            echo "keys=schema-registry-proxy" >> "$GITHUB_OUTPUT"
+            ;;
+          *)
+            echo "ERROR: Unknown product '${PRODUCT}'. Must be console, gateway, or schema-registry-proxy." >&2
+            exit 1
+            ;;
+        esac
+
+    - name: Wait for images to be available on Docker Hub
+      shell: bash
+      env:
+        VERSION: ${{ inputs.version }}
+        IMAGE_REFS: ${{ steps.images.outputs.refs }}
+      run: |
+        set -euo pipefail
+        MAX=8
+        DELAY=15
+        for IMAGE_REF in ${IMAGE_REFS}; do
+          echo "Waiting for ${IMAGE_REF}:${VERSION} on Docker Hub..."
+          for attempt in $(seq 1 "${MAX}"); do
+            if docker manifest inspect "${IMAGE_REF}:${VERSION}" > /dev/null 2>&1; then
+              echo "  ${IMAGE_REF}:${VERSION} is available (attempt ${attempt})"
+              break
+            fi
+            if [ "${attempt}" -eq "${MAX}" ]; then
+              echo "ERROR: ${IMAGE_REF}:${VERSION} not available after $(( (MAX - 1) * DELAY ))s" >&2
+              exit 1
+            fi
+            echo "  Not yet available (attempt ${attempt}/${MAX}), sleeping ${DELAY}s..."
+            sleep "${DELAY}"
+          done
+        done
+
+    - name: Scan images
+      shell: bash
+      env:
+        VERSION: ${{ inputs.version }}
+        IMAGE_REFS: ${{ steps.images.outputs.refs }}
+        IMAGE_KEYS: ${{ steps.images.outputs.keys }}
+      run: |
+        set -euo pipefail
+        read -r -a REFS <<< "${IMAGE_REFS}"
+        read -r -a KEYS <<< "${IMAGE_KEYS}"
+        for i in "${!REFS[@]}"; do
+          mkdir -p "data/${KEYS[$i]}"
+          echo "--- Scanning ${REFS[$i]}:${VERSION} ---"
+          bash .github/scripts/scan.sh "${REFS[$i]}:${VERSION}" "${KEYS[$i]}" data
+        done
+
+    - name: Publish to badges branch
+      shell: bash
+      env:
+        IMAGE_KEYS: ${{ steps.images.outputs.keys }}
+        GH_TOKEN: ${{ inputs.github_token }}
+      run: |
+        set -euo pipefail
+        REMOTE_URL="https://x-access-token:${GH_TOKEN}@github.com/conduktor/image-security-dashboard.git"
+        read -r -a KEYS <<< "${IMAGE_KEYS}"
+        for KEY in "${KEYS[@]}"; do
+          echo "--- Publishing ${KEY} ---"
+          bash .github/scripts/publish.sh "data/${KEY}" "${KEY}" "${REMOTE_URL}"
+        done
