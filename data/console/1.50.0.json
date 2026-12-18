@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-17T18:07:12Z",
+  "scanned_at": "2026-12-18T03:07:52Z",
   "image": "docker.io/conduktor/conduktor-console:1.50.0",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a2852e-7805-7a47-b007-89ecc8768c35",
-    "CreatedAt": "2026-12-17T18:05:44.837675005Z",
+    "ReportID": "01a2871d-b52f-7c48-af79-9d7b0b582c1e",
+    "CreatedAt": "2026-12-18T03:06:40.815807855Z",
     "ArtifactID": "sha256:28797dc736918b64e2de702e16bbb490c64be2a48113e7a83a555bd780dfeb2a",
     "ArtifactName": "docker.io/conduktor/conduktor-console:1.50.0",
     "ArtifactType": "container_image",
@@ -11764,6 +11764,62 @@
             "AnalyzedBy": "jar"
           },
           {
+            "Name": "org.http4s:blaze-core_3",
+            "Identifier": {
+              "PURL": "pkg:maven/org.http4s/blaze-core_3@0.23.19",
+              "UID": "41a4e1b65b3ce6c9"
+            },
+            "Version": "0.23.19",
+            "Layer": {
+              "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
+              "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
+            },
+            "FilePath": "opt/console/lib/org.http4s.blaze-core_3-0.23.19.jar",
+            "AnalyzedBy": "jar"
+          },
+          {
+            "Name": "org.http4s:blaze-http_3",
+            "Identifier": {
+              "PURL": "pkg:maven/org.http4s/blaze-http_3@0.23.19",
+              "UID": "c82e3614e7f764c2"
+            },
+            "Version": "0.23.19",
+            "Layer": {
+              "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
+              "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
+            },
+            "FilePath": "opt/console/lib/org.http4s.blaze-http_3-0.23.19.jar",
+            "AnalyzedBy": "jar"
+          },
+          {
+            "Name": "org.http4s:http4s-blaze-core_3",
+            "Identifier": {
+              "PURL": "pkg:maven/org.http4s/http4s-blaze-core_3@0.23.19",
+              "UID": "ce0b07ea47307f99"
+            },
+            "Version": "0.23.19",
+            "Layer": {
+              "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
+              "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
+            },
+            "FilePath": "opt/console/lib/org.http4s.http4s-blaze-core_3-0.23.19.jar",
+            "AnalyzedBy": "jar"
+          },
+          {
+            "Name": "org.http4s:http4s-blaze-server_3",
+            "Identifier": {
+              "PURL": "pkg:maven/org.http4s/http4s-blaze-server_3@0.23.19",
+              "UID": "8bf7c43b593582bd"
+            },
+            "Version": "0.23.19",
+            "Layer": {
+              "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
+              "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
+            },
+            "FilePath": "opt/console/lib/org.http4s.http4s-blaze-server_3-0.23.19.jar",
+            "AnalyzedBy": "jar"
+          },
+          {
             "Name": "org.http4s:http4s-circe_3",
             "Identifier": {
               "PURL": "pkg:maven/org.http4s/http4s-circe_3@0.23.39",
@@ -13028,12 +13084,9 @@
             "Name": "software.amazon.awssdk:annotations",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/annotations@2.61.0",
-              "UID": "a690ad43c7b13b75"
+              "UID": "c6d66712ec526866"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13045,12 +13098,9 @@
             "Name": "software.amazon.awssdk:apache5-client",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/apache5-client@2.61.0",
-              "UID": "f6b4eec5a00af9f2"
+              "UID": "faec9e9ca5d252a5"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13076,12 +13126,9 @@
             "Name": "software.amazon.awssdk:auth",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/auth@2.61.0",
-              "UID": "7eefbff0d6b63698"
+              "UID": "59a76ee4a0da679a"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13093,12 +13140,9 @@
             "Name": "software.amazon.awssdk:aws-core",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/aws-core@2.61.0",
-              "UID": "68b405ef97cf3b73"
+              "UID": "23cdd44b12810645"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13110,12 +13154,9 @@
             "Name": "software.amazon.awssdk:aws-json-protocol",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/aws-json-protocol@2.61.0",
-              "UID": "73005d8c25381f75"
+              "UID": "c3a2a29fa149cab5"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13127,12 +13168,9 @@
             "Name": "software.amazon.awssdk:aws-query-protocol",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/aws-query-protocol@2.61.0",
-              "UID": "3c88a51c51ca65b0"
+              "UID": "da60e81be1b59530"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13144,12 +13182,9 @@
             "Name": "software.amazon.awssdk:checksums",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/checksums@2.61.0",
-              "UID": "ca90d936226378cb"
+              "UID": "2aa157c784216915"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13161,12 +13196,9 @@
             "Name": "software.amazon.awssdk:checksums-spi",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/checksums-spi@2.61.0",
-              "UID": "5a81776e6ac49e8d"
+              "UID": "acd18699e1af4e71"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13178,12 +13210,9 @@
             "Name": "software.amazon.awssdk:endpoints-spi",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/endpoints-spi@2.61.0",
-              "UID": "34119ad678e22244"
+              "UID": "b2fa1e07a5b4b"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13195,12 +13224,9 @@
             "Name": "software.amazon.awssdk:eventstream",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/eventstream@2.61.0",
-              "UID": "5e177fbe33c7785a"
+              "UID": "44e592af5076cd71"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13212,12 +13238,9 @@
             "Name": "software.amazon.awssdk:glue",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/glue@2.61.0",
-              "UID": "1fb1a960f7eda215"
+              "UID": "3a8d15b11836d97a"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13229,12 +13252,9 @@
             "Name": "software.amazon.awssdk:http-auth",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/http-auth@2.61.0",
-              "UID": "9f31fa65763781ca"
+              "UID": "9105b7cd743540ce"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13246,12 +13266,9 @@
             "Name": "software.amazon.awssdk:http-auth-aws",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/http-auth-aws@2.61.0",
-              "UID": "418fa59ef3d6d099"
+              "UID": "d1d30e2ce3b21b0d"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13263,12 +13280,9 @@
             "Name": "software.amazon.awssdk:http-auth-aws-eventstream",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/http-auth-aws-eventstream@2.61.0",
-              "UID": "a9a3a4610927478e"
+              "UID": "99ee9412461c5a1f"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13280,12 +13294,9 @@
             "Name": "software.amazon.awssdk:http-auth-spi",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/http-auth-spi@2.61.0",
-              "UID": "e03c7252275c28ff"
+              "UID": "b6c2db1235cb4e5f"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13297,12 +13308,9 @@
             "Name": "software.amazon.awssdk:http-client-spi",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/http-client-spi@2.61.0",
-              "UID": "449230f3f9c25314"
+              "UID": "feccd67af7d77ebb"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13314,12 +13322,9 @@
             "Name": "software.amazon.awssdk:identity-spi",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/identity-spi@2.61.0",
-              "UID": "ff26367f1aee12fe"
+              "UID": "9c8c260167a4ce97"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13331,12 +13336,9 @@
             "Name": "software.amazon.awssdk:json-utils",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/json-utils@2.61.0",
-              "UID": "68329b0fca237a05"
+              "UID": "2c530b4040ee341"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13348,12 +13350,9 @@
             "Name": "software.amazon.awssdk:licensemanager",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/licensemanager@2.61.0",
-              "UID": "86d3a8e0e3a7b268"
+              "UID": "33504e945603c7e6"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13365,12 +13364,9 @@
             "Name": "software.amazon.awssdk:metrics-spi",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/metrics-spi@2.61.0",
-              "UID": "8d4279a16e2509e4"
+              "UID": "dee6fd5a62c1ff95"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13382,12 +13378,9 @@
             "Name": "software.amazon.awssdk:netty-nio-client",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/netty-nio-client@2.61.0",
-              "UID": "71d197b13ba1a5b1"
+              "UID": "cd4f8cf103efd6ca"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13399,12 +13392,9 @@
             "Name": "software.amazon.awssdk:profiles",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/profiles@2.61.0",
-              "UID": "95180626543bbc6c"
+              "UID": "365906486196485f"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13416,12 +13406,9 @@
             "Name": "software.amazon.awssdk:protocol-core",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/protocol-core@2.61.0",
-              "UID": "f590b3c35058aa69"
+              "UID": "576729b43b0c13fb"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13433,12 +13420,9 @@
             "Name": "software.amazon.awssdk:regions",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/regions@2.61.0",
-              "UID": "e2a8c18049c660f"
+              "UID": "e4472be5b2799e13"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13450,12 +13434,9 @@
             "Name": "software.amazon.awssdk:retries",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/retries@2.61.0",
-              "UID": "57a7547e088610ca"
+              "UID": "5137f4b6191d498f"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13467,12 +13448,9 @@
             "Name": "software.amazon.awssdk:retries-spi",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/retries-spi@2.61.0",
-              "UID": "841093799b706b79"
+              "UID": "bc047bae5d2288b9"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13484,12 +13462,9 @@
             "Name": "software.amazon.awssdk:sdk-core",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/sdk-core@2.61.0",
-              "UID": "8b7296494478eefc"
+              "UID": "59d6a5d854f6ea76"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13529,12 +13504,9 @@
             "Name": "software.amazon.awssdk:sts",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/sts@2.61.0",
-              "UID": "1f7acca6a0229920"
+              "UID": "1e91feee93136636"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13543,15 +13515,26 @@
             "AnalyzedBy": "jar"
           },
           {
+            "Name": "software.amazon.awssdk:third-party-jackson-core",
+            "Identifier": {
+              "PURL": "pkg:maven/software.amazon.awssdk/third-party-jackson-core@2.61.0",
+              "UID": "8e7ac1dda84133a2"
+            },
+            "Version": "2.61.0",
+            "Layer": {
+              "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
+              "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
+            },
+            "FilePath": "opt/console/lib/software.amazon.awssdk.third-party-jackson-core-2.61.0.jar",
+            "AnalyzedBy": "jar"
+          },
+          {
             "Name": "software.amazon.awssdk:url-connection-client",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/url-connection-client@2.61.0",
-              "UID": "ae923d6d44a092c3"
+              "UID": "9604c0d1a66dcb24"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13563,12 +13546,9 @@
             "Name": "software.amazon.awssdk:utils",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/utils@2.61.0",
-              "UID": "b69bdc533531fc9e"
+              "UID": "45abbca8d862637a"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -13580,12 +13560,9 @@
             "Name": "software.amazon.awssdk:utils-lite",
             "Identifier": {
               "PURL": "pkg:maven/software.amazon.awssdk/utils-lite@2.61.0",
-              "UID": "b21192424fb85fa4"
+              "UID": "1f1a09f89341ef9c"
             },
             "Version": "2.61.0",
-            "Licenses": [
-              "Apache-2.0"
-            ],
             "Layer": {
               "Digest": "sha256:2b3d090370bda4c715ba46ab88a0f8b19189ffe08121b5cb74a5ef3527f80b67",
               "DiffID": "sha256:eb6cf12741ff5e22ab13011fb4581a513c0f30ba6ee5c87984d80f2bd181f4f8"
@@ -16168,7 +16145,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.UtCncSt9S8/grype.json",
+        "file": "/tmp/tmp.xRqnp7zbnN/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -16490,7 +16467,7 @@
           }
         }
       },
-      "timestamp": "2026-12-17T18:07:12.466423389Z"
+      "timestamp": "2026-12-18T03:07:52.568414457Z"
     }
   }
 }
