@@ -1,26 +1,26 @@
 {
-  "scanned_at": "2026-12-17T18:03:44Z",
+  "scanned_at": "2026-12-18T03:04:05Z",
   "image": "docker.io/conduktor/conduktor-schema-registry-proxy:nightly",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a2852c-65f1-7354-b1e1-4fb025da1016",
-    "CreatedAt": "2026-12-17T18:03:29.137219965Z",
-    "ArtifactID": "sha256:4a935182d2f995c757c43b7f48c3c413e1a2fa230d3f85baa9b79db9d2af0312",
+    "ReportID": "01a2871b-1945-7057-b892-b11dc16f8031",
+    "CreatedAt": "2026-12-18T03:03:49.829023455Z",
+    "ArtifactID": "sha256:93a137ca27ffea1c7a9c8008e3ac8528bb6861710dba4a3153216b7e23bf6bc5",
     "ArtifactName": "docker.io/conduktor/conduktor-schema-registry-proxy:nightly",
     "ArtifactType": "container_image",
     "Metadata": {
-      "Size": 424826368,
+      "Size": 424842240,
       "OS": {
         "Family": "wolfi",
         "Name": "20230201"
       },
-      "ImageID": "sha256:2f8ed2baa1dbd4a708b0f94a998f620bc705894d75915a462649177c1fec48d7",
+      "ImageID": "sha256:6e4ac581990bf9642e8d4c39cd555431870d3b576ac134d93ac82b397c3e4961",
       "DiffIDs": [
-        "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34",
-        "sha256:ae15f6266118620bda2b414307b5e6d034fd5769b355f81be9d12e3a5b3f3643",
+        "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55",
+        "sha256:3bbde343d30ef1403609641641982abbdb14e283c3eebef8b76c41472046deb2",
         "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
         "sha256:6e361e765fa2c84d8e52e402dd89a82f459bc4b50c4525139741a6498e999f87"
       ],
@@ -28,55 +28,55 @@
         "conduktor/conduktor-schema-registry-proxy:nightly"
       ],
       "RepoDigests": [
-        "conduktor/conduktor-schema-registry-proxy@sha256:7b3576bbe83f1214b011aa6241621d0e30e8f709a0eae465fd18074280c290c6"
+        "conduktor/conduktor-schema-registry-proxy@sha256:2a3f86e112f4ee84e90eb118db9690a3faa0f0eefa3668b57085a422cc4b47ef"
       ],
       "Reference": "conduktor/conduktor-schema-registry-proxy:nightly",
       "ImageConfig": {
         "architecture": "amd64",
         "author": "github.com/chainguard-dev/apko",
-        "created": "2026-12-16T13:24:53.093303993Z",
+        "created": "2026-12-17T10:56:13.028614291Z",
         "history": [
           {
             "author": "apko",
-            "created": "2026-12-15T15:53:28Z",
+            "created": "2026-12-16T13:46:44Z",
             "created_by": "apko",
             "comment": "Conduktor JRE-25 base image (Wolfi/apko) by Conduktor"
           },
           {
-            "created": "2026-12-16T13:24:05.694682598Z",
+            "created": "2026-12-17T10:56:10.666133463Z",
             "created_by": "RUN /bin/sh -c mkdir -p /etc/srp && chown conduktor:conduktor /etc/srp # buildkit",
             "comment": "buildkit.dockerfile.v0"
           },
           {
-            "created": "2026-12-16T13:24:05.80884674Z",
+            "created": "2026-12-17T10:56:11.507343769Z",
             "created_by": "WORKDIR /home/conduktor",
             "comment": "buildkit.dockerfile.v0"
           },
           {
-            "created": "2026-12-16T13:24:53.093303993Z",
+            "created": "2026-12-17T10:56:13.028614291Z",
             "created_by": "COPY --chown=conduktor:conduktor /app/build/install/schema-registry-proxy/ ./ # buildkit",
             "comment": "buildkit.dockerfile.v0"
           },
           {
-            "created": "2026-12-16T13:24:53.093303993Z",
+            "created": "2026-12-17T10:56:13.028614291Z",
             "created_by": "USER conduktor",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-16T13:24:53.093303993Z",
+            "created": "2026-12-17T10:56:13.028614291Z",
             "created_by": "EXPOSE 8080/tcp",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-16T13:24:53.093303993Z",
+            "created": "2026-12-17T10:56:13.028614291Z",
             "created_by": "HEALTHCHECK {Test:[CMD-SHELL curl -f http://localhost:${PORT:-8080}/health || curl -f -k https://localhost:${SSL_SECURE_PORT:-7443}/health || exit 1] Interval:30s Timeout:3s StartPeriod:10s StartInterval:0s Retries:3}",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
           },
           {
-            "created": "2026-12-16T13:24:53.093303993Z",
+            "created": "2026-12-17T10:56:13.028614291Z",
             "created_by": "ENTRYPOINT [\"./bin/schema-registry-proxy\"]",
             "comment": "buildkit.dockerfile.v0",
             "empty_layer": true
@@ -86,8 +86,8 @@
         "rootfs": {
           "type": "layers",
           "diff_ids": [
-            "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34",
-            "sha256:ae15f6266118620bda2b414307b5e6d034fd5769b355f81be9d12e3a5b3f3643",
+            "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55",
+            "sha256:3bbde343d30ef1403609641641982abbdb14e283c3eebef8b76c41472046deb2",
             "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
             "sha256:6e361e765fa2c84d8e52e402dd89a82f459bc4b50c4525139741a6498e999f87"
           ]
@@ -115,11 +115,11 @@
           ],
           "Labels": {
             "org.opencontainers.image.authors": "Conduktor <support@conduktor.io>",
-            "org.opencontainers.image.created": "2026-12-17T00:29:39.536Z",
+            "org.opencontainers.image.created": "2026-12-18T00:30:36.226Z",
             "org.opencontainers.image.description": "Schema Registry Proxy for Conduktor Platform",
             "org.opencontainers.image.documentation": "https://docs.conduktor.io/platform",
             "org.opencontainers.image.licenses": "NOASSERTION",
-            "org.opencontainers.image.revision": "79fdcacd91b51fb25ffd6f70fb6836c10f19428e",
+            "org.opencontainers.image.revision": "88ce4534564d86c6f7b9d5e9bb5f156c55b82400",
             "org.opencontainers.image.source": "https://github.com/conduktor/schema-registry-proxy",
             "org.opencontainers.image.title": "Conduktor Schema Registry Proxy",
             "org.opencontainers.image.url": "https://hub.docker.com/r/conduktor/conduktor-schema-registry-proxy",
@@ -135,14 +135,14 @@
       },
       "Layers": [
         {
-          "Size": 285045248,
-          "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-          "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+          "Size": 285061120,
+          "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+          "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
         },
         {
           "Size": 2048,
-          "Digest": "sha256:4e7be7c5e73db320a03d548a24af3166484377522e901b8e471f7d9cdd354881",
-          "DiffID": "sha256:ae15f6266118620bda2b414307b5e6d034fd5769b355f81be9d12e3a5b3f3643"
+          "Digest": "sha256:7993b37618c84272bf5cc54b2ea4db63b14c046763941e2098f6e3c8bd05ec77",
+          "DiffID": "sha256:3bbde343d30ef1403609641641982abbdb14e283c3eebef8b76c41472046deb2"
         },
         {
           "Size": 1024,
@@ -163,6 +163,130 @@
         "Type": "wolfi",
         "Packages": [
           {
+            "ID": "PQC-MLDSA@1-r0",
+            "Name": "PQC-MLDSA",
+            "Identifier": {
+              "PURL": "pkg:apk/wolfi/pqc-mldsa@1-r0?arch=x86_64&distro=20230201",
+              "UID": "2dfef86efac14eb5"
+            },
+            "Version": "1-r0",
+            "Arch": "x86_64",
+            "SrcName": "PQC-MLDSA",
+            "SrcVersion": "1-r0",
+            "Licenses": [
+              "NIST-PD"
+            ],
+            "Maintainer": "wolfi",
+            "Layer": {
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
+            },
+            "Digest": "sha1:ab6e7c5b10112eb46e69ebd84074969d899aaed3",
+            "Digests": [
+              {
+                "Digest": "sha1:ab6e7c5b10112eb46e69ebd84074969d899aaed3",
+                "Source": "apk-installed-db"
+              }
+            ],
+            "InstalledFiles": [
+              "var/lib/db/sbom/PQC-MLDSA-1-r0.spdx.json"
+            ],
+            "AnalyzedBy": "apk"
+          },
+          {
+            "ID": "PQC-MLKEM@1-r0",
+            "Name": "PQC-MLKEM",
+            "Identifier": {
+              "PURL": "pkg:apk/wolfi/pqc-mlkem@1-r0?arch=x86_64&distro=20230201",
+              "UID": "3ac580d8cb234a1c"
+            },
+            "Version": "1-r0",
+            "Arch": "x86_64",
+            "SrcName": "PQC-MLKEM",
+            "SrcVersion": "1-r0",
+            "Licenses": [
+              "NIST-PD"
+            ],
+            "Maintainer": "wolfi",
+            "Layer": {
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
+            },
+            "Digest": "sha1:4aa0ef394a9757c9ca8a1a925997c3a2874e64c3",
+            "Digests": [
+              {
+                "Digest": "sha1:4aa0ef394a9757c9ca8a1a925997c3a2874e64c3",
+                "Source": "apk-installed-db"
+              }
+            ],
+            "InstalledFiles": [
+              "var/lib/db/sbom/PQC-MLKEM-1-r0.spdx.json"
+            ],
+            "AnalyzedBy": "apk"
+          },
+          {
+            "ID": "PQC-RFC-10024@1-r0",
+            "Name": "PQC-RFC-10024",
+            "Identifier": {
+              "PURL": "pkg:apk/wolfi/pqc-rfc-10024@1-r0?arch=x86_64&distro=20230201",
+              "UID": "edbe7bd217ab0e86"
+            },
+            "Version": "1-r0",
+            "Arch": "x86_64",
+            "SrcName": "PQC-RFC-10024",
+            "SrcVersion": "1-r0",
+            "Licenses": [
+              "LicenseRef-scancode-ietf"
+            ],
+            "Maintainer": "wolfi",
+            "Layer": {
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
+            },
+            "Digest": "sha1:5a8b038d328ff6da73c802e4c336a905f6160882",
+            "Digests": [
+              {
+                "Digest": "sha1:5a8b038d328ff6da73c802e4c336a905f6160882",
+                "Source": "apk-installed-db"
+              }
+            ],
+            "InstalledFiles": [
+              "var/lib/db/sbom/PQC-RFC-10024-1-r0.spdx.json"
+            ],
+            "AnalyzedBy": "apk"
+          },
+          {
+            "ID": "PQC-SLHDSA@1-r0",
+            "Name": "PQC-SLHDSA",
+            "Identifier": {
+              "PURL": "pkg:apk/wolfi/pqc-slhdsa@1-r0?arch=x86_64&distro=20230201",
+              "UID": "d1f4f78a222f2b4f"
+            },
+            "Version": "1-r0",
+            "Arch": "x86_64",
+            "SrcName": "PQC-SLHDSA",
+            "SrcVersion": "1-r0",
+            "Licenses": [
+              "NIST-PD"
+            ],
+            "Maintainer": "wolfi",
+            "Layer": {
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
+            },
+            "Digest": "sha1:58c4d6e4439084147564aa7741197fbb7cb2308a",
+            "Digests": [
+              {
+                "Digest": "sha1:58c4d6e4439084147564aa7741197fbb7cb2308a",
+                "Source": "apk-installed-db"
+              }
+            ],
+            "InstalledFiles": [
+              "var/lib/db/sbom/PQC-SLHDSA-1-r0.spdx.json"
+            ],
+            "AnalyzedBy": "apk"
+          },
+          {
             "ID": "alsa-lib@1.2.16.1-r6",
             "Name": "alsa-lib",
             "Identifier": {
@@ -182,8 +306,8 @@
               "ld-linux-2.44@2.44-r35"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:b488fd48731ec356788d791cfc8a6c3f42a64aa4",
             "Digests": [
@@ -302,8 +426,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:5bfe32536be6d7c68bd14a58136d2bcc1b2a48f0",
             "Digests": [
@@ -340,8 +464,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:8e12110af709116037b08daba0089613821e5081",
             "Digests": [
@@ -363,7 +487,7 @@
             "Name": "ca-certificates",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/ca-certificates@20261118-r0?arch=x86_64&distro=20230201",
-              "UID": "735a736bf2b1a23"
+              "UID": "2da648b69ce15b03"
             },
             "Version": "20261118-r0",
             "Arch": "x86_64",
@@ -377,12 +501,12 @@
             "DependsOn": [
               "glibc-2.44@2.44-r35",
               "ld-linux-2.44@2.44-r35",
-              "openssl-4.0-libcrypto@4.0.4-r4",
+              "openssl-4.0-libcrypto@4.0.4-r5",
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:292f0aacc5e545a122339330ff31dd6154103a1e",
             "Digests": [
@@ -533,8 +657,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:3013d13e4f6f59c65c8b61c55a805fe701630a78",
             "Digests": [
@@ -557,7 +681,7 @@
             "Name": "coreutils",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/coreutils@9.12-r8?arch=x86_64&distro=20230201",
-              "UID": "66715532fcfa7981"
+              "UID": "3b3a77a15741ad8a"
             },
             "Version": "9.12-r8",
             "Arch": "x86_64",
@@ -573,12 +697,12 @@
               "libacl1@2.4.0-r6",
               "libattr1@2.6.0-r6",
               "libselinux@3.12.1-r0",
-              "openssl-4.0-libcrypto@4.0.4-r4",
+              "openssl-4.0-libcrypto@4.0.4-r5",
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:b6e394de821aab33daae0b934ef2a23650eba427",
             "Digests": [
@@ -717,8 +841,8 @@
               "zlib@1.4-r1"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:89002f486b6a11555c6a42432251ab5a29e5eb5e",
             "Digests": [
@@ -739,7 +863,7 @@
             "Name": "cyrus-sasl-heimdal-libs",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/cyrus-sasl-heimdal-libs@2.1.28-r59?arch=x86_64&distro=20230201",
-              "UID": "55eb76c28ccb84f9"
+              "UID": "bd531cb16b96299a"
             },
             "Version": "2.1.28-r59",
             "Arch": "x86_64",
@@ -753,12 +877,12 @@
               "gdbm@1.26-r10",
               "glibc-2.44@2.44-r35",
               "heimdal-libs@7.8.0-r56",
-              "openssl-4.0-libcrypto@4.0.4-r4",
+              "openssl-4.0-libcrypto@4.0.4-r5",
               "sqlite-libs@3.55.0-r0"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:ae1f4719d3f2de7256fbe6aad0ec951c7288d3a3",
             "Digests": [
@@ -825,8 +949,8 @@
               "libselinux@3.12.1-r0"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:b7d5ec522245f033152e0475a925aebd0b302097",
             "Digests": [
@@ -858,8 +982,8 @@
             ],
             "Maintainer": "wolfi",
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:ae2b88157e5e60322eea4406c15dfdd704af4cb9",
             "Digests": [
@@ -969,8 +1093,8 @@
               "zlib@1.4-r1"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:86d166093f9cb97f62275496715caa5385bff4cb",
             "Digests": [
@@ -1006,8 +1130,8 @@
               "ld-linux-2.44@2.44-r35"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:b41bbc3607685c4082476bf953e6f6edcbeadffd",
             "Digests": [
@@ -1092,8 +1216,8 @@
               "ld-linux-2.44@2.44-r35"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:1f3dd1430b0c178da863afd7751f9cbee3ef69a2",
             "Digests": [
@@ -1150,8 +1274,8 @@
               "glibc-2.44@2.44-r35"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:da8f10969ee12d0be2431a94fa9b3d41d3219807",
             "Digests": [
@@ -1208,8 +1332,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:06b56a71d8ead36c3e42ab8afd00196ce244e570",
             "Digests": [
@@ -1263,8 +1387,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:004ae0e05928cdf96947efc9a4ad88ebeeb7da5f",
             "Digests": [
@@ -1311,8 +1435,8 @@
               "libpcre2-8-0@10.50-r0"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:6c1c1a184d4ed18853006b44930cc19d7fb68e1a",
             "Digests": [
@@ -1402,8 +1526,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:c239ab4fedcb6536f62f6885012c3d66f21888f0",
             "Digests": [
@@ -1472,8 +1596,8 @@
               "p11-kit-trust@0.26.6-r0"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:8d657e88d26a5ebfc76451a7ab726b82b69e3b0a",
             "Digests": [
@@ -1510,8 +1634,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:d0333ec50c4bd8ee19de20b72f205da10d78fabf",
             "Digests": [
@@ -1543,8 +1667,8 @@
             ],
             "Maintainer": "wolfi",
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:f1ff46c593deb4a257ac339c4f688b760e41cee1",
             "Digests": [
@@ -1564,7 +1688,7 @@
             "Name": "krb5-libs",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/krb5-libs@1.22.4-r0?arch=x86_64&distro=20230201",
-              "UID": "8a7f865c32565d38"
+              "UID": "aad2d0da5c4f8e3"
             },
             "Version": "1.22.4-r0",
             "Arch": "x86_64",
@@ -1580,13 +1704,13 @@
               "krb5-conf@1.0-r11",
               "libcom_err@1.47.4-r6",
               "libverto@0.3.2-r12",
-              "openssl-4.0-libcrypto@4.0.4-r4",
-              "openssl-4.0-libssl@4.0.4-r4",
+              "openssl-4.0-libcrypto@4.0.4-r5",
+              "openssl-4.0-libssl@4.0.4-r5",
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:db4491ab650a216c9beb5f56dfd1152f57d8cdca",
             "Digests": [
@@ -1643,8 +1767,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:1e7ade129c3b6bdfd444ad883213640eae56d8d9",
             "Digests": [
@@ -1682,8 +1806,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:3383180a93925baa297430defd5aa156659e8483",
             "Digests": [
@@ -1719,8 +1843,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:7086774c4b97c59fb3c1595e3d4969428c9f3871",
             "Digests": [
@@ -1755,8 +1879,8 @@
               "glibc-2.44@2.44-r35"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:08e652af1fc5bdf633ecff00e62f047e4f937b86",
             "Digests": [
@@ -1792,8 +1916,8 @@
               "libbrotlicommon1@1.2.1-r4"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:cada71049321066dcf4049eccdb25f1e09634038",
             "Digests": [
@@ -1829,8 +1953,8 @@
               "libbrotlicommon1@1.2.1-r4"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:5af323aa13f1b6ea48ce9b5f1798acc6187faacf",
             "Digests": [
@@ -1865,8 +1989,8 @@
               "glibc-2.44@2.44-r35"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:c3794f34844ed87822705a99ad1d9dfdadb44a15",
             "Digests": [
@@ -1907,8 +2031,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:ff2a1ad23a1ed695e95fda054c64609a2ea1878a",
             "Digests": [
@@ -1945,8 +2069,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:cc9766b9d86d1fc2e0e095c27d862700bc3356c6",
             "Digests": [
@@ -1965,7 +2089,7 @@
             "Name": "libcurl-openssl4",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libcurl-openssl4@8.24.0-r0?arch=x86_64&distro=20230201",
-              "UID": "37d7399bf6ea9964"
+              "UID": "2bb99498bed623fb"
             },
             "Version": "8.24.0-r0",
             "Arch": "x86_64",
@@ -1985,13 +2109,13 @@
               "libpsl@0.23.3-r5",
               "nghttp3@1.19.0-r1",
               "ngtcp2@1.26.0-r1",
-              "openssl-4.0-libcrypto@4.0.4-r4",
-              "openssl-4.0-libssl@4.0.4-r4",
+              "openssl-4.0-libcrypto@4.0.4-r5",
+              "openssl-4.0-libssl@4.0.4-r5",
               "zlib@1.4-r1"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:d54567a7637873e8ecdc4d8cfe73c7d76f8a9682",
             "Digests": [
@@ -2026,8 +2150,8 @@
               "glibc-2.44@2.44-r35"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:611eb4030fecd440af0cd6588db1231a3a8a2b36",
             "Digests": [
@@ -2062,8 +2186,8 @@
               "glibc-2.44@2.44-r35"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:3a52f40dbc6efc130b170aa32bca7ae283c70930",
             "Digests": [
@@ -2101,8 +2225,8 @@
               "libexpat1@2.11.0-r0"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:b986d9027ceac8a1b22178f374de6cfbf6ec28ad",
             "Digests": [
@@ -2138,8 +2262,8 @@
               "ld-linux-2.44@2.44-r35"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:bbe3ccec4b4ead2f0141aac776c079edb80bfeaa",
             "Digests": [
@@ -2176,8 +2300,8 @@
               "libunistring@1.5-r1"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:82397abd63514260d7fa955085f6d6ebe8da1047",
             "Digests": [
@@ -2215,8 +2339,8 @@
               "ld-linux-2.44@2.44-r35"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:12e8d1f32fac28ee19c23b69382ce94d30c57794",
             "Digests": [
@@ -2261,8 +2385,8 @@
               "glibc-2.44@2.44-r35"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:29ba38fd63fa283677bcc0f30ba8caabf172a7db",
             "Digests": [
@@ -2283,7 +2407,7 @@
             "Name": "libldap-2.7",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/libldap-2.7@2.7.2-r2?arch=x86_64&distro=20230201",
-              "UID": "66665979f877caef"
+              "UID": "c01349249255fbc2"
             },
             "Version": "2.7.2-r2",
             "Arch": "x86_64",
@@ -2296,13 +2420,13 @@
             "DependsOn": [
               "cyrus-sasl-heimdal-libs@2.1.28-r59",
               "glibc-2.44@2.44-r35",
-              "openssl-4.0-libcrypto@4.0.4-r4",
-              "openssl-4.0-libssl@4.0.4-r4",
+              "openssl-4.0-libcrypto@4.0.4-r5",
+              "openssl-4.0-libssl@4.0.4-r5",
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:e40ad2e4da8541acb6de03d02dd8ac85d5307f7a",
             "Digests": [
@@ -2340,8 +2464,8 @@
               "glibc-2.44@2.44-r35"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:e025daa08bf5ed11a0c2023976eabbcebbed195a",
             "Digests": [
@@ -2376,8 +2500,8 @@
               "glibc-2.44@2.44-r35"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:6a156bf3a24d5be69d1edda3140d8a6a1efd44fc",
             "Digests": [
@@ -2413,8 +2537,8 @@
               "zlib@1.4-r1"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:55c45bbc5166ee23ede9273f9209bd3390ce7e55",
             "Digests": [
@@ -2451,8 +2575,8 @@
               "libunistring@1.5-r1"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:674f38fcd226cf5da55b670313427c4ddfe71743",
             "Digests": [
@@ -2491,8 +2615,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:940c90873dcb9e44dfd3fd146df202b58461fdb9",
             "Digests": [
@@ -2559,8 +2683,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:8569994f277a6cb3214e4fae8468364a1d3d09aa",
             "Digests": [
@@ -2600,8 +2724,8 @@
               "glibc-2.44@2.44-r35"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:4983e0e33da6313e55a4d43c58e4db26b5d218e8",
             "Digests": [
@@ -2637,8 +2761,8 @@
               "glibc-2.44@2.44-r35"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:2133d7010754e597c2f0a80f7a4d0b8e36256c5d",
             "Digests": [
@@ -2673,8 +2797,8 @@
               "glibc-2.44@2.44-r35"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:28d203d42d9f26a94aae4539726c37517ded3c3b",
             "Digests": [
@@ -2711,8 +2835,8 @@
               "libxcb@1.17.0-r20"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:3372a9f19a11ac955cf95b15e94b14f90facd6d1",
             "Digests": [
@@ -2744,8 +2868,8 @@
             ],
             "Maintainer": "wolfi",
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:a08d998bc074b9cc1fcad1452108daf7a9386b45",
             "Digests": [
@@ -2969,8 +3093,8 @@
               "glibc-2.44@2.44-r35"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:061892e38d56cf1d32720956d31d2f3a53f03a64",
             "Digests": [
@@ -3007,8 +3131,8 @@
               "libxdmcp@1.1.5-r15"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:e720652060d0ac01d5f55baf19c8b5af56a7f1af",
             "Digests": [
@@ -3091,8 +3215,8 @@
             ],
             "Maintainer": "wolfi",
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:fbc2ecc11a9fc780baa9bf0d9ce7f08632923567",
             "Digests": [
@@ -3127,8 +3251,8 @@
               "glibc-2.44@2.44-r35"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:fa9420b26e9403793cfc40fb1e42e3fcfa4c3fc2",
             "Digests": [
@@ -3164,8 +3288,8 @@
               "libx11-6@1.8.14-r5"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:a8d6fc01408912133ac0f34be24cdbb2f2cbeae3",
             "Digests": [
@@ -3203,8 +3327,8 @@
               "libxext6@1.3.7-r6"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:ac210b5408b58758d165691bcf960fcbf8713293",
             "Digests": [
@@ -3240,8 +3364,8 @@
               "libx11-6@1.8.14-r5"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:54b34b10573351e43ac8eb56262475cb4c31603c",
             "Digests": [
@@ -3278,8 +3402,8 @@
               "libxext6@1.3.7-r6"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:6202fb10d0dde2c27a3a4ee302fdf1bef44b3c74",
             "Digests": [
@@ -3314,8 +3438,8 @@
               "glibc-2.44@2.44-r35"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:8412e1bbbcf89b0e56eaa8a2f275e9c0192071fe",
             "Digests": [
@@ -3352,8 +3476,8 @@
               "ncurses-terminfo-base@6.6.20261212-r0"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:5dc30009d8f342c546801dc84ba3b02b0f13f8d3",
             "Digests": [
@@ -3418,8 +3542,8 @@
             ],
             "Maintainer": "wolfi",
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:95be5e08e61090b93ff6b762dbf34ab2bc7755d9",
             "Digests": [
@@ -3764,8 +3888,8 @@
               "glibc-2.44@2.44-r35"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:f826718f2ecd64846d2b09b3034373a72e4c88c3",
             "Digests": [
@@ -3787,7 +3911,7 @@
             "Name": "ngtcp2",
             "Identifier": {
               "PURL": "pkg:apk/wolfi/ngtcp2@1.26.0-r1?arch=x86_64&distro=20230201",
-              "UID": "f4c05bcfc50cb2ee"
+              "UID": "a530dc89638aa1cc"
             },
             "Version": "1.26.0-r1",
             "Arch": "x86_64",
@@ -3799,12 +3923,12 @@
             "Maintainer": "wolfi",
             "DependsOn": [
               "glibc-2.44@2.44-r35",
-              "openssl-4.0-libcrypto@4.0.4-r4",
-              "openssl-4.0-libssl@4.0.4-r4"
+              "openssl-4.0-libcrypto@4.0.4-r5",
+              "openssl-4.0-libssl@4.0.4-r5"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:ac1b1edc0a0c5114c1f5b2b805dc37ec73bd378f",
             "Digests": [
@@ -3855,8 +3979,8 @@
               "zlib@1.4-r1"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:f6b06e68dfd9847718dae9874c25102f902f4611",
             "Digests": [
@@ -3900,8 +4024,8 @@
               "zlib@1.4-r1"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:17ab27d4208d4167d63fe8350cc0460781cc94f1",
             "Digests": [
@@ -4172,16 +4296,16 @@
             "AnalyzedBy": "apk"
           },
           {
-            "ID": "openssl-4.0@4.0.4-r4",
+            "ID": "openssl-4.0@4.0.4-r5",
             "Name": "openssl-4.0",
             "Identifier": {
-              "PURL": "pkg:apk/wolfi/openssl-4.0@4.0.4-r4?arch=x86_64&distro=20230201",
-              "UID": "f47407d79685dc2b"
+              "PURL": "pkg:apk/wolfi/openssl-4.0@4.0.4-r5?arch=x86_64&distro=20230201",
+              "UID": "ed52eceec68a001d"
             },
-            "Version": "4.0.4-r4",
+            "Version": "4.0.4-r5",
             "Arch": "x86_64",
             "SrcName": "openssl-4.0",
-            "SrcVersion": "4.0.4-r4",
+            "SrcVersion": "4.0.4-r5",
             "Licenses": [
               "Apache-2.0"
             ],
@@ -4189,17 +4313,17 @@
             "DependsOn": [
               "glibc-2.44@2.44-r35",
               "ld-linux-2.44@2.44-r35",
-              "openssl-4.0-libcrypto@4.0.4-r4",
-              "openssl-4.0-libssl@4.0.4-r4"
+              "openssl-4.0-libcrypto@4.0.4-r5",
+              "openssl-4.0-libssl@4.0.4-r5"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
-            "Digest": "sha1:03c072b44920fc42df77a20de2f6e9051e6d9e59",
+            "Digest": "sha1:a4c5ac95a41c34de0783b4c1115bddad44110448",
             "Digests": [
               {
-                "Digest": "sha1:03c072b44920fc42df77a20de2f6e9051e6d9e59",
+                "Digest": "sha1:a4c5ac95a41c34de0783b4c1115bddad44110448",
                 "Source": "apk-installed-db"
               }
             ],
@@ -4208,26 +4332,29 @@
               "etc/ssl/misc/tsget",
               "etc/ssl/misc/tsget.pl",
               "usr/bin/openssl",
-              "var/lib/db/sbom/openssl-4.0-4.0.4-r4.spdx.json"
+              "var/lib/db/sbom/openssl-4.0-4.0.4-r5.spdx.json"
             ],
             "AnalyzedBy": "apk"
           },
           {
-            "ID": "openssl-4.0-libcrypto@4.0.4-r4",
+            "ID": "openssl-4.0-libcrypto@4.0.4-r5",
             "Name": "openssl-4.0-libcrypto",
             "Identifier": {
-              "PURL": "pkg:apk/wolfi/openssl-4.0-libcrypto@4.0.4-r4?arch=x86_64&distro=20230201",
-              "UID": "510e95a8a2af1e6e"
+              "PURL": "pkg:apk/wolfi/openssl-4.0-libcrypto@4.0.4-r5?arch=x86_64&distro=20230201",
+              "UID": "b1965d35b6304e4c"
             },
-            "Version": "4.0.4-r4",
+            "Version": "4.0.4-r5",
             "Arch": "x86_64",
             "SrcName": "openssl-4.0",
-            "SrcVersion": "4.0.4-r4",
+            "SrcVersion": "4.0.4-r5",
             "Licenses": [
               "Apache-2.0"
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
+              "PQC-MLDSA@1-r0",
+              "PQC-MLKEM@1-r0",
+              "PQC-SLHDSA@1-r0",
               "glibc-2.44@2.44-r35",
               "libbrotlidec1@1.2.1-r4",
               "libbrotlienc1@1.2.1-r4",
@@ -4235,13 +4362,13 @@
               "wolfi-openssl-cbom@1-r0"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
-            "Digest": "sha1:591d98824eb3e522d03e09c9da17be499eef3e20",
+            "Digest": "sha1:1bedfa98816457579cb9156adc1dd82e0760e91b",
             "Digests": [
               {
-                "Digest": "sha1:591d98824eb3e522d03e09c9da17be499eef3e20",
+                "Digest": "sha1:1bedfa98816457579cb9156adc1dd82e0760e91b",
                 "Source": "apk-installed-db"
               }
             ],
@@ -4249,43 +4376,44 @@
               "etc/ssl/ca.cnf",
               "etc/ssl/openssl.cnf",
               "usr/lib/libcrypto.so.4",
-              "var/lib/db/sbom/openssl-4.0-libcrypto-4.0.4-r4.spdx.json"
+              "var/lib/db/sbom/openssl-4.0-libcrypto-4.0.4-r5.spdx.json"
             ],
             "AnalyzedBy": "apk"
           },
           {
-            "ID": "openssl-4.0-libssl@4.0.4-r4",
+            "ID": "openssl-4.0-libssl@4.0.4-r5",
             "Name": "openssl-4.0-libssl",
             "Identifier": {
-              "PURL": "pkg:apk/wolfi/openssl-4.0-libssl@4.0.4-r4?arch=x86_64&distro=20230201",
-              "UID": "1a211b950e62b3ce"
+              "PURL": "pkg:apk/wolfi/openssl-4.0-libssl@4.0.4-r5?arch=x86_64&distro=20230201",
+              "UID": "6af89d5ebcee8825"
             },
-            "Version": "4.0.4-r4",
+            "Version": "4.0.4-r5",
             "Arch": "x86_64",
             "SrcName": "openssl-4.0",
-            "SrcVersion": "4.0.4-r4",
+            "SrcVersion": "4.0.4-r5",
             "Licenses": [
               "Apache-2.0"
             ],
             "Maintainer": "wolfi",
             "DependsOn": [
+              "PQC-RFC-10024@1-r0",
               "glibc-2.44@2.44-r35",
-              "openssl-4.0-libcrypto@4.0.4-r4"
+              "openssl-4.0-libcrypto@4.0.4-r5"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
-            "Digest": "sha1:f8dd070c0e59dbad8e191ead365e9be9e0ebf4f7",
+            "Digest": "sha1:2920898b7e1f66b19f31d22889a8c1a7110ce76c",
             "Digests": [
               {
-                "Digest": "sha1:f8dd070c0e59dbad8e191ead365e9be9e0ebf4f7",
+                "Digest": "sha1:2920898b7e1f66b19f31d22889a8c1a7110ce76c",
                 "Source": "apk-installed-db"
               }
             ],
             "InstalledFiles": [
               "usr/lib/libssl.so.4",
-              "var/lib/db/sbom/openssl-4.0-libssl-4.0.4-r4.spdx.json"
+              "var/lib/db/sbom/openssl-4.0-libssl-4.0.4-r5.spdx.json"
             ],
             "AnalyzedBy": "apk"
           },
@@ -4308,8 +4436,8 @@
               "glibc-2.44@2.44-r35"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:ca639bcbe2bd46e3ea44469d1da65b9a2be34135",
             "Digests": [
@@ -4348,8 +4476,8 @@
               "libtasn1@4.21.0-r10"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:14c185f64e93bafda554712e2cf17afdabda3658",
             "Digests": [
@@ -4394,8 +4522,8 @@
               "p11-kit@0.26.6-r0"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:2034fb44d9ce1a93763112fcbc8fe5973b39e19b",
             "Digests": [
@@ -4432,8 +4560,8 @@
               "ncurses@6.6.20261212-r0"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:6791160bee34bdb46c60275a4520a0bb374a75fa",
             "Digests": [
@@ -4474,8 +4602,8 @@
               "ld-linux-2.44@2.44-r35"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:1ce7cca1d335f2f646800c7620c8537b1e2a7c05",
             "Digests": [
@@ -4553,8 +4681,8 @@
               "glibc-2.44@2.44-r35"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:fba1ba395df255f7d580ccdf9d0ccd5c665ca4a5",
             "Digests": [
@@ -4586,8 +4714,8 @@
             ],
             "Maintainer": "wolfi",
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:bed828233471624e4d1f09f443d11c9e0ae812c6",
             "Digests": [
@@ -4678,8 +4806,8 @@
             ],
             "Maintainer": "wolfi",
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:71dac6bfab3eaa7f6523ee39472ba7ff3302824f",
             "Digests": [
@@ -5913,8 +6041,8 @@
               "ca-certificates-bundle@20261118-r0"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:5b87dfefc8736ed0e7e89f492514706e32a6291e",
             "Digests": [
@@ -5969,8 +6097,8 @@
             ],
             "Maintainer": "wolfi",
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:138670d9a94fa4a66a1070e2c966fe403cce0420",
             "Digests": [
@@ -6005,8 +6133,8 @@
               "wolfi-baselayout@20230201-r31"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:0cbb6ac280f27d2a35e891197e0ddc73b599a1b9",
             "Digests": [
@@ -8080,8 +8208,8 @@
               "NOASSERTION"
             ],
             "Layer": {
-              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
-              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+              "Digest": "sha256:7e54c5954ed6379a60a1902c9536293c7aebcedf7f9e871503baa1f1191d22df",
+              "DiffID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55"
             },
             "Digest": "sha1:360f145c81c7d1c76b53f2d2000d519d45e6a4c2",
             "Digests": [
@@ -9769,7 +9897,7 @@
               "Name": "GitHub Security Advisory Maven",
               "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Amaven"
             },
-            "Fingerprint": "sha256:5e87430a19cafacde8ee184e206d0e39ebe8d8150f30ba64d663ceb62a9d5237",
+            "Fingerprint": "sha256:d17b133fc3c0c6c4ddd11295f61e88dc9d351edc3165b38c8bfdeb5f04ae1de8",
             "Title": "com.google.guava/guava: Google Guava: Denial of Service via unthrottled memory allocation during deserialization",
             "Description": "Allocation of resources without limits or throttling (CWE-770) during Java object deserialization in Google Guava versions 4.0 through 33.7.1 allows an attacker to cause a Denial of Service via OutOfMemoryError. When deserializing CompactHashMap, CompactHashSet, or MapMakerInternalMap instances, Guava eagerly allocates an array based on a caller-specified size parameter without throttling, permitting memory exhaustion from crafted serialization streams.",
             "Severity": "HIGH",
@@ -9807,7 +9935,6 @@
               "github.com/google/guava/releases/tag/v33.7.2",
               "github.com/google/guava/security/advisories/ghsa-xxph-c9ww-hj94",
               "https://access.redhat.com/errata/RHSA-2026:98498",
-              "https://access.redhat.com/errata/RHSA-2026:98602",
               "https://access.redhat.com/security/cve/CVE-2026-102554",
               "https://advisory.echohq.com/cve/CVE-2026-102554",
               "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1150495",
@@ -9816,7 +9943,7 @@
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102554",
               "https://errata.almalinux.org/9/ALSA-2026-98498.html",
-              "https://errata.rockylinux.org/RLSA-2026:98602",
+              "https://errata.rockylinux.org/RLSA-2026:98498",
               "https://github.com/advisories/GHSA-xxph-c9ww-hj94",
               "https://github.com/google/guava",
               "https://github.com/google/guava/commit/b931fe9d6d5cf00bc55714ad3308d086f71850fe",
@@ -9858,7 +9985,7 @@
               "Name": "GitHub Security Advisory Maven",
               "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Amaven"
             },
-            "Fingerprint": "sha256:5e87430a19cafacde8ee184e206d0e39ebe8d8150f30ba64d663ceb62a9d5237",
+            "Fingerprint": "sha256:d17b133fc3c0c6c4ddd11295f61e88dc9d351edc3165b38c8bfdeb5f04ae1de8",
             "Title": "com.google.guava/guava: Google Guava: Denial of Service via unthrottled memory allocation during deserialization",
             "Description": "Allocation of resources without limits or throttling (CWE-770) during Java object deserialization in Google Guava versions 4.0 through 33.7.1 allows an attacker to cause a Denial of Service via OutOfMemoryError. When deserializing CompactHashMap, CompactHashSet, or MapMakerInternalMap instances, Guava eagerly allocates an array based on a caller-specified size parameter without throttling, permitting memory exhaustion from crafted serialization streams.",
             "Severity": "HIGH",
@@ -9896,7 +10023,6 @@
               "github.com/google/guava/releases/tag/v33.7.2",
               "github.com/google/guava/security/advisories/ghsa-xxph-c9ww-hj94",
               "https://access.redhat.com/errata/RHSA-2026:98498",
-              "https://access.redhat.com/errata/RHSA-2026:98602",
               "https://access.redhat.com/security/cve/CVE-2026-102554",
               "https://advisory.echohq.com/cve/CVE-2026-102554",
               "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1150495",
@@ -9905,7 +10031,7 @@
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102554",
               "https://errata.almalinux.org/9/ALSA-2026-98498.html",
-              "https://errata.rockylinux.org/RLSA-2026:98602",
+              "https://errata.rockylinux.org/RLSA-2026:98498",
               "https://github.com/advisories/GHSA-xxph-c9ww-hj94",
               "https://github.com/google/guava",
               "https://github.com/google/guava/commit/b931fe9d6d5cf00bc55714ad3308d086f71850fe",
@@ -9947,7 +10073,7 @@
               "Name": "GitHub Security Advisory Maven",
               "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Amaven"
             },
-            "Fingerprint": "sha256:5e87430a19cafacde8ee184e206d0e39ebe8d8150f30ba64d663ceb62a9d5237",
+            "Fingerprint": "sha256:d17b133fc3c0c6c4ddd11295f61e88dc9d351edc3165b38c8bfdeb5f04ae1de8",
             "Title": "com.google.guava/guava: Google Guava: Denial of Service via unthrottled memory allocation during deserialization",
             "Description": "Allocation of resources without limits or throttling (CWE-770) during Java object deserialization in Google Guava versions 4.0 through 33.7.1 allows an attacker to cause a Denial of Service via OutOfMemoryError. When deserializing CompactHashMap, CompactHashSet, or MapMakerInternalMap instances, Guava eagerly allocates an array based on a caller-specified size parameter without throttling, permitting memory exhaustion from crafted serialization streams.",
             "Severity": "HIGH",
@@ -9985,7 +10111,6 @@
               "github.com/google/guava/releases/tag/v33.7.2",
               "github.com/google/guava/security/advisories/ghsa-xxph-c9ww-hj94",
               "https://access.redhat.com/errata/RHSA-2026:98498",
-              "https://access.redhat.com/errata/RHSA-2026:98602",
               "https://access.redhat.com/security/cve/CVE-2026-102554",
               "https://advisory.echohq.com/cve/CVE-2026-102554",
               "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1150495",
@@ -9994,7 +10119,7 @@
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102554",
               "https://errata.almalinux.org/9/ALSA-2026-98498.html",
-              "https://errata.rockylinux.org/RLSA-2026:98602",
+              "https://errata.rockylinux.org/RLSA-2026:98498",
               "https://github.com/advisories/GHSA-xxph-c9ww-hj94",
               "https://github.com/google/guava",
               "https://github.com/google/guava/commit/b931fe9d6d5cf00bc55714ad3308d086f71850fe",
@@ -10036,7 +10161,7 @@
               "Name": "GitHub Security Advisory Maven",
               "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Amaven"
             },
-            "Fingerprint": "sha256:76bc66fea2dee2a2115908a4dc30aa89c60c5c1ef18a700a506cf7d08e7adbdc",
+            "Fingerprint": "sha256:85a749f3e9a98b3c85f45842ab9088182e6f3640038f0c244f0f8ab0a018f7ce",
             "Title": "io.opentelemetry/opentelemetry-api: quadratic CPU consumption in W3C tracestate parsing",
             "Description": "opentelemetry-java is the Java implementation of the OpenTelemetry API for recording telemetry, and SDK for managing telemetry recorded by the API. Prior to 1.67.0, W3CTraceContextPropagator.extract() uses regex delimiter processing that can exhibit quadratic backtracking while parsing tracestate headers containing long runs of spaces or tabs without a following comma. An unauthenticated attacker whose headers reach extraction can repeatedly block request or event-loop threads and cause excessive CPU consumption, with practical impact bounded by ingress header-size limits, proxy configuration, and threading. This issue is fixed in version 1.67.0.",
             "Severity": "MEDIUM",
@@ -10097,7 +10222,7 @@
               "Name": "GitHub Security Advisory Maven",
               "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Amaven"
             },
-            "Fingerprint": "sha256:c846fce7e92d37628f37682fc90eb61d88788d925ef44df4802c1f9b51753e01",
+            "Fingerprint": "sha256:b6630ec54a94be7d79c4010a39ad3bb64a85ed77fdef82bd91a5dc2ff589f2b4",
             "Title": "opentelemetry-java: opentelemetry-api: opentelemetry-extension-trace-propagators: OpenTelemetry Java: Denial of Service due to unbounded memory allocation when parsing oversized baggage",
             "Description": "opentelemetry-java is the Java implementation of the OpenTelemetry API for recording telemetry, and SDK for managing telemetry recorded by the API. Prior to 1.62.0, a vulnerability affects the baggage propagation implementation in opentelemetry-api and opentelemetry-extension-trace-propagators. Parsing oversized baggage causes unbounded memory allocation and CPU consumption. Because baggage is automatically re-injected into every outgoing request, the effect can fan out to downstream services that never received the original malicious request. This vulnerability is fixed in 1.62.0.",
             "Severity": "MEDIUM",
@@ -10164,7 +10289,7 @@
               "Name": "GitHub Security Advisory Maven",
               "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Amaven"
             },
-            "Fingerprint": "sha256:b7479ee8e8ffaca8d8ee9b389f121810765cbb5f645546758c5fe55feb546670",
+            "Fingerprint": "sha256:531855dd2b42614dc5ed77b608acd12ec0f797b03073dda19c2d05e8ffb5f2a8",
             "Title": "org.xerial.snappy/snappy-java: snappy-java: Denial of Service via unbounded memory allocation during decompression",
             "Description": "Xerial snappy-java before 1.1.10.9 contains an unbounded memory allocation vulnerability that allows attackers to exhaust JVM memory by declaring a large uncompressed length in compressed input. Attackers can supply a few crafted bytes to Snappy.uncompress, uncompressString, SnappyInputStream or SnappyFramedInputStream to force allocations up to 2 GB, causing OutOfMemoryError and denial of service.",
             "Severity": "HIGH",
@@ -10227,7 +10352,7 @@
               "Name": "GitHub Security Advisory Maven",
               "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Amaven"
             },
-            "Fingerprint": "sha256:2c774048080a75f29493a3517ea5cb0821660e0bd6515d4102c7a1a0626cc7e7",
+            "Fingerprint": "sha256:63fb2513b53e8d88464f4f3ecdc3b077e1a53df6a750e1417014d541f18c1c76",
             "Title": "org.xerial/snappy-java: snappy-java: Buffer overflow via malformed compressed input",
             "Description": "snappy-java through 1.1.10.8 contains a buffer overflow vulnerability in typed Snappy.uncompress*Array methods that allocate output arrays by dividing uncompressed length by element size but pass the undivided length to native code. Attackers controlling compressed input can cause misaligned length values to write past array bounds with attacker-controlled bytes, corrupting heap memory.",
             "Severity": "HIGH",
@@ -10291,7 +10416,7 @@
               "Name": "GitHub Security Advisory Maven",
               "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Amaven"
             },
-            "Fingerprint": "sha256:bf09b8de0e35412c7ddf6d43e505ac363bd4c411a89cb052e9ff7fbaccf751d3",
+            "Fingerprint": "sha256:22f019821c63a8674f9e32f80fa147ccb71cc94d824cd9e27fa435ead624012e",
             "Title": "org.xerial.snappy/snappy-java: snappy-java: Denial of Service via out-of-bounds memory access",
             "Description": "snappy-java is a Java port of the snappy, a fast C++ compresser/decompresser developed by Google. Prior to 1.1.10.9, Snappy.arrayCopy(Object src, int offset, int byteLength, Object dest, int destOffset) passes caller-supplied ranges to native memcpy without validating either array, allowing negative or oversized byteLength and offset values to read or write outside array bounds and crash the JVM. SnappyOutputStream.rawWrite and SnappyInputStream.rawRead, including their typed-array write and read methods, pass caller-controlled ranges through this primitive, and typed-array byte-size calculations can overflow int. This issue is fixed in version 1.1.10.9.",
             "Severity": "MEDIUM",
@@ -11380,7 +11505,7 @@
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
-              "layerID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34",
+              "layerID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55",
               "accessPath": "/usr/lib/apk/db/installed",
               "annotations": {
                 "evidence": "primary"
@@ -11826,7 +11951,7 @@
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
-              "layerID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34",
+              "layerID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55",
               "accessPath": "/usr/lib/apk/db/installed",
               "annotations": {
                 "evidence": "primary"
@@ -12050,7 +12175,7 @@
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
-              "layerID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34",
+              "layerID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55",
               "accessPath": "/usr/lib/apk/db/installed",
               "annotations": {
                 "evidence": "primary"
@@ -12274,7 +12399,7 @@
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
-              "layerID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34",
+              "layerID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55",
               "accessPath": "/usr/lib/apk/db/installed",
               "annotations": {
                 "evidence": "primary"
@@ -12511,7 +12636,7 @@
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
-              "layerID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34",
+              "layerID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55",
               "accessPath": "/usr/lib/apk/db/installed",
               "annotations": {
                 "evidence": "primary"
@@ -12930,7 +13055,7 @@
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
-              "layerID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34",
+              "layerID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55",
               "accessPath": "/usr/lib/apk/db/installed",
               "annotations": {
                 "evidence": "primary"
@@ -13347,7 +13472,7 @@
           "locations": [
             {
               "path": "/usr/lib/apk/db/installed",
-              "layerID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34",
+              "layerID": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55",
               "accessPath": "/usr/lib/apk/db/installed",
               "annotations": {
                 "evidence": "primary"
@@ -13676,22 +13801,22 @@
       "type": "image",
       "target": {
         "userInput": "docker.io/conduktor/conduktor-schema-registry-proxy:nightly",
-        "imageID": "sha256:2f8ed2baa1dbd4a708b0f94a998f620bc705894d75915a462649177c1fec48d7",
-        "manifestDigest": "sha256:e7a9818ecf5beef25169d7e8737a2ba27085bbebd092f293073dc2f2cd28d770",
+        "imageID": "sha256:6e4ac581990bf9642e8d4c39cd555431870d3b576ac134d93ac82b397c3e4961",
+        "manifestDigest": "sha256:1dee13d28a2252ada96f46f397d1c649ea30087eb47e5d95919a2e50072e0267",
         "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
         "tags": [
           "conduktor/conduktor-schema-registry-proxy:nightly"
         ],
-        "imageSize": 422303261,
+        "imageSize": 422317021,
         "layers": [
           {
             "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
-            "digest": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34",
-            "size": 282631408
+            "digest": "sha256:612164c3764f6b691a5e6055cf77c95d7d44f3641f0ca86243bedcda4451ef55",
+            "size": 282645168
           },
           {
             "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
-            "digest": "sha256:ae15f6266118620bda2b414307b5e6d034fd5769b355f81be9d12e3a5b3f3643",
+            "digest": "sha256:3bbde343d30ef1403609641641982abbdb14e283c3eebef8b76c41472046deb2",
             "size": 0
           },
           {
@@ -13705,20 +13830,20 @@
             "size": 139671853
           }
         ],
-        "manifest": "eyJzY2hlbWFWZXJzaW9uIjoyLCJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmRpc3RyaWJ1dGlvbi5tYW5pZmVzdC52Mitqc29uIiwiY29uZmlnIjp7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuY29udGFpbmVyLmltYWdlLnYxK2pzb24iLCJzaXplIjozMjEyLCJkaWdlc3QiOiJzaGEyNTY6MmY4ZWQyYmFhMWRiZDRhNzA4YjBmOTRhOTk4ZjYyMGJjNzA1ODk0ZDc1OTE1YTQ2MjY0OTE3N2MxZmVjNDhkNyJ9LCJsYXllcnMiOlt7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjoxMDEyNDA3NjksImRpZ2VzdCI6InNoYTI1NjplNmE2Y2I4ZDE3MTFhYjkyMmYzYzFjNTM4MGQyOTNjZDk3ZGFkZDZlM2Q1NDBjMzA1ZWY2ZDcwYjJhYzYwYzM0In0seyJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwic2l6ZSI6MTE3LCJkaWdlc3QiOiJzaGEyNTY6YWUxNWY2MjY2MTE4NjIwYmRhMmI0MTQzMDdiNWU2ZDAzNGZkNTc2OWIzNTVmODFiZTlkMTJlM2E1YjNmMzY0MyJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjMyLCJkaWdlc3QiOiJzaGEyNTY6NWY3MGJmMThhMDg2MDA3MDE2ZTk0OGIwNGFlZDNiODIxMDNhMzZiZWE0MTc1NWI2Y2RkZmFmMTBhY2UzYzZlZiJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjEyNzI1ODc1MiwiZGlnZXN0Ijoic2hhMjU2OjZlMzYxZTc2NWZhMmM4NGQ4ZTUyZTQwMmRkODlhODJmNDU5YmM0YjUwYzQ1MjUxMzk3NDFhNjQ5OGU5OTlmODcifV19",
-        "config": "eyJhcmNoaXRlY3R1cmUiOiJhbWQ2NCIsImF1dGhvciI6ImdpdGh1Yi5jb20vY2hhaW5ndWFyZC1kZXYvYXBrbyIsImNvbmZpZyI6eyJVc2VyIjoiY29uZHVrdG9yIiwiRXhwb3NlZFBvcnRzIjp7IjgwODAvdGNwIjp7fX0sIkVudiI6WyJKQVZBX0hPTUU9L3Vzci9saWIvanZtL2phdmEtMjUtb3BlbmpkayIsIkxBTkc9Qy5VVEYtOCIsIlBBVEg9L3Vzci9saWIvanZtL2phdmEtMjUtb3Blbmpkay9iaW46L3Vzci9zYmluOi9zYmluOi91c3IvYmluOi9iaW4iLCJTU0xfQ0VSVF9GSUxFPS9ldGMvc3NsL2NlcnRzL2NhLWNlcnRpZmljYXRlcy5jcnQiLCJUWj1VVEMiXSwiRW50cnlwb2ludCI6WyIuL2Jpbi9zY2hlbWEtcmVnaXN0cnktcHJveHkiXSwiV29ya2luZ0RpciI6Ii9ob21lL2NvbmR1a3RvciIsIkxhYmVscyI6eyJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UuYXV0aG9ycyI6IkNvbmR1a3RvciBcdTAwM2NzdXBwb3J0QGNvbmR1a3Rvci5pb1x1MDAzZSIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5jcmVhdGVkIjoiMjAyNi0xMi0xN1QwMDoyOTozOS41MzZaIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLmRlc2NyaXB0aW9uIjoiU2NoZW1hIFJlZ2lzdHJ5IFByb3h5IGZvciBDb25kdWt0b3IgUGxhdGZvcm0iLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UuZG9jdW1lbnRhdGlvbiI6Imh0dHBzOi8vZG9jcy5jb25kdWt0b3IuaW8vcGxhdGZvcm0iLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UubGljZW5zZXMiOiJOT0FTU0VSVElPTiIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5yZXZpc2lvbiI6Ijc5ZmRjYWNkOTFiNTFmYjI1ZmZkNmY3MGZiNjgzNmMxMGYxOTQyOGUiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2Uuc291cmNlIjoiaHR0cHM6Ly9naXRodWIuY29tL2NvbmR1a3Rvci9zY2hlbWEtcmVnaXN0cnktcHJveHkiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudGl0bGUiOiJDb25kdWt0b3IgU2NoZW1hIFJlZ2lzdHJ5IFByb3h5Iiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLnVybCI6Imh0dHBzOi8vaHViLmRvY2tlci5jb20vci9jb25kdWt0b3IvY29uZHVrdG9yLXNjaGVtYS1yZWdpc3RyeS1wcm94eSIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS52ZW5kb3IiOiJDb25kdWt0b3IuaW8iLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudmVyc2lvbiI6Im5pZ2h0bHkifSwiSGVhbHRoY2hlY2siOnsiVGVzdCI6WyJDTUQtU0hFTEwiLCJjdXJsIC1mIGh0dHA6Ly9sb2NhbGhvc3Q6JHtQT1JUOi04MDgwfS9oZWFsdGggfHwgY3VybCAtZiAtayBodHRwczovL2xvY2FsaG9zdDoke1NTTF9TRUNVUkVfUE9SVDotNzQ0M30vaGVhbHRoIHx8IGV4aXQgMSJdLCJJbnRlcnZhbCI6MzAwMDAwMDAwMDAsIlRpbWVvdXQiOjMwMDAwMDAwMDAsIlN0YXJ0UGVyaW9kIjoxMDAwMDAwMDAwMCwiUmV0cmllcyI6M319LCJjcmVhdGVkIjoiMjAyNi0xMi0xNlQxMzoyNDo1My4wOTMzMDM5OTNaIiwiaGlzdG9yeSI6W3siY3JlYXRlZCI6IjIwMjYtMTItMTVUMTU6NTM6MjhaIiwiY3JlYXRlZF9ieSI6ImFwa28iLCJhdXRob3IiOiJhcGtvIiwiY29tbWVudCI6IkNvbmR1a3RvciBKUkUtMjUgYmFzZSBpbWFnZSAoV29sZmkvYXBrbykgYnkgQ29uZHVrdG9yIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0xNlQxMzoyNDowNS42OTQ2ODI1OThaIiwiY3JlYXRlZF9ieSI6IlJVTiAvYmluL3NoIC1jIG1rZGlyIC1wIC9ldGMvc3JwIFx1MDAyNlx1MDAyNiBjaG93biBjb25kdWt0b3I6Y29uZHVrdG9yIC9ldGMvc3JwICMgYnVpbGRraXQiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCJ9LHsiY3JlYXRlZCI6IjIwMjYtMTItMTZUMTM6MjQ6MDUuODA4ODQ2NzRaIiwiY3JlYXRlZF9ieSI6IldPUktESVIgL2hvbWUvY29uZHVrdG9yIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAifSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTE2VDEzOjI0OjUzLjA5MzMwMzk5M1oiLCJjcmVhdGVkX2J5IjoiQ09QWSAtLWNob3duPWNvbmR1a3Rvcjpjb25kdWt0b3IgL2FwcC9idWlsZC9pbnN0YWxsL3NjaGVtYS1yZWdpc3RyeS1wcm94eS8gLi8gIyBidWlsZGtpdCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0xNlQxMzoyNDo1My4wOTMzMDM5OTNaIiwiY3JlYXRlZF9ieSI6IlVTRVIgY29uZHVrdG9yIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0xNlQxMzoyNDo1My4wOTMzMDM5OTNaIiwiY3JlYXRlZF9ieSI6IkVYUE9TRSA4MDgwL3RjcCIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMTZUMTM6MjQ6NTMuMDkzMzAzOTkzWiIsImNyZWF0ZWRfYnkiOiJIRUFMVEhDSEVDSyB7VGVzdDpbQ01ELVNIRUxMIGN1cmwgLWYgaHR0cDovL2xvY2FsaG9zdDoke1BPUlQ6LTgwODB9L2hlYWx0aCB8fCBjdXJsIC1mIC1rIGh0dHBzOi8vbG9jYWxob3N0OiR7U1NMX1NFQ1VSRV9QT1JUOi03NDQzfS9oZWFsdGggfHwgZXhpdCAxXSBJbnRlcnZhbDozMHMgVGltZW91dDozcyBTdGFydFBlcmlvZDoxMHMgU3RhcnRJbnRlcnZhbDowcyBSZXRyaWVzOjN9IiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX0seyJjcmVhdGVkIjoiMjAyNi0xMi0xNlQxMzoyNDo1My4wOTMzMDM5OTNaIiwiY3JlYXRlZF9ieSI6IkVOVFJZUE9JTlQgW1wiLi9iaW4vc2NoZW1hLXJlZ2lzdHJ5LXByb3h5XCJdIiwiY29tbWVudCI6ImJ1aWxka2l0LmRvY2tlcmZpbGUudjAiLCJlbXB0eV9sYXllciI6dHJ1ZX1dLCJvcyI6ImxpbnV4Iiwicm9vdGZzIjp7InR5cGUiOiJsYXllcnMiLCJkaWZmX2lkcyI6WyJzaGEyNTY6ZTZhNmNiOGQxNzExYWI5MjJmM2MxYzUzODBkMjkzY2Q5N2RhZGQ2ZTNkNTQwYzMwNWVmNmQ3MGIyYWM2MGMzNCIsInNoYTI1NjphZTE1ZjYyNjYxMTg2MjBiZGEyYjQxNDMwN2I1ZTZkMDM0ZmQ1NzY5YjM1NWY4MWJlOWQxMmUzYTViM2YzNjQzIiwic2hhMjU2OjVmNzBiZjE4YTA4NjAwNzAxNmU5NDhiMDRhZWQzYjgyMTAzYTM2YmVhNDE3NTViNmNkZGZhZjEwYWNlM2M2ZWYiLCJzaGEyNTY6NmUzNjFlNzY1ZmEyYzg0ZDhlNTJlNDAyZGQ4OWE4MmY0NTliYzRiNTBjNDUyNTEzOTc0MWE2NDk4ZTk5OWY4NyJdfX0=",
+        "manifest": "eyJzY2hlbWFWZXJzaW9uIjoyLCJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmRpc3RyaWJ1dGlvbi5tYW5pZmVzdC52Mitqc29uIiwiY29uZmlnIjp7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuY29udGFpbmVyLmltYWdlLnYxK2pzb24iLCJzaXplIjozMjEzLCJkaWdlc3QiOiJzaGEyNTY6NmU0YWM1ODE5OTBiZjk2NDJlOGQ0YzM5Y2Q1NTU0MzE4NzBkM2I1NzZhYzEzNGQ5M2FjODJiMzk3YzNlNDk2MSJ9LCJsYXllcnMiOlt7Im1lZGlhVHlwZSI6ImFwcGxpY2F0aW9uL3ZuZC5kb2NrZXIuaW1hZ2Uucm9vdGZzLmRpZmYudGFyLmd6aXAiLCJzaXplIjoxMDEzMzg4ODcsImRpZ2VzdCI6InNoYTI1Njo2MTIxNjRjMzc2NGY2YjY5MWE1ZTYwNTVjZjc3Yzk1ZDdkNDRmMzY0MWYwY2E4NjI0M2JlZGNkYTQ0NTFlZjU1In0seyJtZWRpYVR5cGUiOiJhcHBsaWNhdGlvbi92bmQuZG9ja2VyLmltYWdlLnJvb3Rmcy5kaWZmLnRhci5nemlwIiwic2l6ZSI6MTE5LCJkaWdlc3QiOiJzaGEyNTY6M2JiZGUzNDNkMzBlZjE0MDM2MDk2NDE2NDE5ODJhYmJkYjE0ZTI4M2MzZWViZWY4Yjc2YzQxNDcyMDQ2ZGViMiJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjMyLCJkaWdlc3QiOiJzaGEyNTY6NWY3MGJmMThhMDg2MDA3MDE2ZTk0OGIwNGFlZDNiODIxMDNhMzZiZWE0MTc1NWI2Y2RkZmFmMTBhY2UzYzZlZiJ9LHsibWVkaWFUeXBlIjoiYXBwbGljYXRpb24vdm5kLmRvY2tlci5pbWFnZS5yb290ZnMuZGlmZi50YXIuZ3ppcCIsInNpemUiOjEyNzI1ODc1MiwiZGlnZXN0Ijoic2hhMjU2OjZlMzYxZTc2NWZhMmM4NGQ4ZTUyZTQwMmRkODlhODJmNDU5YmM0YjUwYzQ1MjUxMzk3NDFhNjQ5OGU5OTlmODcifV19",
+        "config": "eyJhcmNoaXRlY3R1cmUiOiJhbWQ2NCIsImF1dGhvciI6ImdpdGh1Yi5jb20vY2hhaW5ndWFyZC1kZXYvYXBrbyIsImNvbmZpZyI6eyJVc2VyIjoiY29uZHVrdG9yIiwiRXhwb3NlZFBvcnRzIjp7IjgwODAvdGNwIjp7fX0sIkVudiI6WyJKQVZBX0hPTUU9L3Vzci9saWIvanZtL2phdmEtMjUtb3BlbmpkayIsIkxBTkc9Qy5VVEYtOCIsIlBBVEg9L3Vzci9saWIvanZtL2phdmEtMjUtb3Blbmpkay9iaW46L3Vzci9zYmluOi9zYmluOi91c3IvYmluOi9iaW4iLCJTU0xfQ0VSVF9GSUxFPS9ldGMvc3NsL2NlcnRzL2NhLWNlcnRpZmljYXRlcy5jcnQiLCJUWj1VVEMiXSwiRW50cnlwb2ludCI6WyIuL2Jpbi9zY2hlbWEtcmVnaXN0cnktcHJveHkiXSwiV29ya2luZ0RpciI6Ii9ob21lL2NvbmR1a3RvciIsIkxhYmVscyI6eyJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UuYXV0aG9ycyI6IkNvbmR1a3RvciBcdTAwM2NzdXBwb3J0QGNvbmR1a3Rvci5pb1x1MDAzZSIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5jcmVhdGVkIjoiMjAyNi0xMi0xOFQwMDozMDozNi4yMjZaIiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLmRlc2NyaXB0aW9uIjoiU2NoZW1hIFJlZ2lzdHJ5IFByb3h5IGZvciBDb25kdWt0b3IgUGxhdGZvcm0iLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UuZG9jdW1lbnRhdGlvbiI6Imh0dHBzOi8vZG9jcy5jb25kdWt0b3IuaW8vcGxhdGZvcm0iLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UubGljZW5zZXMiOiJOT0FTU0VSVElPTiIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS5yZXZpc2lvbiI6Ijg4Y2U0NTM0NTY0ZDg2YzZmN2I5ZDVlOWJiNWYxNTZjNTViODI0MDAiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2Uuc291cmNlIjoiaHR0cHM6Ly9naXRodWIuY29tL2NvbmR1a3Rvci9zY2hlbWEtcmVnaXN0cnktcHJveHkiLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudGl0bGUiOiJDb25kdWt0b3IgU2NoZW1hIFJlZ2lzdHJ5IFByb3h5Iiwib3JnLm9wZW5jb250YWluZXJzLmltYWdlLnVybCI6Imh0dHBzOi8vaHViLmRvY2tlci5jb20vci9jb25kdWt0b3IvY29uZHVrdG9yLXNjaGVtYS1yZWdpc3RyeS1wcm94eSIsIm9yZy5vcGVuY29udGFpbmVycy5pbWFnZS52ZW5kb3IiOiJDb25kdWt0b3IuaW8iLCJvcmcub3BlbmNvbnRhaW5lcnMuaW1hZ2UudmVyc2lvbiI6Im5pZ2h0bHkifSwiSGVhbHRoY2hlY2siOnsiVGVzdCI6WyJDTUQtU0hFTEwiLCJjdXJsIC1mIGh0dHA6Ly9sb2NhbGhvc3Q6JHtQT1JUOi04MDgwfS9oZWFsdGggfHwgY3VybCAtZiAtayBodHRwczovL2xvY2FsaG9zdDoke1NTTF9TRUNVUkVfUE9SVDotNzQ0M30vaGVhbHRoIHx8IGV4aXQgMSJdLCJJbnRlcnZhbCI6MzAwMDAwMDAwMDAsIlRpbWVvdXQiOjMwMDAwMDAwMDAsIlN0YXJ0UGVyaW9kIjoxMDAwMDAwMDAwMCwiUmV0cmllcyI6M319LCJjcmVhdGVkIjoiMjAyNi0xMi0xN1QxMDo1NjoxMy4wMjg2MTQyOTFaIiwiaGlzdG9yeSI6W3siY3JlYXRlZCI6IjIwMjYtMTItMTZUMTM6NDY6NDRaIiwiY3JlYXRlZF9ieSI6ImFwa28iLCJhdXRob3IiOiJhcGtvIiwiY29tbWVudCI6IkNvbmR1a3RvciBKUkUtMjUgYmFzZSBpbWFnZSAoV29sZmkvYXBrbykgYnkgQ29uZHVrdG9yIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0xN1QxMDo1NjoxMC42NjYxMzM0NjNaIiwiY3JlYXRlZF9ieSI6IlJVTiAvYmluL3NoIC1jIG1rZGlyIC1wIC9ldGMvc3JwIFx1MDAyNlx1MDAyNiBjaG93biBjb25kdWt0b3I6Y29uZHVrdG9yIC9ldGMvc3JwICMgYnVpbGRraXQiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCJ9LHsiY3JlYXRlZCI6IjIwMjYtMTItMTdUMTA6NTY6MTEuNTA3MzQzNzY5WiIsImNyZWF0ZWRfYnkiOiJXT1JLRElSIC9ob21lL2NvbmR1a3RvciIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIn0seyJjcmVhdGVkIjoiMjAyNi0xMi0xN1QxMDo1NjoxMy4wMjg2MTQyOTFaIiwiY3JlYXRlZF9ieSI6IkNPUFkgLS1jaG93bj1jb25kdWt0b3I6Y29uZHVrdG9yIC9hcHAvYnVpbGQvaW5zdGFsbC9zY2hlbWEtcmVnaXN0cnktcHJveHkvIC4vICMgYnVpbGRraXQiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCJ9LHsiY3JlYXRlZCI6IjIwMjYtMTItMTdUMTA6NTY6MTMuMDI4NjE0MjkxWiIsImNyZWF0ZWRfYnkiOiJVU0VSIGNvbmR1a3RvciIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMTdUMTA6NTY6MTMuMDI4NjE0MjkxWiIsImNyZWF0ZWRfYnkiOiJFWFBPU0UgODA4MC90Y3AiLCJjb21tZW50IjoiYnVpbGRraXQuZG9ja2VyZmlsZS52MCIsImVtcHR5X2xheWVyIjp0cnVlfSx7ImNyZWF0ZWQiOiIyMDI2LTEyLTE3VDEwOjU2OjEzLjAyODYxNDI5MVoiLCJjcmVhdGVkX2J5IjoiSEVBTFRIQ0hFQ0sge1Rlc3Q6W0NNRC1TSEVMTCBjdXJsIC1mIGh0dHA6Ly9sb2NhbGhvc3Q6JHtQT1JUOi04MDgwfS9oZWFsdGggfHwgY3VybCAtZiAtayBodHRwczovL2xvY2FsaG9zdDoke1NTTF9TRUNVUkVfUE9SVDotNzQ0M30vaGVhbHRoIHx8IGV4aXQgMV0gSW50ZXJ2YWw6MzBzIFRpbWVvdXQ6M3MgU3RhcnRQZXJpb2Q6MTBzIFN0YXJ0SW50ZXJ2YWw6MHMgUmV0cmllczozfSIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9LHsiY3JlYXRlZCI6IjIwMjYtMTItMTdUMTA6NTY6MTMuMDI4NjE0MjkxWiIsImNyZWF0ZWRfYnkiOiJFTlRSWVBPSU5UIFtcIi4vYmluL3NjaGVtYS1yZWdpc3RyeS1wcm94eVwiXSIsImNvbW1lbnQiOiJidWlsZGtpdC5kb2NrZXJmaWxlLnYwIiwiZW1wdHlfbGF5ZXIiOnRydWV9XSwib3MiOiJsaW51eCIsInJvb3RmcyI6eyJ0eXBlIjoibGF5ZXJzIiwiZGlmZl9pZHMiOlsic2hhMjU2OjYxMjE2NGMzNzY0ZjZiNjkxYTVlNjA1NWNmNzdjOTVkN2Q0NGYzNjQxZjBjYTg2MjQzYmVkY2RhNDQ1MWVmNTUiLCJzaGEyNTY6M2JiZGUzNDNkMzBlZjE0MDM2MDk2NDE2NDE5ODJhYmJkYjE0ZTI4M2MzZWViZWY4Yjc2YzQxNDcyMDQ2ZGViMiIsInNoYTI1Njo1ZjcwYmYxOGEwODYwMDcwMTZlOTQ4YjA0YWVkM2I4MjEwM2EzNmJlYTQxNzU1YjZjZGRmYWYxMGFjZTNjNmVmIiwic2hhMjU2OjZlMzYxZTc2NWZhMmM4NGQ4ZTUyZTQwMmRkODlhODJmNDU5YmM0YjUwYzQ1MjUxMzk3NDFhNjQ5OGU5OTlmODciXX19",
         "repoDigests": [
-          "conduktor/conduktor-schema-registry-proxy@sha256:7b3576bbe83f1214b011aa6241621d0e30e8f709a0eae465fd18074280c290c6"
+          "conduktor/conduktor-schema-registry-proxy@sha256:2a3f86e112f4ee84e90eb118db9690a3faa0f0eefa3668b57085a422cc4b47ef"
         ],
         "architecture": "amd64",
         "os": "linux",
         "labels": {
           "org.opencontainers.image.authors": "Conduktor <support@conduktor.io>",
-          "org.opencontainers.image.created": "2026-12-17T00:29:39.536Z",
+          "org.opencontainers.image.created": "2026-12-18T00:30:36.226Z",
           "org.opencontainers.image.description": "Schema Registry Proxy for Conduktor Platform",
           "org.opencontainers.image.documentation": "https://docs.conduktor.io/platform",
           "org.opencontainers.image.licenses": "NOASSERTION",
-          "org.opencontainers.image.revision": "79fdcacd91b51fb25ffd6f70fb6836c10f19428e",
+          "org.opencontainers.image.revision": "88ce4534564d86c6f7b9d5e9bb5f156c55b82400",
           "org.opencontainers.image.source": "https://github.com/conduktor/schema-registry-proxy",
           "org.opencontainers.image.title": "Conduktor Schema Registry Proxy",
           "org.opencontainers.image.url": "https://hub.docker.com/r/conduktor/conduktor-schema-registry-proxy",
@@ -13739,7 +13864,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.u9UTNG5kp5/grype.json",
+        "file": "/tmp/tmp.2lu5jG5xKS/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -14061,7 +14186,7 @@
           }
         }
       },
-      "timestamp": "2026-12-17T18:03:44.392063696Z"
+      "timestamp": "2026-12-18T03:04:05.331800819Z"
     }
   }
 }
