@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-20T03:03:48Z",
+  "scanned_at": "2026-12-20T12:03:39Z",
   "image": "docker.io/conduktor/conduktor-schema-registry-proxy:1.0.2",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a29166-7f49-7540-b026-a2685bac661b",
-    "CreatedAt": "2026-12-20T03:02:23.305345543Z",
+    "ReportID": "01a29354-da00-7275-854b-e0429cb03c6f",
+    "CreatedAt": "2026-12-20T12:02:21.312163448Z",
     "ArtifactID": "sha256:df3f4514a98dd6b3b9fc3c70b6015c3f55b165bb8231b9381c9f6d63870f3b16",
     "ArtifactName": "docker.io/conduktor/conduktor-schema-registry-proxy:1.0.2",
     "ArtifactType": "container_image",
@@ -6004,6 +6004,7 @@
               }
             },
             "References": [
+              "https://access.redhat.com/errata/RHSA-2026:110775",
               "https://access.redhat.com/errata/RHSA-2026:110819",
               "https://access.redhat.com/security/cve/CVE-2026-136270",
               "https://bugzilla.redhat.com/2564231",
@@ -6013,7 +6014,7 @@
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-136270",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84243",
-              "https://errata.almalinux.org/9/ALSA-2026-110819.html",
+              "https://errata.almalinux.org/10/ALSA-2026-110775.html",
               "https://errata.rockylinux.org/RLSA-2026:110819",
               "https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u",
               "https://linux.oracle.com/cve/CVE-2026-136270.html",
@@ -6217,6 +6218,7 @@
               }
             },
             "References": [
+              "https://access.redhat.com/errata/RHSA-2026:110775",
               "https://access.redhat.com/errata/RHSA-2026:110819",
               "https://access.redhat.com/security/cve/CVE-2026-136270",
               "https://bugzilla.redhat.com/2564231",
@@ -6226,7 +6228,7 @@
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-136270",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84243",
-              "https://errata.almalinux.org/9/ALSA-2026-110819.html",
+              "https://errata.almalinux.org/10/ALSA-2026-110775.html",
               "https://errata.rockylinux.org/RLSA-2026:110819",
               "https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u",
               "https://linux.oracle.com/cve/CVE-2026-136270.html",
@@ -6430,6 +6432,7 @@
               }
             },
             "References": [
+              "https://access.redhat.com/errata/RHSA-2026:110775",
               "https://access.redhat.com/errata/RHSA-2026:110819",
               "https://access.redhat.com/security/cve/CVE-2026-136270",
               "https://bugzilla.redhat.com/2564231",
@@ -6439,7 +6442,7 @@
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-136270",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84243",
-              "https://errata.almalinux.org/9/ALSA-2026-110819.html",
+              "https://errata.almalinux.org/10/ALSA-2026-110775.html",
               "https://errata.rockylinux.org/RLSA-2026:110819",
               "https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u",
               "https://linux.oracle.com/cve/CVE-2026-136270.html",
@@ -6643,6 +6646,7 @@
               }
             },
             "References": [
+              "https://access.redhat.com/errata/RHSA-2026:110775",
               "https://access.redhat.com/errata/RHSA-2026:110819",
               "https://access.redhat.com/security/cve/CVE-2026-136270",
               "https://bugzilla.redhat.com/2564231",
@@ -6652,7 +6656,7 @@
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-136270",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84243",
-              "https://errata.almalinux.org/9/ALSA-2026-110819.html",
+              "https://errata.almalinux.org/10/ALSA-2026-110775.html",
               "https://errata.rockylinux.org/RLSA-2026:110819",
               "https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u",
               "https://linux.oracle.com/cve/CVE-2026-136270.html",
@@ -6901,6 +6905,7 @@
               }
             },
             "References": [
+              "https://access.redhat.com/errata/RHSA-2026:114365",
               "https://access.redhat.com/errata/RHSA-2026:115016",
               "https://access.redhat.com/security/cve/CVE-2026-128241",
               "https://bugzilla.redhat.com/2573051",
@@ -6910,7 +6915,7 @@
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-128241",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-137992",
-              "https://errata.almalinux.org/9/ALSA-2026-115016.html",
+              "https://errata.almalinux.org/10/ALSA-2026-114365.html",
               "https://errata.rockylinux.org/RLSA-2026:115016",
               "https://github.com/libexpat/libexpat",
               "https://github.com/libexpat/libexpat/blob/R_2_10_0/expat/xmlwf/xmlwf.c#L1272-L1275",
@@ -6975,6 +6980,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-107494",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -7016,7 +7022,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-9x26-7724-x23j",
               "https://github.com/openssl/openssl/commit/734c6cd7444bdbf589bfec917e47598c1b21ddd3",
@@ -7083,6 +7089,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-124709",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -7124,7 +7131,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-v2xh-2vwr-xq7g",
               "https://github.com/openssl/openssl/commit/22291a6af12f158fbb13bfbd572a33dbdbf290d2",
@@ -7192,6 +7199,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-107496",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -7233,7 +7241,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-vv67-6crp-mvmp",
               "https://github.com/openssl/openssl/commit/36e15b618decdff1b116eead6747718e6e729ad2",
@@ -7300,6 +7308,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-121482",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -7341,7 +7350,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-frqh-hqg8-j36v",
               "https://github.com/openssl/openssl/commit/14a9f9ad6e8a17437fb75545f33e4fc56e9d41f6",
@@ -7408,6 +7417,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-35190",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -7449,7 +7459,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-r3mj-hq6x-h82q",
               "https://github.com/openssl/openssl/commit/9491b0d9cc7950af1f3dc89499bd5433b9cd4f43",
@@ -7514,6 +7524,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-84786",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -7555,7 +7566,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-fwhc-6r4g-7gqw",
               "https://github.com/openssl/openssl/commit/1ad851363d5b8588b0d40edcc045fd633e93f0c2",
@@ -7622,6 +7633,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-95690",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -7663,7 +7675,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-g3cx-p9rc-jf32",
               "https://github.com/openssl/openssl/pull/33620",
@@ -7728,6 +7740,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-95691",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -7769,7 +7782,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-q8c3-jq6j-fc5f",
               "https://github.com/openssl/openssl/commit/dd90ceb99a3c2ddba336bb4a00be9ebabd84c2a1",
@@ -7836,6 +7849,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-95692",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -7877,7 +7891,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-529p-7xq5-2rq6",
               "https://github.com/openssl/openssl/commit/257a3427aa0ef8d9dd2ef5b3e2d1c021a221b116",
@@ -7945,6 +7959,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-107493",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -7986,7 +8001,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-jvvm-vvmf-jf3r",
               "https://github.com/openssl/openssl/commit/0486dfadfec558e1808f59d35a8d79e541c4e7d7",
@@ -8103,6 +8118,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-88822",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -8144,7 +8160,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-m2vh-6qf5-47p9",
               "https://github.com/openssl/openssl/commit/1a73dc590cbad62d6f0329ea4779eadaa8d8fd75",
@@ -8210,6 +8226,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-88823",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -8251,7 +8268,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-mwpv-32cf-mj9v",
               "https://github.com/openssl/openssl/commit/159e1de0c448d7b9f09ad768c8e141def4aa1eb4",
@@ -8317,6 +8334,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-107494",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -8358,7 +8376,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-9x26-7724-x23j",
               "https://github.com/openssl/openssl/commit/734c6cd7444bdbf589bfec917e47598c1b21ddd3",
@@ -8425,6 +8443,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-124709",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -8466,7 +8485,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-v2xh-2vwr-xq7g",
               "https://github.com/openssl/openssl/commit/22291a6af12f158fbb13bfbd572a33dbdbf290d2",
@@ -8534,6 +8553,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-107496",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -8575,7 +8595,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-vv67-6crp-mvmp",
               "https://github.com/openssl/openssl/commit/36e15b618decdff1b116eead6747718e6e729ad2",
@@ -8642,6 +8662,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-121482",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -8683,7 +8704,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-frqh-hqg8-j36v",
               "https://github.com/openssl/openssl/commit/14a9f9ad6e8a17437fb75545f33e4fc56e9d41f6",
@@ -8750,6 +8771,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-35190",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -8791,7 +8813,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-r3mj-hq6x-h82q",
               "https://github.com/openssl/openssl/commit/9491b0d9cc7950af1f3dc89499bd5433b9cd4f43",
@@ -8856,6 +8878,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-84786",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -8897,7 +8920,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-fwhc-6r4g-7gqw",
               "https://github.com/openssl/openssl/commit/1ad851363d5b8588b0d40edcc045fd633e93f0c2",
@@ -8964,6 +8987,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-95690",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -9005,7 +9029,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-g3cx-p9rc-jf32",
               "https://github.com/openssl/openssl/pull/33620",
@@ -9070,6 +9094,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-95691",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -9111,7 +9136,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-q8c3-jq6j-fc5f",
               "https://github.com/openssl/openssl/commit/dd90ceb99a3c2ddba336bb4a00be9ebabd84c2a1",
@@ -9178,6 +9203,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-95692",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -9219,7 +9245,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-529p-7xq5-2rq6",
               "https://github.com/openssl/openssl/commit/257a3427aa0ef8d9dd2ef5b3e2d1c021a221b116",
@@ -9287,6 +9313,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-107493",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -9328,7 +9355,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-jvvm-vvmf-jf3r",
               "https://github.com/openssl/openssl/commit/0486dfadfec558e1808f59d35a8d79e541c4e7d7",
@@ -9445,6 +9472,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-88822",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -9486,7 +9514,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-m2vh-6qf5-47p9",
               "https://github.com/openssl/openssl/commit/1a73dc590cbad62d6f0329ea4779eadaa8d8fd75",
@@ -9552,6 +9580,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-88823",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -9593,7 +9622,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-mwpv-32cf-mj9v",
               "https://github.com/openssl/openssl/commit/159e1de0c448d7b9f09ad768c8e141def4aa1eb4",
@@ -9659,6 +9688,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-107494",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -9700,7 +9730,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-9x26-7724-x23j",
               "https://github.com/openssl/openssl/commit/734c6cd7444bdbf589bfec917e47598c1b21ddd3",
@@ -9767,6 +9797,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-124709",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -9808,7 +9839,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-v2xh-2vwr-xq7g",
               "https://github.com/openssl/openssl/commit/22291a6af12f158fbb13bfbd572a33dbdbf290d2",
@@ -9876,6 +9907,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-107496",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -9917,7 +9949,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-vv67-6crp-mvmp",
               "https://github.com/openssl/openssl/commit/36e15b618decdff1b116eead6747718e6e729ad2",
@@ -9984,6 +10016,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-121482",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -10025,7 +10058,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-frqh-hqg8-j36v",
               "https://github.com/openssl/openssl/commit/14a9f9ad6e8a17437fb75545f33e4fc56e9d41f6",
@@ -10092,6 +10125,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-35190",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -10133,7 +10167,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-r3mj-hq6x-h82q",
               "https://github.com/openssl/openssl/commit/9491b0d9cc7950af1f3dc89499bd5433b9cd4f43",
@@ -10198,6 +10232,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-84786",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -10239,7 +10274,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-fwhc-6r4g-7gqw",
               "https://github.com/openssl/openssl/commit/1ad851363d5b8588b0d40edcc045fd633e93f0c2",
@@ -10306,6 +10341,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-95690",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -10347,7 +10383,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-g3cx-p9rc-jf32",
               "https://github.com/openssl/openssl/pull/33620",
@@ -10412,6 +10448,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-95691",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -10453,7 +10490,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-q8c3-jq6j-fc5f",
               "https://github.com/openssl/openssl/commit/dd90ceb99a3c2ddba336bb4a00be9ebabd84c2a1",
@@ -10520,6 +10557,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-95692",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -10561,7 +10599,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-529p-7xq5-2rq6",
               "https://github.com/openssl/openssl/commit/257a3427aa0ef8d9dd2ef5b3e2d1c021a221b116",
@@ -10629,6 +10667,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-107493",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -10670,7 +10709,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-jvvm-vvmf-jf3r",
               "https://github.com/openssl/openssl/commit/0486dfadfec558e1808f59d35a8d79e541c4e7d7",
@@ -10787,6 +10826,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-88822",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -10828,7 +10868,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-m2vh-6qf5-47p9",
               "https://github.com/openssl/openssl/commit/1a73dc590cbad62d6f0329ea4779eadaa8d8fd75",
@@ -10894,6 +10934,7 @@
             },
             "References": [
               "https://access.redhat.com/errata/RHSA-2026:111466",
+              "https://access.redhat.com/errata/RHSA-2026:111468",
               "https://access.redhat.com/security/cve/CVE-2026-88823",
               "https://bugzilla.redhat.com/2570341",
               "https://bugzilla.redhat.com/2570545",
@@ -10935,7 +10976,7 @@
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95690",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692",
-              "https://errata.almalinux.org/9/ALSA-2026-111466.html",
+              "https://errata.almalinux.org/10/ALSA-2026-111468.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-mwpv-32cf-mj9v",
               "https://github.com/openssl/openssl/commit/159e1de0c448d7b9f09ad768c8e141def4aa1eb4",
@@ -14737,6 +14778,7 @@
               "github.com/google/guava/releases/tag/v33.7.2",
               "github.com/google/guava/security/advisories/ghsa-xxph-c9ww-hj94",
               "https://access.redhat.com/errata/RHSA-2026:98498",
+              "https://access.redhat.com/errata/RHSA-2026:98602",
               "https://access.redhat.com/security/cve/CVE-2026-102554",
               "https://advisory.echohq.com/cve/CVE-2026-102554",
               "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1150495",
@@ -14744,7 +14786,7 @@
               "https://bugzilla.redhat.com/show_bug.cgi?id=2548685",
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102554",
-              "https://errata.almalinux.org/9/ALSA-2026-98498.html",
+              "https://errata.almalinux.org/10/ALSA-2026-98602.html",
               "https://errata.rockylinux.org/RLSA-2026:98498",
               "https://github.com/advisories/GHSA-xxph-c9ww-hj94",
               "https://github.com/google/guava",
@@ -14825,6 +14867,7 @@
               "github.com/google/guava/releases/tag/v33.7.2",
               "github.com/google/guava/security/advisories/ghsa-xxph-c9ww-hj94",
               "https://access.redhat.com/errata/RHSA-2026:98498",
+              "https://access.redhat.com/errata/RHSA-2026:98602",
               "https://access.redhat.com/security/cve/CVE-2026-102554",
               "https://advisory.echohq.com/cve/CVE-2026-102554",
               "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1150495",
@@ -14832,7 +14875,7 @@
               "https://bugzilla.redhat.com/show_bug.cgi?id=2548685",
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102554",
-              "https://errata.almalinux.org/9/ALSA-2026-98498.html",
+              "https://errata.almalinux.org/10/ALSA-2026-98602.html",
               "https://errata.rockylinux.org/RLSA-2026:98498",
               "https://github.com/advisories/GHSA-xxph-c9ww-hj94",
               "https://github.com/google/guava",
@@ -14913,6 +14956,7 @@
               "github.com/google/guava/releases/tag/v33.7.2",
               "github.com/google/guava/security/advisories/ghsa-xxph-c9ww-hj94",
               "https://access.redhat.com/errata/RHSA-2026:98498",
+              "https://access.redhat.com/errata/RHSA-2026:98602",
               "https://access.redhat.com/security/cve/CVE-2026-102554",
               "https://advisory.echohq.com/cve/CVE-2026-102554",
               "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1150495",
@@ -14920,7 +14964,7 @@
               "https://bugzilla.redhat.com/show_bug.cgi?id=2548685",
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102554",
-              "https://errata.almalinux.org/9/ALSA-2026-98498.html",
+              "https://errata.almalinux.org/10/ALSA-2026-98602.html",
               "https://errata.rockylinux.org/RLSA-2026:98498",
               "https://github.com/advisories/GHSA-xxph-c9ww-hj94",
               "https://github.com/google/guava",
@@ -15289,8 +15333,8 @@
             {
               "cve": "CVE-2026-123780",
               "epss": 0.00808,
-              "percentile": 0.58689,
-              "date": "2026-12-18"
+              "percentile": 0.58644,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -15463,8 +15507,8 @@
             {
               "cve": "CVE-2026-120667",
               "epss": 0.00681,
-              "percentile": 0.54192,
-              "date": "2026-12-18"
+              "percentile": 0.5413,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -15637,8 +15681,8 @@
             {
               "cve": "CVE-2026-120665",
               "epss": 0.00524,
-              "percentile": 0.45983,
-              "date": "2026-12-18"
+              "percentile": 0.45907,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -15812,8 +15856,8 @@
             {
               "cve": "CVE-2026-84785",
               "epss": 0.00719,
-              "percentile": 0.55662,
-              "date": "2026-12-18"
+              "percentile": 0.55605,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -15981,8 +16025,8 @@
             {
               "cve": "CVE-2026-124709",
               "epss": 0.00518,
-              "percentile": 0.45624,
-              "date": "2026-12-18"
+              "percentile": 0.45548,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -16040,8 +16084,8 @@
               {
                 "cve": "CVE-2026-124709",
                 "epss": 0.00518,
-                "percentile": 0.45624,
-                "date": "2026-12-18"
+                "percentile": 0.45548,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -16204,8 +16248,8 @@
             {
               "cve": "CVE-2026-124709",
               "epss": 0.00518,
-              "percentile": 0.45624,
-              "date": "2026-12-18"
+              "percentile": 0.45548,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -16263,8 +16307,8 @@
               {
                 "cve": "CVE-2026-124709",
                 "epss": 0.00518,
-                "percentile": 0.45624,
-                "date": "2026-12-18"
+                "percentile": 0.45548,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -16425,8 +16469,8 @@
             {
               "cve": "CVE-2026-124709",
               "epss": 0.00518,
-              "percentile": 0.45624,
-              "date": "2026-12-18"
+              "percentile": 0.45548,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -16484,8 +16528,8 @@
               {
                 "cve": "CVE-2026-124709",
                 "epss": 0.00518,
-                "percentile": 0.45624,
-                "date": "2026-12-18"
+                "percentile": 0.45548,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -16634,8 +16678,8 @@
             {
               "cve": "CVE-2026-107494",
               "epss": 0.00499,
-              "percentile": 0.44379,
-              "date": "2026-12-18"
+              "percentile": 0.44298,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -16693,8 +16737,8 @@
               {
                 "cve": "CVE-2026-107494",
                 "epss": 0.00499,
-                "percentile": 0.44379,
-                "date": "2026-12-18"
+                "percentile": 0.44298,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -16857,8 +16901,8 @@
             {
               "cve": "CVE-2026-107494",
               "epss": 0.00499,
-              "percentile": 0.44379,
-              "date": "2026-12-18"
+              "percentile": 0.44298,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -16916,8 +16960,8 @@
               {
                 "cve": "CVE-2026-107494",
                 "epss": 0.00499,
-                "percentile": 0.44379,
-                "date": "2026-12-18"
+                "percentile": 0.44298,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -17078,8 +17122,8 @@
             {
               "cve": "CVE-2026-107494",
               "epss": 0.00499,
-              "percentile": 0.44379,
-              "date": "2026-12-18"
+              "percentile": 0.44298,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -17137,8 +17181,8 @@
               {
                 "cve": "CVE-2026-107494",
                 "epss": 0.00499,
-                "percentile": 0.44379,
-                "date": "2026-12-18"
+                "percentile": 0.44298,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -17301,8 +17345,8 @@
             {
               "cve": "CVE-2026-102554",
               "epss": 0.00494,
-              "percentile": 0.43983,
-              "date": "2026-12-18"
+              "percentile": 0.43905,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -17363,8 +17407,8 @@
               {
                 "cve": "CVE-2026-102554",
                 "epss": 0.00494,
-                "percentile": 0.43983,
-                "date": "2026-12-18"
+                "percentile": 0.43905,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -17477,8 +17521,8 @@
             {
               "cve": "CVE-2026-102554",
               "epss": 0.00494,
-              "percentile": 0.43983,
-              "date": "2026-12-18"
+              "percentile": 0.43905,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -17539,8 +17583,8 @@
               {
                 "cve": "CVE-2026-102554",
                 "epss": 0.00494,
-                "percentile": 0.43983,
-                "date": "2026-12-18"
+                "percentile": 0.43905,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -17653,8 +17697,8 @@
             {
               "cve": "CVE-2026-102554",
               "epss": 0.00494,
-              "percentile": 0.43983,
-              "date": "2026-12-18"
+              "percentile": 0.43905,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -17715,8 +17759,8 @@
               {
                 "cve": "CVE-2026-102554",
                 "epss": 0.00494,
-                "percentile": 0.43983,
-                "date": "2026-12-18"
+                "percentile": 0.43905,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -17822,8 +17866,8 @@
             {
               "cve": "CVE-2026-95692",
               "epss": 0.00449,
-              "percentile": 0.40674,
-              "date": "2026-12-18"
+              "percentile": 0.40585,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -17881,8 +17925,8 @@
               {
                 "cve": "CVE-2026-95692",
                 "epss": 0.00449,
-                "percentile": 0.40674,
-                "date": "2026-12-18"
+                "percentile": 0.40585,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -18045,8 +18089,8 @@
             {
               "cve": "CVE-2026-95692",
               "epss": 0.00449,
-              "percentile": 0.40674,
-              "date": "2026-12-18"
+              "percentile": 0.40585,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -18104,8 +18148,8 @@
               {
                 "cve": "CVE-2026-95692",
                 "epss": 0.00449,
-                "percentile": 0.40674,
-                "date": "2026-12-18"
+                "percentile": 0.40585,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -18266,8 +18310,8 @@
             {
               "cve": "CVE-2026-95692",
               "epss": 0.00449,
-              "percentile": 0.40674,
-              "date": "2026-12-18"
+              "percentile": 0.40585,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -18325,8 +18369,8 @@
               {
                 "cve": "CVE-2026-95692",
                 "epss": 0.00449,
-                "percentile": 0.40674,
-                "date": "2026-12-18"
+                "percentile": 0.40585,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -18475,8 +18519,8 @@
             {
               "cve": "CVE-2026-121481",
               "epss": 0.00588,
-              "percentile": 0.49729,
-              "date": "2026-12-18"
+              "percentile": 0.49655,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -18534,8 +18578,8 @@
               {
                 "cve": "CVE-2026-121481",
                 "epss": 0.00588,
-                "percentile": 0.49729,
-                "date": "2026-12-18"
+                "percentile": 0.49655,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -18698,8 +18742,8 @@
             {
               "cve": "CVE-2026-121481",
               "epss": 0.00588,
-              "percentile": 0.49729,
-              "date": "2026-12-18"
+              "percentile": 0.49655,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -18757,8 +18801,8 @@
               {
                 "cve": "CVE-2026-121481",
                 "epss": 0.00588,
-                "percentile": 0.49729,
-                "date": "2026-12-18"
+                "percentile": 0.49655,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -18919,8 +18963,8 @@
             {
               "cve": "CVE-2026-121481",
               "epss": 0.00588,
-              "percentile": 0.49729,
-              "date": "2026-12-18"
+              "percentile": 0.49655,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -18978,8 +19022,8 @@
               {
                 "cve": "CVE-2026-121481",
                 "epss": 0.00588,
-                "percentile": 0.49729,
-                "date": "2026-12-18"
+                "percentile": 0.49655,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -19128,8 +19172,8 @@
             {
               "cve": "CVE-2026-107496",
               "epss": 0.00414,
-              "percentile": 0.376,
-              "date": "2026-12-18"
+              "percentile": 0.37517,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -19187,8 +19231,8 @@
               {
                 "cve": "CVE-2026-107496",
                 "epss": 0.00414,
-                "percentile": 0.376,
-                "date": "2026-12-18"
+                "percentile": 0.37517,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -19351,8 +19395,8 @@
             {
               "cve": "CVE-2026-107496",
               "epss": 0.00414,
-              "percentile": 0.376,
-              "date": "2026-12-18"
+              "percentile": 0.37517,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -19410,8 +19454,8 @@
               {
                 "cve": "CVE-2026-107496",
                 "epss": 0.00414,
-                "percentile": 0.376,
-                "date": "2026-12-18"
+                "percentile": 0.37517,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -19572,8 +19616,8 @@
             {
               "cve": "CVE-2026-107496",
               "epss": 0.00414,
-              "percentile": 0.376,
-              "date": "2026-12-18"
+              "percentile": 0.37517,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -19631,8 +19675,8 @@
               {
                 "cve": "CVE-2026-107496",
                 "epss": 0.00414,
-                "percentile": 0.376,
-                "date": "2026-12-18"
+                "percentile": 0.37517,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -19789,8 +19833,8 @@
             {
               "cve": "CVE-2026-108106",
               "epss": 0.00371,
-              "percentile": 0.32882,
-              "date": "2026-12-18"
+              "percentile": 0.32815,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -19860,8 +19904,8 @@
               {
                 "cve": "CVE-2026-108106",
                 "epss": 0.00371,
-                "percentile": 0.32882,
-                "date": "2026-12-18"
+                "percentile": 0.32815,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -20004,8 +20048,8 @@
             {
               "cve": "CVE-2026-116590",
               "epss": 0.00491,
-              "percentile": 0.43794,
-              "date": "2026-12-18"
+              "percentile": 0.43715,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -20069,8 +20113,8 @@
               {
                 "cve": "CVE-2026-116590",
                 "epss": 0.00491,
-                "percentile": 0.43794,
-                "date": "2026-12-18"
+                "percentile": 0.43715,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -20217,8 +20261,8 @@
             {
               "cve": "CVE-2026-146837",
               "epss": 0.00357,
-              "percentile": 0.31174,
-              "date": "2026-12-18"
+              "percentile": 0.31108,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -20437,8 +20481,8 @@
             {
               "cve": "CVE-2026-88823",
               "epss": 0.0034,
-              "percentile": 0.29188,
-              "date": "2026-12-18"
+              "percentile": 0.29121,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -20496,8 +20540,8 @@
               {
                 "cve": "CVE-2026-88823",
                 "epss": 0.0034,
-                "percentile": 0.29188,
-                "date": "2026-12-18"
+                "percentile": 0.29121,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -20660,8 +20704,8 @@
             {
               "cve": "CVE-2026-88823",
               "epss": 0.0034,
-              "percentile": 0.29188,
-              "date": "2026-12-18"
+              "percentile": 0.29121,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -20719,8 +20763,8 @@
               {
                 "cve": "CVE-2026-88823",
                 "epss": 0.0034,
-                "percentile": 0.29188,
-                "date": "2026-12-18"
+                "percentile": 0.29121,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -20881,8 +20925,8 @@
             {
               "cve": "CVE-2026-88823",
               "epss": 0.0034,
-              "percentile": 0.29188,
-              "date": "2026-12-18"
+              "percentile": 0.29121,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -20940,8 +20984,8 @@
               {
                 "cve": "CVE-2026-88823",
                 "epss": 0.0034,
-                "percentile": 0.29188,
-                "date": "2026-12-18"
+                "percentile": 0.29121,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -21090,8 +21134,8 @@
             {
               "cve": "CVE-2026-121482",
               "epss": 0.00319,
-              "percentile": 0.26561,
-              "date": "2026-12-18"
+              "percentile": 0.26489,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -21155,8 +21199,8 @@
               {
                 "cve": "CVE-2026-121482",
                 "epss": 0.00319,
-                "percentile": 0.26561,
-                "date": "2026-12-18"
+                "percentile": 0.26489,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -21325,8 +21369,8 @@
             {
               "cve": "CVE-2026-84786",
               "epss": 0.00319,
-              "percentile": 0.26561,
-              "date": "2026-12-18"
+              "percentile": 0.26489,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -21390,8 +21434,8 @@
               {
                 "cve": "CVE-2026-84786",
                 "epss": 0.00319,
-                "percentile": 0.26561,
-                "date": "2026-12-18"
+                "percentile": 0.26489,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -21560,8 +21604,8 @@
             {
               "cve": "CVE-2026-121482",
               "epss": 0.00319,
-              "percentile": 0.26561,
-              "date": "2026-12-18"
+              "percentile": 0.26489,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -21625,8 +21669,8 @@
               {
                 "cve": "CVE-2026-121482",
                 "epss": 0.00319,
-                "percentile": 0.26561,
-                "date": "2026-12-18"
+                "percentile": 0.26489,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -21793,8 +21837,8 @@
             {
               "cve": "CVE-2026-84786",
               "epss": 0.00319,
-              "percentile": 0.26561,
-              "date": "2026-12-18"
+              "percentile": 0.26489,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -21858,8 +21902,8 @@
               {
                 "cve": "CVE-2026-84786",
                 "epss": 0.00319,
-                "percentile": 0.26561,
-                "date": "2026-12-18"
+                "percentile": 0.26489,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -22026,8 +22070,8 @@
             {
               "cve": "CVE-2026-121482",
               "epss": 0.00319,
-              "percentile": 0.26561,
-              "date": "2026-12-18"
+              "percentile": 0.26489,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -22091,8 +22135,8 @@
               {
                 "cve": "CVE-2026-121482",
                 "epss": 0.00319,
-                "percentile": 0.26561,
-                "date": "2026-12-18"
+                "percentile": 0.26489,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -22247,8 +22291,8 @@
             {
               "cve": "CVE-2026-84786",
               "epss": 0.00319,
-              "percentile": 0.26561,
-              "date": "2026-12-18"
+              "percentile": 0.26489,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -22312,8 +22356,8 @@
               {
                 "cve": "CVE-2026-84786",
                 "epss": 0.00319,
-                "percentile": 0.26561,
-                "date": "2026-12-18"
+                "percentile": 0.26489,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -22468,8 +22512,8 @@
             {
               "cve": "CVE-2026-124024",
               "epss": 0.00438,
-              "percentile": 0.39728,
-              "date": "2026-12-18"
+              "percentile": 0.39642,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -22525,8 +22569,8 @@
               {
                 "cve": "CVE-2026-124024",
                 "epss": 0.00438,
-                "percentile": 0.39728,
-                "date": "2026-12-18"
+                "percentile": 0.39642,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -22740,8 +22784,8 @@
             {
               "cve": "CVE-2026-124024",
               "epss": 0.00438,
-              "percentile": 0.39728,
-              "date": "2026-12-18"
+              "percentile": 0.39642,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -22797,8 +22841,8 @@
               {
                 "cve": "CVE-2026-124024",
                 "epss": 0.00438,
-                "percentile": 0.39728,
-                "date": "2026-12-18"
+                "percentile": 0.39642,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -23005,8 +23049,8 @@
             {
               "cve": "CVE-2026-124024",
               "epss": 0.00438,
-              "percentile": 0.39728,
-              "date": "2026-12-18"
+              "percentile": 0.39642,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -23062,8 +23106,8 @@
               {
                 "cve": "CVE-2026-124024",
                 "epss": 0.00438,
-                "percentile": 0.39728,
-                "date": "2026-12-18"
+                "percentile": 0.39642,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -23216,8 +23260,8 @@
             {
               "cve": "CVE-2026-124024",
               "epss": 0.00438,
-              "percentile": 0.39728,
-              "date": "2026-12-18"
+              "percentile": 0.39642,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -23273,8 +23317,8 @@
               {
                 "cve": "CVE-2026-124024",
                 "epss": 0.00438,
-                "percentile": 0.39728,
-                "date": "2026-12-18"
+                "percentile": 0.39642,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -23401,8 +23445,8 @@
             {
               "cve": "CVE-2026-120666",
               "epss": 0.00411,
-              "percentile": 0.37314,
-              "date": "2026-12-18"
+              "percentile": 0.37231,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -23570,8 +23614,8 @@
             {
               "cve": "CVE-2026-95691",
               "epss": 0.0029,
-              "percentile": 0.22765,
-              "date": "2026-12-18"
+              "percentile": 0.22689,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -23629,8 +23673,8 @@
               {
                 "cve": "CVE-2026-95691",
                 "epss": 0.0029,
-                "percentile": 0.22765,
-                "date": "2026-12-18"
+                "percentile": 0.22689,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -23793,8 +23837,8 @@
             {
               "cve": "CVE-2026-95691",
               "epss": 0.0029,
-              "percentile": 0.22765,
-              "date": "2026-12-18"
+              "percentile": 0.22689,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -23852,8 +23896,8 @@
               {
                 "cve": "CVE-2026-95691",
                 "epss": 0.0029,
-                "percentile": 0.22765,
-                "date": "2026-12-18"
+                "percentile": 0.22689,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -24014,8 +24058,8 @@
             {
               "cve": "CVE-2026-95691",
               "epss": 0.0029,
-              "percentile": 0.22765,
-              "date": "2026-12-18"
+              "percentile": 0.22689,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -24073,8 +24117,8 @@
               {
                 "cve": "CVE-2026-95691",
                 "epss": 0.0029,
-                "percentile": 0.22765,
-                "date": "2026-12-18"
+                "percentile": 0.22689,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -24232,8 +24276,8 @@
             {
               "cve": "CVE-2026-93451",
               "epss": 0.00296,
-              "percentile": 0.23568,
-              "date": "2026-12-18"
+              "percentile": 0.23493,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -24301,8 +24345,8 @@
               {
                 "cve": "CVE-2026-93451",
                 "epss": 0.00296,
-                "percentile": 0.23568,
-                "date": "2026-12-18"
+                "percentile": 0.23493,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -24437,8 +24481,8 @@
             {
               "cve": "CVE-2026-124317",
               "epss": 0.00346,
-              "percentile": 0.2985,
-              "date": "2026-12-18"
+              "percentile": 0.29787,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -24506,8 +24550,8 @@
               {
                 "cve": "CVE-2026-124317",
                 "epss": 0.00346,
-                "percentile": 0.2985,
-                "date": "2026-12-18"
+                "percentile": 0.29787,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -24635,8 +24679,8 @@
             {
               "cve": "CVE-2026-136270",
               "epss": 0.00238,
-              "percentile": 0.15513,
-              "date": "2026-12-18"
+              "percentile": 0.15439,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -24698,8 +24742,8 @@
               {
                 "cve": "CVE-2026-136270",
                 "epss": 0.00238,
-                "percentile": 0.15513,
-                "date": "2026-12-18"
+                "percentile": 0.15439,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -24919,8 +24963,8 @@
             {
               "cve": "CVE-2026-136270",
               "epss": 0.00238,
-              "percentile": 0.15513,
-              "date": "2026-12-18"
+              "percentile": 0.15439,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -24982,8 +25026,8 @@
               {
                 "cve": "CVE-2026-136270",
                 "epss": 0.00238,
-                "percentile": 0.15513,
-                "date": "2026-12-18"
+                "percentile": 0.15439,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -25196,8 +25240,8 @@
             {
               "cve": "CVE-2026-136270",
               "epss": 0.00238,
-              "percentile": 0.15513,
-              "date": "2026-12-18"
+              "percentile": 0.15439,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -25259,8 +25303,8 @@
               {
                 "cve": "CVE-2026-136270",
                 "epss": 0.00238,
-                "percentile": 0.15513,
-                "date": "2026-12-18"
+                "percentile": 0.15439,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -25419,8 +25463,8 @@
             {
               "cve": "CVE-2026-136270",
               "epss": 0.00238,
-              "percentile": 0.15513,
-              "date": "2026-12-18"
+              "percentile": 0.15439,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -25482,8 +25526,8 @@
               {
                 "cve": "CVE-2026-136270",
                 "epss": 0.00238,
-                "percentile": 0.15513,
-                "date": "2026-12-18"
+                "percentile": 0.15439,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -25610,8 +25654,8 @@
             {
               "cve": "CVE-2026-88822",
               "epss": 0.00305,
-              "percentile": 0.24785,
-              "date": "2026-12-18"
+              "percentile": 0.24709,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -25669,8 +25713,8 @@
               {
                 "cve": "CVE-2026-88822",
                 "epss": 0.00305,
-                "percentile": 0.24785,
-                "date": "2026-12-18"
+                "percentile": 0.24709,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -25833,8 +25877,8 @@
             {
               "cve": "CVE-2026-88822",
               "epss": 0.00305,
-              "percentile": 0.24785,
-              "date": "2026-12-18"
+              "percentile": 0.24709,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -25892,8 +25936,8 @@
               {
                 "cve": "CVE-2026-88822",
                 "epss": 0.00305,
-                "percentile": 0.24785,
-                "date": "2026-12-18"
+                "percentile": 0.24709,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -26054,8 +26098,8 @@
             {
               "cve": "CVE-2026-88822",
               "epss": 0.00305,
-              "percentile": 0.24785,
-              "date": "2026-12-18"
+              "percentile": 0.24709,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -26113,8 +26157,8 @@
               {
                 "cve": "CVE-2026-88822",
                 "epss": 0.00305,
-                "percentile": 0.24785,
-                "date": "2026-12-18"
+                "percentile": 0.24709,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -26262,9 +26306,9 @@
           "epss": [
             {
               "cve": "CVE-2026-146838",
-              "epss": 0.00198,
-              "percentile": 0.09823,
-              "date": "2026-12-18"
+              "epss": 0.00205,
+              "percentile": 0.10749,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -26289,7 +26333,7 @@
             ]
           },
           "advisories": [],
-          "risk": 0.14751
+          "risk": 0.15272500000000003
         },
         "relatedVulnerabilities": [
           {
@@ -26319,9 +26363,9 @@
             "epss": [
               {
                 "cve": "CVE-2026-146838",
-                "epss": 0.00198,
-                "percentile": 0.09823,
-                "date": "2026-12-18"
+                "epss": 0.00205,
+                "percentile": 0.10749,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -26534,9 +26578,9 @@
           "epss": [
             {
               "cve": "CVE-2026-146838",
-              "epss": 0.00198,
-              "percentile": 0.09823,
-              "date": "2026-12-18"
+              "epss": 0.00205,
+              "percentile": 0.10749,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -26561,7 +26605,7 @@
             ]
           },
           "advisories": [],
-          "risk": 0.14751
+          "risk": 0.15272500000000003
         },
         "relatedVulnerabilities": [
           {
@@ -26591,9 +26635,9 @@
             "epss": [
               {
                 "cve": "CVE-2026-146838",
-                "epss": 0.00198,
-                "percentile": 0.09823,
-                "date": "2026-12-18"
+                "epss": 0.00205,
+                "percentile": 0.10749,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -26799,9 +26843,9 @@
           "epss": [
             {
               "cve": "CVE-2026-146838",
-              "epss": 0.00198,
-              "percentile": 0.09823,
-              "date": "2026-12-18"
+              "epss": 0.00205,
+              "percentile": 0.10749,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -26826,7 +26870,7 @@
             ]
           },
           "advisories": [],
-          "risk": 0.14751
+          "risk": 0.15272500000000003
         },
         "relatedVulnerabilities": [
           {
@@ -26856,9 +26900,9 @@
             "epss": [
               {
                 "cve": "CVE-2026-146838",
-                "epss": 0.00198,
-                "percentile": 0.09823,
-                "date": "2026-12-18"
+                "epss": 0.00205,
+                "percentile": 0.10749,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -27010,9 +27054,9 @@
           "epss": [
             {
               "cve": "CVE-2026-146838",
-              "epss": 0.00198,
-              "percentile": 0.09823,
-              "date": "2026-12-18"
+              "epss": 0.00205,
+              "percentile": 0.10749,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -27037,7 +27081,7 @@
             ]
           },
           "advisories": [],
-          "risk": 0.14751
+          "risk": 0.15272500000000003
         },
         "relatedVulnerabilities": [
           {
@@ -27067,9 +27111,9 @@
             "epss": [
               {
                 "cve": "CVE-2026-146838",
-                "epss": 0.00198,
-                "percentile": 0.09823,
-                "date": "2026-12-18"
+                "epss": 0.00205,
+                "percentile": 0.10749,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -27190,8 +27234,8 @@
             {
               "cve": "CVE-2026-126765",
               "epss": 0.00435,
-              "percentile": 0.39443,
-              "date": "2026-12-18"
+              "percentile": 0.3936,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -27249,8 +27293,8 @@
               {
                 "cve": "CVE-2026-126765",
                 "epss": 0.00435,
-                "percentile": 0.39443,
-                "date": "2026-12-18"
+                "percentile": 0.3936,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -27464,8 +27508,8 @@
             {
               "cve": "CVE-2026-126765",
               "epss": 0.00435,
-              "percentile": 0.39443,
-              "date": "2026-12-18"
+              "percentile": 0.3936,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -27523,8 +27567,8 @@
               {
                 "cve": "CVE-2026-126765",
                 "epss": 0.00435,
-                "percentile": 0.39443,
-                "date": "2026-12-18"
+                "percentile": 0.3936,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -27731,8 +27775,8 @@
             {
               "cve": "CVE-2026-126765",
               "epss": 0.00435,
-              "percentile": 0.39443,
-              "date": "2026-12-18"
+              "percentile": 0.3936,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -27790,8 +27834,8 @@
               {
                 "cve": "CVE-2026-126765",
                 "epss": 0.00435,
-                "percentile": 0.39443,
-                "date": "2026-12-18"
+                "percentile": 0.3936,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -27944,8 +27988,8 @@
             {
               "cve": "CVE-2026-126765",
               "epss": 0.00435,
-              "percentile": 0.39443,
-              "date": "2026-12-18"
+              "percentile": 0.3936,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -28003,8 +28047,8 @@
               {
                 "cve": "CVE-2026-126765",
                 "epss": 0.00435,
-                "percentile": 0.39443,
-                "date": "2026-12-18"
+                "percentile": 0.3936,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -28125,8 +28169,8 @@
             {
               "cve": "CVE-2026-95690",
               "epss": 0.00273,
-              "percentile": 0.20657,
-              "date": "2026-12-18"
+              "percentile": 0.20581,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -28188,8 +28232,8 @@
               {
                 "cve": "CVE-2026-95690",
                 "epss": 0.00273,
-                "percentile": 0.20657,
-                "date": "2026-12-18"
+                "percentile": 0.20581,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -28358,8 +28402,8 @@
             {
               "cve": "CVE-2026-95690",
               "epss": 0.00273,
-              "percentile": 0.20657,
-              "date": "2026-12-18"
+              "percentile": 0.20581,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -28421,8 +28465,8 @@
               {
                 "cve": "CVE-2026-95690",
                 "epss": 0.00273,
-                "percentile": 0.20657,
-                "date": "2026-12-18"
+                "percentile": 0.20581,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -28589,8 +28633,8 @@
             {
               "cve": "CVE-2026-95690",
               "epss": 0.00273,
-              "percentile": 0.20657,
-              "date": "2026-12-18"
+              "percentile": 0.20581,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -28652,8 +28696,8 @@
               {
                 "cve": "CVE-2026-95690",
                 "epss": 0.00273,
-                "percentile": 0.20657,
-                "date": "2026-12-18"
+                "percentile": 0.20581,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -28808,8 +28852,8 @@
             {
               "cve": "CVE-2026-35190",
               "epss": 0.00254,
-              "percentile": 0.17643,
-              "date": "2026-12-18"
+              "percentile": 0.17567,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -28867,8 +28911,8 @@
               {
                 "cve": "CVE-2026-35190",
                 "epss": 0.00254,
-                "percentile": 0.17643,
-                "date": "2026-12-18"
+                "percentile": 0.17567,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -29031,8 +29075,8 @@
             {
               "cve": "CVE-2026-35190",
               "epss": 0.00254,
-              "percentile": 0.17643,
-              "date": "2026-12-18"
+              "percentile": 0.17567,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -29090,8 +29134,8 @@
               {
                 "cve": "CVE-2026-35190",
                 "epss": 0.00254,
-                "percentile": 0.17643,
-                "date": "2026-12-18"
+                "percentile": 0.17567,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -29252,8 +29296,8 @@
             {
               "cve": "CVE-2026-35190",
               "epss": 0.00254,
-              "percentile": 0.17643,
-              "date": "2026-12-18"
+              "percentile": 0.17567,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -29311,8 +29355,8 @@
               {
                 "cve": "CVE-2026-35190",
                 "epss": 0.00254,
-                "percentile": 0.17643,
-                "date": "2026-12-18"
+                "percentile": 0.17567,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -29465,8 +29509,8 @@
             {
               "cve": "CVE-2026-145112",
               "epss": 0.00388,
-              "percentile": 0.34896,
-              "date": "2026-12-18"
+              "percentile": 0.34824,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -29685,8 +29729,8 @@
             {
               "cve": "CVE-2026-107493",
               "epss": 0.0015,
-              "percentile": 0.04204,
-              "date": "2026-12-18"
+              "percentile": 0.04183,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -29744,8 +29788,8 @@
               {
                 "cve": "CVE-2026-107493",
                 "epss": 0.0015,
-                "percentile": 0.04204,
-                "date": "2026-12-18"
+                "percentile": 0.04183,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -29908,8 +29952,8 @@
             {
               "cve": "CVE-2026-107493",
               "epss": 0.0015,
-              "percentile": 0.04204,
-              "date": "2026-12-18"
+              "percentile": 0.04183,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -29967,8 +30011,8 @@
               {
                 "cve": "CVE-2026-107493",
                 "epss": 0.0015,
-                "percentile": 0.04204,
-                "date": "2026-12-18"
+                "percentile": 0.04183,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -30129,8 +30173,8 @@
             {
               "cve": "CVE-2026-107493",
               "epss": 0.0015,
-              "percentile": 0.04204,
-              "date": "2026-12-18"
+              "percentile": 0.04183,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -30188,8 +30232,8 @@
               {
                 "cve": "CVE-2026-107493",
                 "epss": 0.0015,
-                "percentile": 0.04204,
-                "date": "2026-12-18"
+                "percentile": 0.04183,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -30355,8 +30399,8 @@
             {
               "cve": "CVE-2026-90781",
               "epss": 0.00179,
-              "percentile": 0.07525,
-              "date": "2026-12-18"
+              "percentile": 0.07486,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -30754,8 +30798,8 @@
             {
               "cve": "CVE-2026-128241",
               "epss": 0.00147,
-              "percentile": 0.03884,
-              "date": "2026-12-18"
+              "percentile": 0.03868,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -30824,8 +30868,8 @@
               {
                 "cve": "CVE-2026-128241",
                 "epss": 0.00147,
-                "percentile": 0.03884,
-                "date": "2026-12-18"
+                "percentile": 0.03868,
+                "date": "2026-12-19"
               }
             ],
             "cwes": [
@@ -30971,8 +31015,8 @@
             {
               "cve": "CVE-2026-96674",
               "epss": 0.00115,
-              "percentile": 0.01614,
-              "date": "2026-12-18"
+              "percentile": 0.01611,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -31388,8 +31432,8 @@
             {
               "cve": "CVE-2026-96675",
               "epss": 0.00111,
-              "percentile": 0.01356,
-              "date": "2026-12-18"
+              "percentile": 0.01352,
+              "date": "2026-12-19"
             }
           ],
           "cwes": [
@@ -40789,7 +40833,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.fyO6vJWYZY/grype.json",
+        "file": "/tmp/tmp.2ho9atbWYU/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -40991,127 +41035,127 @@
       "db": {
         "status": {
           "schemaVersion": "v6.1.11",
-          "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.11_2026-12-19T00:16:55Z_1797661098.tar.zst?checksum=sha256%3Ab2273e712e655cf2df05338916610b14046281d97cbacafb5dad77f26f8c7c29",
-          "built": "2026-12-19T06:18:18Z",
+          "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.11_2026-12-20T00:17:58Z_1797747511.tar.zst?checksum=sha256%3A62f8dda9990be848d4a7898a1211bda0ec619322c5354802ef4ee1108de4f1a4",
+          "built": "2026-12-20T06:18:31Z",
           "path": "/home/runner/.cache/grype/db/6/vulnerability.db",
           "valid": true
         },
         "providers": {
           "alma": {
-            "captured": "2026-12-19T00:16:58Z",
-            "input": "xxh64:eff86e9f62ee9444"
+            "captured": "2026-12-20T00:18:04Z",
+            "input": "xxh64:1e38e297fb309092"
           },
           "alpine": {
-            "captured": "2026-12-19T00:17:37Z",
-            "input": "xxh64:3efb53854b564496"
+            "captured": "2026-12-20T00:18:05Z",
+            "input": "xxh64:427eee2d27688768"
           },
           "amazon": {
-            "captured": "2026-12-19T00:17:33Z",
-            "input": "xxh64:5fb5e1c1ff068845"
+            "captured": "2026-12-20T00:17:58Z",
+            "input": "xxh64:0cc144e857f79b68"
           },
           "arch": {
-            "captured": "2026-12-19T00:17:00Z",
-            "input": "xxh64:83539c2bf0f52c71"
+            "captured": "2026-12-20T00:18:08Z",
+            "input": "xxh64:1985277fac156b4a"
           },
           "bitnami": {
-            "captured": "2026-12-19T00:17:26Z",
-            "input": "xxh64:2b7f376abcffc1d2"
+            "captured": "2026-12-20T00:18:07Z",
+            "input": "xxh64:226f6dfa769afac0"
           },
           "chainguard": {
-            "captured": "2026-12-19T00:17:32Z",
-            "input": "xxh64:5b21ad91ff764916"
+            "captured": "2026-12-20T00:18:35Z",
+            "input": "xxh64:3a90141f1c3b5383"
           },
           "chainguard-libraries": {
-            "captured": "2026-12-19T00:17:00Z",
-            "input": "xxh64:ae5a57ed18e475a6"
+            "captured": "2026-12-20T00:18:39Z",
+            "input": "xxh64:6323a56a031d0fd1"
           },
           "debian": {
-            "captured": "2026-12-19T00:17:25Z",
-            "input": "xxh64:8abef8cc26347160"
+            "captured": "2026-12-20T00:18:35Z",
+            "input": "xxh64:f8c90eca03148237"
           },
           "dhi": {
-            "captured": "2026-12-19T00:17:19Z",
-            "input": "xxh64:48d599e27ef8d182"
+            "captured": "2026-12-20T00:18:29Z",
+            "input": "xxh64:10145bb720d56279"
           },
           "echo": {
-            "captured": "2026-12-19T00:16:59Z",
-            "input": "xxh64:57f0a4d9cd126da1"
+            "captured": "2026-12-20T00:18:15Z",
+            "input": "xxh64:1d97e33e4d31d6cf"
           },
           "eol": {
-            "captured": "2026-12-19T00:17:14Z",
-            "input": "xxh64:eb9e2348f78a3b40"
+            "captured": "2026-12-20T00:17:58Z",
+            "input": "xxh64:4f98ad4810e7731c"
           },
           "epss": {
-            "captured": "2026-12-19T00:16:58Z",
-            "input": "xxh64:b30466bbb29b9c6e"
+            "captured": "2026-12-20T00:18:08Z",
+            "input": "xxh64:2fcc8779763ec710"
           },
           "fedora": {
-            "captured": "2026-12-19T00:17:41Z",
-            "input": "xxh64:0ad50d3224d18a26"
+            "captured": "2026-12-20T00:18:09Z",
+            "input": "xxh64:997e3420623d98b5"
           },
           "github": {
-            "captured": "2026-12-19T00:17:52Z",
-            "input": "xxh64:276c75c9d9559005"
+            "captured": "2026-12-20T00:19:07Z",
+            "input": "xxh64:6c391c8cf27b32d4"
           },
           "govulndb": {
-            "captured": "2026-12-19T00:17:02Z",
-            "input": "xxh64:e1456fc425eaec18"
+            "captured": "2026-12-20T00:18:20Z",
+            "input": "xxh64:67bf5e0a81c9b9bc"
           },
           "hummingbird": {
-            "captured": "2026-12-19T00:20:41Z",
-            "input": "xxh64:ce6075ae2ef9022f"
+            "captured": "2026-12-20T00:21:48Z",
+            "input": "xxh64:355140f0789c1c88"
           },
           "kev": {
-            "captured": "2026-12-19T00:16:55Z",
+            "captured": "2026-12-20T00:18:54Z",
             "input": "xxh64:db0da7dd670fbf87"
           },
           "mariner": {
-            "captured": "2026-12-19T00:17:32Z",
-            "input": "xxh64:73247877bca4ed2d"
+            "captured": "2026-12-20T00:17:58Z",
+            "input": "xxh64:92cc4867f3b7cb0a"
           },
           "minimos": {
-            "captured": "2026-12-19T00:17:00Z",
-            "input": "xxh64:94ec7313b382ef3e"
+            "captured": "2026-12-20T00:18:26Z",
+            "input": "xxh64:90346a4eda6fde21"
           },
           "nvd": {
-            "captured": "2026-12-19T00:18:16Z",
-            "input": "xxh64:f3f0c552eed4a4a6"
+            "captured": "2026-12-20T00:19:37Z",
+            "input": "xxh64:c9a2e94553b87822"
           },
           "oracle": {
-            "captured": "2026-12-19T00:17:29Z",
+            "captured": "2026-12-20T00:18:38Z",
             "input": "xxh64:f37c67ab38d22269"
           },
           "photon": {
-            "captured": "2026-12-19T00:17:10Z",
-            "input": "xxh64:c16f556574d9c421"
+            "captured": "2026-12-20T00:18:15Z",
+            "input": "xxh64:ee6025d64b023420"
           },
           "rapidfort": {
-            "captured": "2026-12-19T00:17:50Z",
-            "input": "xxh64:8f3d9f7a4637ed8a"
+            "captured": "2026-12-20T00:18:33Z",
+            "input": "xxh64:19e20d77f5a78d48"
           },
           "rhel": {
-            "captured": "2026-12-19T00:18:47Z",
-            "input": "xxh64:5a341b29d37e140c"
+            "captured": "2026-12-20T00:20:30Z",
+            "input": "xxh64:3b92c41b82fd48b1"
           },
           "secureos": {
-            "captured": "2026-12-19T00:17:18Z",
-            "input": "xxh64:479d779929e1106c"
+            "captured": "2026-12-20T00:18:02Z",
+            "input": "xxh64:b17b117ad9e92d7f"
           },
           "sles": {
-            "captured": "2026-12-19T00:19:28Z",
-            "input": "xxh64:1f63d62108c34039"
+            "captured": "2026-12-20T00:20:36Z",
+            "input": "xxh64:999fcddf4a149fa8"
           },
           "ubuntu": {
-            "captured": "2026-12-19T00:18:08Z",
-            "input": "xxh64:a6d5818dbecefca3"
+            "captured": "2026-12-20T00:19:22Z",
+            "input": "xxh64:be28ee2548de8f85"
           },
           "wolfi": {
-            "captured": "2026-12-19T00:17:06Z",
-            "input": "xxh64:0d9bdb7ab6b01bfb"
+            "captured": "2026-12-20T00:18:11Z",
+            "input": "xxh64:2e101bdbb41f1737"
           }
         }
       },
-      "timestamp": "2026-12-20T03:03:48.127928859Z"
+      "timestamp": "2026-12-20T12:03:39.095651124Z"
     }
   }
 }
