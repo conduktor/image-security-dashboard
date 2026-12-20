@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-20T12:03:58Z",
+  "scanned_at": "2026-12-20T18:03:51Z",
   "image": "docker.io/conduktor/conduktor-schema-registry-proxy:nightly",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a29356-1905-7453-abb8-f53c97a7a404",
-    "CreatedAt": "2026-12-20T12:03:42.981285371Z",
+    "ReportID": "01a2949f-94b3-768e-b3b6-2914e758dc20",
+    "CreatedAt": "2026-12-20T18:03:35.987431842Z",
     "ArtifactID": "sha256:68b6c454a694d9aac07b526f85eaeb982b7a7fa4b660ec343931946505e7fb88",
     "ArtifactName": "docker.io/conduktor/conduktor-schema-registry-proxy:nightly",
     "ArtifactType": "container_image",
@@ -9935,7 +9935,6 @@
               "github.com/google/guava/releases/tag/v33.7.2",
               "github.com/google/guava/security/advisories/ghsa-xxph-c9ww-hj94",
               "https://access.redhat.com/errata/RHSA-2026:98498",
-              "https://access.redhat.com/errata/RHSA-2026:98602",
               "https://access.redhat.com/security/cve/CVE-2026-102554",
               "https://advisory.echohq.com/cve/CVE-2026-102554",
               "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1150495",
@@ -9943,7 +9942,7 @@
               "https://bugzilla.redhat.com/show_bug.cgi?id=2548685",
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102554",
-              "https://errata.almalinux.org/10/ALSA-2026-98602.html",
+              "https://errata.almalinux.org/9/ALSA-2026-98498.html",
               "https://errata.rockylinux.org/RLSA-2026:98498",
               "https://github.com/advisories/GHSA-xxph-c9ww-hj94",
               "https://github.com/google/guava",
@@ -10024,7 +10023,6 @@
               "github.com/google/guava/releases/tag/v33.7.2",
               "github.com/google/guava/security/advisories/ghsa-xxph-c9ww-hj94",
               "https://access.redhat.com/errata/RHSA-2026:98498",
-              "https://access.redhat.com/errata/RHSA-2026:98602",
               "https://access.redhat.com/security/cve/CVE-2026-102554",
               "https://advisory.echohq.com/cve/CVE-2026-102554",
               "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1150495",
@@ -10032,7 +10030,7 @@
               "https://bugzilla.redhat.com/show_bug.cgi?id=2548685",
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102554",
-              "https://errata.almalinux.org/10/ALSA-2026-98602.html",
+              "https://errata.almalinux.org/9/ALSA-2026-98498.html",
               "https://errata.rockylinux.org/RLSA-2026:98498",
               "https://github.com/advisories/GHSA-xxph-c9ww-hj94",
               "https://github.com/google/guava",
@@ -10113,7 +10111,6 @@
               "github.com/google/guava/releases/tag/v33.7.2",
               "github.com/google/guava/security/advisories/ghsa-xxph-c9ww-hj94",
               "https://access.redhat.com/errata/RHSA-2026:98498",
-              "https://access.redhat.com/errata/RHSA-2026:98602",
               "https://access.redhat.com/security/cve/CVE-2026-102554",
               "https://advisory.echohq.com/cve/CVE-2026-102554",
               "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1150495",
@@ -10121,7 +10118,7 @@
               "https://bugzilla.redhat.com/show_bug.cgi?id=2548685",
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-102554",
-              "https://errata.almalinux.org/10/ALSA-2026-98602.html",
+              "https://errata.almalinux.org/9/ALSA-2026-98498.html",
               "https://errata.rockylinux.org/RLSA-2026:98498",
               "https://github.com/advisories/GHSA-xxph-c9ww-hj94",
               "https://github.com/google/guava",
@@ -13413,7 +13410,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.g5IwEW9SLt/grype.json",
+        "file": "/tmp/tmp.If7crJGfTd/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -13735,7 +13732,7 @@
           }
         }
       },
-      "timestamp": "2026-12-20T12:03:58.391439685Z"
+      "timestamp": "2026-12-20T18:03:51.81509409Z"
     }
   }
 }
