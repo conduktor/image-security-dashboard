@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-21T03:08:14Z",
+  "scanned_at": "2026-12-21T12:08:19Z",
   "image": "docker.io/conduktor/conduktor-console-cortex:1.50.0",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a29691-0eef-7000-8c0e-862b2c7c4e8e",
-    "CreatedAt": "2026-12-21T03:06:58.671001379Z",
+    "ReportID": "01a2987f-d778-7cf1-91de-bacadaff8915",
+    "CreatedAt": "2026-12-21T12:07:24.792849473Z",
     "ArtifactID": "sha256:3ad114d4dd94898d591445f744cb05e0a4dd38203abf1de98d965dadd617243f",
     "ArtifactName": "docker.io/conduktor/conduktor-console-cortex:1.50.0",
     "ArtifactType": "container_image",
@@ -19446,8 +19446,8 @@
             {
               "cve": "CVE-2026-147483",
               "epss": 0.00772,
-              "percentile": 0.57492,
-              "date": "2026-12-19"
+              "percentile": 0.57516,
+              "date": "2026-12-20"
             }
           ],
           "cwes": [
@@ -19632,7 +19632,7 @@
               "cve": "CVE-2026-146837",
               "epss": 0.00357,
               "percentile": 0.31108,
-              "date": "2026-12-19"
+              "date": "2026-12-20"
             }
           ],
           "cwes": [
@@ -19855,8 +19855,8 @@
             {
               "cve": "CVE-2025-15367",
               "epss": 0.00377,
-              "percentile": 0.33479,
-              "date": "2026-12-19"
+              "percentile": 0.33488,
+              "date": "2026-12-20"
             }
           ],
           "cwes": [
@@ -20045,8 +20045,8 @@
             {
               "cve": "CVE-2026-124249",
               "epss": 0.00306,
-              "percentile": 0.24774,
-              "date": "2026-12-19"
+              "percentile": 0.24769,
+              "date": "2026-12-20"
             }
           ],
           "cwes": [
@@ -20231,8 +20231,8 @@
             {
               "cve": "CVE-2026-116566",
               "epss": 0.00258,
-              "percentile": 0.18226,
-              "date": "2026-12-19"
+              "percentile": 0.18224,
+              "date": "2026-12-20"
             }
           ],
           "cwes": [
@@ -20416,8 +20416,8 @@
             {
               "cve": "CVE-2026-145112",
               "epss": 0.00388,
-              "percentile": 0.34824,
-              "date": "2026-12-19"
+              "percentile": 0.34838,
+              "date": "2026-12-20"
             }
           ],
           "cwes": [
@@ -20639,8 +20639,8 @@
             {
               "cve": "CVE-2026-115559",
               "epss": 0.00201,
-              "percentile": 0.10187,
-              "date": "2026-12-19"
+              "percentile": 0.10175,
+              "date": "2026-12-20"
             }
           ],
           "cwes": [
@@ -20823,8 +20823,8 @@
             {
               "cve": "CVE-2026-16052",
               "epss": 0.00376,
-              "percentile": 0.33401,
-              "date": "2026-12-19"
+              "percentile": 0.33409,
+              "date": "2026-12-20"
             }
           ],
           "cwes": [
@@ -21008,8 +21008,8 @@
             {
               "cve": "CVE-2026-103995",
               "epss": 0.00388,
-              "percentile": 0.3482,
-              "date": "2026-12-19"
+              "percentile": 0.34834,
+              "date": "2026-12-20"
             }
           ],
           "cwes": [
@@ -21193,8 +21193,8 @@
             {
               "cve": "CVE-2026-115791",
               "epss": 0.00161,
-              "percentile": 0.05215,
-              "date": "2026-12-19"
+              "percentile": 0.05212,
+              "date": "2026-12-20"
             }
           ],
           "cwes": [
@@ -21381,8 +21381,8 @@
             {
               "cve": "CVE-2026-19552",
               "epss": 0.00341,
-              "percentile": 0.29231,
-              "date": "2026-12-19"
+              "percentile": 0.29232,
+              "date": "2026-12-20"
             }
           ],
           "cwes": [
@@ -21611,7 +21611,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.22n4S10dbx/grype.json",
+        "file": "/tmp/tmp.XUybd6Epca/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -21813,127 +21813,127 @@
       "db": {
         "status": {
           "schemaVersion": "v6.1.11",
-          "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.11_2026-12-20T00:17:58Z_1797747511.tar.zst?checksum=sha256%3A62f8dda9990be848d4a7898a1211bda0ec619322c5354802ef4ee1108de4f1a4",
-          "built": "2026-12-20T06:18:31Z",
+          "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.11_2026-12-21T00:21:05Z_1797834386.tar.zst?checksum=sha256%3Ac764ad6126cd795ff56473ebb9cfcf6dfcd7ba91ddd48ac04a0eefd5dce322f5",
+          "built": "2026-12-21T06:26:26Z",
           "path": "/home/runner/.cache/grype/db/6/vulnerability.db",
           "valid": true
         },
         "providers": {
           "alma": {
-            "captured": "2026-12-20T00:18:04Z",
-            "input": "xxh64:1e38e297fb309092"
+            "captured": "2026-12-21T00:21:08Z",
+            "input": "xxh64:f135faa04e35006a"
           },
           "alpine": {
-            "captured": "2026-12-20T00:18:05Z",
-            "input": "xxh64:427eee2d27688768"
+            "captured": "2026-12-21T00:21:33Z",
+            "input": "xxh64:8bc35fb927e1df3f"
           },
           "amazon": {
-            "captured": "2026-12-20T00:17:58Z",
-            "input": "xxh64:0cc144e857f79b68"
+            "captured": "2026-12-21T00:21:05Z",
+            "input": "xxh64:f5249c3095321c9f"
           },
           "arch": {
-            "captured": "2026-12-20T00:18:08Z",
-            "input": "xxh64:1985277fac156b4a"
+            "captured": "2026-12-21T00:21:16Z",
+            "input": "xxh64:660c57a01058789a"
           },
           "bitnami": {
-            "captured": "2026-12-20T00:18:07Z",
-            "input": "xxh64:226f6dfa769afac0"
+            "captured": "2026-12-21T00:21:11Z",
+            "input": "xxh64:dffb2e39571599a5"
           },
           "chainguard": {
-            "captured": "2026-12-20T00:18:35Z",
-            "input": "xxh64:3a90141f1c3b5383"
+            "captured": "2026-12-21T00:21:27Z",
+            "input": "xxh64:310f32568697209b"
           },
           "chainguard-libraries": {
-            "captured": "2026-12-20T00:18:39Z",
-            "input": "xxh64:6323a56a031d0fd1"
+            "captured": "2026-12-21T00:21:49Z",
+            "input": "xxh64:95dfe7c35edd0232"
           },
           "debian": {
-            "captured": "2026-12-20T00:18:35Z",
-            "input": "xxh64:f8c90eca03148237"
+            "captured": "2026-12-21T00:21:24Z",
+            "input": "xxh64:bc1ef66eb374dfab"
           },
           "dhi": {
-            "captured": "2026-12-20T00:18:29Z",
-            "input": "xxh64:10145bb720d56279"
+            "captured": "2026-12-21T00:21:48Z",
+            "input": "xxh64:5d1e5708c0fa7bf7"
           },
           "echo": {
-            "captured": "2026-12-20T00:18:15Z",
-            "input": "xxh64:1d97e33e4d31d6cf"
+            "captured": "2026-12-21T00:21:15Z",
+            "input": "xxh64:984c781e7f556a3b"
           },
           "eol": {
-            "captured": "2026-12-20T00:17:58Z",
-            "input": "xxh64:4f98ad4810e7731c"
+            "captured": "2026-12-21T00:21:46Z",
+            "input": "xxh64:82882262b0cc78a6"
           },
           "epss": {
-            "captured": "2026-12-20T00:18:08Z",
-            "input": "xxh64:2fcc8779763ec710"
+            "captured": "2026-12-21T00:21:42Z",
+            "input": "xxh64:cb8f4b33616004c3"
           },
           "fedora": {
-            "captured": "2026-12-20T00:18:09Z",
-            "input": "xxh64:997e3420623d98b5"
+            "captured": "2026-12-21T00:21:15Z",
+            "input": "xxh64:a04f13e43d3cac7d"
           },
           "github": {
-            "captured": "2026-12-20T00:19:07Z",
-            "input": "xxh64:6c391c8cf27b32d4"
+            "captured": "2026-12-21T00:21:39Z",
+            "input": "xxh64:636eaa8cafface91"
           },
           "govulndb": {
-            "captured": "2026-12-20T00:18:20Z",
-            "input": "xxh64:67bf5e0a81c9b9bc"
+            "captured": "2026-12-21T00:21:09Z",
+            "input": "xxh64:35c84b3b77dc910b"
           },
           "hummingbird": {
-            "captured": "2026-12-20T00:21:48Z",
-            "input": "xxh64:355140f0789c1c88"
+            "captured": "2026-12-21T00:24:54Z",
+            "input": "xxh64:424a8d1e1fabd250"
           },
           "kev": {
-            "captured": "2026-12-20T00:18:54Z",
+            "captured": "2026-12-21T00:22:35Z",
             "input": "xxh64:db0da7dd670fbf87"
           },
           "mariner": {
-            "captured": "2026-12-20T00:17:58Z",
-            "input": "xxh64:92cc4867f3b7cb0a"
+            "captured": "2026-12-21T00:21:45Z",
+            "input": "xxh64:2fdedb69eee57331"
           },
           "minimos": {
-            "captured": "2026-12-20T00:18:26Z",
-            "input": "xxh64:90346a4eda6fde21"
+            "captured": "2026-12-21T00:21:10Z",
+            "input": "xxh64:1f7493fd4475401e"
           },
           "nvd": {
-            "captured": "2026-12-20T00:19:37Z",
-            "input": "xxh64:c9a2e94553b87822"
+            "captured": "2026-12-21T00:22:20Z",
+            "input": "xxh64:016dbc57aee44973"
           },
           "oracle": {
-            "captured": "2026-12-20T00:18:38Z",
+            "captured": "2026-12-21T00:21:17Z",
             "input": "xxh64:f37c67ab38d22269"
           },
           "photon": {
-            "captured": "2026-12-20T00:18:15Z",
-            "input": "xxh64:ee6025d64b023420"
+            "captured": "2026-12-21T00:21:34Z",
+            "input": "xxh64:3e27772cf3922ff4"
           },
           "rapidfort": {
-            "captured": "2026-12-20T00:18:33Z",
-            "input": "xxh64:19e20d77f5a78d48"
+            "captured": "2026-12-21T00:22:19Z",
+            "input": "xxh64:a62eae9817b401c7"
           },
           "rhel": {
-            "captured": "2026-12-20T00:20:30Z",
-            "input": "xxh64:3b92c41b82fd48b1"
+            "captured": "2026-12-21T00:22:55Z",
+            "input": "xxh64:953ca5273b2b3999"
           },
           "secureos": {
-            "captured": "2026-12-20T00:18:02Z",
-            "input": "xxh64:b17b117ad9e92d7f"
+            "captured": "2026-12-21T00:21:09Z",
+            "input": "xxh64:c8f21f7c1db67c7c"
           },
           "sles": {
-            "captured": "2026-12-20T00:20:36Z",
-            "input": "xxh64:999fcddf4a149fa8"
+            "captured": "2026-12-21T00:23:32Z",
+            "input": "xxh64:7b22b9bdd217c9cb"
           },
           "ubuntu": {
-            "captured": "2026-12-20T00:19:22Z",
-            "input": "xxh64:be28ee2548de8f85"
+            "captured": "2026-12-21T00:22:15Z",
+            "input": "xxh64:24c470c988f6c0d8"
           },
           "wolfi": {
-            "captured": "2026-12-20T00:18:11Z",
-            "input": "xxh64:2e101bdbb41f1737"
+            "captured": "2026-12-21T00:22:00Z",
+            "input": "xxh64:d3f6da0212e9f70a"
           }
         }
       },
-      "timestamp": "2026-12-21T03:08:14.708142818Z"
+      "timestamp": "2026-12-21T12:08:19.507496895Z"
     }
   }
 }
