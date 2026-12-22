@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-22T12:03:55Z",
+  "scanned_at": "2026-12-22T18:03:57Z",
   "image": "docker.io/conduktor/conduktor-schema-registry-proxy:1.0.2",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a29da1-bf7d-7969-a122-e79310bca34f",
-    "CreatedAt": "2026-12-22T12:02:32.957618869Z",
+    "ReportID": "01a29eeb-6202-7e90-b4c4-a0967d11382a",
+    "CreatedAt": "2026-12-22T18:02:35.906957499Z",
     "ArtifactID": "sha256:df3f4514a98dd6b3b9fc3c70b6015c3f55b165bb8231b9381c9f6d63870f3b16",
     "ArtifactName": "docker.io/conduktor/conduktor-schema-registry-proxy:1.0.2",
     "ArtifactType": "container_image",
@@ -6058,6 +6058,7 @@
             "VendorSeverity": {
               "oracle-oval": 3,
               "redhat": 3,
+              "rocky": 3,
               "ubuntu": 2
             },
             "CVSS": {
@@ -6067,7 +6068,12 @@
               }
             },
             "References": [
+              "https://access.redhat.com/errata/RHSA-2026:116483",
               "https://access.redhat.com/security/cve/CVE-2026-146838",
+              "https://bugzilla.redhat.com/show_bug.cgi?id=2594346",
+              "https://creativecommons.org/licenses/by/4.0/",
+              "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-146838",
+              "https://errata.rockylinux.org/RLSA-2026:116483",
               "https://linux.oracle.com/cve/CVE-2026-146838.html",
               "https://linux.oracle.com/errata/ELSA-2026-116484.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-146838",
@@ -6280,6 +6286,7 @@
             "VendorSeverity": {
               "oracle-oval": 3,
               "redhat": 3,
+              "rocky": 3,
               "ubuntu": 2
             },
             "CVSS": {
@@ -6289,7 +6296,12 @@
               }
             },
             "References": [
+              "https://access.redhat.com/errata/RHSA-2026:116483",
               "https://access.redhat.com/security/cve/CVE-2026-146838",
+              "https://bugzilla.redhat.com/show_bug.cgi?id=2594346",
+              "https://creativecommons.org/licenses/by/4.0/",
+              "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-146838",
+              "https://errata.rockylinux.org/RLSA-2026:116483",
               "https://linux.oracle.com/cve/CVE-2026-146838.html",
               "https://linux.oracle.com/errata/ELSA-2026-116484.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-146838",
@@ -6502,6 +6514,7 @@
             "VendorSeverity": {
               "oracle-oval": 3,
               "redhat": 3,
+              "rocky": 3,
               "ubuntu": 2
             },
             "CVSS": {
@@ -6511,7 +6524,12 @@
               }
             },
             "References": [
+              "https://access.redhat.com/errata/RHSA-2026:116483",
               "https://access.redhat.com/security/cve/CVE-2026-146838",
+              "https://bugzilla.redhat.com/show_bug.cgi?id=2594346",
+              "https://creativecommons.org/licenses/by/4.0/",
+              "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-146838",
+              "https://errata.rockylinux.org/RLSA-2026:116483",
               "https://linux.oracle.com/cve/CVE-2026-146838.html",
               "https://linux.oracle.com/errata/ELSA-2026-116484.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-146838",
@@ -6724,6 +6742,7 @@
             "VendorSeverity": {
               "oracle-oval": 3,
               "redhat": 3,
+              "rocky": 3,
               "ubuntu": 2
             },
             "CVSS": {
@@ -6733,7 +6752,12 @@
               }
             },
             "References": [
+              "https://access.redhat.com/errata/RHSA-2026:116483",
               "https://access.redhat.com/security/cve/CVE-2026-146838",
+              "https://bugzilla.redhat.com/show_bug.cgi?id=2594346",
+              "https://creativecommons.org/licenses/by/4.0/",
+              "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-146838",
+              "https://errata.rockylinux.org/RLSA-2026:116483",
               "https://linux.oracle.com/cve/CVE-2026-146838.html",
               "https://linux.oracle.com/errata/ELSA-2026-116484.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-146838",
@@ -40979,7 +41003,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.00OoB2KhQn/grype.json",
+        "file": "/tmp/tmp.Ltz5bBWWPI/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -41301,7 +41325,7 @@
           }
         }
       },
-      "timestamp": "2026-12-22T12:03:54.976882141Z"
+      "timestamp": "2026-12-22T18:03:57.842071136Z"
     }
   }
 }
