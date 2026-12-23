@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-22T18:03:57Z",
+  "scanned_at": "2026-12-23T03:03:06Z",
   "image": "docker.io/conduktor/conduktor-schema-registry-proxy:1.0.2",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a29eeb-6202-7e90-b4c4-a0967d11382a",
-    "CreatedAt": "2026-12-22T18:02:35.906957499Z",
+    "ReportID": "01a2a0d9-6bd5-790a-8f0b-4e11f1d603da",
+    "CreatedAt": "2026-12-23T03:02:13.205594002Z",
     "ArtifactID": "sha256:df3f4514a98dd6b3b9fc3c70b6015c3f55b165bb8231b9381c9f6d63870f3b16",
     "ArtifactName": "docker.io/conduktor/conduktor-schema-registry-proxy:1.0.2",
     "ArtifactType": "container_image",
@@ -6056,6 +6056,7 @@
               "CWE-122"
             ],
             "VendorSeverity": {
+              "alma": 3,
               "oracle-oval": 3,
               "redhat": 3,
               "rocky": 3,
@@ -6068,11 +6069,14 @@
               }
             },
             "References": [
+              "https://access.redhat.com/errata/RHSA-2026:115930",
               "https://access.redhat.com/errata/RHSA-2026:116483",
               "https://access.redhat.com/security/cve/CVE-2026-146838",
+              "https://bugzilla.redhat.com/2594346",
               "https://bugzilla.redhat.com/show_bug.cgi?id=2594346",
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-146838",
+              "https://errata.almalinux.org/9/ALSA-2026-115930.html",
               "https://errata.rockylinux.org/RLSA-2026:116483",
               "https://linux.oracle.com/cve/CVE-2026-146838.html",
               "https://linux.oracle.com/errata/ELSA-2026-116484.html",
@@ -6135,6 +6139,86 @@
             ],
             "PublishedDate": "2026-11-17T23:17:46.107Z",
             "LastModifiedDate": "2026-12-03T22:17:28.257Z"
+          },
+          {
+            "VulnerabilityID": "CVE-2026-145112",
+            "PkgID": "glibc-2.44@2.44-r23",
+            "PkgName": "glibc-2.44",
+            "PkgIdentifier": {
+              "PURL": "pkg:apk/wolfi/glibc-2.44@2.44-r23?arch=x86_64&distro=20230201",
+              "UID": "4b6a3a2ee135ccea"
+            },
+            "InstalledVersion": "2.44-r23",
+            "FixedVersion": "2.44-r37",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:474cf79a4d02a775fea7a64600c72a048922015a257ef0be0cb378a185467184",
+              "DiffID": "sha256:c2b306911cb9cea07f8c19b7428098e9eff39d1a4b4fba4704df3efafc132c77"
+            },
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-145112",
+            "DataSource": {
+              "ID": "wolfi",
+              "Name": "Wolfi Secdb",
+              "URL": "https://packages.wolfi.dev/os/security.json"
+            },
+            "Fingerprint": "sha256:bb0b19b511900837a9d73e28141832f33324a45fee91bc9f62511eee7f9a518f",
+            "Title": "The regcomp and regexec functions in the GNU C Library version 2.3 onw ...",
+            "Description": "The regcomp and regexec functions in the GNU C Library version 2.3 onwards may read freed memory and free the same heap block twice when a memory allocation fails while a regular expression is compiled or matched.  This is similar in impact to CVE-2026-100290 but in a different internal function.",
+            "Severity": "MEDIUM",
+            "CweIDs": [
+              "CWE-415"
+            ],
+            "VendorSeverity": {
+              "ubuntu": 2
+            },
+            "References": [
+              "https://sourceware.org/bugzilla/show_bug.cgi?id=35136",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034;hb=HEAD",
+              "https://www.cve.org/CVERecord?id=CVE-2026-145112"
+            ],
+            "PublishedDate": "2026-12-08T22:19:36.383Z",
+            "LastModifiedDate": "2026-12-18T23:22:45.91Z"
+          },
+          {
+            "VulnerabilityID": "CVE-2026-146837",
+            "PkgID": "glibc-2.44@2.44-r23",
+            "PkgName": "glibc-2.44",
+            "PkgIdentifier": {
+              "PURL": "pkg:apk/wolfi/glibc-2.44@2.44-r23?arch=x86_64&distro=20230201",
+              "UID": "4b6a3a2ee135ccea"
+            },
+            "InstalledVersion": "2.44-r23",
+            "FixedVersion": "2.44-r38",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:474cf79a4d02a775fea7a64600c72a048922015a257ef0be0cb378a185467184",
+              "DiffID": "sha256:c2b306911cb9cea07f8c19b7428098e9eff39d1a4b4fba4704df3efafc132c77"
+            },
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-146837",
+            "DataSource": {
+              "ID": "wolfi",
+              "Name": "Wolfi Secdb",
+              "URL": "https://packages.wolfi.dev/os/security.json"
+            },
+            "Fingerprint": "sha256:4f592552e8d31b0b82c7e9b1f913ef4343f986db76161b277bc4a5a4b90a81ea",
+            "Title": "The catopen function in the GNU C Library version 2.0 and later accept ...",
+            "Description": "The catopen function in the GNU C Library version 2.0 and later accept LANG environment variable entries that contain '/' or that are equal to \"..\", unless the program is setuid or setgid (AT_SECURE).  An attacker who can set LANG in the environment of a program that uses catopen can make it load a message catalog (.mo file) from an arbitrary location in the file system. A crafted .mo file can crash the program through out-of-range offsets, or supply translations whose format directives do not match the arguments passed by the program.  That causes undefined behaviour in the printf family of functions and may allow arbitrary code execution with the privileges of the program.  The safety of message catalogs relies on them being installed in trusted, read-only locations, and the directory traversal bypasses this.  This is similar in impact as CVE-2026-84243.",
+            "Severity": "MEDIUM",
+            "CweIDs": [
+              "CWE-23"
+            ],
+            "VendorSeverity": {
+              "ubuntu": 2
+            },
+            "References": [
+              "https://sourceware.org/bugzilla/show_bug.cgi?id=35137",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035;hb=HEAD",
+              "https://www.cve.org/CVERecord?id=CVE-2026-146837"
+            ],
+            "PublishedDate": "2026-12-08T22:19:36.537Z",
+            "LastModifiedDate": "2026-12-18T23:22:45.91Z"
           },
           {
             "VulnerabilityID": "CVE-2026-126765",
@@ -6284,6 +6368,7 @@
               "CWE-122"
             ],
             "VendorSeverity": {
+              "alma": 3,
               "oracle-oval": 3,
               "redhat": 3,
               "rocky": 3,
@@ -6296,11 +6381,14 @@
               }
             },
             "References": [
+              "https://access.redhat.com/errata/RHSA-2026:115930",
               "https://access.redhat.com/errata/RHSA-2026:116483",
               "https://access.redhat.com/security/cve/CVE-2026-146838",
+              "https://bugzilla.redhat.com/2594346",
               "https://bugzilla.redhat.com/show_bug.cgi?id=2594346",
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-146838",
+              "https://errata.almalinux.org/9/ALSA-2026-115930.html",
               "https://errata.rockylinux.org/RLSA-2026:116483",
               "https://linux.oracle.com/cve/CVE-2026-146838.html",
               "https://linux.oracle.com/errata/ELSA-2026-116484.html",
@@ -6363,6 +6451,86 @@
             ],
             "PublishedDate": "2026-11-17T23:17:46.107Z",
             "LastModifiedDate": "2026-12-03T22:17:28.257Z"
+          },
+          {
+            "VulnerabilityID": "CVE-2026-145112",
+            "PkgID": "glibc-2.44-locale-posix@2.44-r23",
+            "PkgName": "glibc-2.44-locale-posix",
+            "PkgIdentifier": {
+              "PURL": "pkg:apk/wolfi/glibc-2.44-locale-posix@2.44-r23?arch=x86_64&distro=20230201",
+              "UID": "1040eaf4bb2d51af"
+            },
+            "InstalledVersion": "2.44-r23",
+            "FixedVersion": "2.44-r37",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:474cf79a4d02a775fea7a64600c72a048922015a257ef0be0cb378a185467184",
+              "DiffID": "sha256:c2b306911cb9cea07f8c19b7428098e9eff39d1a4b4fba4704df3efafc132c77"
+            },
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-145112",
+            "DataSource": {
+              "ID": "wolfi",
+              "Name": "Wolfi Secdb",
+              "URL": "https://packages.wolfi.dev/os/security.json"
+            },
+            "Fingerprint": "sha256:fc97838f57766e474ba74821f4b730d70b89f1840c2a47f42a72df4835ab0800",
+            "Title": "The regcomp and regexec functions in the GNU C Library version 2.3 onw ...",
+            "Description": "The regcomp and regexec functions in the GNU C Library version 2.3 onwards may read freed memory and free the same heap block twice when a memory allocation fails while a regular expression is compiled or matched.  This is similar in impact to CVE-2026-100290 but in a different internal function.",
+            "Severity": "MEDIUM",
+            "CweIDs": [
+              "CWE-415"
+            ],
+            "VendorSeverity": {
+              "ubuntu": 2
+            },
+            "References": [
+              "https://sourceware.org/bugzilla/show_bug.cgi?id=35136",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034;hb=HEAD",
+              "https://www.cve.org/CVERecord?id=CVE-2026-145112"
+            ],
+            "PublishedDate": "2026-12-08T22:19:36.383Z",
+            "LastModifiedDate": "2026-12-18T23:22:45.91Z"
+          },
+          {
+            "VulnerabilityID": "CVE-2026-146837",
+            "PkgID": "glibc-2.44-locale-posix@2.44-r23",
+            "PkgName": "glibc-2.44-locale-posix",
+            "PkgIdentifier": {
+              "PURL": "pkg:apk/wolfi/glibc-2.44-locale-posix@2.44-r23?arch=x86_64&distro=20230201",
+              "UID": "1040eaf4bb2d51af"
+            },
+            "InstalledVersion": "2.44-r23",
+            "FixedVersion": "2.44-r38",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:474cf79a4d02a775fea7a64600c72a048922015a257ef0be0cb378a185467184",
+              "DiffID": "sha256:c2b306911cb9cea07f8c19b7428098e9eff39d1a4b4fba4704df3efafc132c77"
+            },
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-146837",
+            "DataSource": {
+              "ID": "wolfi",
+              "Name": "Wolfi Secdb",
+              "URL": "https://packages.wolfi.dev/os/security.json"
+            },
+            "Fingerprint": "sha256:e78788d3a9eaa53fcdf113aadc752136471ee72dd04c13b14eaa12987e8d52f3",
+            "Title": "The catopen function in the GNU C Library version 2.0 and later accept ...",
+            "Description": "The catopen function in the GNU C Library version 2.0 and later accept LANG environment variable entries that contain '/' or that are equal to \"..\", unless the program is setuid or setgid (AT_SECURE).  An attacker who can set LANG in the environment of a program that uses catopen can make it load a message catalog (.mo file) from an arbitrary location in the file system. A crafted .mo file can crash the program through out-of-range offsets, or supply translations whose format directives do not match the arguments passed by the program.  That causes undefined behaviour in the printf family of functions and may allow arbitrary code execution with the privileges of the program.  The safety of message catalogs relies on them being installed in trusted, read-only locations, and the directory traversal bypasses this.  This is similar in impact as CVE-2026-84243.",
+            "Severity": "MEDIUM",
+            "CweIDs": [
+              "CWE-23"
+            ],
+            "VendorSeverity": {
+              "ubuntu": 2
+            },
+            "References": [
+              "https://sourceware.org/bugzilla/show_bug.cgi?id=35137",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035;hb=HEAD",
+              "https://www.cve.org/CVERecord?id=CVE-2026-146837"
+            ],
+            "PublishedDate": "2026-12-08T22:19:36.537Z",
+            "LastModifiedDate": "2026-12-18T23:22:45.91Z"
           },
           {
             "VulnerabilityID": "CVE-2026-126765",
@@ -6512,6 +6680,7 @@
               "CWE-122"
             ],
             "VendorSeverity": {
+              "alma": 3,
               "oracle-oval": 3,
               "redhat": 3,
               "rocky": 3,
@@ -6524,11 +6693,14 @@
               }
             },
             "References": [
+              "https://access.redhat.com/errata/RHSA-2026:115930",
               "https://access.redhat.com/errata/RHSA-2026:116483",
               "https://access.redhat.com/security/cve/CVE-2026-146838",
+              "https://bugzilla.redhat.com/2594346",
               "https://bugzilla.redhat.com/show_bug.cgi?id=2594346",
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-146838",
+              "https://errata.almalinux.org/9/ALSA-2026-115930.html",
               "https://errata.rockylinux.org/RLSA-2026:116483",
               "https://linux.oracle.com/cve/CVE-2026-146838.html",
               "https://linux.oracle.com/errata/ELSA-2026-116484.html",
@@ -6591,6 +6763,86 @@
             ],
             "PublishedDate": "2026-11-17T23:17:46.107Z",
             "LastModifiedDate": "2026-12-03T22:17:28.257Z"
+          },
+          {
+            "VulnerabilityID": "CVE-2026-145112",
+            "PkgID": "ld-linux-2.44@2.44-r23",
+            "PkgName": "ld-linux-2.44",
+            "PkgIdentifier": {
+              "PURL": "pkg:apk/wolfi/ld-linux-2.44@2.44-r23?arch=x86_64&distro=20230201",
+              "UID": "14f659a0f3783ba2"
+            },
+            "InstalledVersion": "2.44-r23",
+            "FixedVersion": "2.44-r37",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:474cf79a4d02a775fea7a64600c72a048922015a257ef0be0cb378a185467184",
+              "DiffID": "sha256:c2b306911cb9cea07f8c19b7428098e9eff39d1a4b4fba4704df3efafc132c77"
+            },
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-145112",
+            "DataSource": {
+              "ID": "wolfi",
+              "Name": "Wolfi Secdb",
+              "URL": "https://packages.wolfi.dev/os/security.json"
+            },
+            "Fingerprint": "sha256:0234e2f32469115232429806ffaf7469723cf33eafbb5753827e193cd5c84906",
+            "Title": "The regcomp and regexec functions in the GNU C Library version 2.3 onw ...",
+            "Description": "The regcomp and regexec functions in the GNU C Library version 2.3 onwards may read freed memory and free the same heap block twice when a memory allocation fails while a regular expression is compiled or matched.  This is similar in impact to CVE-2026-100290 but in a different internal function.",
+            "Severity": "MEDIUM",
+            "CweIDs": [
+              "CWE-415"
+            ],
+            "VendorSeverity": {
+              "ubuntu": 2
+            },
+            "References": [
+              "https://sourceware.org/bugzilla/show_bug.cgi?id=35136",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034;hb=HEAD",
+              "https://www.cve.org/CVERecord?id=CVE-2026-145112"
+            ],
+            "PublishedDate": "2026-12-08T22:19:36.383Z",
+            "LastModifiedDate": "2026-12-18T23:22:45.91Z"
+          },
+          {
+            "VulnerabilityID": "CVE-2026-146837",
+            "PkgID": "ld-linux-2.44@2.44-r23",
+            "PkgName": "ld-linux-2.44",
+            "PkgIdentifier": {
+              "PURL": "pkg:apk/wolfi/ld-linux-2.44@2.44-r23?arch=x86_64&distro=20230201",
+              "UID": "14f659a0f3783ba2"
+            },
+            "InstalledVersion": "2.44-r23",
+            "FixedVersion": "2.44-r38",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:474cf79a4d02a775fea7a64600c72a048922015a257ef0be0cb378a185467184",
+              "DiffID": "sha256:c2b306911cb9cea07f8c19b7428098e9eff39d1a4b4fba4704df3efafc132c77"
+            },
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-146837",
+            "DataSource": {
+              "ID": "wolfi",
+              "Name": "Wolfi Secdb",
+              "URL": "https://packages.wolfi.dev/os/security.json"
+            },
+            "Fingerprint": "sha256:ca4757574bda9ff7b3b632c8de4fa29b29ca029178d6cbf33d7bcffb9389fd79",
+            "Title": "The catopen function in the GNU C Library version 2.0 and later accept ...",
+            "Description": "The catopen function in the GNU C Library version 2.0 and later accept LANG environment variable entries that contain '/' or that are equal to \"..\", unless the program is setuid or setgid (AT_SECURE).  An attacker who can set LANG in the environment of a program that uses catopen can make it load a message catalog (.mo file) from an arbitrary location in the file system. A crafted .mo file can crash the program through out-of-range offsets, or supply translations whose format directives do not match the arguments passed by the program.  That causes undefined behaviour in the printf family of functions and may allow arbitrary code execution with the privileges of the program.  The safety of message catalogs relies on them being installed in trusted, read-only locations, and the directory traversal bypasses this.  This is similar in impact as CVE-2026-84243.",
+            "Severity": "MEDIUM",
+            "CweIDs": [
+              "CWE-23"
+            ],
+            "VendorSeverity": {
+              "ubuntu": 2
+            },
+            "References": [
+              "https://sourceware.org/bugzilla/show_bug.cgi?id=35137",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035;hb=HEAD",
+              "https://www.cve.org/CVERecord?id=CVE-2026-146837"
+            ],
+            "PublishedDate": "2026-12-08T22:19:36.537Z",
+            "LastModifiedDate": "2026-12-18T23:22:45.91Z"
           },
           {
             "VulnerabilityID": "CVE-2026-126765",
@@ -6740,6 +6992,7 @@
               "CWE-122"
             ],
             "VendorSeverity": {
+              "alma": 3,
               "oracle-oval": 3,
               "redhat": 3,
               "rocky": 3,
@@ -6752,11 +7005,14 @@
               }
             },
             "References": [
+              "https://access.redhat.com/errata/RHSA-2026:115930",
               "https://access.redhat.com/errata/RHSA-2026:116483",
               "https://access.redhat.com/security/cve/CVE-2026-146838",
+              "https://bugzilla.redhat.com/2594346",
               "https://bugzilla.redhat.com/show_bug.cgi?id=2594346",
               "https://creativecommons.org/licenses/by/4.0/",
               "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-146838",
+              "https://errata.almalinux.org/9/ALSA-2026-115930.html",
               "https://errata.rockylinux.org/RLSA-2026:116483",
               "https://linux.oracle.com/cve/CVE-2026-146838.html",
               "https://linux.oracle.com/errata/ELSA-2026-116484.html",
@@ -6819,6 +7075,86 @@
             ],
             "PublishedDate": "2026-11-17T23:17:46.107Z",
             "LastModifiedDate": "2026-12-03T22:17:28.257Z"
+          },
+          {
+            "VulnerabilityID": "CVE-2026-145112",
+            "PkgID": "libcrypt1-2.44@2.44-r23",
+            "PkgName": "libcrypt1-2.44",
+            "PkgIdentifier": {
+              "PURL": "pkg:apk/wolfi/libcrypt1-2.44@2.44-r23?arch=x86_64&distro=20230201",
+              "UID": "448c79477055ae90"
+            },
+            "InstalledVersion": "2.44-r23",
+            "FixedVersion": "2.44-r37",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:474cf79a4d02a775fea7a64600c72a048922015a257ef0be0cb378a185467184",
+              "DiffID": "sha256:c2b306911cb9cea07f8c19b7428098e9eff39d1a4b4fba4704df3efafc132c77"
+            },
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-145112",
+            "DataSource": {
+              "ID": "wolfi",
+              "Name": "Wolfi Secdb",
+              "URL": "https://packages.wolfi.dev/os/security.json"
+            },
+            "Fingerprint": "sha256:6ae23f8ef4b983195be871389bd9f28cc0cd65198d9e816ee9b067eb1ad35be8",
+            "Title": "The regcomp and regexec functions in the GNU C Library version 2.3 onw ...",
+            "Description": "The regcomp and regexec functions in the GNU C Library version 2.3 onwards may read freed memory and free the same heap block twice when a memory allocation fails while a regular expression is compiled or matched.  This is similar in impact to CVE-2026-100290 but in a different internal function.",
+            "Severity": "MEDIUM",
+            "CweIDs": [
+              "CWE-415"
+            ],
+            "VendorSeverity": {
+              "ubuntu": 2
+            },
+            "References": [
+              "https://sourceware.org/bugzilla/show_bug.cgi?id=35136",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034;hb=HEAD",
+              "https://www.cve.org/CVERecord?id=CVE-2026-145112"
+            ],
+            "PublishedDate": "2026-12-08T22:19:36.383Z",
+            "LastModifiedDate": "2026-12-18T23:22:45.91Z"
+          },
+          {
+            "VulnerabilityID": "CVE-2026-146837",
+            "PkgID": "libcrypt1-2.44@2.44-r23",
+            "PkgName": "libcrypt1-2.44",
+            "PkgIdentifier": {
+              "PURL": "pkg:apk/wolfi/libcrypt1-2.44@2.44-r23?arch=x86_64&distro=20230201",
+              "UID": "448c79477055ae90"
+            },
+            "InstalledVersion": "2.44-r23",
+            "FixedVersion": "2.44-r38",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:474cf79a4d02a775fea7a64600c72a048922015a257ef0be0cb378a185467184",
+              "DiffID": "sha256:c2b306911cb9cea07f8c19b7428098e9eff39d1a4b4fba4704df3efafc132c77"
+            },
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-146837",
+            "DataSource": {
+              "ID": "wolfi",
+              "Name": "Wolfi Secdb",
+              "URL": "https://packages.wolfi.dev/os/security.json"
+            },
+            "Fingerprint": "sha256:27dd39a970bb9445e5c4bc2a8e113fd007ea79f1f9000e0e13cd0a9bb7af130e",
+            "Title": "The catopen function in the GNU C Library version 2.0 and later accept ...",
+            "Description": "The catopen function in the GNU C Library version 2.0 and later accept LANG environment variable entries that contain '/' or that are equal to \"..\", unless the program is setuid or setgid (AT_SECURE).  An attacker who can set LANG in the environment of a program that uses catopen can make it load a message catalog (.mo file) from an arbitrary location in the file system. A crafted .mo file can crash the program through out-of-range offsets, or supply translations whose format directives do not match the arguments passed by the program.  That causes undefined behaviour in the printf family of functions and may allow arbitrary code execution with the privileges of the program.  The safety of message catalogs relies on them being installed in trusted, read-only locations, and the directory traversal bypasses this.  This is similar in impact as CVE-2026-84243.",
+            "Severity": "MEDIUM",
+            "CweIDs": [
+              "CWE-23"
+            ],
+            "VendorSeverity": {
+              "ubuntu": 2
+            },
+            "References": [
+              "https://sourceware.org/bugzilla/show_bug.cgi?id=35137",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035;hb=HEAD",
+              "https://www.cve.org/CVERecord?id=CVE-2026-146837"
+            ],
+            "PublishedDate": "2026-12-08T22:19:36.537Z",
+            "LastModifiedDate": "2026-12-18T23:22:45.91Z"
           },
           {
             "VulnerabilityID": "CVE-2026-126765",
@@ -7726,6 +8062,9 @@
               "https://errata.almalinux.org/9/ALSA-2026-111466.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-g3cx-p9rc-jf32",
+              "https://github.com/openssl/openssl/commit/a454220a11d2deafca7acef43f529712a96e73ee",
+              "https://github.com/openssl/openssl/commit/de6eb6beefb24aa4d2b61c75f48466d9de074e02",
+              "https://github.com/openssl/openssl/commit/efa1372d949a1ceb61063aa4cd9fb89caeca1257",
               "https://github.com/openssl/openssl/pull/33620",
               "https://github.com/openssl/openssl/pull/33620%20%28master%2C%204.1%20branch%29",
               "https://github.com/openssl/openssl/pull/33729",
@@ -7734,10 +8073,11 @@
               "https://linux.oracle.com/cve/CVE-2026-95690.html",
               "https://linux.oracle.com/errata/ELSA-2026-500743.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-95690",
+              "https://openssl-library.org/news/secadv/20261222.txt",
               "https://www.cve.org/CVERecord?id=CVE-2026-95690"
             ],
             "PublishedDate": "2026-11-18T12:17:24.037Z",
-            "LastModifiedDate": "2026-11-20T12:18:25.127Z"
+            "LastModifiedDate": "2026-12-22T14:21:20.227Z"
           },
           {
             "VulnerabilityID": "CVE-2026-95691",
@@ -8105,13 +8445,16 @@
               "http://www.openwall.com/lists/oss-security/2026/11/24/18",
               "http://www.openwall.com/lists/oss-security/2026/11/25/3",
               "https://access.redhat.com/security/cve/CVE-2026-121481",
+              "https://github.com/openssl/openssl/commit/14ee9c797209474697061f0dc3018660ebac0ce2",
+              "https://github.com/openssl/openssl/commit/8fd92fd0e4a3c35ba9f7de57e25de08c155c82f1",
               "https://github.com/openssl/openssl/pull/33652",
               "https://news.ycombinator.com/item?id=50569226",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-121481",
+              "https://openssl-library.org/news/secadv/20261222.txt",
               "https://www.cve.org/CVERecord?id=CVE-2026-121481"
             ],
             "PublishedDate": "2026-11-18T12:17:04.313Z",
-            "LastModifiedDate": "2026-11-25T20:18:31.757Z"
+            "LastModifiedDate": "2026-12-22T15:18:21.473Z"
           },
           {
             "VulnerabilityID": "CVE-2026-88822",
@@ -9068,6 +9411,9 @@
               "https://errata.almalinux.org/9/ALSA-2026-111466.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-g3cx-p9rc-jf32",
+              "https://github.com/openssl/openssl/commit/a454220a11d2deafca7acef43f529712a96e73ee",
+              "https://github.com/openssl/openssl/commit/de6eb6beefb24aa4d2b61c75f48466d9de074e02",
+              "https://github.com/openssl/openssl/commit/efa1372d949a1ceb61063aa4cd9fb89caeca1257",
               "https://github.com/openssl/openssl/pull/33620",
               "https://github.com/openssl/openssl/pull/33620%20%28master%2C%204.1%20branch%29",
               "https://github.com/openssl/openssl/pull/33729",
@@ -9076,10 +9422,11 @@
               "https://linux.oracle.com/cve/CVE-2026-95690.html",
               "https://linux.oracle.com/errata/ELSA-2026-500743.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-95690",
+              "https://openssl-library.org/news/secadv/20261222.txt",
               "https://www.cve.org/CVERecord?id=CVE-2026-95690"
             ],
             "PublishedDate": "2026-11-18T12:17:24.037Z",
-            "LastModifiedDate": "2026-11-20T12:18:25.127Z"
+            "LastModifiedDate": "2026-12-22T14:21:20.227Z"
           },
           {
             "VulnerabilityID": "CVE-2026-95691",
@@ -9447,13 +9794,16 @@
               "http://www.openwall.com/lists/oss-security/2026/11/24/18",
               "http://www.openwall.com/lists/oss-security/2026/11/25/3",
               "https://access.redhat.com/security/cve/CVE-2026-121481",
+              "https://github.com/openssl/openssl/commit/14ee9c797209474697061f0dc3018660ebac0ce2",
+              "https://github.com/openssl/openssl/commit/8fd92fd0e4a3c35ba9f7de57e25de08c155c82f1",
               "https://github.com/openssl/openssl/pull/33652",
               "https://news.ycombinator.com/item?id=50569226",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-121481",
+              "https://openssl-library.org/news/secadv/20261222.txt",
               "https://www.cve.org/CVERecord?id=CVE-2026-121481"
             ],
             "PublishedDate": "2026-11-18T12:17:04.313Z",
-            "LastModifiedDate": "2026-11-25T20:18:31.757Z"
+            "LastModifiedDate": "2026-12-22T15:18:21.473Z"
           },
           {
             "VulnerabilityID": "CVE-2026-88822",
@@ -10410,6 +10760,9 @@
               "https://errata.almalinux.org/9/ALSA-2026-111466.html",
               "https://errata.rockylinux.org/RLSA-2026:111466",
               "https://github.com/advisories/GHSA-g3cx-p9rc-jf32",
+              "https://github.com/openssl/openssl/commit/a454220a11d2deafca7acef43f529712a96e73ee",
+              "https://github.com/openssl/openssl/commit/de6eb6beefb24aa4d2b61c75f48466d9de074e02",
+              "https://github.com/openssl/openssl/commit/efa1372d949a1ceb61063aa4cd9fb89caeca1257",
               "https://github.com/openssl/openssl/pull/33620",
               "https://github.com/openssl/openssl/pull/33620%20%28master%2C%204.1%20branch%29",
               "https://github.com/openssl/openssl/pull/33729",
@@ -10418,10 +10771,11 @@
               "https://linux.oracle.com/cve/CVE-2026-95690.html",
               "https://linux.oracle.com/errata/ELSA-2026-500743.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-95690",
+              "https://openssl-library.org/news/secadv/20261222.txt",
               "https://www.cve.org/CVERecord?id=CVE-2026-95690"
             ],
             "PublishedDate": "2026-11-18T12:17:24.037Z",
-            "LastModifiedDate": "2026-11-20T12:18:25.127Z"
+            "LastModifiedDate": "2026-12-22T14:21:20.227Z"
           },
           {
             "VulnerabilityID": "CVE-2026-95691",
@@ -10789,13 +11143,16 @@
               "http://www.openwall.com/lists/oss-security/2026/11/24/18",
               "http://www.openwall.com/lists/oss-security/2026/11/25/3",
               "https://access.redhat.com/security/cve/CVE-2026-121481",
+              "https://github.com/openssl/openssl/commit/14ee9c797209474697061f0dc3018660ebac0ce2",
+              "https://github.com/openssl/openssl/commit/8fd92fd0e4a3c35ba9f7de57e25de08c155c82f1",
               "https://github.com/openssl/openssl/pull/33652",
               "https://news.ycombinator.com/item?id=50569226",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-121481",
+              "https://openssl-library.org/news/secadv/20261222.txt",
               "https://www.cve.org/CVERecord?id=CVE-2026-121481"
             ],
             "PublishedDate": "2026-11-18T12:17:04.313Z",
-            "LastModifiedDate": "2026-11-25T20:18:31.757Z"
+            "LastModifiedDate": "2026-12-22T15:18:21.473Z"
           },
           {
             "VulnerabilityID": "CVE-2026-88822",
@@ -41003,7 +41360,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.Ltz5bBWWPI/grype.json",
+        "file": "/tmp/tmp.940usw326W/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -41325,7 +41682,7 @@
           }
         }
       },
-      "timestamp": "2026-12-22T18:03:57.842071136Z"
+      "timestamp": "2026-12-23T03:03:06.557353687Z"
     }
   }
 }
