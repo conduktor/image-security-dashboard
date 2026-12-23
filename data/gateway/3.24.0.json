@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-22T18:07:46Z",
+  "scanned_at": "2026-12-23T03:07:53Z",
   "image": "docker.io/conduktor/conduktor-gateway:3.24.0",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a29eee-f7e1-7c09-b8c0-043aed82f48e",
-    "CreatedAt": "2026-12-22T18:06:30.881790386Z",
+    "ReportID": "01a2a0dd-78d1-720a-8cbf-e68ade47e444",
+    "CreatedAt": "2026-12-23T03:06:38.673135594Z",
     "ArtifactID": "sha256:1fcf7b3466c22896c2fb22829b863a3459b24f68f830b5e8cc1382747cfabe66",
     "ArtifactName": "docker.io/conduktor/conduktor-gateway:3.24.0",
     "ArtifactType": "container_image",
@@ -6055,6 +6055,328 @@
               "var/lib/db/sbom/zlib-1.4-r1.spdx.json"
             ],
             "AnalyzedBy": "apk"
+          }
+        ],
+        "Vulnerabilities": [
+          {
+            "VulnerabilityID": "CVE-2026-145112",
+            "PkgID": "glibc-2.44@2.44-r35",
+            "PkgName": "glibc-2.44",
+            "PkgIdentifier": {
+              "PURL": "pkg:apk/wolfi/glibc-2.44@2.44-r35?arch=x86_64&distro=20230201",
+              "UID": "d968748747165559"
+            },
+            "InstalledVersion": "2.44-r35",
+            "FixedVersion": "2.44-r37",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
+              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+            },
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-145112",
+            "DataSource": {
+              "ID": "wolfi",
+              "Name": "Wolfi Secdb",
+              "URL": "https://packages.wolfi.dev/os/security.json"
+            },
+            "Fingerprint": "sha256:456617ec02aeadd3d3ecb250c9aa508851517e420c22e1ec48a69093020bdc7a",
+            "Title": "The regcomp and regexec functions in the GNU C Library version 2.3 onw ...",
+            "Description": "The regcomp and regexec functions in the GNU C Library version 2.3 onwards may read freed memory and free the same heap block twice when a memory allocation fails while a regular expression is compiled or matched.  This is similar in impact to CVE-2026-100290 but in a different internal function.",
+            "Severity": "MEDIUM",
+            "CweIDs": [
+              "CWE-415"
+            ],
+            "VendorSeverity": {
+              "ubuntu": 2
+            },
+            "References": [
+              "https://sourceware.org/bugzilla/show_bug.cgi?id=35136",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034;hb=HEAD",
+              "https://www.cve.org/CVERecord?id=CVE-2026-145112"
+            ],
+            "PublishedDate": "2026-12-08T22:19:36.383Z",
+            "LastModifiedDate": "2026-12-18T23:22:45.91Z"
+          },
+          {
+            "VulnerabilityID": "CVE-2026-146837",
+            "PkgID": "glibc-2.44@2.44-r35",
+            "PkgName": "glibc-2.44",
+            "PkgIdentifier": {
+              "PURL": "pkg:apk/wolfi/glibc-2.44@2.44-r35?arch=x86_64&distro=20230201",
+              "UID": "d968748747165559"
+            },
+            "InstalledVersion": "2.44-r35",
+            "FixedVersion": "2.44-r38",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
+              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+            },
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-146837",
+            "DataSource": {
+              "ID": "wolfi",
+              "Name": "Wolfi Secdb",
+              "URL": "https://packages.wolfi.dev/os/security.json"
+            },
+            "Fingerprint": "sha256:888b78f5d81cd53c48d3cde5dfc0299689e89626236d60a300245e36547738ea",
+            "Title": "The catopen function in the GNU C Library version 2.0 and later accept ...",
+            "Description": "The catopen function in the GNU C Library version 2.0 and later accept LANG environment variable entries that contain '/' or that are equal to \"..\", unless the program is setuid or setgid (AT_SECURE).  An attacker who can set LANG in the environment of a program that uses catopen can make it load a message catalog (.mo file) from an arbitrary location in the file system. A crafted .mo file can crash the program through out-of-range offsets, or supply translations whose format directives do not match the arguments passed by the program.  That causes undefined behaviour in the printf family of functions and may allow arbitrary code execution with the privileges of the program.  The safety of message catalogs relies on them being installed in trusted, read-only locations, and the directory traversal bypasses this.  This is similar in impact as CVE-2026-84243.",
+            "Severity": "MEDIUM",
+            "CweIDs": [
+              "CWE-23"
+            ],
+            "VendorSeverity": {
+              "ubuntu": 2
+            },
+            "References": [
+              "https://sourceware.org/bugzilla/show_bug.cgi?id=35137",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035;hb=HEAD",
+              "https://www.cve.org/CVERecord?id=CVE-2026-146837"
+            ],
+            "PublishedDate": "2026-12-08T22:19:36.537Z",
+            "LastModifiedDate": "2026-12-18T23:22:45.91Z"
+          },
+          {
+            "VulnerabilityID": "CVE-2026-145112",
+            "PkgID": "glibc-2.44-locale-posix@2.44-r35",
+            "PkgName": "glibc-2.44-locale-posix",
+            "PkgIdentifier": {
+              "PURL": "pkg:apk/wolfi/glibc-2.44-locale-posix@2.44-r35?arch=x86_64&distro=20230201",
+              "UID": "7234acf66a27d831"
+            },
+            "InstalledVersion": "2.44-r35",
+            "FixedVersion": "2.44-r37",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
+              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+            },
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-145112",
+            "DataSource": {
+              "ID": "wolfi",
+              "Name": "Wolfi Secdb",
+              "URL": "https://packages.wolfi.dev/os/security.json"
+            },
+            "Fingerprint": "sha256:10243e8ee8190d40d31e1529453bb8e17905d233cc95189a32e1607dd3ebcde8",
+            "Title": "The regcomp and regexec functions in the GNU C Library version 2.3 onw ...",
+            "Description": "The regcomp and regexec functions in the GNU C Library version 2.3 onwards may read freed memory and free the same heap block twice when a memory allocation fails while a regular expression is compiled or matched.  This is similar in impact to CVE-2026-100290 but in a different internal function.",
+            "Severity": "MEDIUM",
+            "CweIDs": [
+              "CWE-415"
+            ],
+            "VendorSeverity": {
+              "ubuntu": 2
+            },
+            "References": [
+              "https://sourceware.org/bugzilla/show_bug.cgi?id=35136",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034;hb=HEAD",
+              "https://www.cve.org/CVERecord?id=CVE-2026-145112"
+            ],
+            "PublishedDate": "2026-12-08T22:19:36.383Z",
+            "LastModifiedDate": "2026-12-18T23:22:45.91Z"
+          },
+          {
+            "VulnerabilityID": "CVE-2026-146837",
+            "PkgID": "glibc-2.44-locale-posix@2.44-r35",
+            "PkgName": "glibc-2.44-locale-posix",
+            "PkgIdentifier": {
+              "PURL": "pkg:apk/wolfi/glibc-2.44-locale-posix@2.44-r35?arch=x86_64&distro=20230201",
+              "UID": "7234acf66a27d831"
+            },
+            "InstalledVersion": "2.44-r35",
+            "FixedVersion": "2.44-r38",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
+              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+            },
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-146837",
+            "DataSource": {
+              "ID": "wolfi",
+              "Name": "Wolfi Secdb",
+              "URL": "https://packages.wolfi.dev/os/security.json"
+            },
+            "Fingerprint": "sha256:9caca7122e8de22446d511874e7e32fe680ef6b9f3124c673b628e87e9d3f4db",
+            "Title": "The catopen function in the GNU C Library version 2.0 and later accept ...",
+            "Description": "The catopen function in the GNU C Library version 2.0 and later accept LANG environment variable entries that contain '/' or that are equal to \"..\", unless the program is setuid or setgid (AT_SECURE).  An attacker who can set LANG in the environment of a program that uses catopen can make it load a message catalog (.mo file) from an arbitrary location in the file system. A crafted .mo file can crash the program through out-of-range offsets, or supply translations whose format directives do not match the arguments passed by the program.  That causes undefined behaviour in the printf family of functions and may allow arbitrary code execution with the privileges of the program.  The safety of message catalogs relies on them being installed in trusted, read-only locations, and the directory traversal bypasses this.  This is similar in impact as CVE-2026-84243.",
+            "Severity": "MEDIUM",
+            "CweIDs": [
+              "CWE-23"
+            ],
+            "VendorSeverity": {
+              "ubuntu": 2
+            },
+            "References": [
+              "https://sourceware.org/bugzilla/show_bug.cgi?id=35137",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035;hb=HEAD",
+              "https://www.cve.org/CVERecord?id=CVE-2026-146837"
+            ],
+            "PublishedDate": "2026-12-08T22:19:36.537Z",
+            "LastModifiedDate": "2026-12-18T23:22:45.91Z"
+          },
+          {
+            "VulnerabilityID": "CVE-2026-145112",
+            "PkgID": "ld-linux-2.44@2.44-r35",
+            "PkgName": "ld-linux-2.44",
+            "PkgIdentifier": {
+              "PURL": "pkg:apk/wolfi/ld-linux-2.44@2.44-r35?arch=x86_64&distro=20230201",
+              "UID": "62ce2d2e57ad5791"
+            },
+            "InstalledVersion": "2.44-r35",
+            "FixedVersion": "2.44-r37",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
+              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+            },
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-145112",
+            "DataSource": {
+              "ID": "wolfi",
+              "Name": "Wolfi Secdb",
+              "URL": "https://packages.wolfi.dev/os/security.json"
+            },
+            "Fingerprint": "sha256:fe1e8baa53f803e751514de30c04e8537a8adc7d9990f5c6d54c590c72cbd612",
+            "Title": "The regcomp and regexec functions in the GNU C Library version 2.3 onw ...",
+            "Description": "The regcomp and regexec functions in the GNU C Library version 2.3 onwards may read freed memory and free the same heap block twice when a memory allocation fails while a regular expression is compiled or matched.  This is similar in impact to CVE-2026-100290 but in a different internal function.",
+            "Severity": "MEDIUM",
+            "CweIDs": [
+              "CWE-415"
+            ],
+            "VendorSeverity": {
+              "ubuntu": 2
+            },
+            "References": [
+              "https://sourceware.org/bugzilla/show_bug.cgi?id=35136",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034;hb=HEAD",
+              "https://www.cve.org/CVERecord?id=CVE-2026-145112"
+            ],
+            "PublishedDate": "2026-12-08T22:19:36.383Z",
+            "LastModifiedDate": "2026-12-18T23:22:45.91Z"
+          },
+          {
+            "VulnerabilityID": "CVE-2026-146837",
+            "PkgID": "ld-linux-2.44@2.44-r35",
+            "PkgName": "ld-linux-2.44",
+            "PkgIdentifier": {
+              "PURL": "pkg:apk/wolfi/ld-linux-2.44@2.44-r35?arch=x86_64&distro=20230201",
+              "UID": "62ce2d2e57ad5791"
+            },
+            "InstalledVersion": "2.44-r35",
+            "FixedVersion": "2.44-r38",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
+              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+            },
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-146837",
+            "DataSource": {
+              "ID": "wolfi",
+              "Name": "Wolfi Secdb",
+              "URL": "https://packages.wolfi.dev/os/security.json"
+            },
+            "Fingerprint": "sha256:7369264f0ca4dfb493fc427e106421900376f341321ab5e51c4dc2847a67d95c",
+            "Title": "The catopen function in the GNU C Library version 2.0 and later accept ...",
+            "Description": "The catopen function in the GNU C Library version 2.0 and later accept LANG environment variable entries that contain '/' or that are equal to \"..\", unless the program is setuid or setgid (AT_SECURE).  An attacker who can set LANG in the environment of a program that uses catopen can make it load a message catalog (.mo file) from an arbitrary location in the file system. A crafted .mo file can crash the program through out-of-range offsets, or supply translations whose format directives do not match the arguments passed by the program.  That causes undefined behaviour in the printf family of functions and may allow arbitrary code execution with the privileges of the program.  The safety of message catalogs relies on them being installed in trusted, read-only locations, and the directory traversal bypasses this.  This is similar in impact as CVE-2026-84243.",
+            "Severity": "MEDIUM",
+            "CweIDs": [
+              "CWE-23"
+            ],
+            "VendorSeverity": {
+              "ubuntu": 2
+            },
+            "References": [
+              "https://sourceware.org/bugzilla/show_bug.cgi?id=35137",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035;hb=HEAD",
+              "https://www.cve.org/CVERecord?id=CVE-2026-146837"
+            ],
+            "PublishedDate": "2026-12-08T22:19:36.537Z",
+            "LastModifiedDate": "2026-12-18T23:22:45.91Z"
+          },
+          {
+            "VulnerabilityID": "CVE-2026-145112",
+            "PkgID": "libcrypt1-2.44@2.44-r35",
+            "PkgName": "libcrypt1-2.44",
+            "PkgIdentifier": {
+              "PURL": "pkg:apk/wolfi/libcrypt1-2.44@2.44-r35?arch=x86_64&distro=20230201",
+              "UID": "da291271de17d7e9"
+            },
+            "InstalledVersion": "2.44-r35",
+            "FixedVersion": "2.44-r37",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
+              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+            },
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-145112",
+            "DataSource": {
+              "ID": "wolfi",
+              "Name": "Wolfi Secdb",
+              "URL": "https://packages.wolfi.dev/os/security.json"
+            },
+            "Fingerprint": "sha256:3efbd8f6930ce6d2bddfae03c7195c5bc70de092680227137d6d5834fe1f1352",
+            "Title": "The regcomp and regexec functions in the GNU C Library version 2.3 onw ...",
+            "Description": "The regcomp and regexec functions in the GNU C Library version 2.3 onwards may read freed memory and free the same heap block twice when a memory allocation fails while a regular expression is compiled or matched.  This is similar in impact to CVE-2026-100290 but in a different internal function.",
+            "Severity": "MEDIUM",
+            "CweIDs": [
+              "CWE-415"
+            ],
+            "VendorSeverity": {
+              "ubuntu": 2
+            },
+            "References": [
+              "https://sourceware.org/bugzilla/show_bug.cgi?id=35136",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034;hb=HEAD",
+              "https://www.cve.org/CVERecord?id=CVE-2026-145112"
+            ],
+            "PublishedDate": "2026-12-08T22:19:36.383Z",
+            "LastModifiedDate": "2026-12-18T23:22:45.91Z"
+          },
+          {
+            "VulnerabilityID": "CVE-2026-146837",
+            "PkgID": "libcrypt1-2.44@2.44-r35",
+            "PkgName": "libcrypt1-2.44",
+            "PkgIdentifier": {
+              "PURL": "pkg:apk/wolfi/libcrypt1-2.44@2.44-r35?arch=x86_64&distro=20230201",
+              "UID": "da291271de17d7e9"
+            },
+            "InstalledVersion": "2.44-r35",
+            "FixedVersion": "2.44-r38",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:5e57c6d48d858906e1be816cedab890399e3c3aac06fd89a4a2490f779552c81",
+              "DiffID": "sha256:e6a6cb8d1711ab922f3c1c5380d293cd97dadd6e3d540c305ef6d70b2ac60c34"
+            },
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-146837",
+            "DataSource": {
+              "ID": "wolfi",
+              "Name": "Wolfi Secdb",
+              "URL": "https://packages.wolfi.dev/os/security.json"
+            },
+            "Fingerprint": "sha256:1ba3289351ed793cc487ead5c75735138c9829709cbfef8bf004e0ae315c51a0",
+            "Title": "The catopen function in the GNU C Library version 2.0 and later accept ...",
+            "Description": "The catopen function in the GNU C Library version 2.0 and later accept LANG environment variable entries that contain '/' or that are equal to \"..\", unless the program is setuid or setgid (AT_SECURE).  An attacker who can set LANG in the environment of a program that uses catopen can make it load a message catalog (.mo file) from an arbitrary location in the file system. A crafted .mo file can crash the program through out-of-range offsets, or supply translations whose format directives do not match the arguments passed by the program.  That causes undefined behaviour in the printf family of functions and may allow arbitrary code execution with the privileges of the program.  The safety of message catalogs relies on them being installed in trusted, read-only locations, and the directory traversal bypasses this.  This is similar in impact as CVE-2026-84243.",
+            "Severity": "MEDIUM",
+            "CweIDs": [
+              "CWE-23"
+            ],
+            "VendorSeverity": {
+              "ubuntu": 2
+            },
+            "References": [
+              "https://sourceware.org/bugzilla/show_bug.cgi?id=35137",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035",
+              "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035;hb=HEAD",
+              "https://www.cve.org/CVERecord?id=CVE-2026-146837"
+            ],
+            "PublishedDate": "2026-12-08T22:19:36.537Z",
+            "LastModifiedDate": "2026-12-18T23:22:45.91Z"
           }
         ]
       },
@@ -15682,7 +16004,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.MjhlRYCYOm/grype.json",
+        "file": "/tmp/tmp.Zye3nqwusi/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -16004,7 +16326,7 @@
           }
         }
       },
-      "timestamp": "2026-12-22T18:07:46.103528558Z"
+      "timestamp": "2026-12-23T03:07:53.474492539Z"
     }
   }
 }
