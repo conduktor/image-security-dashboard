@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-23T12:09:13Z",
+  "scanned_at": "2026-12-23T18:08:17Z",
   "image": "docker.io/conduktor/conduktor-console:nightly",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a2a2cd-e98b-7bc2-97e9-fb1079e69c73",
-    "CreatedAt": "2026-12-23T12:08:53.387772155Z",
+    "ReportID": "01a2a416-a4fe-71b8-88ca-92f0492547a1",
+    "CreatedAt": "2026-12-23T18:07:57.182114684Z",
     "ArtifactID": "sha256:e0169ecf32c1fe7f1ea8d077ad76d6657eb32e66a239c2d65a58a146b6ec1beb",
     "ArtifactName": "docker.io/conduktor/conduktor-console:nightly",
     "ArtifactType": "container_image",
@@ -15510,7 +15510,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.qx3nT6XKfd/grype.json",
+        "file": "/tmp/tmp.zdJVBNbJt7/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -15832,7 +15832,7 @@
           }
         }
       },
-      "timestamp": "2026-12-23T12:09:13.098619209Z"
+      "timestamp": "2026-12-23T18:08:17.350282773Z"
     }
   }
 }
