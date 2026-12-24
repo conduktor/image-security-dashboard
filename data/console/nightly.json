@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-24T03:08:55Z",
+  "scanned_at": "2026-12-24T12:09:28Z",
   "image": "docker.io/conduktor/conduktor-console:nightly",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a2a605-91ef-7e48-91f3-d9175765d455",
-    "CreatedAt": "2026-12-24T03:08:32.623937887Z",
+    "ReportID": "01a2a7f4-7be6-77ca-b0a1-b8a8a0f2f8ec",
+    "CreatedAt": "2026-12-24T12:09:07.302512859Z",
     "ArtifactID": "sha256:0d1ebc39e043b7d6efeef902e59e13e3cd42bd167a36aec60671da83355045fb",
     "ArtifactName": "docker.io/conduktor/conduktor-console:nightly",
     "ArtifactType": "container_image",
@@ -13851,6 +13851,315 @@
     "matches": [
       {
         "vulnerability": {
+          "id": "CVE-2026-154740",
+          "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-154740",
+          "namespace": "nvd:cpe",
+          "severity": "High",
+          "urls": [
+            "https://github.com/sqlite/sqlite/blob/version-3.55.0/ext/fts5/fts5_buffer.c#L188-L196",
+            "https://github.com/sqlite/sqlite/blob/version-3.55.0/ext/fts5/fts5_index.c#L6553-L6566",
+            "https://github.com/sqlite/sqlite/commit/2e21a28e8d6f579abceae3e995797a866e83356e",
+            "https://sqlite.org/bugs/forumpost/3004005afe",
+            "https://sqlite.org/src/info/89c3edfb3a",
+            "https://www.vulncheck.com/advisories/sqlite-through-3.55.0-heap-buffer-overflow-via-fts5-fts5mergeprefixlists"
+          ],
+          "description": "SQLite through 3.55.0 built with FTS5 contains a heap buffer overflow vulnerability in fts5MergePrefixLists() that allows attackers to write past buffer bounds by supplying crafted FTS5 indexes. Attackers can provide a malicious database file or execute SQL building a malformed index, then trigger a prefix MATCH query to achieve code execution in the host process.",
+          "cvss": [
+            {
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary",
+              "version": "4.0",
+              "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+              "metrics": {
+                "baseScore": 8.5
+              },
+              "vendorMetadata": {}
+            },
+            {
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary",
+              "version": "3.1",
+              "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+              "metrics": {
+                "baseScore": 7.8,
+                "exploitabilityScore": 1.9,
+                "impactScore": 5.9
+              },
+              "vendorMetadata": {}
+            }
+          ],
+          "epss": [
+            {
+              "cve": "CVE-2026-154740",
+              "epss": 0.00386,
+              "percentile": 0.34621,
+              "date": "2026-12-23"
+            }
+          ],
+          "cwes": [
+            {
+              "cve": "CVE-2026-154740",
+              "cwe": "CWE-122",
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary"
+            }
+          ],
+          "fix": {
+            "versions": [],
+            "state": ""
+          },
+          "advisories": [],
+          "risk": 0.302045
+        },
+        "relatedVulnerabilities": [],
+        "matchDetails": [
+          {
+            "type": "cpe-match",
+            "matcher": "apk-matcher",
+            "searchedBy": {
+              "namespace": "nvd:cpe",
+              "cpes": [
+                "cpe:2.3:a:sqlite:sqlite:3.55.0:*:*:*:*:*:*:*"
+              ],
+              "package": {
+                "name": "sqlite",
+                "version": "3.55.0-r0"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "CVE-2026-154740",
+              "versionConstraint": "<= 3.55.0 (unknown)",
+              "cpes": [
+                "cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*"
+              ]
+            }
+          }
+        ],
+        "artifact": {
+          "id": "e0e5b79686802f55",
+          "name": "sqlite-libs",
+          "version": "3.55.0-r0",
+          "type": "apk",
+          "architecture": "x86_64",
+          "locations": [
+            {
+              "path": "/usr/lib/apk/db/installed",
+              "layerID": "sha256:7c967aa1c9fc35062920c3dd4e7229eaf70b3fc4d1614d9a89231e2e747c2e24",
+              "accessPath": "/usr/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "",
+          "licenses": [
+            "blessing"
+          ],
+          "cpes": [
+            "cpe:2.3:a:sqlite-libs:sqlite-libs:3.55.0-r0:*:*:*:*:*:*:*",
+            "cpe:2.3:a:sqlite-libs:sqlite_libs:3.55.0-r0:*:*:*:*:*:*:*",
+            "cpe:2.3:a:sqlite_libs:sqlite-libs:3.55.0-r0:*:*:*:*:*:*:*",
+            "cpe:2.3:a:sqlite_libs:sqlite_libs:3.55.0-r0:*:*:*:*:*:*:*",
+            "cpe:2.3:a:sqlite:sqlite-libs:3.55.0-r0:*:*:*:*:*:*:*",
+            "cpe:2.3:a:sqlite:sqlite_libs:3.55.0-r0:*:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:apk/wolfi/sqlite-libs@3.55.0-r0?arch=x86_64&distro=wolfi-20230201&upstream=sqlite",
+          "upstreams": [
+            {
+              "name": "sqlite"
+            }
+          ],
+          "metadataType": "ApkMetadata",
+          "metadata": {
+            "files": [
+              {
+                "path": "/usr"
+              },
+              {
+                "path": "/usr/lib"
+              },
+              {
+                "path": "/usr/lib/libsqlite3.so.0"
+              },
+              {
+                "path": "/usr/lib/libsqlite3.so.3.55.0"
+              },
+              {
+                "path": "/var"
+              },
+              {
+                "path": "/var/lib"
+              },
+              {
+                "path": "/var/lib/db"
+              },
+              {
+                "path": "/var/lib/db/sbom"
+              },
+              {
+                "path": "/var/lib/db/sbom/sqlite-libs-3.55.0-r0.spdx.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "CVE-2026-154739",
+          "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-154739",
+          "namespace": "nvd:cpe",
+          "severity": "High",
+          "urls": [
+            "https://github.com/sqlite/sqlite/blob/version-3.55.0/ext/fts5/fts5_config.c#L937-L941",
+            "https://github.com/sqlite/sqlite/blob/version-3.55.0/ext/fts5/fts5_expr.c#L933-L937",
+            "https://github.com/sqlite/sqlite/blob/version-3.55.0/ext/fts5/fts5_index.c#L4515-L4524",
+            "https://github.com/sqlite/sqlite/commit/2f98790dd224128726c92a5771334d50fbab5f3a",
+            "https://sqlite.org/bugs/forumpost/9c774e7435",
+            "https://sqlite.org/src/info/bbbd431a20",
+            "https://www.vulncheck.com/advisories/sqlite-through-3.55.0-heap-buffer-overflow-via-fts5-near-query"
+          ],
+          "description": "SQLite through 3.55.0 built with FTS5 contains a heap buffer overflow vulnerability that allows attackers able to execute SQL to corrupt heap memory via FTS5 tables with pgsz=65536. Attackers can issue a NEAR query whose truncated position list is rewritten past the buffer end in fts5ExprNearIsMatch(), potentially achieving code execution in the host process.",
+          "cvss": [
+            {
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary",
+              "version": "4.0",
+              "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+              "metrics": {
+                "baseScore": 8.5
+              },
+              "vendorMetadata": {}
+            },
+            {
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary",
+              "version": "3.1",
+              "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+              "metrics": {
+                "baseScore": 7.8,
+                "exploitabilityScore": 1.9,
+                "impactScore": 5.9
+              },
+              "vendorMetadata": {}
+            }
+          ],
+          "epss": [
+            {
+              "cve": "CVE-2026-154739",
+              "epss": 0.0037,
+              "percentile": 0.32684,
+              "date": "2026-12-23"
+            }
+          ],
+          "cwes": [
+            {
+              "cve": "CVE-2026-154739",
+              "cwe": "CWE-122",
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary"
+            }
+          ],
+          "fix": {
+            "versions": [],
+            "state": ""
+          },
+          "advisories": [],
+          "risk": 0.289525
+        },
+        "relatedVulnerabilities": [],
+        "matchDetails": [
+          {
+            "type": "cpe-match",
+            "matcher": "apk-matcher",
+            "searchedBy": {
+              "namespace": "nvd:cpe",
+              "cpes": [
+                "cpe:2.3:a:sqlite:sqlite:3.55.0:*:*:*:*:*:*:*"
+              ],
+              "package": {
+                "name": "sqlite",
+                "version": "3.55.0-r0"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "CVE-2026-154739",
+              "versionConstraint": "<= 3.55.0 (unknown)",
+              "cpes": [
+                "cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*"
+              ]
+            }
+          }
+        ],
+        "artifact": {
+          "id": "e0e5b79686802f55",
+          "name": "sqlite-libs",
+          "version": "3.55.0-r0",
+          "type": "apk",
+          "architecture": "x86_64",
+          "locations": [
+            {
+              "path": "/usr/lib/apk/db/installed",
+              "layerID": "sha256:7c967aa1c9fc35062920c3dd4e7229eaf70b3fc4d1614d9a89231e2e747c2e24",
+              "accessPath": "/usr/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "",
+          "licenses": [
+            "blessing"
+          ],
+          "cpes": [
+            "cpe:2.3:a:sqlite-libs:sqlite-libs:3.55.0-r0:*:*:*:*:*:*:*",
+            "cpe:2.3:a:sqlite-libs:sqlite_libs:3.55.0-r0:*:*:*:*:*:*:*",
+            "cpe:2.3:a:sqlite_libs:sqlite-libs:3.55.0-r0:*:*:*:*:*:*:*",
+            "cpe:2.3:a:sqlite_libs:sqlite_libs:3.55.0-r0:*:*:*:*:*:*:*",
+            "cpe:2.3:a:sqlite:sqlite-libs:3.55.0-r0:*:*:*:*:*:*:*",
+            "cpe:2.3:a:sqlite:sqlite_libs:3.55.0-r0:*:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:apk/wolfi/sqlite-libs@3.55.0-r0?arch=x86_64&distro=wolfi-20230201&upstream=sqlite",
+          "upstreams": [
+            {
+              "name": "sqlite"
+            }
+          ],
+          "metadataType": "ApkMetadata",
+          "metadata": {
+            "files": [
+              {
+                "path": "/usr"
+              },
+              {
+                "path": "/usr/lib"
+              },
+              {
+                "path": "/usr/lib/libsqlite3.so.0"
+              },
+              {
+                "path": "/usr/lib/libsqlite3.so.3.55.0"
+              },
+              {
+                "path": "/var"
+              },
+              {
+                "path": "/var/lib"
+              },
+              {
+                "path": "/var/lib/db"
+              },
+              {
+                "path": "/var/lib/db/sbom"
+              },
+              {
+                "path": "/var/lib/db/sbom/sqlite-libs-3.55.0-r0.spdx.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "vulnerability": {
           "id": "GHSA-c2rv-hwqm-wjpg",
           "dataSource": "https://github.com/advisories/GHSA-c2rv-hwqm-wjpg",
           "namespace": "github:language:java",
@@ -13880,8 +14189,8 @@
             {
               "cve": "CVE-2026-46718",
               "epss": 0.00436,
-              "percentile": 0.39391,
-              "date": "2026-12-22"
+              "percentile": 0.3947,
+              "date": "2026-12-23"
             }
           ],
           "cwes": [
@@ -13937,8 +14246,8 @@
               {
                 "cve": "CVE-2026-46718",
                 "epss": 0.00436,
-                "percentile": 0.39391,
-                "date": "2026-12-22"
+                "percentile": 0.3947,
+                "date": "2026-12-23"
               }
             ],
             "cwes": [
@@ -14015,6 +14324,314 @@
       },
       {
         "vulnerability": {
+          "id": "CVE-2026-154742",
+          "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-154742",
+          "namespace": "nvd:cpe",
+          "severity": "Medium",
+          "urls": [
+            "https://github.com/sqlite/sqlite/blob/version-3.55.0/ext/fts5/fts5_index.c#L2296-L2303",
+            "https://github.com/sqlite/sqlite/blob/version-3.55.0/ext/fts5/fts5_index.c#L6014-L6030",
+            "https://github.com/sqlite/sqlite/commit/2e21a28e8d6f579abceae3e995797a866e83356e",
+            "https://sqlite.org/bugs/forumpost/ea229da1bf",
+            "https://sqlite.org/src/info/89c3edfb3a",
+            "https://www.vulncheck.com/advisories/sqlite-through-3.55.0-heap-buffer-over-read-via-fts5-fts5flushonehash"
+          ],
+          "description": "SQLite through 3.55.0 built with FTS5 contains a heap buffer over-read in fts5FlushOneHash() when secure-delete is enabled, caused by fts5SegIterNext() not clearing the bDelete flag during fts5vocab scans. Attackers able to execute SQL statements can rewrite the same rowid within a transaction and read the resulting %_data blocks to disclose heap memory, including pointers, and corrupt the FTS5 index.",
+          "cvss": [
+            {
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary",
+              "version": "4.0",
+              "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+              "metrics": {
+                "baseScore": 4.8
+              },
+              "vendorMetadata": {}
+            },
+            {
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary",
+              "version": "3.1",
+              "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+              "metrics": {
+                "baseScore": 4.4,
+                "exploitabilityScore": 1.9,
+                "impactScore": 2.6
+              },
+              "vendorMetadata": {}
+            }
+          ],
+          "epss": [
+            {
+              "cve": "CVE-2026-154742",
+              "epss": 0.00432,
+              "percentile": 0.39087,
+              "date": "2026-12-23"
+            }
+          ],
+          "cwes": [
+            {
+              "cve": "CVE-2026-154742",
+              "cwe": "CWE-125",
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary"
+            }
+          ],
+          "fix": {
+            "versions": [],
+            "state": ""
+          },
+          "advisories": [],
+          "risk": 0.20736000000000002
+        },
+        "relatedVulnerabilities": [],
+        "matchDetails": [
+          {
+            "type": "cpe-match",
+            "matcher": "apk-matcher",
+            "searchedBy": {
+              "namespace": "nvd:cpe",
+              "cpes": [
+                "cpe:2.3:a:sqlite:sqlite:3.55.0:*:*:*:*:*:*:*"
+              ],
+              "package": {
+                "name": "sqlite",
+                "version": "3.55.0-r0"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "CVE-2026-154742",
+              "versionConstraint": "<= 3.55.0 (unknown)",
+              "cpes": [
+                "cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*"
+              ]
+            }
+          }
+        ],
+        "artifact": {
+          "id": "e0e5b79686802f55",
+          "name": "sqlite-libs",
+          "version": "3.55.0-r0",
+          "type": "apk",
+          "architecture": "x86_64",
+          "locations": [
+            {
+              "path": "/usr/lib/apk/db/installed",
+              "layerID": "sha256:7c967aa1c9fc35062920c3dd4e7229eaf70b3fc4d1614d9a89231e2e747c2e24",
+              "accessPath": "/usr/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "",
+          "licenses": [
+            "blessing"
+          ],
+          "cpes": [
+            "cpe:2.3:a:sqlite-libs:sqlite-libs:3.55.0-r0:*:*:*:*:*:*:*",
+            "cpe:2.3:a:sqlite-libs:sqlite_libs:3.55.0-r0:*:*:*:*:*:*:*",
+            "cpe:2.3:a:sqlite_libs:sqlite-libs:3.55.0-r0:*:*:*:*:*:*:*",
+            "cpe:2.3:a:sqlite_libs:sqlite_libs:3.55.0-r0:*:*:*:*:*:*:*",
+            "cpe:2.3:a:sqlite:sqlite-libs:3.55.0-r0:*:*:*:*:*:*:*",
+            "cpe:2.3:a:sqlite:sqlite_libs:3.55.0-r0:*:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:apk/wolfi/sqlite-libs@3.55.0-r0?arch=x86_64&distro=wolfi-20230201&upstream=sqlite",
+          "upstreams": [
+            {
+              "name": "sqlite"
+            }
+          ],
+          "metadataType": "ApkMetadata",
+          "metadata": {
+            "files": [
+              {
+                "path": "/usr"
+              },
+              {
+                "path": "/usr/lib"
+              },
+              {
+                "path": "/usr/lib/libsqlite3.so.0"
+              },
+              {
+                "path": "/usr/lib/libsqlite3.so.3.55.0"
+              },
+              {
+                "path": "/var"
+              },
+              {
+                "path": "/var/lib"
+              },
+              {
+                "path": "/var/lib/db"
+              },
+              {
+                "path": "/var/lib/db/sbom"
+              },
+              {
+                "path": "/var/lib/db/sbom/sqlite-libs-3.55.0-r0.spdx.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "vulnerability": {
+          "id": "CVE-2026-154741",
+          "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-154741",
+          "namespace": "nvd:cpe",
+          "severity": "Medium",
+          "urls": [
+            "https://github.com/sqlite/sqlite/blob/version-3.55.0/ext/fts5/fts5_main.c#L2983-L3006",
+            "https://github.com/sqlite/sqlite/blob/version-3.55.0/ext/fts5/fts5_main.c#L3120-L3126",
+            "https://github.com/sqlite/sqlite/commit/028c36f0c9d947aae67fe00aa37b7464c6596d7a",
+            "https://sqlite.org/bugs/forumpost/84df900bc8",
+            "https://sqlite.org/src/info/e9fd3210bc",
+            "https://www.vulncheck.com/advisories/sqlite-through-3.55.0-use-after-free-via-fts5-highlight-forged-cursor-id"
+          ],
+          "description": "SQLite through 3.55.0 built with FTS5 contains a use-after-free vulnerability in fts5ApiCallback() that resolves auxiliary function cursors by forgeable integer IDs. Attackers can supply a crafted database whose external-content view calls highlight() with the active cursor ID, freeing the delimiter string to leak heap bytes or crash.",
+          "cvss": [
+            {
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary",
+              "version": "4.0",
+              "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:L/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+              "metrics": {
+                "baseScore": 4.8
+              },
+              "vendorMetadata": {}
+            },
+            {
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary",
+              "version": "3.1",
+              "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L",
+              "metrics": {
+                "baseScore": 4.4,
+                "exploitabilityScore": 1.9,
+                "impactScore": 2.6
+              },
+              "vendorMetadata": {}
+            }
+          ],
+          "epss": [
+            {
+              "cve": "CVE-2026-154741",
+              "epss": 0.00325,
+              "percentile": 0.27254,
+              "date": "2026-12-23"
+            }
+          ],
+          "cwes": [
+            {
+              "cve": "CVE-2026-154741",
+              "cwe": "CWE-416",
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary"
+            }
+          ],
+          "fix": {
+            "versions": [],
+            "state": ""
+          },
+          "advisories": [],
+          "risk": 0.156
+        },
+        "relatedVulnerabilities": [],
+        "matchDetails": [
+          {
+            "type": "cpe-match",
+            "matcher": "apk-matcher",
+            "searchedBy": {
+              "namespace": "nvd:cpe",
+              "cpes": [
+                "cpe:2.3:a:sqlite:sqlite:3.55.0:*:*:*:*:*:*:*"
+              ],
+              "package": {
+                "name": "sqlite",
+                "version": "3.55.0-r0"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "CVE-2026-154741",
+              "versionConstraint": "<= 3.55.0 (unknown)",
+              "cpes": [
+                "cpe:2.3:a:sqlite:sqlite:*:*:*:*:*:*:*:*"
+              ]
+            }
+          }
+        ],
+        "artifact": {
+          "id": "e0e5b79686802f55",
+          "name": "sqlite-libs",
+          "version": "3.55.0-r0",
+          "type": "apk",
+          "architecture": "x86_64",
+          "locations": [
+            {
+              "path": "/usr/lib/apk/db/installed",
+              "layerID": "sha256:7c967aa1c9fc35062920c3dd4e7229eaf70b3fc4d1614d9a89231e2e747c2e24",
+              "accessPath": "/usr/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "",
+          "licenses": [
+            "blessing"
+          ],
+          "cpes": [
+            "cpe:2.3:a:sqlite-libs:sqlite-libs:3.55.0-r0:*:*:*:*:*:*:*",
+            "cpe:2.3:a:sqlite-libs:sqlite_libs:3.55.0-r0:*:*:*:*:*:*:*",
+            "cpe:2.3:a:sqlite_libs:sqlite-libs:3.55.0-r0:*:*:*:*:*:*:*",
+            "cpe:2.3:a:sqlite_libs:sqlite_libs:3.55.0-r0:*:*:*:*:*:*:*",
+            "cpe:2.3:a:sqlite:sqlite-libs:3.55.0-r0:*:*:*:*:*:*:*",
+            "cpe:2.3:a:sqlite:sqlite_libs:3.55.0-r0:*:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:apk/wolfi/sqlite-libs@3.55.0-r0?arch=x86_64&distro=wolfi-20230201&upstream=sqlite",
+          "upstreams": [
+            {
+              "name": "sqlite"
+            }
+          ],
+          "metadataType": "ApkMetadata",
+          "metadata": {
+            "files": [
+              {
+                "path": "/usr"
+              },
+              {
+                "path": "/usr/lib"
+              },
+              {
+                "path": "/usr/lib/libsqlite3.so.0"
+              },
+              {
+                "path": "/usr/lib/libsqlite3.so.3.55.0"
+              },
+              {
+                "path": "/var"
+              },
+              {
+                "path": "/var/lib"
+              },
+              {
+                "path": "/var/lib/db"
+              },
+              {
+                "path": "/var/lib/db/sbom"
+              },
+              {
+                "path": "/var/lib/db/sbom/sqlite-libs-3.55.0-r0.spdx.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "vulnerability": {
           "id": "CVE-2026-152923",
           "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-152923",
           "namespace": "nvd:cpe",
@@ -14056,8 +14673,8 @@
             {
               "cve": "CVE-2026-152923",
               "epss": 0.00285,
-              "percentile": 0.22136,
-              "date": "2026-12-22"
+              "percentile": 0.22199,
+              "date": "2026-12-23"
             }
           ],
           "cwes": [
@@ -14209,8 +14826,8 @@
             {
               "cve": "CVE-2026-90781",
               "epss": 0.00179,
-              "percentile": 0.07436,
-              "date": "2026-12-22"
+              "percentile": 0.07425,
+              "date": "2026-12-23"
             }
           ],
           "cwes": [
@@ -14628,8 +15245,8 @@
             {
               "cve": "CVE-2026-96674",
               "epss": 0.00115,
-              "percentile": 0.01608,
-              "date": "2026-12-22"
+              "percentile": 0.01603,
+              "date": "2026-12-23"
             }
           ],
           "cwes": [
@@ -15045,8 +15662,8 @@
             {
               "cve": "CVE-2026-96675",
               "epss": 0.00111,
-              "percentile": 0.01346,
-              "date": "2026-12-22"
+              "percentile": 0.01341,
+              "date": "2026-12-23"
             }
           ],
           "cwes": [
@@ -15510,7 +16127,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.tisEdVAyCD/grype.json",
+        "file": "/tmp/tmp.Pt4S8FUltw/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -15712,127 +16329,127 @@
       "db": {
         "status": {
           "schemaVersion": "v6.1.11",
-          "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.11_2026-12-23T00:18:35Z_1798006821.tar.zst?checksum=sha256%3Af5ff66784f60a71d5f4137e0f2cbb8b8e53798a3ccbe85f587c7d8de7c7a4b77",
-          "built": "2026-12-23T06:20:21Z",
+          "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.11_2026-12-23T00:18:54Z_1798093378.tar.zst?checksum=sha256%3A201570a2b35b41bea692b4e9aa0a059a1c0dc154f2cc0e4448985db0d04fe11f",
+          "built": "2026-12-24T06:22:58Z",
           "path": "/home/runner/.cache/grype/db/6/vulnerability.db",
           "valid": true
         },
         "providers": {
           "alma": {
-            "captured": "2026-12-23T00:19:08Z",
-            "input": "xxh64:22d124213ab19e46"
+            "captured": "2026-12-24T00:18:59Z",
+            "input": "xxh64:169836daeee4db86"
           },
           "alpine": {
-            "captured": "2026-12-23T00:18:51Z",
-            "input": "xxh64:fcf66a3bb9cd357d"
+            "captured": "2026-12-24T00:18:37Z",
+            "input": "xxh64:42a829f50774c598"
           },
           "amazon": {
-            "captured": "2026-12-23T00:18:49Z",
-            "input": "xxh64:f0285fbe47be81f0"
+            "captured": "2026-12-24T00:18:28Z",
+            "input": "xxh64:986677f79727e341"
           },
           "arch": {
-            "captured": "2026-12-23T00:18:47Z",
-            "input": "xxh64:0186c625a3e7f5e8"
+            "captured": "2026-12-24T00:18:39Z",
+            "input": "xxh64:ade5b7f3375e18af"
           },
           "bitnami": {
-            "captured": "2026-12-23T00:19:07Z",
-            "input": "xxh64:be56ec65783f0fd5"
+            "captured": "2026-12-24T00:18:08Z",
+            "input": "xxh64:b52c8211973888e9"
           },
           "chainguard": {
-            "captured": "2026-12-23T00:18:51Z",
-            "input": "xxh64:e478f9cec71060d5"
+            "captured": "2026-12-24T00:19:08Z",
+            "input": "xxh64:2c098fe8b7f9dd1a"
           },
           "chainguard-libraries": {
-            "captured": "2026-12-23T00:18:39Z",
-            "input": "xxh64:dca183f9321d456e"
+            "captured": "2026-12-24T00:18:38Z",
+            "input": "xxh64:ef34f189ba136f97"
           },
           "debian": {
-            "captured": "2026-12-23T00:19:03Z",
-            "input": "xxh64:1e500fd4ad9e8fae"
+            "captured": "2026-12-24T00:18:35Z",
+            "input": "xxh64:37232579d7ecdeab"
           },
           "dhi": {
-            "captured": "2026-12-23T00:19:53Z",
-            "input": "xxh64:97d1b913088c9bfd"
+            "captured": "2026-12-24T00:18:50Z",
+            "input": "xxh64:f31f309a1ba22c87"
           },
           "echo": {
-            "captured": "2026-12-23T00:19:10Z",
-            "input": "xxh64:093655769c218660"
+            "captured": "2026-12-24T00:18:44Z",
+            "input": "xxh64:ce474029acf92344"
           },
           "eol": {
-            "captured": "2026-12-23T00:18:50Z",
-            "input": "xxh64:f8d51896da0dd026"
+            "captured": "2026-12-24T00:18:12Z",
+            "input": "xxh64:fd2290d0c042d6a1"
           },
           "epss": {
-            "captured": "2026-12-23T00:18:59Z",
-            "input": "xxh64:6b23e6cdddbbb4f8"
+            "captured": "2026-12-24T00:18:07Z",
+            "input": "xxh64:731cc29c9628b205"
           },
           "fedora": {
-            "captured": "2026-12-23T00:18:51Z",
-            "input": "xxh64:744a879ab845fda9"
+            "captured": "2026-12-24T00:18:17Z",
+            "input": "xxh64:7e19872cb73fcaca"
           },
           "github": {
-            "captured": "2026-12-23T00:19:04Z",
-            "input": "xxh64:828bc0b7e70bc8ab"
+            "captured": "2026-12-24T00:19:18Z",
+            "input": "xxh64:ef7298911182b566"
           },
           "govulndb": {
-            "captured": "2026-12-23T00:19:38Z",
-            "input": "xxh64:2b5164241c530767"
+            "captured": "2026-12-24T00:18:07Z",
+            "input": "xxh64:042bf4b8509efa01"
           },
           "hummingbird": {
-            "captured": "2026-12-23T00:22:22Z",
-            "input": "xxh64:50cf372a7b49051f"
+            "captured": "2026-12-24T00:21:53Z",
+            "input": "xxh64:f7f88b282635125d"
           },
           "kev": {
-            "captured": "2026-12-23T00:18:58Z",
-            "input": "xxh64:2e92b2e5eec856d2"
+            "captured": "2026-12-24T00:18:43Z",
+            "input": "xxh64:1b33e44afc322faf"
           },
           "mariner": {
-            "captured": "2026-12-23T00:19:13Z",
-            "input": "xxh64:2c50bf1c6277bd09"
+            "captured": "2026-12-24T00:18:07Z",
+            "input": "xxh64:7b3a00059546735f"
           },
           "minimos": {
-            "captured": "2026-12-23T00:18:55Z",
-            "input": "xxh64:4c05b43d859fa705"
+            "captured": "2026-12-24T00:20:39Z",
+            "input": "xxh64:3071042ac615428f"
           },
           "nvd": {
-            "captured": "2026-12-23T00:20:06Z",
-            "input": "xxh64:fd4ee9705d4b94de"
+            "captured": "2026-12-24T00:18:29Z",
+            "input": "xxh64:5751f569c84adce4"
           },
           "oracle": {
-            "captured": "2026-12-23T00:19:16Z",
-            "input": "xxh64:a71d8668877357f4"
+            "captured": "2026-12-24T00:18:50Z",
+            "input": "xxh64:2a2dd973fa2f41a7"
           },
           "photon": {
             "captured": "2026-12-23T00:18:54Z",
             "input": "xxh64:b78346cbc176b0c9"
           },
           "rapidfort": {
-            "captured": "2026-12-23T00:19:17Z",
-            "input": "xxh64:30d9ff2cac222d96"
+            "captured": "2026-12-24T00:18:50Z",
+            "input": "xxh64:21dd10b8291fd398"
           },
           "rhel": {
-            "captured": "2026-12-23T00:20:39Z",
-            "input": "xxh64:e5c14897d3187657"
+            "captured": "2026-12-24T00:18:22Z",
+            "input": "xxh64:4b710d376df01260"
           },
           "secureos": {
-            "captured": "2026-12-23T00:18:35Z",
-            "input": "xxh64:d14f401649c1a51b"
+            "captured": "2026-12-24T00:18:17Z",
+            "input": "xxh64:3b61f9530479d738"
           },
           "sles": {
-            "captured": "2026-12-23T00:21:19Z",
-            "input": "xxh64:b189f5467bb58ef7"
+            "captured": "2026-12-24T00:20:41Z",
+            "input": "xxh64:a24ce66070c0d57a"
           },
           "ubuntu": {
-            "captured": "2026-12-23T00:19:56Z",
-            "input": "xxh64:c4f1cae35ff8a1d9"
+            "captured": "2026-12-24T00:19:55Z",
+            "input": "xxh64:68b86a88a209a36d"
           },
           "wolfi": {
-            "captured": "2026-12-23T00:19:21Z",
-            "input": "xxh64:e269898484e9a91d"
+            "captured": "2026-12-24T00:18:15Z",
+            "input": "xxh64:bbfa8684c9b08a3f"
           }
         }
       },
-      "timestamp": "2026-12-24T03:08:55.522580287Z"
+      "timestamp": "2026-12-24T12:09:28.838061966Z"
     }
   }
 }
