@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-23T18:03:32Z",
+  "scanned_at": "2026-12-24T03:03:31Z",
   "image": "docker.io/conduktor/conduktor-schema-registry-proxy:1.0.2",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a2a411-7952-7729-8f53-f85142637394",
-    "CreatedAt": "2026-12-23T18:02:18.322471061Z",
+    "ReportID": "01a2a5ff-e090-77c7-aebb-2ee5dec4228b",
+    "CreatedAt": "2026-12-24T03:02:19.536510932Z",
     "ArtifactID": "sha256:df3f4514a98dd6b3b9fc3c70b6015c3f55b165bb8231b9381c9f6d63870f3b16",
     "ArtifactName": "docker.io/conduktor/conduktor-schema-registry-proxy:1.0.2",
     "ArtifactType": "container_image",
@@ -7417,7 +7417,7 @@
               "https://github.com/openssl/openssl/pull/33544",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-107494.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-107494",
               "https://openssl-library.org/news/secadv/20261124.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -7524,7 +7524,7 @@
               "https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-124709.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-124709",
               "https://openssl-library.org/news/secadv/20261117.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -7633,7 +7633,7 @@
               "https://github.com/openssl/openssl/commit/a8531368ddb1f86d2a2782a8b693926bb67b59e7",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-107496.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-107496",
               "https://openssl-library.org/news/secadv/20261110.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -7742,7 +7742,7 @@
               "https://github.com/openssl/openssl/pull/33546",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-121482.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-121482",
               "https://openssl-library.org/news/secadv/20261124.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -7849,7 +7849,7 @@
               "https://github.com/openssl/openssl/commit/ade64619df04056b3e5fd1c1befe9425a7c80eb6",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-35190.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-35190",
               "https://openssl-library.org/news/secadv/20261117.txt",
               "https://www.cve.org/CVERecord?id=CVE-2026-35190"
@@ -7956,7 +7956,7 @@
               "https://github.com/openssl/openssl/pull/33634",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-84786.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-84786",
               "https://openssl-library.org/news/secadv/20261124.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -8067,7 +8067,7 @@
               "https://github.com/openssl/openssl/pull/33729%20%284.0%2C%203.5%20branch%29",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-95690.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-95690",
               "https://openssl-library.org/news/secadv/20261222.txt",
               "https://www.cve.org/CVERecord?id=CVE-2026-95690"
@@ -8173,7 +8173,7 @@
               "https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b206d95385bd42f",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-95691.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-95691",
               "https://openssl-library.org/news/secadv/20261110.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -8281,7 +8281,7 @@
               "https://github.com/openssl/openssl/commit/70a47ac78b6f3be1b22fb1551bd0bfcff4f29613",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-95692.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-95692",
               "https://openssl-library.org/news/secadv/20261110.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -8390,7 +8390,7 @@
               "https://github.com/openssl/openssl/commit/c8f6d04f8e6d40b1bf83334e4a2ec9daf5943a3d",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-107493.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-107493",
               "https://openssl-library.org/news/secadv/20261117.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -8551,7 +8551,7 @@
               "https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-88822.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-88822",
               "https://openssl-library.org/news/secadv/20261110.txt",
               "https://www.cve.org/CVERecord?id=CVE-2026-88822"
@@ -8658,7 +8658,7 @@
               "https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-88823.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-88823",
               "https://openssl-library.org/news/secadv/20261110.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -8766,7 +8766,7 @@
               "https://github.com/openssl/openssl/pull/33544",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-107494.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-107494",
               "https://openssl-library.org/news/secadv/20261124.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -8873,7 +8873,7 @@
               "https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-124709.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-124709",
               "https://openssl-library.org/news/secadv/20261117.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -8982,7 +8982,7 @@
               "https://github.com/openssl/openssl/commit/a8531368ddb1f86d2a2782a8b693926bb67b59e7",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-107496.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-107496",
               "https://openssl-library.org/news/secadv/20261110.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -9091,7 +9091,7 @@
               "https://github.com/openssl/openssl/pull/33546",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-121482.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-121482",
               "https://openssl-library.org/news/secadv/20261124.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -9198,7 +9198,7 @@
               "https://github.com/openssl/openssl/commit/ade64619df04056b3e5fd1c1befe9425a7c80eb6",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-35190.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-35190",
               "https://openssl-library.org/news/secadv/20261117.txt",
               "https://www.cve.org/CVERecord?id=CVE-2026-35190"
@@ -9305,7 +9305,7 @@
               "https://github.com/openssl/openssl/pull/33634",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-84786.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-84786",
               "https://openssl-library.org/news/secadv/20261124.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -9416,7 +9416,7 @@
               "https://github.com/openssl/openssl/pull/33729%20%284.0%2C%203.5%20branch%29",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-95690.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-95690",
               "https://openssl-library.org/news/secadv/20261222.txt",
               "https://www.cve.org/CVERecord?id=CVE-2026-95690"
@@ -9522,7 +9522,7 @@
               "https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b206d95385bd42f",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-95691.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-95691",
               "https://openssl-library.org/news/secadv/20261110.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -9630,7 +9630,7 @@
               "https://github.com/openssl/openssl/commit/70a47ac78b6f3be1b22fb1551bd0bfcff4f29613",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-95692.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-95692",
               "https://openssl-library.org/news/secadv/20261110.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -9739,7 +9739,7 @@
               "https://github.com/openssl/openssl/commit/c8f6d04f8e6d40b1bf83334e4a2ec9daf5943a3d",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-107493.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-107493",
               "https://openssl-library.org/news/secadv/20261117.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -9900,7 +9900,7 @@
               "https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-88822.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-88822",
               "https://openssl-library.org/news/secadv/20261110.txt",
               "https://www.cve.org/CVERecord?id=CVE-2026-88822"
@@ -10007,7 +10007,7 @@
               "https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-88823.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-88823",
               "https://openssl-library.org/news/secadv/20261110.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -10115,7 +10115,7 @@
               "https://github.com/openssl/openssl/pull/33544",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-107494.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-107494",
               "https://openssl-library.org/news/secadv/20261124.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -10222,7 +10222,7 @@
               "https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-124709.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-124709",
               "https://openssl-library.org/news/secadv/20261117.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -10331,7 +10331,7 @@
               "https://github.com/openssl/openssl/commit/a8531368ddb1f86d2a2782a8b693926bb67b59e7",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-107496.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-107496",
               "https://openssl-library.org/news/secadv/20261110.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -10440,7 +10440,7 @@
               "https://github.com/openssl/openssl/pull/33546",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-121482.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-121482",
               "https://openssl-library.org/news/secadv/20261124.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -10547,7 +10547,7 @@
               "https://github.com/openssl/openssl/commit/ade64619df04056b3e5fd1c1befe9425a7c80eb6",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-35190.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-35190",
               "https://openssl-library.org/news/secadv/20261117.txt",
               "https://www.cve.org/CVERecord?id=CVE-2026-35190"
@@ -10654,7 +10654,7 @@
               "https://github.com/openssl/openssl/pull/33634",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-84786.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-84786",
               "https://openssl-library.org/news/secadv/20261124.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -10765,7 +10765,7 @@
               "https://github.com/openssl/openssl/pull/33729%20%284.0%2C%203.5%20branch%29",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-95690.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-95690",
               "https://openssl-library.org/news/secadv/20261222.txt",
               "https://www.cve.org/CVERecord?id=CVE-2026-95690"
@@ -10871,7 +10871,7 @@
               "https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b206d95385bd42f",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-95691.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-95691",
               "https://openssl-library.org/news/secadv/20261110.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -10979,7 +10979,7 @@
               "https://github.com/openssl/openssl/commit/70a47ac78b6f3be1b22fb1551bd0bfcff4f29613",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-95692.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-95692",
               "https://openssl-library.org/news/secadv/20261110.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -11088,7 +11088,7 @@
               "https://github.com/openssl/openssl/commit/c8f6d04f8e6d40b1bf83334e4a2ec9daf5943a3d",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-107493.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-107493",
               "https://openssl-library.org/news/secadv/20261117.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -11249,7 +11249,7 @@
               "https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-88822.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-88822",
               "https://openssl-library.org/news/secadv/20261110.txt",
               "https://www.cve.org/CVERecord?id=CVE-2026-88822"
@@ -11356,7 +11356,7 @@
               "https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90",
               "https://issues.redhat.com/browse/RHEL-289840",
               "https://linux.oracle.com/cve/CVE-2026-88823.html",
-              "https://linux.oracle.com/errata/ELSA-2026-500743.html",
+              "https://linux.oracle.com/errata/ELSA-2026-500758.html",
               "https://nvd.nist.gov/vuln/detail/CVE-2026-88823",
               "https://openssl-library.org/news/secadv/20261110.txt",
               "https://ubuntu.com/security/notices/USN-9466-1",
@@ -15607,6 +15607,71 @@
             "LastModifiedDate": "2026-10-08T16:18:00.33Z"
           },
           {
+            "VulnerabilityID": "CVE-2026-93452",
+            "VendorIDs": [
+              "GHSA-pm27-vjq7-f5fv"
+            ],
+            "PkgName": "org.xerial.snappy:snappy-java",
+            "PkgPath": "home/conduktor/lib/snappy-java-1.1.10.7.jar",
+            "PkgIdentifier": {
+              "PURL": "pkg:maven/org.xerial.snappy/snappy-java@1.1.10.7",
+              "UID": "60acdd0f7792722c"
+            },
+            "InstalledVersion": "1.1.10.7",
+            "FixedVersion": "1.1.10.9",
+            "Status": "fixed",
+            "Layer": {
+              "Digest": "sha256:5b5d515eede841514ed03b434bad7b9843c5f0f3f5f8744e72a58aa2c6f28731",
+              "DiffID": "sha256:4c4bee7887a5eb16e2840482c76ed6095e414a297244ddccb1146a1c18d5bfe4"
+            },
+            "SeveritySource": "ghsa",
+            "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-93452",
+            "DataSource": {
+              "ID": "ghsa",
+              "Name": "GitHub Security Advisory Maven",
+              "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Amaven"
+            },
+            "Fingerprint": "sha256:c3018f8a733801fd582c1828f4166aa7fdca74914d17ef4fa9b16d27a2c8538f",
+            "Title": "org.xerial.snappy/snappy-java: snappy-java: Denial of Service due to buffer overflow in Snappy.compress",
+            "Description": "snappy-java through 1.1.10.8 contains a buffer overflow vulnerability in Snappy.compress(ByteBuffer, ByteBuffer) that writes past the end of the destination buffer. Attackers can supply incompressible data that exceeds the destination buffer's remaining capacity, corrupting off-heap memory and causing JVM termination.",
+            "Severity": "HIGH",
+            "CweIDs": [
+              "CWE-787"
+            ],
+            "VendorSeverity": {
+              "ghsa": 3,
+              "redhat": 3
+            },
+            "CVSS": {
+              "ghsa": {
+                "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+                "V3Score": 7.5,
+                "V40Score": 8.7
+              },
+              "redhat": {
+                "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                "V3Score": 7.5
+              }
+            },
+            "References": [
+              "https://access.redhat.com/security/cve/CVE-2026-93452",
+              "https://advisory.echohq.com/cve/CVE-2026-93452",
+              "https://github.com/advisories/GHSA-pm27-vjq7-f5fv",
+              "https://github.com/xerial/snappy-java",
+              "https://github.com/xerial/snappy-java/blob/v1.1.10.8/src/main/java/org/xerial/snappy/Snappy.java#L137",
+              "https://github.com/xerial/snappy-java/commit/943c6043a292568575e8347af4507d015e802c75",
+              "https://github.com/xerial/snappy-java/issues/732",
+              "https://github.com/xerial/snappy-java/pull/739",
+              "https://github.com/xerial/snappy-java/releases/tag/v1.1.10.9",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-93452",
+              "https://www.cve.org/CVERecord?id=CVE-2026-93452",
+              "https://www.vulncheck.com/advisories/snappy-java-through-1.1.10.8-buffer-overflow-in-snappy-compress"
+            ],
+            "PublishedDate": "2026-09-18T00:17:49.54Z",
+            "LastModifiedDate": "2026-10-08T16:18:00.507Z"
+          },
+          {
             "VulnerabilityID": "CVE-2026-116590",
             "VendorIDs": [
               "GHSA-xqrx-qh46-34m7"
@@ -15655,6 +15720,7 @@
             },
             "References": [
               "https://access.redhat.com/security/cve/CVE-2026-116590",
+              "https://advisory.echohq.com/cve/CVE-2026-116590",
               "https://github.com/xerial/snappy-java",
               "https://github.com/xerial/snappy-java/commit/2d7ca71c087a98f1219fb2d51909f3891c3ce77b",
               "https://github.com/xerial/snappy-java/pull/741",
@@ -44132,7 +44198,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.zumq8e0v3V/grype.json",
+        "file": "/tmp/tmp.VMaiN8Tl5Y/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -44454,7 +44520,7 @@
           }
         }
       },
-      "timestamp": "2026-12-23T18:03:32.804201459Z"
+      "timestamp": "2026-12-24T03:03:31.591662283Z"
     }
   }
 }
