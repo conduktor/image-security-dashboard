@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-30T03:08:14Z",
+  "scanned_at": "2026-12-30T12:08:55Z",
   "image": "docker.io/conduktor/conduktor-gateway:nightly",
   "trivy": {
     "SchemaVersion": 2,
     "Trivy": {
       "Version": "0.77.0"
     },
-    "ReportID": "01a2c4eb-2b24-721c-b896-c6fa2bb28ba5",
-    "CreatedAt": "2026-12-30T03:07:56.068140252Z",
+    "ReportID": "01a2c6da-3276-71b6-87c9-ecbd2fe0138b",
+    "CreatedAt": "2026-12-30T12:08:38.262113758Z",
     "ArtifactID": "sha256:c53975a706a497b9c00f25999255ab71ae0fd41f021c6656eff17edcd8ca7cf6",
     "ArtifactName": "docker.io/conduktor/conduktor-gateway:nightly",
     "ArtifactType": "container_image",
@@ -13908,8 +13908,8 @@
             {
               "cve": "CVE-2026-142242",
               "epss": 0.01083,
-              "percentile": 0.6707,
-              "date": "2026-12-28"
+              "percentile": 0.67096,
+              "date": "2026-12-29"
             }
           ],
           "cwes": [
@@ -13967,8 +13967,8 @@
               {
                 "cve": "CVE-2026-142242",
                 "epss": 0.01083,
-                "percentile": 0.6707,
-                "date": "2026-12-28"
+                "percentile": 0.67096,
+                "date": "2026-12-29"
               }
             ],
             "cwes": [
@@ -14055,6 +14055,161 @@
       },
       {
         "vulnerability": {
+          "id": "CVE-2026-157324",
+          "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-157324",
+          "namespace": "nvd:cpe",
+          "severity": "High",
+          "urls": [
+            "https://github.com/vda-linux/busybox_mirror/blob/1_38_0/networking/httpd.c#L2719-L2744",
+            "https://github.com/vda-linux/busybox_mirror/issues/70",
+            "https://www.vulncheck.com/advisories/busybox-httpd-1.31.0-through-1.38.0-http-proxy-injection-via-proxy-header"
+          ],
+          "description": "BusyBox httpd 1.31.0 through 1.38.0 contains an environment variable injection vulnerability that allows unauthenticated remote attackers to set HTTP_PROXY for CGI scripts via a Proxy request header. Attackers can send a Proxy header to CGI endpoints whose scripts make outbound HTTP requests, redirecting those requests and their credentials to an attacker-controlled proxy.",
+          "cvss": [
+            {
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary",
+              "version": "4.0",
+              "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+              "metrics": {
+                "baseScore": 8.3
+              },
+              "vendorMetadata": {}
+            },
+            {
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary",
+              "version": "3.1",
+              "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:N",
+              "metrics": {
+                "baseScore": 6.5,
+                "exploitabilityScore": 2.3,
+                "impactScore": 4.3
+              },
+              "vendorMetadata": {}
+            }
+          ],
+          "epss": [
+            {
+              "cve": "CVE-2026-157324",
+              "epss": 0.0084,
+              "percentile": 0.59756,
+              "date": "2026-12-29"
+            }
+          ],
+          "cwes": [
+            {
+              "cve": "CVE-2026-157324",
+              "cwe": "CWE-15",
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary"
+            }
+          ],
+          "fix": {
+            "versions": [],
+            "state": ""
+          },
+          "advisories": [],
+          "risk": 0.6257999999999999
+        },
+        "relatedVulnerabilities": [],
+        "matchDetails": [
+          {
+            "type": "cpe-match",
+            "matcher": "apk-matcher",
+            "searchedBy": {
+              "namespace": "nvd:cpe",
+              "cpes": [
+                "cpe:2.3:a:busybox:busybox:1.38.0:*:*:*:*:*:*:*"
+              ],
+              "package": {
+                "name": "busybox",
+                "version": "1.38.0-r4"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "CVE-2026-157324",
+              "versionConstraint": ">= 1.31.0, <= 1.38.0 (unknown)",
+              "cpes": [
+                "cpe:2.3:a:busybox:busybox:*:*:*:*:*:*:*:*"
+              ]
+            }
+          }
+        ],
+        "artifact": {
+          "id": "d8cb4f8904771a60",
+          "name": "busybox",
+          "version": "1.38.0-r4",
+          "type": "apk",
+          "architecture": "x86_64",
+          "locations": [
+            {
+              "path": "/usr/lib/apk/db/installed",
+              "layerID": "sha256:8d462e82b300d2381053f5fb403e22d3941b0540282c9926bd43533e261a875c",
+              "accessPath": "/usr/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "",
+          "licenses": [
+            "GPL-2.0-only"
+          ],
+          "cpes": [
+            "cpe:2.3:a:busybox:busybox:1.38.0-r4:*:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:apk/wolfi/busybox@1.38.0-r4?arch=x86_64&distro=wolfi-20230201",
+          "upstreams": [
+            {
+              "name": "busybox"
+            }
+          ],
+          "metadataType": "ApkMetadata",
+          "metadata": {
+            "files": [
+              {
+                "path": "/etc"
+              },
+              {
+                "path": "/etc/securetty"
+              },
+              {
+                "path": "/etc/busybox-paths.d"
+              },
+              {
+                "path": "/etc/busybox-paths.d/busybox"
+              },
+              {
+                "path": "/usr"
+              },
+              {
+                "path": "/usr/bin"
+              },
+              {
+                "path": "/usr/bin/busybox"
+              },
+              {
+                "path": "/var"
+              },
+              {
+                "path": "/var/lib"
+              },
+              {
+                "path": "/var/lib/db"
+              },
+              {
+                "path": "/var/lib/db/sbom"
+              },
+              {
+                "path": "/var/lib/db/sbom/busybox-1.38.0-r4.spdx.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "vulnerability": {
           "id": "CVE-2026-154740",
           "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-154740",
           "namespace": "nvd:cpe",
@@ -14096,8 +14251,8 @@
             {
               "cve": "CVE-2026-154740",
               "epss": 0.00547,
-              "percentile": 0.47149,
-              "date": "2026-12-28"
+              "percentile": 0.47142,
+              "date": "2026-12-29"
             }
           ],
           "cwes": [
@@ -14209,6 +14364,162 @@
       },
       {
         "vulnerability": {
+          "id": "CVE-2026-157325",
+          "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-157325",
+          "namespace": "nvd:cpe",
+          "severity": "Medium",
+          "urls": [
+            "https://github.com/vda-linux/busybox_mirror/blob/1_38_0/networking/wget.c#L1421-L1443",
+            "https://github.com/vda-linux/busybox_mirror/blob/1_38_0/networking/wget.c#L608-L621",
+            "https://github.com/vda-linux/busybox_mirror/issues/69",
+            "https://www.vulncheck.com/advisories/busybox-wget-through-1.38.0-credential-exposure-via-cross-origin-http-redirect"
+          ],
+          "description": "BusyBox wget through 1.38.0 contains a credential exposure vulnerability that allows remote servers to capture URL-embedded credentials by issuing cross-origin HTTP redirects. Attackers controlling a 3xx Location header can make wget send Basic Authorization credentials to their HTTP host or plaintext USER and PASS commands to their FTP host.",
+          "cvss": [
+            {
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary",
+              "version": "4.0",
+              "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+              "metrics": {
+                "baseScore": 6
+              },
+              "vendorMetadata": {}
+            },
+            {
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary",
+              "version": "3.1",
+              "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N",
+              "metrics": {
+                "baseScore": 5.3,
+                "exploitabilityScore": 1.7,
+                "impactScore": 3.6
+              },
+              "vendorMetadata": {}
+            }
+          ],
+          "epss": [
+            {
+              "cve": "CVE-2026-157325",
+              "epss": 0.00669,
+              "percentile": 0.53531,
+              "date": "2026-12-29"
+            }
+          ],
+          "cwes": [
+            {
+              "cve": "CVE-2026-157325",
+              "cwe": "CWE-522",
+              "source": "disclosure@vulncheck.com",
+              "type": "Secondary"
+            }
+          ],
+          "fix": {
+            "versions": [],
+            "state": ""
+          },
+          "advisories": [],
+          "risk": 0.35624249999999996
+        },
+        "relatedVulnerabilities": [],
+        "matchDetails": [
+          {
+            "type": "cpe-match",
+            "matcher": "apk-matcher",
+            "searchedBy": {
+              "namespace": "nvd:cpe",
+              "cpes": [
+                "cpe:2.3:a:busybox:busybox:1.38.0:*:*:*:*:*:*:*"
+              ],
+              "package": {
+                "name": "busybox",
+                "version": "1.38.0-r4"
+              }
+            },
+            "found": {
+              "vulnerabilityID": "CVE-2026-157325",
+              "versionConstraint": "<= 1.38.0 (unknown)",
+              "cpes": [
+                "cpe:2.3:a:busybox:busybox:*:*:*:*:*:*:*:*"
+              ]
+            }
+          }
+        ],
+        "artifact": {
+          "id": "d8cb4f8904771a60",
+          "name": "busybox",
+          "version": "1.38.0-r4",
+          "type": "apk",
+          "architecture": "x86_64",
+          "locations": [
+            {
+              "path": "/usr/lib/apk/db/installed",
+              "layerID": "sha256:8d462e82b300d2381053f5fb403e22d3941b0540282c9926bd43533e261a875c",
+              "accessPath": "/usr/lib/apk/db/installed",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ],
+          "language": "",
+          "licenses": [
+            "GPL-2.0-only"
+          ],
+          "cpes": [
+            "cpe:2.3:a:busybox:busybox:1.38.0-r4:*:*:*:*:*:*:*"
+          ],
+          "purl": "pkg:apk/wolfi/busybox@1.38.0-r4?arch=x86_64&distro=wolfi-20230201",
+          "upstreams": [
+            {
+              "name": "busybox"
+            }
+          ],
+          "metadataType": "ApkMetadata",
+          "metadata": {
+            "files": [
+              {
+                "path": "/etc"
+              },
+              {
+                "path": "/etc/securetty"
+              },
+              {
+                "path": "/etc/busybox-paths.d"
+              },
+              {
+                "path": "/etc/busybox-paths.d/busybox"
+              },
+              {
+                "path": "/usr"
+              },
+              {
+                "path": "/usr/bin"
+              },
+              {
+                "path": "/usr/bin/busybox"
+              },
+              {
+                "path": "/var"
+              },
+              {
+                "path": "/var/lib"
+              },
+              {
+                "path": "/var/lib/db"
+              },
+              {
+                "path": "/var/lib/db/sbom"
+              },
+              {
+                "path": "/var/lib/db/sbom/busybox-1.38.0-r4.spdx.json"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "vulnerability": {
           "id": "CVE-2026-154739",
           "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2026-154739",
           "namespace": "nvd:cpe",
@@ -14251,8 +14562,8 @@
             {
               "cve": "CVE-2026-154739",
               "epss": 0.0037,
-              "percentile": 0.32354,
-              "date": "2026-12-28"
+              "percentile": 0.32327,
+              "date": "2026-12-29"
             }
           ],
           "cwes": [
@@ -14405,8 +14716,8 @@
             {
               "cve": "CVE-2026-154742",
               "epss": 0.00432,
-              "percentile": 0.38796,
-              "date": "2026-12-28"
+              "percentile": 0.38774,
+              "date": "2026-12-29"
             }
           ],
           "cwes": [
@@ -14559,8 +14870,8 @@
             {
               "cve": "CVE-2026-154741",
               "epss": 0.00325,
-              "percentile": 0.2691,
-              "date": "2026-12-28"
+              "percentile": 0.26874,
+              "date": "2026-12-29"
             }
           ],
           "cwes": [
@@ -14713,8 +15024,8 @@
             {
               "cve": "CVE-2026-152923",
               "epss": 0.00285,
-              "percentile": 0.21899,
-              "date": "2026-12-28"
+              "percentile": 0.21867,
+              "date": "2026-12-29"
             }
           ],
           "cwes": [
@@ -14866,8 +15177,8 @@
             {
               "cve": "CVE-2026-90781",
               "epss": 0.00179,
-              "percentile": 0.07239,
-              "date": "2026-12-28"
+              "percentile": 0.0723,
+              "date": "2026-12-29"
             }
           ],
           "cwes": [
@@ -15285,8 +15596,8 @@
             {
               "cve": "CVE-2026-96674",
               "epss": 0.00115,
-              "percentile": 0.01569,
-              "date": "2026-12-28"
+              "percentile": 0.01562,
+              "date": "2026-12-29"
             }
           ],
           "cwes": [
@@ -15702,8 +16013,8 @@
             {
               "cve": "CVE-2026-96675",
               "epss": 0.00111,
-              "percentile": 0.01318,
-              "date": "2026-12-28"
+              "percentile": 0.01314,
+              "date": "2026-12-29"
             }
           ],
           "cwes": [
@@ -16161,7 +16472,7 @@
         "output": [
           "json"
         ],
-        "file": "/tmp/tmp.o8ER65I6du/grype.json",
+        "file": "/tmp/tmp.svRvqufs7B/grype.json",
         "pretty": false,
         "distro": "",
         "add-cpes-if-none": false,
@@ -16363,127 +16674,127 @@
       "db": {
         "status": {
           "schemaVersion": "v6.1.11",
-          "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.11_2026-12-23T00:18:54Z_1798525237.tar.zst?checksum=sha256%3Aab287060df5d45197f89515cb75092c05256f9047c0b4750d214cdfe3965a815",
-          "built": "2026-12-29T06:20:37Z",
+          "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.11_2026-12-30T00:19:51Z_1798611626.tar.zst?checksum=sha256%3A6e65f39f5f7d065759e0740004276fe2db30208feae749baeb7a422c10e191df",
+          "built": "2026-12-30T06:20:26Z",
           "path": "/home/runner/.cache/grype/db/6/vulnerability.db",
           "valid": true
         },
         "providers": {
           "alma": {
-            "captured": "2026-12-29T00:23:56Z",
-            "input": "xxh64:1b8de2335cbc70c0"
+            "captured": "2026-12-30T00:20:28Z",
+            "input": "xxh64:02a2c1885de170ae"
           },
           "alpine": {
-            "captured": "2026-12-29T00:23:31Z",
-            "input": "xxh64:169d68e578303707"
+            "captured": "2026-12-30T00:20:24Z",
+            "input": "xxh64:024c9cf8258f819e"
           },
           "amazon": {
-            "captured": "2026-12-29T00:24:19Z",
-            "input": "xxh64:2ccedb447384ff7a"
+            "captured": "2026-12-30T00:20:31Z",
+            "input": "xxh64:33cad9c3968de1b3"
           },
           "arch": {
-            "captured": "2026-12-29T00:23:17Z",
-            "input": "xxh64:cd2cc01353138efe"
+            "captured": "2026-12-30T00:20:19Z",
+            "input": "xxh64:0c00b03d1fea2b31"
           },
           "bitnami": {
-            "captured": "2026-12-29T00:23:58Z",
-            "input": "xxh64:aba01ff25b2111b8"
+            "captured": "2026-12-30T00:20:26Z",
+            "input": "xxh64:3e8872b9e400c9a3"
           },
           "chainguard": {
-            "captured": "2026-12-29T00:23:59Z",
-            "input": "xxh64:2536882753372265"
+            "captured": "2026-12-30T00:20:23Z",
+            "input": "xxh64:e9f70116126e993e"
           },
           "chainguard-libraries": {
-            "captured": "2026-12-29T00:23:53Z",
-            "input": "xxh64:4b8ae1d6c658271e"
+            "captured": "2026-12-30T00:19:55Z",
+            "input": "xxh64:adc107a51ad76dda"
           },
           "debian": {
-            "captured": "2026-12-29T00:23:50Z",
-            "input": "xxh64:b2b72affb2e48a26"
+            "captured": "2026-12-30T00:20:11Z",
+            "input": "xxh64:c5765444691b532b"
           },
           "dhi": {
-            "captured": "2026-12-29T00:23:45Z",
-            "input": "xxh64:793ad7314d965c5a"
+            "captured": "2026-12-30T00:20:56Z",
+            "input": "xxh64:351ceacef1eaab17"
           },
           "echo": {
-            "captured": "2026-12-29T00:23:47Z",
-            "input": "xxh64:cc0f7e5395e7d14e"
+            "captured": "2026-12-30T00:19:57Z",
+            "input": "xxh64:e9c5ef58b2a3d7aa"
           },
           "eol": {
-            "captured": "2026-12-29T00:23:44Z",
-            "input": "xxh64:aa81e5169868b9f9"
+            "captured": "2026-12-30T00:20:24Z",
+            "input": "xxh64:9f3ef69329e00a40"
           },
           "epss": {
-            "captured": "2026-12-29T00:23:27Z",
-            "input": "xxh64:39e6f4c7a60d61ad"
+            "captured": "2026-12-30T00:20:20Z",
+            "input": "xxh64:26380f5619e24644"
           },
           "fedora": {
-            "captured": "2026-12-29T00:23:59Z",
-            "input": "xxh64:945990150aedfecd"
+            "captured": "2026-12-30T00:20:05Z",
+            "input": "xxh64:4b2701a66e8aa315"
           },
           "github": {
-            "captured": "2026-12-29T00:24:17Z",
-            "input": "xxh64:c263be56d7ab2629"
+            "captured": "2026-12-30T00:20:25Z",
+            "input": "xxh64:7f1d0ac705674024"
           },
           "govulndb": {
-            "captured": "2026-12-29T00:23:45Z",
-            "input": "xxh64:14f120b0caf491f2"
+            "captured": "2026-12-30T00:19:51Z",
+            "input": "xxh64:ff3c6e74092e12ee"
           },
           "hummingbird": {
-            "captured": "2026-12-29T00:27:01Z",
-            "input": "xxh64:fb1db211c8b6a3ec"
+            "captured": "2026-12-30T00:23:33Z",
+            "input": "xxh64:ef51c52ee2c25d3a"
           },
           "kev": {
-            "captured": "2026-12-29T00:23:50Z",
-            "input": "xxh64:66f37312dfb4e5dc"
+            "captured": "2026-12-30T00:19:56Z",
+            "input": "xxh64:ee5cfdc81cf253b8"
           },
           "mariner": {
-            "captured": "2026-12-29T00:23:54Z",
-            "input": "xxh64:400e888d605e921b"
+            "captured": "2026-12-30T00:20:25Z",
+            "input": "xxh64:8520f42504ca9fa1"
           },
           "minimos": {
-            "captured": "2026-12-29T00:23:56Z",
-            "input": "xxh64:6a129864087d4731"
+            "captured": "2026-12-30T00:20:01Z",
+            "input": "xxh64:f3d887a35ecc364e"
           },
           "nvd": {
-            "captured": "2026-12-29T00:24:39Z",
-            "input": "xxh64:7dc5fbc047414757"
+            "captured": "2026-12-30T00:21:01Z",
+            "input": "xxh64:be386e5e071f3193"
           },
           "oracle": {
-            "captured": "2026-12-29T00:23:21Z",
+            "captured": "2026-12-30T00:20:30Z",
             "input": "xxh64:bfec71dabf11bae4"
           },
           "photon": {
-            "captured": "2026-12-23T00:18:54Z",
-            "input": "xxh64:b78346cbc176b0c9"
+            "captured": "2026-12-30T00:20:02Z",
+            "input": "xxh64:a74962a7383aaff4"
           },
           "rapidfort": {
-            "captured": "2026-12-29T00:24:35Z",
-            "input": "xxh64:2d4c19783c5b8180"
+            "captured": "2026-12-30T00:21:09Z",
+            "input": "xxh64:243ae443b736abe4"
           },
           "rhel": {
-            "captured": "2026-12-29T00:25:15Z",
-            "input": "xxh64:bcb31adc6c5ec7db"
+            "captured": "2026-12-30T00:21:43Z",
+            "input": "xxh64:bc667ac0f7cda517"
           },
           "secureos": {
-            "captured": "2026-12-29T00:23:44Z",
-            "input": "xxh64:de752a541bea7928"
+            "captured": "2026-12-30T00:20:25Z",
+            "input": "xxh64:7cbbb648e36cbc7c"
           },
           "sles": {
-            "captured": "2026-12-29T00:25:54Z",
-            "input": "xxh64:0004a836578ac90c"
+            "captured": "2026-12-30T00:22:20Z",
+            "input": "xxh64:b85abbae7f79664d"
           },
           "ubuntu": {
-            "captured": "2026-12-29T00:24:37Z",
-            "input": "xxh64:a9deeda6f4c945c0"
+            "captured": "2026-12-30T00:21:07Z",
+            "input": "xxh64:a4102a978c25c4be"
           },
           "wolfi": {
-            "captured": "2026-12-29T00:24:15Z",
-            "input": "xxh64:765028d45d4d1e64"
+            "captured": "2026-12-30T00:20:32Z",
+            "input": "xxh64:b23552fb3fd020f7"
           }
         }
       },
-      "timestamp": "2026-12-30T03:08:14.287084421Z"
+      "timestamp": "2026-12-30T12:08:55.437408059Z"
     }
   }
 }
